@@ -7,13 +7,13 @@ Repository: https://github.com/cn-wanmei/Popular-Rules-Collection
 <!-- AUTO-GENERATED:BEGIN -->
 ## Automated status
 
-Generated at: `2026-11-29T01:59:16.001452Z`
+Generated at: `2026-11-29T03:11:05.254627Z`
 
 ### Collection
-- Latest snapshot date: `2026-11-28`
-- Collection ID: `2026-11-28-344afb719b82940ce105`
+- Latest snapshot date: `2026-11-29`
+- Collection ID: `2026-11-29-8cad25a531077be823d1`
 - Status: `ok`
-- Root: `backup/2026-11-28`
+- Root: `backup/2026-11-29`
 
 ### Source health
 - Scope: Collection `sources/health.yaml` telemetry (10 sources); **not** full Source repo lifecycle count
