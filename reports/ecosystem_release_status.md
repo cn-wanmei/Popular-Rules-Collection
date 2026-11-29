@@ -1,6 +1,6 @@
 # Ecosystem Release Status (Read Model)
 
-> **STALE OBSERVATION** — observed_at `2026-11-28T16:33:23Z`  
+> **STALE OBSERVATION** — observed_at `2026-11-29T14:33:42Z`  
 
 > Not SSOT. See `docs/STATE_MODEL.md`.
 
@@ -11,7 +11,7 @@
 |-------|-------|
 | observation_status | **STALE OBSERVATION** |
 | handoff_state | `COMPLETE` |
-| collection_head | `9e9f694f615dd2fdc93011db14a93cb870a36450` |
+| collection_head | `7eddf12a0170c1474dfce6b5c81abc6e087ec846` |
 | source run / seal | `COMPLETE` / `COMPLETE` |
 | icon semantic | `ok` |
 | icon freeze | frozen=True freshness=`stale` |
@@ -22,8 +22,8 @@
 
 | Signal | freshness | age_seconds |
 |--------|-----------|-------------|
-| source_durable_bridge | stale | 797043 |
-| icon_identity_snapshot | fresh | 215754 |
+| source_durable_bridge | stale | 876262 |
+| icon_identity_snapshot | fresh | 294973 |
 
 > ⚠️ **STALE OBSERVATION**: one or more underlying signals exceed hard SLA. Re-run Durable Bridge / Identity Freshness / Publish as appropriate.
 
