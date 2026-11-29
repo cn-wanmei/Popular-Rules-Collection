@@ -3,9 +3,9 @@
   "kind": "geosite",
   "scope": "geosite",
   "path": "database/geosite/reject.txt",
-  "lines": 204783,
-  "sha256_source": "5740d4791bc9401165cb414bd841c71d3e8280cc25825d3bf959e0c25d1b7fd9",
-  "fetched_at": "2026-11-28T03:54:14.635680+00:00",
+  "lines": 205156,
+  "sha256_source": "5fba154a547565a317e16aa90637b01d8b748a0f3b3a2b49c4a2c68b2783eaa7",
+  "fetched_at": "2026-11-29T03:00:58.215876+00:00",
   "source": {
     "owner": "Loyalsoldier",
     "repo": "v2ray-rules-dat",
