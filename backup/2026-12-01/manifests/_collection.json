@@ -1,0 +1,188 @@
+{
+  "schema": "collection_manifest_v1",
+  "collection_id": "2026-12-01-3e3601cf936231dfc38c",
+  "date": "2026-12-01",
+  "created_at": "2026-12-01T10:44:58.827668+00:00",
+  "root": "backup/2026-12-01",
+  "execution": {
+    "mode": "dag",
+    "max_workers": 7,
+    "layers": [
+      [
+        "validate_dataset_registry",
+        "validate_ip_registry",
+        "validate_registry"
+      ],
+      [
+        "datasets",
+        "ip_rules",
+        "providers",
+        "service_rules"
+      ]
+    ]
+  },
+  "status": "ok",
+  "critical_failures": [],
+  "degraded_nodes": [],
+  "successful_nodes": [
+    "datasets",
+    "ip_rules",
+    "providers",
+    "service_rules",
+    "validate_dataset_registry",
+    "validate_ip_registry",
+    "validate_registry"
+  ],
+  "skip_large": false,
+  "nodes": {
+    "datasets": {
+      "status": "ok",
+      "critical": false,
+      "attempts": [
+        {
+          "attempt": 1,
+          "started_at": "2026-12-01T10:38:53.379572+00:00",
+          "returncode": 0,
+          "stdout_tail": "  OK ARTIFACT mmdb-country bytes=7657441 sha256=6c3ca78dadf2…\n  OK ARTIFACT mmdb-asn bytes=9081677 sha256=cb8dcc465b4a…\n  OK ARTIFACT dat-geoip-lite bytes=212315 sha256=2c16d7425eb4…\n  OK ARTIFACT dat-geoip bytes=16676025 sha256=9dc8e7de8db8…\n  OK ARTIFACT dat-geosite bytes=4353819 sha256=946ca255ef54…\n  OK geoip-cn kind=geoip lines=9735\n  OK geoip-hk kind=geoip lines=16082\n  OK geoip-tw kind=geoip lines=5010\n  OK geoip-jp kind=geoip lines=17973\n  OK geoip-kr kind=geoip lines=5671\n  OK geoip-sg kind=geoip lines=17531\n  OK geoip-us kind=geoip lines=259989\n  OK geoip-de kind=geoip lines=74089\n  OK geoip-gb kind=geoip lines=50707\n  OK geoip-au kind=geoip lines=18069\n  OK geoip-my kind=geoip lines=4070\n  OK geoip-in kind=geoip lines=21687\n  OK geoip-id kind=geoip lines=11228\n  OK geoip-vn kind=geoip lines=3911\n  OK geoip-th kind=geoip lines=3638\n  OK geoip-private kind=geoip lines=28\n  OK ARTIFACT geoip-mmdb bytes=7657441 sha256=6c3ca78dadf2…\n  OK geosite-direct kind=geosite lines=110210\n  OK geosite-proxy kind=geosite lines=27444\n  OK geosite-reject kind=geosite lines=207910\n  OK geosite-china kind=geosite lines=109506\n  OK geosite-apple-cn kind=geosite lines=165\n  OK geosite-google-cn kind=geosite lines=112\n  OK provider-cloudflare kind=provider lines=15\n  OK provider-cloudflare-v6 kind=provider lines=7\n  OK provider-aws kind=provider lines=11707\n  OK provider-googlecloud kind=provider lines=1209\n  OK provider-goog kind=provider lines=155\n  OK provider-oracle kind=provider lines=1417\n[collect_datasets] ok=34 failed=0 skipped=9\n",
+          "stderr_tail": ""
+        }
+      ],
+      "duration_seconds": 29.181,
+      "duration_ms": 29181.118,
+      "task_identity": "8841bcc93f34457f743870b36137e53e44d92d703e0b48d436284928a7a33888",
+      "contract_version": "dag_node_v1",
+      "input_digest": "3851b8dc331dd2a6b78035fd0f09c1e90dc64c8585f18f40ced227253eb2b196",
+      "output_digest": "5d5784ff75066cd5bb86346bbe914ad2107b06fa676303fcc633609958ac8ab0",
+      "deps": [
+        "validate_dataset_registry"
+      ]
+    },
+    "ip_rules": {
+      "status": "ok",
+      "critical": false,
+      "attempts": [
+        {
+          "attempt": 1,
+          "started_at": "2026-12-01T10:38:53.379772+00:00",
+          "returncode": 0,
+          "stdout_tail": "  OK loyalsoldier-geoip-cn scope=country → china lines=9735\n  OK china-operator-cn scope=country → china lines=6226\n  OK china-operator-unicom scope=carrier → chinaunicom lines=1773\n  WRITE database/ips/china.txt  in=10065+15961 out=10065\n  WRITE database/ips/chinaunicom.txt  in=3931+1773 out=3931\n[collect_ip] sources_ok=3 failed=0 targets=2\n",
+          "stderr_tail": ""
+        }
+      ],
+      "duration_seconds": 58.285,
+      "duration_ms": 58284.845,
+      "task_identity": "1d347dbd3ef0f416a1b53baf0c1ec009ef4bd3806b13de37432625aea2878606",
+      "contract_version": "dag_node_v1",
+      "input_digest": "71d6c5f1d0f77d7914af00aab1e3c9467a23748be70a99393c32d8b1e3195972",
+      "output_digest": "33aa62922a625d6a40830dae513b37ac72493278b9fe2a0cfc726ce5bf94464d",
+      "deps": [
+        "validate_ip_registry"
+      ]
+    },
+    "providers": {
+      "status": "ok",
+      "critical": false,
+      "attempts": [
+        {
+          "attempt": 1,
+          "started_at": "2026-12-01T10:38:53.380001+00:00",
+          "returncode": 0,
+          "stdout_tail": "  OK provider-cloudflare lines=15\n  OK provider-cloudflare-v6 lines=7\n  OK provider-aws lines=11503\n  OK provider-googlecloud lines=1153\n  OK provider-goog lines=148\n  OK provider-oracle lines=1121\n[collect_providers] ok=6 failed=0\n",
+          "stderr_tail": ""
+        }
+      ],
+      "duration_seconds": 0.813,
+      "duration_ms": 812.565,
+      "task_identity": "b573613110cdee1d448dd595c463e456b2a855ee6f029899b3f37d8dc1e8e430",
+      "contract_version": "dag_node_v1",
+      "input_digest": "46881c96a0e10d57a3059571be5347a49d52c8ddb7a512d35528ad39b3148855",
+      "output_digest": "398caaacadb637c2da3957aa12d8767e76a93463e2afcbaca031a5432beb29fa",
+      "deps": [
+        "validate_dataset_registry"
+      ]
+    },
+    "service_rules": {
+      "status": "ok",
+      "critical": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "started_at": "2026-12-01T10:38:53.380309+00:00",
+          "returncode": 0,
+          "stdout_tail": "[collect] registry v3 date=2026-12-01 sources=6 workers=12 force=False\n[collect] → popular-rules-source (github_raw, 332 rules)\n[collect] → blackmatrix7 (github_raw, 154 rules)\n[collect] → metacubex (github_raw, 76 rules)\n[collect] → v2fly (github_raw, 56 rules)\n[collect] → dler (github_raw, 20 rules)\n[collect] → lm-firefly (github_raw, 1 rules)\n[collect] done ok=291 not_modified=297 skipped=0 failed=0 required_failures=0\n",
+          "stderr_tail": ""
+        }
+      ],
+      "duration_seconds": 365.447,
+      "duration_ms": 365446.714,
+      "task_identity": "a91364d15f2cb3bef30ab4928607af804208ec429afd66faa3ed4b7749493613",
+      "contract_version": "dag_node_v1",
+      "input_digest": "82e5cd302e8410648ede443bc739c44dbf3d82df5a3c1269420bc2e3fb36e6a1",
+      "output_digest": "0059bb0774bc7d2740d2a809ff1d6c8e33bbbab402e8c5bfb431c67bf858482e",
+      "deps": [
+        "validate_registry"
+      ]
+    },
+    "validate_dataset_registry": {
+      "status": "ok",
+      "critical": false,
+      "attempts": [
+        {
+          "attempt": 1,
+          "started_at": "2026-12-01T10:38:52.890900+00:00",
+          "returncode": 0,
+          "stdout_tail": "[validate_dataset_registry] files=7 errors=0 warnings=0\n",
+          "stderr_tail": ""
+        }
+      ],
+      "duration_seconds": 0.12,
+      "duration_ms": 119.571,
+      "task_identity": "1aff89ef4c58911295993eae40faf44da9a310fcfbabd359377f33f4ff4729fd",
+      "contract_version": "dag_node_v1",
+      "input_digest": "d2ddc8f49d30db4e1038da7934ec346ad2314f80d0c0efd884b00f92b0957b59",
+      "output_digest": "5bc6524f4ee1f1a6917cefb82c4882e44be6fdf3dd407125a0a1abc4db651f0b",
+      "deps": []
+    },
+    "validate_ip_registry": {
+      "status": "ok",
+      "critical": false,
+      "attempts": [
+        {
+          "attempt": 1,
+          "started_at": "2026-12-01T10:38:52.891235+00:00",
+          "returncode": 0,
+          "stdout_tail": "[validate_ip_registry] sources=4 errors=0 warnings=1\n  WARN  china-operator-cernet: carrier source folded into country id 'china'\n",
+          "stderr_tail": ""
+        }
+      ],
+      "duration_seconds": 0.403,
+      "duration_ms": 403.196,
+      "task_identity": "58fb925533b7dbdcfe7c3aef203798fd061189d68498dfe9065ececd01e371e0",
+      "contract_version": "dag_node_v1",
+      "input_digest": "d7f6b638b719f71c01421f1c9c942cac3c1ed608b51e7bb6892783aaa337ed90",
+      "output_digest": "bf21da2595d45cf50682509a447cb96124a79db971547693bee5e3509cadef9d",
+      "deps": []
+    },
+    "validate_registry": {
+      "status": "ok",
+      "critical": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "started_at": "2026-12-01T10:38:52.891453+00:00",
+          "returncode": 0,
+          "stdout_tail": "[validate_registry] registry=459 primary=487 orphans=0 errors=0 warnings=4\n  WARN  baidu: aggregate without children\n  WARN  jingdong: aggregate without children\n  WARN  restricted: aggregate without children\n  WARN  28 primary-only ids (not in registry rules) — ok if intentional\n",
+          "stderr_tail": ""
+        }
+      ],
+      "duration_seconds": 0.487,
+      "duration_ms": 487.393,
+      "task_identity": "72622a3e3b63eaab535009902d57e9ecfdcc345c003fe8d8c107da731366d688",
+      "contract_version": "dag_node_v1",
+      "input_digest": "ed83240e404d100d9e4844244992239a4a0b63459ba274fcfc226099365fe21e",
+      "output_digest": "60c2a602379c81ae62ae5e2c9f3f8d7ffa5efcad9c4dbd71ef50e32a66405438",
+      "deps": []
+    }
+  },
+  "manifest_sha256": "e99e9f310c7258157732ce286684d6b55fd8b3b6a78173daa08cf0da1952d09e"
+}
