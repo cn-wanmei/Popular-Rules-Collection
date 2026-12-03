@@ -510,7 +510,6 @@ DOMAIN-SUFFIX,casque-fr.com
 DOMAIN-SUFFIX,ipod.rs
 DOMAIN-SUFFIX,applecomputer.com.hk
 DOMAIN-SUFFIX,iphoneimessage.com
-DOMAIN,apple.com.akadns.net
 DOMAIN-SUFFIX,apple-darwin.org
 DOMAIN-SUFFIX,beatspaschers.net
 DOMAIN-SUFFIX,applepodcasts.com
@@ -562,6 +561,7 @@ DOMAIN-SUFFIX,wwwapplemusic.com
 DOMAIN-SUFFIX,cheapmonsterbeatsheadsets.com
 DOMAIN-SUFFIX,beatsforme.com
 DOMAIN-SUFFIX,gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net
+DOMAIN-SUFFIX,icloud.com.edgekey.net
 DOMAIN,tj-pod2-smp-device.apple.com
 DOMAIN-SUFFIX,s5.mzstatic.com
 DOMAIN-SUFFIX,ipodnano.com
@@ -706,6 +706,7 @@ DOMAIN-SUFFIX,gspe19-cn.ls-apple.com.akadns.net
 DOMAIN-SUFFIX,gsp10-ssl-cn.ls.apple.com
 DOMAIN-SUFFIX,powerbeats2wireless.com
 DOMAIN-SUFFIX,beatsheadphones2u.com
+DOMAIN-SUFFIX,apple.com.edgekey.net
 DOMAIN-SUFFIX,appleid-applemx.us
 DOMAIN-SUFFIX,camelspaceeffect.com
 DOMAIN-SUFFIX,beatsep.com
@@ -728,6 +729,7 @@ DOMAIN-SUFFIX,monsterbeats-cheap.com
 DOMAIN-SUFFIX,cl5-cdn.origin-apple.com.akadns.net
 DOMAIN-SUFFIX,beatsdre-monster.com
 DOMAIN-SUFFIX,apple-enews.com
+DOMAIN-SUFFIX,cdn-apple.com.akadns.net
 DOMAIN-SUFFIX,dvdstudiopro.net
 DOMAIN-SUFFIX,xn--kput3imi374g.xn--hxt814e
 DOMAIN-SUFFIX,onbeatsbydresale.com
@@ -1078,7 +1080,6 @@ DOMAIN-SUFFIX,cheapdrdrebeats8.com
 DOMAIN-SUFFIX,tracking-location.com
 DOMAIN-SUFFIX,hls-amt.itunes.apple.com
 DOMAIN,s.mzstatic.com
-DOMAIN,push-apple.com.akadns.net
 DOMAIN,cl3-cdn.origin-apple.com.akadns.net
 DOMAIN,init-p01md.apple.com
 DOMAIN-SUFFIX,icloudpay.net
@@ -1279,7 +1280,6 @@ DOMAIN-SUFFIX,buyaple.com
 DOMAIN-SUFFIX,iphoto.no
 DOMAIN-SUFFIX,xn--gtvz22d.wang
 DOMAIN-SUFFIX,calendarserver.org
-DOMAIN-SUFFIX,configuration-lb.ls-apple.com.akadns.net
 DOMAIN,mensura.cdn-apple.com
 DOMAIN-SUFFIX,monsterbeatsbydre-nz.com
 DOMAIN-SUFFIX,ipadmini.com.lk
@@ -1625,6 +1625,7 @@ DOMAIN-SUFFIX,casquebeatsofficiel-fr.com
 DOMAIN-SUFFIX,applecomputerimac.com
 DOMAIN-SUFFIX,itunesparty.com
 DOMAIN,a1.mzstatic.com
+DOMAIN-SUFFIX,origin-apple.com.akadns.net
 DOMAIN-SUFFIX,mzstorekit.itunes.apple.com
 DOMAIN-SUFFIX,wkms-public.apple.com
 DOMAIN-SUFFIX,apple.fr
@@ -1790,7 +1791,6 @@ DOMAIN-SUFFIX,bookkeeper.itunes.apple.com
 DOMAIN-SUFFIX,applesurveys.com
 DOMAIN-SUFFIX,adcdownload.apple.com
 DOMAIN-SUFFIX,apple.news
-DOMAIN,configuration-lb.ls-apple.com.akadns.net
 DOMAIN-SUFFIX,devstreaming-cdn.apple.com
 DOMAIN-SUFFIX,applecare.hamburg
 DOMAIN-SUFFIX,beatsbydre-outletstore.com

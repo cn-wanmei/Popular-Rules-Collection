@@ -4,17 +4,20 @@ entity: provider_aggregate
 id: microsoft
 display_name: Microsoft
 generated_from:
-  run_id: 20261126T042144760067Z-run
+  run_id: 20261203T053437352311Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: f6c1f457c372ac45f59607e75030e5e63b169353b4b5bcc9860f678abd1ec7ed
+  ir_digest: 43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436
 stats:
-  total: 1034
+  total: 1036
   by_type:
-    DOMAIN: 59
+    DOMAIN: 60
     DOMAIN_KEYWORD: 4
-    DOMAIN_SUFFIX: 969
+    DOMAIN_SUFFIX: 970
     PROCESS_NAME: 2
 rules:
+- id: fdcbacdbedf91e5b4e0e52370b885258f742e57a1ede750bba23d1889b9ebfd6
+  type: DOMAIN
+  value: aurora-customization-usw2.lithium.com
 - id: 573f224fc5b31e1171ef2fd80e088d4c85baed568501a5aa1e4a5143a9d8affe
   type: DOMAIN
   value: azuremigrate.download.prss.microsoft.com
@@ -315,6 +318,9 @@ rules:
 - id: 446750ced5adbfd3a0977378f6f94c3331100d055e8c9211e7fdf653db1baf15
   type: DOMAIN_SUFFIX
   value: atom.io
+- id: 41846114307a5d9a7417f498a9842ea918ca8b17e0b54c1eefc5bedfdce6273d
+  type: DOMAIN_SUFFIX
+  value: aurora-customization-usw2.lithium.com
 - id: 6f8a2abb9ec9abc2155372e56fe1b542d41078f701779b43bcf2735289f5591e
   type: DOMAIN_SUFFIX
   value: auth0.com

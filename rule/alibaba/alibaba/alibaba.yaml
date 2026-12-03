@@ -4,14 +4,14 @@ entity: provider_aggregate
 id: alibaba
 display_name: Alibaba
 generated_from:
-  run_id: 20261126T042144760067Z-run
+  run_id: 20261203T053437352311Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: f6c1f457c372ac45f59607e75030e5e63b169353b4b5bcc9860f678abd1ec7ed
+  ir_digest: 43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436
 stats:
-  total: 543
+  total: 544
   by_type:
     DOMAIN-KEYWORD: 4
-    DOMAIN_SUFFIX: 484
+    DOMAIN_SUFFIX: 485
     IP_CIDR: 53
     IP_CIDR6: 1
     PROCESS_NAME: 1
@@ -199,6 +199,9 @@ rules:
 - id: 4470927fc2e0d22fce6a1ae6968163df6f898bc3a3dca98bd7ed516ae1444504
   type: DOMAIN_SUFFIX
   value: alibabacloud.com.tw
+- id: a4ae1c6d5e301c3e4a12c5d4dd01369a55595f7e570170c2d6d74904d25dc411
+  type: DOMAIN_SUFFIX
+  value: alibabacloudsso.com
 - id: a65e2208987209f0bd985634b875db09637836ace53f316410cff97f30659023
   type: DOMAIN_SUFFIX
   value: alibabacorp.com

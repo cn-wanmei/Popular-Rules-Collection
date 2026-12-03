@@ -4,9 +4,9 @@ entity: service
 id: kuaishou-open
 display_name: 快手开放平台
 generated_from:
-  run_id: 20261126T042144760067Z-run
+  run_id: 20261203T053437352311Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: f6c1f457c372ac45f59607e75030e5e63b169353b4b5bcc9860f678abd1ec7ed
+  ir_digest: 43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436
 stats:
   total: 1
   by_type:

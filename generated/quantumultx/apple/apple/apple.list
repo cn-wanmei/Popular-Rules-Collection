@@ -510,7 +510,6 @@ host-suffix, casque-fr.com, proxy
 host-suffix, ipod.rs, proxy
 host-suffix, applecomputer.com.hk, proxy
 host-suffix, iphoneimessage.com, proxy
-host, apple.com.akadns.net, proxy
 host-suffix, apple-darwin.org, proxy
 host-suffix, beatspaschers.net, proxy
 host-suffix, applepodcasts.com, proxy
@@ -562,6 +561,7 @@ host-suffix, wwwapplemusic.com, proxy
 host-suffix, cheapmonsterbeatsheadsets.com, proxy
 host-suffix, beatsforme.com, proxy
 host-suffix, gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net, proxy
+host-suffix, icloud.com.edgekey.net, proxy
 host, tj-pod2-smp-device.apple.com, proxy
 host-suffix, s5.mzstatic.com, proxy
 host-suffix, ipodnano.com, proxy
@@ -706,6 +706,7 @@ host-suffix, gspe19-cn.ls-apple.com.akadns.net, proxy
 host-suffix, gsp10-ssl-cn.ls.apple.com, proxy
 host-suffix, powerbeats2wireless.com, proxy
 host-suffix, beatsheadphones2u.com, proxy
+host-suffix, apple.com.edgekey.net, proxy
 host-suffix, appleid-applemx.us, proxy
 host-suffix, camelspaceeffect.com, proxy
 host-suffix, beatsep.com, proxy
@@ -728,6 +729,7 @@ host-suffix, monsterbeats-cheap.com, proxy
 host-suffix, cl5-cdn.origin-apple.com.akadns.net, proxy
 host-suffix, beatsdre-monster.com, proxy
 host-suffix, apple-enews.com, proxy
+host-suffix, cdn-apple.com.akadns.net, proxy
 host-suffix, dvdstudiopro.net, proxy
 host-suffix, xn--kput3imi374g.xn--hxt814e, proxy
 host-suffix, onbeatsbydresale.com, proxy
@@ -1078,7 +1080,6 @@ host-suffix, cheapdrdrebeats8.com, proxy
 host-suffix, tracking-location.com, proxy
 host-suffix, hls-amt.itunes.apple.com, proxy
 host, s.mzstatic.com, proxy
-host, push-apple.com.akadns.net, proxy
 host, cl3-cdn.origin-apple.com.akadns.net, proxy
 host, init-p01md.apple.com, proxy
 host-suffix, icloudpay.net, proxy
@@ -1279,7 +1280,6 @@ host-suffix, buyaple.com, proxy
 host-suffix, iphoto.no, proxy
 host-suffix, xn--gtvz22d.wang, proxy
 host-suffix, calendarserver.org, proxy
-host-suffix, configuration-lb.ls-apple.com.akadns.net, proxy
 host, mensura.cdn-apple.com, proxy
 host-suffix, monsterbeatsbydre-nz.com, proxy
 host-suffix, ipadmini.com.lk, proxy
@@ -1625,6 +1625,7 @@ host-suffix, casquebeatsofficiel-fr.com, proxy
 host-suffix, applecomputerimac.com, proxy
 host-suffix, itunesparty.com, proxy
 host, a1.mzstatic.com, proxy
+host-suffix, origin-apple.com.akadns.net, proxy
 host-suffix, mzstorekit.itunes.apple.com, proxy
 host-suffix, wkms-public.apple.com, proxy
 host-suffix, apple.fr, proxy
@@ -1790,7 +1791,6 @@ host-suffix, bookkeeper.itunes.apple.com, proxy
 host-suffix, applesurveys.com, proxy
 host-suffix, adcdownload.apple.com, proxy
 host-suffix, apple.news, proxy
-host, configuration-lb.ls-apple.com.akadns.net, proxy
 host-suffix, devstreaming-cdn.apple.com, proxy
 host-suffix, applecare.hamburg, proxy
 host-suffix, beatsbydre-outletstore.com, proxy

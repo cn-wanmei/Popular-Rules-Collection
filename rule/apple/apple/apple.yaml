@@ -4,15 +4,15 @@ entity: provider_aggregate
 id: apple
 display_name: Apple
 generated_from:
-  run_id: 20261126T042144760067Z-run
+  run_id: 20261203T053437352311Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: f6c1f457c372ac45f59607e75030e5e63b169353b4b5bcc9860f678abd1ec7ed
+  ir_digest: 43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436
 stats:
   total: 1922
   by_type:
-    DOMAIN: 177
+    DOMAIN: 174
     DOMAIN_KEYWORD: 7
-    DOMAIN_SUFFIX: 1712
+    DOMAIN_SUFFIX: 1715
     IP_CIDR: 10
     IP_CIDR6: 3
     PROCESS_NAME: 13
@@ -65,9 +65,6 @@ rules:
 - id: c18bf12279b3d4b4080456d841e91b4826927f1c6d0f2a1d1c2d3fe38ad32d3f
   type: DOMAIN
   value: appldnld.g.aaplimg.com
-- id: 44697d8a28f6820c202ab5011f939fca6ebcc2b4cadaf19b54dbeffaca03eb2a
-  type: DOMAIN
-  value: apple.com.akadns.net
 - id: f728485c56620207160e0edafc5973ac135883b7d14c276e945ef6d40df37ec3
   type: DOMAIN
   value: appleid.apple.com
@@ -140,9 +137,6 @@ rules:
 - id: 721f94c7f771faaf3fc0b6041fdbf52c1a6adc8d3887ea936c16fb4d25fe8a6a
   type: DOMAIN
   value: communities.apple.com
-- id: ef62595498ad912ac676d2f033e20988ece31afae3b294a78608b9b30d444416
-  type: DOMAIN
-  value: configuration-lb.ls-apple.com.akadns.net
 - id: cd352bf108ca58cf392a9862e8a09398591015e7d816fa5f68f1f6383a17edef
   type: DOMAIN
   value: configuration.apple.com
@@ -392,9 +386,6 @@ rules:
 - id: 6ad64beb8a44a950a0337ee93d607e37ecdfde13ef5261287cd6befea2d266a6
   type: DOMAIN
   value: publicassets.cdn-apple.com
-- id: 921099bb83bce4c7fac6ce2a1bbaef642adf5ea1ca733341d2d6f074b939586c
-  type: DOMAIN
-  value: push-apple.com.akadns.net
 - id: 9200bc888a41eb49a616bc7490a8279623b418edf4c292a4399b235a4657075c
   type: DOMAIN
   value: s.mzstatic.com
@@ -1016,6 +1007,9 @@ rules:
 - id: 55db7c7e2d07e3d06b4a6a25714410bc1cbe56dcc184fa9766bd92632245ab36
   type: DOMAIN_SUFFIX
   value: apple.com.do
+- id: 5feb98ebbd3fe61c26669cedd28f2042b333d06ebbe9ff2a8dad1250b8b2483c
+  type: DOMAIN_SUFFIX
+  value: apple.com.edgekey.net
 - id: 68d6f81b7d340e0360889b9ea8fa7c73d3b3675ec69b56722b90cefb2543bb09
   type: DOMAIN_SUFFIX
   value: apple.com.gr
@@ -2870,6 +2864,9 @@ rules:
 - id: a043c07a7de7a861ebd7c43e32eef372310d14f5e0a7d0edcfc56bad6c456f27
   type: DOMAIN_SUFFIX
   value: cdn-apple.com
+- id: 62984aee854493e6554bf1822aea1cdf8345a9f0d6b5071f6d090f0e4c6de7d5
+  type: DOMAIN_SUFFIX
+  value: cdn-apple.com.akadns.net
 - id: be22c7ecfe8967f35853a583364c43210cff0d42ab9b6e8fcd3cc6146b3e0a42
   type: DOMAIN_SUFFIX
   value: cdn-cn.apple-mapkit.com
@@ -3122,9 +3119,6 @@ rules:
 - id: c5b6c8bdc93bc1eb40eb856a74d93e4dc45721a3493f8304766164793645f756
   type: DOMAIN_SUFFIX
   value: communities.apple.com
-- id: ab0cf537f5e93b281b69b080c72748b942574c22c5d0927f45e8aaba7d32f80b
-  type: DOMAIN_SUFFIX
-  value: configuration-lb.ls-apple.com.akadns.net
 - id: 82dede8363384f5f4c84fd3bd69cc084c2279423be6f7c784fb484bbcdda6ede
   type: DOMAIN_SUFFIX
   value: configuration.apple.com
@@ -3806,6 +3800,9 @@ rules:
 - id: 73337e99ce508d806063dae957c6e5ea83476904f657ab98bf7fb8dc9f8fd789
   type: DOMAIN_SUFFIX
   value: icloud.com.cn
+- id: 4bb071d6522d6cfb2e931509c751fc542f86ad2febfc2b5932b2f8fffdc95faf
+  type: DOMAIN_SUFFIX
+  value: icloud.com.edgekey.net
 - id: 960e882f4f664b0c2abdaf6525ebc2321419b8d5bbc48a5c8d75fe1d4eae4a86
   type: DOMAIN_SUFFIX
   value: icloud.de
@@ -5120,6 +5117,9 @@ rules:
 - id: 6b4c4cc96741f79bb4005a8a8ad06b626bd938015b7dcbdc97040ceff10f040a
   type: DOMAIN_SUFFIX
   value: onsalekey.com
+- id: d88dba74423e51412ca0bada30be86fe733c369f73545e72e46c4d693aba5366
+  type: DOMAIN_SUFFIX
+  value: origin-apple.com.akadns.net
 - id: 94a0c8aea0876eb65666d2ca1026d826591ffd0a1a3260eac33346956200e8e7
   type: DOMAIN_SUFFIX
   value: oscdn.apple.com
