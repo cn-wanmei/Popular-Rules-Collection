@@ -47,6 +47,7 @@ jobs:
           set -euo pipefail
           python scripts/source_auto_handoff.py | tee /tmp/source-handoff.json
           python scripts/source_provenance_gate.py
+          cp /tmp/source-handoff.json source-handoff-result.json
 
       - name: Open immutable binding PR
         env:
@@ -156,4 +157,5 @@ jobs:
             source-handoff-status.txt
             source-handoff-error.txt
             source-handoff-pr-url.txt
+            source-handoff-result.json
           if-no-files-found: ignore
