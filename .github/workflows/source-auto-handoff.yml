@@ -6,6 +6,8 @@ on:
     paths:
       - "scripts/source_auto_handoff.py"
       - ".github/workflows/source-auto-handoff.yml"
+      - "sources/registry.yaml"
+      - "sources/immutable_registry.yaml"
   schedule:
         # Avoid top-of-hour scheduler contention while preserving 15-minute cadence.
     - cron: "7,22,37,52 * * * *"

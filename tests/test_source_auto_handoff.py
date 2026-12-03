@@ -122,6 +122,8 @@ def test_handoff_workflow_propagates_python_pipeline_failures() -> None:
     assert {
         "scripts/source_auto_handoff.py",
         ".github/workflows/source-auto-handoff.yml",
+        "sources/registry.yaml",
+        "sources/immutable_registry.yaml",
     } <= set(push.get("paths", []))
 
     assert triggers.get("schedule", []) == [{"cron": "7,22,37,52 * * * *"}]
