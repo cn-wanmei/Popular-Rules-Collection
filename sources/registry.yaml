@@ -993,7 +993,7 @@ sources:
     name: cloudflare
     service: cloudflare
     local: PRS_cloudflare.domains.txt
-    enabled: false
+    enabled: true
   - path: generated/source/datadog/domains.txt
     name: datadog
     service: datadog
