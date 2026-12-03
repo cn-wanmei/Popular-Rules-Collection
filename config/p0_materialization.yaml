@@ -237,6 +237,8 @@ services:
   region: global
   source_hints:
   - metacubex
+  source_aliases:
+  - snap
 - id: bluesky
   provider: bluesky
   region: global
