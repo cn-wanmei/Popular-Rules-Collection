@@ -29,7 +29,7 @@ services:
   - {id: dewu, provider: dewu, aggregate: dewu_aggregate}
   - {id: deepseek, provider: deepseek, aggregate: deepseek_aggregate}
   - {id: perplexity, provider: perplexity, aggregate: perplexity_aggregate}
-  - {id: grok, provider: xai, aggregate: xai}
+  - {id: grok, provider: xai, aggregate: xai, collection_service_id: xai-grok}
   - {id: groq, provider: groq, aggregate: groq_aggregate}
   - {id: huggingface, provider: huggingface, aggregate: huggingface_aggregate}
   - {id: cursor, provider: cursor, aggregate: cursor_aggregate}
