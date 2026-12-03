@@ -248,10 +248,15 @@ jobs:
           cp -a release-candidate/reports/v1/*.json reports/v1/
           PYTHONPATH=. python scripts/derive_service_production_evidence.py --run-id "${RUN_ID}"
           python scripts/refresh_latest_release_from_promotion.py --run-id "${RUN_ID}"
-          # Use main read-model for Icon/Source consistency (not build-commit tree)
+          # Regenerate the ecosystem read model from live cross-repo state before
+          # enforcing freshness. The committed read model may legitimately lag
+          # behind a just-completed build/publish attempt.
           git fetch origin main --depth=1
+          git show origin/main:scripts/generate_ecosystem_release_status.py > /tmp/generate_ecosystem_release_status.py
           mkdir -p reports
-          git show origin/main:reports/ecosystem_release_status.json > reports/ecosystem_release_status.json
+          python /tmp/generate_ecosystem_release_status.py \
+            --out reports/ecosystem_release_status.json \
+            --md-out /tmp/ecosystem_release_status.md
           python scripts/status_consistency_gate.py
           python scripts/evidence_consistency_gate.py \
             --run-id "${RUN_ID}" \
@@ -282,8 +287,12 @@ jobs:
             PYTHONPATH=. python scripts/derive_service_production_evidence.py --run-id "${RUN_ID}"
             python scripts/refresh_latest_release_from_promotion.py --run-id "${RUN_ID}"
 
-            # Read consistency state from the just-fetched main tip.
-            git show origin/main:reports/ecosystem_release_status.json > reports/ecosystem_release_status.json
+            # Rebuild the read model from live cross-repo state on every retry;
+            # never reuse a stale committed observation.
+            git show origin/main:scripts/generate_ecosystem_release_status.py > /tmp/generate_ecosystem_release_status.py
+            python /tmp/generate_ecosystem_release_status.py \
+              --out reports/ecosystem_release_status.json \
+              --md-out /tmp/ecosystem_release_status.md
             python scripts/status_consistency_gate.py
             python scripts/evidence_consistency_gate.py \
               --run-id "${RUN_ID}" \
