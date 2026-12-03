@@ -45,6 +45,17 @@ def load_yaml(path: Path) -> dict:
     return value if isinstance(value, dict) else {}
 
 
+def collection_service_id(identity: dict, fallback: str) -> str:
+    """Resolve a P0 label to its explicit canonical Collection service ID."""
+    raw = identity.get("collection_service_id")
+    if raw is None:
+        return fallback
+    value = str(raw).strip()
+    if not value:
+        raise ValueError(f"{fallback}: collection_service_id must not be empty")
+    return value
+
+
 def latest_run() -> Path:
     if not RUNS_DIR.is_dir():
         raise RuntimeError("no data/runs directory is present")
@@ -259,11 +270,13 @@ def main() -> int:
             structural_errors.extend(evidence_errors)
         present: list[str] = []
         if run is not None:
-            provider = str((identity_by_id.get(sid) or {}).get("provider") or "")
+            identity_item = identity_by_id.get(sid) or {}
+            provider = str(identity_item.get("provider") or "")
+            collection_sid = collection_service_id(identity_item, sid)
             for client, ext in CLIENT_EXT.items():
                 if client not in clients:
                     continue
-                artifact = service_client_artifact(run, client, ext, sid, provider)
+                artifact = service_client_artifact(run, client, ext, collection_sid, provider)
                 if artifact is not None:
                     present.append(client)
         service_client_files[sid] = present
@@ -324,7 +337,8 @@ def main() -> int:
 
     print(f"[p0_service_production_gate] p0={len(p0_ids)} production={production_count} blocked={len(blocked)}")
     for sid in p0_ids:
-        print(f"  {sid}: client_artifacts={len(service_client_files.get(sid, []))}/{len(CLIENT_EXT)} view={'yes' if sid in build_views else 'no'}")
+        collection_sid = collection_service_id(identity_by_id.get(sid) or {}, sid)
+        print(f"  {sid}: client_artifacts={len(service_client_files.get(sid, []))}/{len(CLIENT_EXT)} view={'yes' if collection_sid in build_views else 'no'}")
     if blocked:
         print("BLOCKED SERVICES:")
         for item in blocked:
