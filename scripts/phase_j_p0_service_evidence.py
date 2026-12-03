@@ -98,7 +98,7 @@ def service_token_match(
             continue
         if stem in {wanted, f"geosite_{wanted}", f"v2fly_{wanted}", f"dler_{wanted}"}:
             return True
-        if re.search(rf"(^|[_\\-.]){re.escape(wanted)}($|[_\\-.])", stem):
+        if re.search(rf"(^|[-_.]){re.escape(wanted)}($|[-_.])", stem):
             return True
     return False
 
