@@ -6,7 +6,7 @@ from scripts.phase_j_p0_service_evidence import find_source, service_token_match
 def test_service_source_alias_matches_geosite_file_name_only_when_explicit():
     assert service_token_match("geosite_snap.list", "snapchat", ["snap"])
     assert not service_token_match("geosite_snap.list", "snapchat")
-    assert not service_token_match("geosite_snapchat_backup.list", "snapchat")
+    assert not service_token_match("geosite_snapshot_backup.list", "snapchat", ["snap"])
 
 
 def test_find_source_uses_explicit_alias_in_latest_backup(tmp_path: Path):
