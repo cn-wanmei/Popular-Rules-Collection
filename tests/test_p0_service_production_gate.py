@@ -173,3 +173,29 @@ def test_p0_grok_canonical_service_id_finds_all_seven_client_artifacts():
 
     # The legacy P0 label does not match the canonical generated path by itself.
     assert client_presence(build_report, "grok")[0] == []
+
+def test_explicit_collection_service_id_resolves_grok_client_artifact_path(tmp_path: Path):
+    identity = {
+        "id": "grok",
+        "provider": "xai",
+        "collection_service_id": "xai-grok",
+    }
+    resolved = gate.collection_service_id(identity, "grok")
+    assert resolved == "xai-grok"
+
+    artifact = tmp_path / "artifacts" / "mihomo" / "xai" / "xai-grok" / "xai-grok.yaml"
+    artifact.parent.mkdir(parents=True)
+    artifact.write_text("payload\\n", encoding="utf-8")
+
+    found = gate.service_client_artifact(
+        tmp_path, "mihomo", ".yaml", resolved, "xai"
+    )
+    assert found == artifact
+
+
+def test_collection_service_id_defaults_to_the_p0_service_id():
+    assert gate.collection_service_id({"id": "qqmail"}, "qqmail") == "qqmail"
+    with __import__("pytest").raises(ValueError, match="must not be empty"):
+        gate.collection_service_id(
+            {"id": "grok", "collection_service_id": "  "}, "grok"
+        )
