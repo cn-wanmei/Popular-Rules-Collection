@@ -4,13 +4,13 @@ entity: service
 id: ai
 display_name: AI
 generated_from:
-  run_id: 20261203T053437352311Z-run
+  run_id: 20261203T214529898493Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: 43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436
+  ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
 stats:
-  total: 219
+  total: 223
   by_type:
-    DOMAIN_SUFFIX: 219
+    DOMAIN_SUFFIX: 223
 rules:
 - id: 524e5b599959e842fdfa0fec7da2c8775200b36cf3c2fc62f89543ff84441edf
   type: DOMAIN_SUFFIX
@@ -18,6 +18,9 @@ rules:
 - id: 1a9ce371c8846a9dbc2b803ab27f13f17c1434b73defe83b4bff1ad8b96182af
   type: DOMAIN_SUFFIX
   value: ai.google.dev
+- id: 71d4c044cf26d035137e1dd027aad97f4557b41ca0abac304b17be219e1ba57e
+  type: DOMAIN_SUFFIX
+  value: ai.meta.com
 - id: a7f2ba19f30c95f78883911514982bbde8c029401922e5e14def19d4365347ea
   type: DOMAIN_SUFFIX
   value: ai.studio
@@ -27,6 +30,9 @@ rules:
 - id: 40d3bee82aa24bfeccec23328f17816fed2a1bb8e1c1618efe5f46ffdb7a4e23
   type: DOMAIN_SUFFIX
   value: aida.googleapis.com
+- id: 6d5ee67474bf084f2f440b1cb7ec41b96daf84e8241560c51ae73111393d72b1
+  type: DOMAIN_SUFFIX
+  value: aidemos.meta.com
 - id: 6fecd2f60806c2bba43c1b570fa57372f3d6e290a20a1216c704cbefeab16380
   type: DOMAIN_SUFFIX
   value: aisandbox-pa.googleapis.com
@@ -420,6 +426,9 @@ rules:
 - id: 6e1c202c9a6f31f7c52a0c99ecdd920de803a0e0b0da8071189250639ad424cc
   type: DOMAIN_SUFFIX
   value: liveperson.net
+- id: 3f1a8ed05f2a6d12c7882ad7c2f61e939387fc72fef80da3949e3abd4d2b0123
+  type: DOMAIN_SUFFIX
+  value: llama.com
 - id: 4b70f7f4d0b986c51181bbbdaef20154bb9bf8156fdee4cd183715e4c3e1d3fa
   type: DOMAIN_SUFFIX
   value: lmstudio.ai
@@ -648,6 +657,9 @@ rules:
 - id: 0e60a0e812ecbf79d85dcef2bd013e61e8eb557eb543e7be21ad5576ce3434d9
   type: DOMAIN_SUFFIX
   value: typesafe.ai
+- id: e0262c9560d49ccb583bcf309e2917a716a5318f937f2c6b66e25c2d26f64074
+  type: DOMAIN_SUFFIX
+  value: vibes.ai
 - id: e3e7a507614ff3c5deccd94e6402caba4d77333ea56300586c7ee8ef2289f1f3
   type: DOMAIN_SUFFIX
   value: webchannel-alkalimakersuite-pa.clients6.google.com

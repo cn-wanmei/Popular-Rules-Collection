@@ -4,16 +4,16 @@ entity: provider_aggregate
 id: special
 display_name: Special / Generic
 generated_from:
-  run_id: 20261203T053437352311Z-run
+  run_id: 20261203T214529898493Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: 43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436
+  ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
 stats:
-  total: 7619
+  total: 7623
   by_type:
     DOMAIN: 540
     DOMAIN_KEYWORD: 4
     DOMAIN_REGEX: 137
-    DOMAIN_SUFFIX: 6896
+    DOMAIN_SUFFIX: 6900
     IP_CIDR: 26
     IP_CIDR6: 16
 rules:
@@ -3458,6 +3458,9 @@ rules:
 - id: 1a9ce371c8846a9dbc2b803ab27f13f17c1434b73defe83b4bff1ad8b96182af
   type: DOMAIN_SUFFIX
   value: ai.google.dev
+- id: 71d4c044cf26d035137e1dd027aad97f4557b41ca0abac304b17be219e1ba57e
+  type: DOMAIN_SUFFIX
+  value: ai.meta.com
 - id: a7f2ba19f30c95f78883911514982bbde8c029401922e5e14def19d4365347ea
   type: DOMAIN_SUFFIX
   value: ai.studio
@@ -3473,6 +3476,9 @@ rules:
 - id: 40d3bee82aa24bfeccec23328f17816fed2a1bb8e1c1618efe5f46ffdb7a4e23
   type: DOMAIN_SUFFIX
   value: aida.googleapis.com
+- id: 6d5ee67474bf084f2f440b1cb7ec41b96daf84e8241560c51ae73111393d72b1
+  type: DOMAIN_SUFFIX
+  value: aidemos.meta.com
 - id: dfc7490d43ff760034f5d14d93140b66cc8014efa353cdba242ac8a518180473
   type: DOMAIN_SUFFIX
   value: aidoru-online.me
@@ -12911,6 +12917,9 @@ rules:
 - id: 0ee4e874f42825f77f876511e4899cbf003350a9d05c2b908dd6f3fa8111e7dc
   type: DOMAIN_SUFFIX
   value: ll82y2ifdd.top
+- id: 3f1a8ed05f2a6d12c7882ad7c2f61e939387fc72fef80da3949e3abd4d2b0123
+  type: DOMAIN_SUFFIX
+  value: llama.com
 - id: 56e98c913bc88858f4d9aad57d3b6289ea6e0e0a5cd9e94245c49955ae45f6bc
   type: DOMAIN_SUFFIX
   value: llbd10.shop
@@ -20384,6 +20393,9 @@ rules:
 - id: fc6a0d3791be51777b0b4fd7054bd80b11e1239ee30e60bb28dd94e449885026
   type: DOMAIN_SUFFIX
   value: vgg8.com
+- id: e0262c9560d49ccb583bcf309e2917a716a5318f937f2c6b66e25c2d26f64074
+  type: DOMAIN_SUFFIX
+  value: vibes.ai
 - id: aed15c763c1c84b3fa1146e6f35783fc33621d8b8c759b6006701a31f0b6663d
   type: DOMAIN_SUFFIX
   value: video-jav.net

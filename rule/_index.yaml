@@ -1,9 +1,9 @@
 schema: human_rule_distribution_index_v1
 schema_version: 2
 status: ready
-run_id: 20261203T053437352311Z-run
+run_id: 20261203T214529898493Z-run
 ir_schema: semantic_ir_v2
-ir_digest: 43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436
+ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
 layout_schema: directory_layout_v2
 validation:
   duplicate_paths: 0
@@ -17,4554 +17,4554 @@ entries:
   display_name: '12306'
   provider: '12306'
   rule_count: 15
-  sha256: 8ab633cba1f4fbcb98fa1d0cb4ca8a69c0c80ac4188ff46803be49685b6e291d
+  sha256: bdb4883122f682eaa4a33664db126ce16ac46d3f9cd751709dde4ff9dd4b0df3
 - path: 12306/12306_aggregate/12306_aggregate.yaml
   entity: provider_aggregate
   id: 12306_aggregate
   display_name: '12306'
   provider: '12306'
   rule_count: 15
-  sha256: ed03fc28a12a578e96bc43da60f54f7fcf6b0098739ce15018c827a1a10b17c8
+  sha256: c2e8ab998a768f148fed3b30c3d2d73d7ccb632886f205444e4fc3f88a63f7d4
 - path: 1688/1688/1688.yaml
   entity: provider_aggregate
   id: '1688'
   display_name: '1688'
   provider: '1688'
   rule_count: 2
-  sha256: 9804d01249cfd198ca9a8b9245b1202268e331b8499a433ba3254591cd16817d
+  sha256: be9a59ef29f259b093acff324ba5f6102ca5029ddf66ea378bf091077f770383
 - path: 37games/37games/37games.yaml
   entity: service
   id: 37games
   display_name: 三七互娱
   provider: 37games
   rule_count: 2
-  sha256: 7723af496502c3be3d7b8e61cedda9a5664400ba8c3bd53f5d88a6ea6e9e2d86
+  sha256: dc9c875fccfaddde921c4ca579040a7de69f9a89e35a955076eb2a3bd469e494
 - path: 37games/37games_aggregate/37games_aggregate.yaml
   entity: provider_aggregate
   id: 37games_aggregate
   display_name: 三七互娱
   provider: 37games
   rule_count: 2
-  sha256: 87de6a80f4f30fe76d59af0de7b6765b7cace842f5109b0a3bb8d7cd049b8ab8
+  sha256: fe2093af5bb2023c29c979c274777fc09f71d2dfac8bcf833007f85194157440
 - path: abc/abc/abc.yaml
   entity: service
   id: abc
   display_name: Agricultural Bank of China
   provider: abc
   rule_count: 6
-  sha256: 5460b7c1d7df539d7b3282ad4865b699a8fff6364c976aed5257681e0b2a07ee
+  sha256: 5f467a64c8e2dac916b68c87f2610fee90ed8808c1489b017381f6d36351cdee
 - path: abc/abc_aggregate/abc_aggregate.yaml
   entity: provider_aggregate
   id: abc_aggregate
   display_name: Agricultural Bank of China
   provider: abc
   rule_count: 6
-  sha256: 0f6a85f197935d16a79e2aa048fd7bbe95389968ecef4fce8de81d299424a027
+  sha256: 29a1c3e60354e929028c4b7fc74a7e29cf1c83520d56f3626a683fe1287940a0
 - path: acfun/acfun/acfun.yaml
   entity: service
   id: acfun
   display_name: AcFun
   provider: acfun
   rule_count: 10
-  sha256: 350f7507d7acccb0fb63d6894e324ed798db53c0d99ed95303d5591d00246c1b
+  sha256: 221bd1e6ab85ee78e4ec2ea7a8253e9836c1a6db1a679ecaf49c51c1bf33ae27
 - path: acfun/acfun_aggregate/acfun_aggregate.yaml
   entity: provider_aggregate
   id: acfun_aggregate
   display_name: AcFun
   provider: acfun
   rule_count: 10
-  sha256: 9929119f917a9ebb8bc2bb70496b9615fdf53cceae5465e278025e2801635c2b
+  sha256: c92bbd1043d51701152a151df8d848809766e7b40fbebe1675f5677dc3e4edac
 - path: adobe/adobe-firefly/adobe-firefly.yaml
   entity: service
   id: adobe-firefly
   display_name: Adobe Firefly
   provider: adobe
   rule_count: 1
-  sha256: c5bfc1ef8d10816882918f27f1279a12d9d4b7162b0fad9d3370a87ba85c06ad
+  sha256: ccc77c0cae4bc966c45a6266f5fcb42d711179d083b2c265ad2d7c3f3f135897
 - path: adobe/adobe-fonts/adobe-fonts.yaml
   entity: service
   id: adobe-fonts
   display_name: Adobe Fonts
   provider: adobe
   rule_count: 1
-  sha256: f3695be401a16913ce1220a05f8b8a4f50b787988bd4fb41ee1aa17f88cfc2be
+  sha256: b0383ad27db4475445423d5a9f17a9905edc3d408c85d6a37ac44878e1188db8
 - path: adobe/adobe-stock/adobe-stock.yaml
   entity: service
   id: adobe-stock
   display_name: Adobe Stock
   provider: adobe
   rule_count: 1
-  sha256: 71b6900886c279b4fba1fae11c3b5fc38d6edacc89f4ea359900c746d9b6999a
+  sha256: 3e7cc81cbc71143dc0cbe6edf3b4fbecc7579c247eca6c12f21e7833311b923e
 - path: adobe/adobe/adobe.yaml
   entity: provider_aggregate
   id: adobe
   display_name: Adobe
   provider: adobe
   rule_count: 143
-  sha256: 2cb0de963613538a9c4b0cb4353f58f251f5f6b6eb82305b7f8c3c64a7aae596
+  sha256: 750919c8cac31e87523b07e20d07d25bc1bfdb5a96191cc6319d489d2c0eeda0
 - path: aggregate/developer/developer.yaml
   entity: aggregate
   id: developer
   display_name: developer
   provider: null
   rule_count: 720
-  sha256: f15c6459aced88eca46118e84e2a5302180d37dede1a1a2f7cfb506a03c21b59
+  sha256: 3cc0e1f24845ee1d86f19c1355c08395d03efc35cd500d37665f160fb908d17f
 - path: airbnb/airbnb/airbnb.yaml
   entity: service
   id: airbnb
   display_name: Airbnb
   provider: airbnb
   rule_count: 83
-  sha256: 467462b78c9ea483f92d16e156f3a9a5b193ed7e9a967ae85673c7759b98a52a
+  sha256: bd08fab1b0ed7e661333b462bee01091f8541494b3142006cbaf0fceae99fb36
 - path: airbnb/airbnb_aggregate/airbnb_aggregate.yaml
   entity: provider_aggregate
   id: airbnb_aggregate
   display_name: Airbnb
   provider: airbnb
   rule_count: 83
-  sha256: 2be425898b1a61ef529fa37c1719341dbcbdc548f8be725c91079520ccbb0254
+  sha256: 92125ddde2a13a5816e86f1e08b79b157c21e27a9549d941c9fe29355d21f064
 - path: alibaba/1688/1688.yaml
   entity: service
   id: '1688'
   display_name: '1688'
   provider: alibaba
   rule_count: 2
-  sha256: 12e0efce7d518da184c05c93adc5a123b0a358e0353d4978844b6d2b62751719
+  sha256: 0afdf7261ba9241652942c57607c76fb9f486de8ed139f00239dc29786f378a8
 - path: alibaba/alibaba/alibaba.yaml
   entity: provider_aggregate
   id: alibaba
   display_name: Alibaba
   provider: alibaba
   rule_count: 544
-  sha256: 985ad0e809648dd3fa7a27c83791c9970a9fff3dfad4c460e27764942c4c83b0
+  sha256: c68df4d8c9b970c40e8926426343ef41f39c4ee985685801ad832a502aae87eb
 - path: alibaba/alibabacloud/alibabacloud.yaml
   entity: service
   id: alibabacloud
   display_name: Alibaba Cloud
   provider: alibaba
   rule_count: 12
-  sha256: 58079bf93da5e05b0483126006a0afa23ffeec42837c0947c21b907f937e4546
+  sha256: 5936e879cf149b11dbdba78ce8ec53529ff8cc788ea02f84bc8bf0225905ce5e
 - path: alibaba/aliexpress/aliexpress.yaml
   entity: service
   id: aliexpress
   display_name: AliExpress
   provider: alibaba
   rule_count: 2
-  sha256: e74b4f39d9107f5d06db71c86c0417b02320a0ab40cb068cacc5967eae141eef
+  sha256: a16641a0af740614e803d60aa175e75f49c92fe90598d83dc30098803c2c7543
 - path: alibaba/alipay/alipay.yaml
   entity: service
   id: alipay
   display_name: Alipay
   provider: alibaba
   rule_count: 2
-  sha256: d187fb74341e98cd7e4cc32a20e5d37dcff7407a3e36f0d1bcc28530b54605e5
+  sha256: ce9a7d83ebbeac3e64f33748fe27a14b1b21c33cd2fd182cc7543ae247a3590d
 - path: alibaba/amap/amap.yaml
   entity: service
   id: amap
   display_name: AMap
   provider: alibaba
   rule_count: 2
-  sha256: 8f8a6e0ff3a91ca71bb9f882c2ab9f541dd769b0e6eed8b971a49e22926d4bac
+  sha256: f056bc9bd53e04282a9f61413c01bab8222ababcc46680faed5fdea5609e17d2
 - path: alibaba/cainiao/cainiao.yaml
   entity: service
   id: cainiao
   display_name: Cainiao
   provider: alibaba
   rule_count: 1
-  sha256: 248d53fd29e15a51245909169620e2c68a338d6d4cea3f4de8e2e9a6776d5021
+  sha256: 104517d8ce2f61937ec2ca65b9d9078329cf82698ff4006ac3d8165fc6dff742
 - path: alibaba/dingding/dingding.yaml
   entity: service
   id: dingding
   display_name: DingTalk
   provider: alibaba
   rule_count: 3
-  sha256: d9eecd6295352dfc29ba0d07410f833eb605c1e2def651eee0fc70edfc59cd1c
+  sha256: 854d48e16bdbede13431ea80affab46643e48f89c739f5f181737446849f766f
 - path: alibaba/eleme/eleme.yaml
   entity: service
   id: eleme
   display_name: Ele.me
   provider: alibaba
   rule_count: 2
-  sha256: 8e5ea64de2c99cc48356b54faab61074c59840b1d9c814af3cc1f9a89ea14608
+  sha256: 274013858de142bdc064442ee88298004d1fb5a41499fddba5945d6a11de5d8d
 - path: alibaba/fliggy/fliggy.yaml
   entity: service
   id: fliggy
   display_name: Fliggy
   provider: alibaba
   rule_count: 2
-  sha256: 6173a86dbcbbbe3b4f5f57bb4f8c26a0e24845de306e13520946e7ab2108106f
+  sha256: f8020a1ae0920d94ccda9ebd5dde12cc22101951c5d9329ef741904f3988bc98
 - path: alibaba/gaode/gaode.yaml
   entity: service
   id: gaode
   display_name: Gaode
   provider: alibaba
   rule_count: 9
-  sha256: b7571a552d4c27e711fd77b7d04a87f5a961b0bfda65a1775a1b506c88724270
+  sha256: 56999d09dc1c84014f1ec35c3468be85f72a31307ee725b6c5775bdaad281804
 - path: alibaba/lazada/lazada.yaml
   entity: service
   id: lazada
   display_name: Lazada
   provider: alibaba
   rule_count: 2
-  sha256: de048b07848a70d3be0871efc515c75a1a5a46c2f37b7bbc8de01514dee79206
+  sha256: de4a540518bb5594f571bcbeb3af0c01209cfcbc126a4e6f2d88e2bc4d6a2139
 - path: alibaba/taobao/taobao.yaml
   entity: service
   id: taobao
   display_name: Taobao
   provider: alibaba
   rule_count: 1
-  sha256: cd7acc05fbc973c763fbdc004f55e4bccadf2bfb16fb85fbe3477fa63077415a
+  sha256: 8ad3c45dfc3489a0f32c1a9f26356891bd7f0edf0b1cdc8d863006a86b529b1d
 - path: alibaba/tmall/tmall.yaml
   entity: service
   id: tmall
   display_name: Tmall
   provider: alibaba
   rule_count: 8
-  sha256: b5cb28d0b95f80f2d6b21b2acaf96ec5edd20fbd86273bc95311e00d265c5982
+  sha256: 14a641d34c84136669f821e344c6763a0b364ddc202373ea38f2f53d40fbb6ea
 - path: alibaba/xianyu/xianyu.yaml
   entity: service
   id: xianyu
   display_name: Xianyu
   provider: alibaba
   rule_count: 2
-  sha256: 7f8052e8243f3b2d1e027c6f81d7958f3dc5ffd61ea191ac1f35b1766eb29c07
+  sha256: ad76abd173a9dc0147c0ccd1e77c5d32cffb2360b4cdaec412fcec6ff26642eb
 - path: alibaba/youku/youku.yaml
   entity: service
   id: youku
   display_name: Youku
   provider: alibaba
   rule_count: 2
-  sha256: f793eb8d2b784941835d409a869534f12e1f3ae8f1ecab5b9da5e824736351b0
+  sha256: abbdd86cde78aa297fa8aa50bca99aea249589bc8405b445b30507f8cb059deb
 - path: amazon/amazon/amazon.yaml
   entity: provider_aggregate
   id: amazon
   display_name: Amazon
   provider: amazon
   rule_count: 307
-  sha256: c43b0c6e875171d9d4628cb67d9e0bc2a0f814beab707283913c9f42f644e2a3
+  sha256: aa83a909c521bf462b4988da45f62a093bf5307e459789ab40f04ccf1c0beb65
 - path: amazon/amazonmusic/amazonmusic.yaml
   entity: service
   id: amazonmusic
   display_name: Amazon Music
   provider: amazon
   rule_count: 1
-  sha256: 9b1758e9940634cd519fc037d6f0b041dd8f7b9e84578165589608c9009a0554
+  sha256: abae5e6a06e6193f911c9224ea443f05f9b69ad4a0145c58c2bd7b5e92b6cf6d
 - path: amazon/audible/audible.yaml
   entity: service
   id: audible
   display_name: Audible
   provider: amazon
   rule_count: 1
-  sha256: ad7b14e5703aedd68547cec79debda978214bf32ee668149059671f37db90e9d
+  sha256: ae538ede55df957b55a131df1471a84b278055e9ab5af184d4e2e248330fd180
 - path: amazon/aws/aws.yaml
   entity: service
   id: aws
   display_name: AWS
   provider: amazon
   rule_count: 78
-  sha256: 235eb60b73a4557fcb6e900f7cc73326dbd82c3baa2f2d5a8bd493be1766c5ff
+  sha256: 296360be3cac91113765cd001bb473c9ce8ec3d0065caceaf2e6b5d4da4c1709
 - path: amazon/goodreads/goodreads.yaml
   entity: service
   id: goodreads
   display_name: Goodreads
   provider: amazon
   rule_count: 1
-  sha256: 6dd9cc24ca1228a46b3feafa23deb375f108ae5877952a47eac7962fa42d190a
+  sha256: 62b69a7ae9b2df0bc0360ae0aa316be7c6f28e3cb50311c11f066cc6155ec117
 - path: amazon/primevideo/primevideo.yaml
   entity: service
   id: primevideo
   display_name: Prime Video
   provider: amazon
   rule_count: 26
-  sha256: 45cf6a8985b3ec031e13da2f77d89eb72f5857ed264054d8f22e8bb4ab64b7dd
+  sha256: fe4a1c3425c04f091a19c55301e3a3f70ba9656b6d5f6466643d4e1d995eb1d2
 - path: amazon/twitch/twitch.yaml
   entity: service
   id: twitch
   display_name: Twitch
   provider: amazon
   rule_count: 22
-  sha256: b7f360fa2510a7906c87aec0109f7fac9a39a4b78caae50cbadc9d2fdf6820de
+  sha256: 3c4c15857dcb30f17e68b556117dd222af4819e4f02f176bbbcb190b6561c865
 - path: amd/amd/amd.yaml
   entity: service
   id: amd
   display_name: AMD
   provider: amd
   rule_count: 2
-  sha256: 25fb09c2a10aa0cf5b802dd65108e7ce59c261937b27edea4892ec589dedf163
+  sha256: 2efcfbc83137c691490e267ece3fec3c5c515dce04875e28edda78aba6f34df6
 - path: amd/amd_aggregate/amd_aggregate.yaml
   entity: provider_aggregate
   id: amd_aggregate
   display_name: AMD
   provider: amd
   rule_count: 2
-  sha256: c5cc36142a66729e0b3759729f301d3b848f7b6ee7800e67c889a501ae41dcf9
+  sha256: 5a9152b72a9e7ed461578f2909a4c4dd77c3285dc325f74351f7106755fb11f8
 - path: anjuke/anjuke/anjuke.yaml
   entity: service
   id: anjuke
   display_name: 安居客
   provider: anjuke
   rule_count: 2
-  sha256: 045c71503f726740ebdad25980bde5f75c771c5986813ea36ba1237513d2f74e
+  sha256: 56b6da4b7c334d4f8378b03f742861717b10e04e7d15283de85f958eae995d01
 - path: anjuke/anjuke_aggregate/anjuke_aggregate.yaml
   entity: provider_aggregate
   id: anjuke_aggregate
   display_name: 安居客
   provider: anjuke
   rule_count: 2
-  sha256: 0affc96230e87172d4851d2c610a0ed185c1445ec1f3de7d3349bf4be01aff75
+  sha256: cd13bc6e245cdaebc074ef3656cf2eaf1a7ffbf5777924255f30b515cf2e4a65
 - path: anker/anker/anker.yaml
   entity: service
   id: anker
   display_name: 安克创新
   provider: anker
   rule_count: 2
-  sha256: 328f83803ca7e2de22d157fa9cf5009bca358adf16ec63c7cfbf193fa59cc1f3
+  sha256: d92d684c897d7e42f63ef0817344e214f3dd9dc1fcf45a24566da4383fcfcb7a
 - path: anker/anker_aggregate/anker_aggregate.yaml
   entity: provider_aggregate
   id: anker_aggregate
   display_name: 安克创新
   provider: anker
   rule_count: 2
-  sha256: fc318ad9ef803b4f1b2cf5bd566f8da173783e3acfad7be6c5b112da4105359b
+  sha256: c10a9f50cb6789a8406b8cc5cd4233236ceb3048386c4acb263d1c7798bd0ffc
 - path: anthropic/anthropic-claude/anthropic-claude.yaml
   entity: service
   id: anthropic-claude
   display_name: Claude
   provider: anthropic
   rule_count: 1
-  sha256: 9b6035904ecc85d25d46a6a1ccbfd5ac70c51f36e16ce434cdd17b5a114b5f98
+  sha256: da9158a5e729aab23bbe13d1843c24e4e2e4af099444793f0d80ff910bdaa859
 - path: anthropic/anthropic-platform/anthropic-platform.yaml
   entity: service
   id: anthropic-platform
   display_name: Anthropic Platform
   provider: anthropic
   rule_count: 1
-  sha256: b98c34182463fa1e0b91026a1d292ea85f04b063e9b60411fc84fc69a8dce486
+  sha256: d8c758681e11c8cd0f55b110d236448710cea924cdf524eb305e21f14a8cd3c7
 - path: anthropic/anthropic/anthropic.yaml
   entity: service
   id: anthropic
   display_name: Anthropic
   provider: anthropic
   rule_count: 24
-  sha256: 69e42f2d46f972c2559f53295440fe6aeb90a51f5371a253d7bd283cf84f1bfe
+  sha256: c770153b9f1dc1396a1273489eaaf00c35bc625a365ee5ae4ec7eb9de402fffa
 - path: anthropic/anthropic_aggregate/anthropic_aggregate.yaml
   entity: provider_aggregate
   id: anthropic_aggregate
   display_name: Anthropic
   provider: anthropic
   rule_count: 26
-  sha256: 33a3c54da710ef53689f81476e05778e7de5f14b5c3f6b74bff164fb9aba786a
+  sha256: e26c3e46013a26470b8407791494b990e53ec014e77a01a51a88cfa77f136f39
 - path: anthropic/claude/claude.yaml
   entity: service
   id: claude
   display_name: Claude
   provider: anthropic
   rule_count: 3
-  sha256: 7c1eb1e26ac2fecd091e587f11f0f7f7c3230939a6663c68ebc980f90fda2ac7
+  sha256: bea574d0c2a3a6a5e5d0afb77b76f6ad316ecbacbf357ba1fe7e8fe073bf6322
 - path: apple/apple/apple.yaml
   entity: provider_aggregate
   id: apple
   display_name: Apple
   provider: apple
   rule_count: 1922
-  sha256: c21ecb9e6097f9bc55d7360993d52afae80fe69f639a4b3c6270e45362889f7e
+  sha256: a20c58e7eb74c374de77110537a7ae799fcc3cd91560a96730228404ade9015a
 - path: apple/applebooks/applebooks.yaml
   entity: service
   id: applebooks
   display_name: Apple Books
   provider: apple
   rule_count: 1
-  sha256: 80644a83f94af61a79136b71f258a14170d735fb468395b982da1fc87f55b583
+  sha256: 924bb97883f7f45abb141b09a6ea0753cf89065eb16b034ca3f78a888848795a
 - path: apple/appledev/appledev.yaml
   entity: service
   id: appledev
   display_name: Apple Developer
   provider: apple
   rule_count: 38
-  sha256: 5f4a1a84f5ea3b757a03c52fb2c382b0100b1f11cb3eee537d7d93c349ba7447
+  sha256: e6805e40f4eded652b82ad9c19a10280c1d36ad7ab025b6316e95d11bafa72b4
 - path: apple/applefirmware/applefirmware.yaml
   entity: service
   id: applefirmware
   display_name: Apple Firmware
   provider: apple
   rule_count: 175
-  sha256: 555dc27703d009fa7e55d57e910be4c3f15c175395656da22cdc6da4553351ad
+  sha256: 9d19c2b2bbb4efeb3352294d87fa3039f6020994763c66c9e4f1b481a6382a13
 - path: apple/appleid/appleid.yaml
   entity: service
   id: appleid
   display_name: Apple ID
   provider: apple
   rule_count: 4
-  sha256: 80de2afa1d693a008a57384618aa2f77a3e82239b1ffc37a8688298311196df1
+  sha256: 048b2728ca7f63d4d62527dab6b099af641de5ae029879964dab8fe3e7058847
 - path: apple/applemail/applemail.yaml
   entity: service
   id: applemail
   display_name: Apple Mail
   provider: apple
   rule_count: 2
-  sha256: d930dff55b8de697235b29e9d98dd8f907cd9bdc06cd94220a724a7ac5bdce6f
+  sha256: 5bb93004600f988ecdf9c5674bd4c51b0d9dcec51fccfb5e5a014517b4593bb8
 - path: apple/applemaps/applemaps.yaml
   entity: service
   id: applemaps
   display_name: Apple Maps
   provider: apple
   rule_count: 1
-  sha256: 8cc82fe5dfae10cd6e955ddcbeaa6ff2ce5dcd8443ae912b0bf3c0c6e6276952
+  sha256: 52f79f5039316d14f3fc2dd680155f9e05a1b49b30ca8af5550235594f7ae07c
 - path: apple/applemedia/applemedia.yaml
   entity: service
   id: applemedia
   display_name: Apple Media
   provider: apple
   rule_count: 52
-  sha256: 08172fbcb03d3606827e470f9e5a6f01396f5e3c3e4b50581440edb5e2d24d85
+  sha256: cab20d4820ec281045a4559a33529521c78319046137c16b65485b1a00457c61
 - path: apple/applemusic/applemusic.yaml
   entity: service
   id: applemusic
   display_name: Apple Music
   provider: apple
   rule_count: 9
-  sha256: bd377610decb1b85699aed6bc6a0048dd94b051e676fdcba44fe188aeb9e0ea2
+  sha256: d9fd502da271ec88a44c161a4da37ba58991cb02c2476a69ed48307394ce5440
 - path: apple/applenews/applenews.yaml
   entity: service
   id: applenews
   display_name: Apple News
   provider: apple
   rule_count: 2
-  sha256: fdc7d6a1d4a22ecbacab9f8344e8afe8bfd3355845a2fd6c56c814ebc199aea9
+  sha256: 9c9b29c736a175d255352d2f37d23bccc093464a23c36733136b3ff364c3dad9
 - path: apple/applepodcasts/applepodcasts.yaml
   entity: service
   id: applepodcasts
   display_name: Apple Podcasts
   provider: apple
   rule_count: 1
-  sha256: ab6ad3e4a8d3a109596902359afeb75854605c9b0fe15e379251c0981b383143
+  sha256: f93d100b180095736409d564029397671ad442c6cbcc20df005b49d5cefb2fe5
 - path: apple/appletv/appletv.yaml
   entity: service
   id: appletv
   display_name: Apple TV
   provider: apple
   rule_count: 7
-  sha256: 70abf23f921d2ede39500a2745e79033471d49720cabf754b2ca613ffe13684a
+  sha256: df0f96aae2d679c79c5a7221aa61be27e1c644ae20dbe4119681ac7781cf58dd
 - path: apple/appstore/appstore.yaml
   entity: service
   id: appstore
   display_name: App Store
   provider: apple
   rule_count: 2
-  sha256: ac8ac676af3d3a76e9fbafeb6e7ebc7be3239efa2ba8ab36ae7f362f4a3da3e0
+  sha256: d61dad2fcda14dcd13ddf1dc15d4f1b7dbf7ccee912f0995203af840ab15fefe
 - path: apple/findmy/findmy.yaml
   entity: service
   id: findmy
   display_name: Find My
   provider: apple
   rule_count: 3
-  sha256: 6ebe183b85dea52b66a1aa42ef7a93b5d80561f4e86a1cba8cb283dece5c9959
+  sha256: e1ed1fff6417fe613a08a77ad15a358a10b64fedf0e8202ff1c102cd9ca3524f
 - path: apple/icloud/icloud.yaml
   entity: service
   id: icloud
   display_name: iCloud
   provider: apple
   rule_count: 58
-  sha256: 7ddf77a4a361ceb8d02ded546a3370910a81f7740788663e1ae9090612d5da44
+  sha256: 22df4747d89eaf246342d18044c274852d0548607c126648be3a3cdc5f2cd032
 - path: apple/icloudprivaterelay/icloudprivaterelay.yaml
   entity: service
   id: icloudprivaterelay
   display_name: iCloud Private Relay
   provider: apple
   rule_count: 6
-  sha256: 237a8dee4f5b2eb381c13b4d5bc0f03cdb5acbe6fd51ea4134690b905ac49d0a
+  sha256: 02b9cac61e1abbd3308cbabb565ca063c8dae0343ce0eddecc2d3b61c2689d84
 - path: apple/siri/siri.yaml
   entity: service
   id: siri
   display_name: Siri
   provider: apple
   rule_count: 1
-  sha256: 53f23aff68afe618ceef7abcf297d34b4d1b2a37cdcf2dd0eaf325d1941ec96c
+  sha256: 767b5d106a1b68fae86453af125b9724cf0e9535ab2cbc8a267ffea75d2b04c4
 - path: apple/testflight/testflight.yaml
   entity: service
   id: testflight
   display_name: TestFlight
   provider: apple
   rule_count: 2
-  sha256: 30024d2448ac35efa38fffee010db98b2ed35913d88b4b62f9800e7b4d13dc7f
+  sha256: 49b1f4c23dd7b07d79a563f137e108eeb9a6a586e1da64884eaf1a2177118cd7
 - path: arista/arista/arista.yaml
   entity: service
   id: arista
   display_name: Arista
   provider: arista
   rule_count: 2
-  sha256: 5ed4444c47fc6f37f9f0f3888c0c90b7e6e7958e27b4e018d8d9b1d279792c85
+  sha256: aa539cab5eddd995cacb19ceeea7a052f782739ea8160401f2d3e07802e0d90f
 - path: arista/arista_aggregate/arista_aggregate.yaml
   entity: provider_aggregate
   id: arista_aggregate
   display_name: Arista Networks
   provider: arista
   rule_count: 2
-  sha256: 75541fce472ecd79b01cf05daebb23587209d4e4637da1ac4b89de7938290a09
+  sha256: b1612d959067e21026deb8d99c6b63916bd4256810056240bc5341ee6a8512c6
 - path: arm/arm/arm.yaml
   entity: service
   id: arm
   display_name: Arm
   provider: arm
   rule_count: 2
-  sha256: a54a3b78687e84bc2cd2158b68eac4b81eb9e5decc3719d8fb36ba52992bc152
+  sha256: 760c5ba7005969a1c378357c8e651722c0a699b7a7dff0f5499c3dba185d1386
 - path: arm/arm_aggregate/arm_aggregate.yaml
   entity: provider_aggregate
   id: arm_aggregate
   display_name: Arm
   provider: arm
   rule_count: 2
-  sha256: df71f130610123f40f51ced7ebbed711423db655041e01d839950009f0c5f30f
+  sha256: 2f948dd82b7ec72c37efc8bac6b5e6ea5680d32d98c7669320150b186c9552c8
 - path: asml/asml/asml.yaml
   entity: service
   id: asml
   display_name: ASML
   provider: asml
   rule_count: 2
-  sha256: bb27f450b0447c1845789c49051cc7b19295f1ac35dcc7890e6dd63c62d3926d
+  sha256: 201bf189a8ab3adc0080b977286f296e19738c7cddab83f45978bde4ce97112b
 - path: asml/asml_aggregate/asml_aggregate.yaml
   entity: provider_aggregate
   id: asml_aggregate
   display_name: ASML
   provider: asml
   rule_count: 2
-  sha256: 5e790a8ff66ba07766ae05a7d039011e26ce92cf2812c3754eae39aea18e6685
+  sha256: 75b8a25cde44244e490d083470c6a11d58187fdcc4673edb363b65db8fbb1833
 - path: atlassian/atlassian/atlassian.yaml
   entity: service
   id: atlassian
   display_name: Atlassian
   provider: atlassian
   rule_count: 2
-  sha256: ce5f46460da0bc2302423abca08c43f2a7b9642da641ea7049078d1c3133a664
+  sha256: 13b77c4783dc0a64324a68e6c9443027a384a2b68ddfee7e1cc0cf280867aec0
 - path: atlassian/atlassian_aggregate/atlassian_aggregate.yaml
   entity: provider_aggregate
   id: atlassian_aggregate
   display_name: Atlassian
   provider: atlassian
   rule_count: 4
-  sha256: c8cde22f883a176f087d3d59d8fe03eefad250738fae5f231c4d12e361918b46
+  sha256: dc8b1eb75081eea4b863b73cd378a6d45a83634530d3027378cc1538b183491b
 - path: atlassian/trello/trello.yaml
   entity: service
   id: trello
   display_name: Trello
   provider: atlassian
   rule_count: 2
-  sha256: c8f255e626e2a11298be715525700213e5542961be842d1ba2c30344818a8464
+  sha256: f75ddf1acdb959bfdb207183d898a5f177d1c8ed74431be9fc8eaaa74858b235
 - path: atour/atour/atour.yaml
   entity: service
   id: atour
   display_name: 亚朵
   provider: atour
   rule_count: 2
-  sha256: 8cefc1044515664336cdffdd56a1fb4ba12f4288c289571d8371bb0bf48647f2
+  sha256: 06439924336cee460694ce62f90c57582cac5285d6d5135465606d6383b4d85c
 - path: atour/atour_aggregate/atour_aggregate.yaml
   entity: provider_aggregate
   id: atour_aggregate
   display_name: 亚朵
   provider: atour
   rule_count: 2
-  sha256: f48614698bc6a60f478ae7302e93fb407c7ac13a690c5cf59f923f62bf6ab4a4
+  sha256: 63287a73d7bdfa8663ef6a5e428c0d605e22ac86565cd9bf6b923145ddd26643
 - path: autodesk/autodesk/autodesk.yaml
   entity: service
   id: autodesk
   display_name: Autodesk
   provider: autodesk
   rule_count: 2
-  sha256: 9c2b710f564062d39c68e654505e3e93a50a462847a9cbfaa2e3a59ae1215d05
+  sha256: 63bee4008af77e53502a66812c10af4e08fda0db581431ec7eb560d0472bb8ef
 - path: autodesk/autodesk_aggregate/autodesk_aggregate.yaml
   entity: provider_aggregate
   id: autodesk_aggregate
   display_name: Autodesk
   provider: autodesk
   rule_count: 2
-  sha256: 2adca9c883b18eab56de806c18c618d291216fa1ebbdbb2d3e514b9655a8cca9
+  sha256: 478e7008f114f3adaaa31f1e843b368a6925db9d539070fe6e06e0d88945ad95
 - path: autohome/autohome/autohome.yaml
   entity: service
   id: autohome
   display_name: 汽车之家
   provider: autohome
   rule_count: 2
-  sha256: 272fc9b1fc33027e464639c3268a62818913029ab4f0eb7ebdddcb92d9196162
+  sha256: 578716bbfc1b0b835a0122170f2cdae61143e5031b973d26907e66509187492e
 - path: autohome/autohome_aggregate/autohome_aggregate.yaml
   entity: provider_aggregate
   id: autohome_aggregate
   display_name: 汽车之家
   provider: autohome
   rule_count: 2
-  sha256: 8085ce242bfd88278984c6cfaed8e15d909b80f0734575b0051c78eb562bf3d3
+  sha256: 0e35b44be2e394478633f304675ce1d8ddea8d79987fb3d401426dc46ab6c991
 - path: bahamut/bahamut/bahamut.yaml
   entity: service
   id: bahamut
   display_name: Bahamut
   provider: bahamut
   rule_count: 7
-  sha256: 345d8c182e6603c5f76cc9fa10f7d1aec4a5b6ae2debc1577d55ebdd36c2690c
+  sha256: e4c22cd1ab9effd36bd3e597f20194a27c2ee09592ea2953d4e9d3f86882c0c7
 - path: bahamut/bahamut_aggregate/bahamut_aggregate.yaml
   entity: provider_aggregate
   id: bahamut_aggregate
   display_name: Bahamut
   provider: bahamut
   rule_count: 7
-  sha256: 72ae4eec9e28882a9513c462993aca07f00c38cd063927efad06305435f4fab6
+  sha256: b0a3655a943ee056faaa0819cc5ea1b1a5951aef0ce896d46052cb6ac06a66d8
 - path: baichuan/baichuan/baichuan.yaml
   entity: service
   id: baichuan
   display_name: 百川智能
   provider: baichuan
   rule_count: 2
-  sha256: 2644201cb24ea9b82954c39e49301476fd42abaa7ff03d85634387c6e3f3a4db
+  sha256: f2553bf43728bf8ca4d684ca51905e2a139b2daa62e0959ae5a37a8b86f989ac
 - path: baichuan/baichuan_aggregate/baichuan_aggregate.yaml
   entity: provider_aggregate
   id: baichuan_aggregate
   display_name: 百川智能
   provider: baichuan
   rule_count: 2
-  sha256: e2e87a1cf022e6dc75c15ffb42e1f32c349f15b7e1badb4269d3afc927645a7b
+  sha256: c5cacf22f5a7c71b49a84139298aa9d79d4482bdad24a5ac1f3ee0a3697225c6
 - path: baidu/baidu-zhidao/baidu-zhidao.yaml
   entity: service
   id: baidu-zhidao
   display_name: 百度知道
   provider: baidu
   rule_count: 1
-  sha256: 90e6909062f755bd79be24ba45e9f55ed0f3680d2dec9ee1afc72ea25403370e
+  sha256: 87f8931e2de0948f1efea741b71d9576224055bb0e79674f3fad30508a5784ce
 - path: baidu/baidu/baidu.yaml
   entity: provider_aggregate
   id: baidu
   display_name: Baidu
   provider: baidu
   rule_count: 288
-  sha256: d9987846e701619b5e4e41d8774fb8f2a335d07139578a6842e0f14585409451
+  sha256: f3ca97f1db9fece6b2e76e6f6e1e67249a8909803ea109dc9104922fc6b77107
 - path: baidu/baidumaps/baidumaps.yaml
   entity: service
   id: baidumaps
   display_name: Baidu Maps
   provider: baidu
   rule_count: 1
-  sha256: f9cabbf368c8d69c9c45dc868b345aa2dcd057384303696567942ad747817dda
+  sha256: 280ed362a2f93a51f90fa0950528f434e6e666842e34d82bcffaa395f543c02c
 - path: baidu/baidunetdisk/baidunetdisk.yaml
   entity: service
   id: baidunetdisk
   display_name: Baidu Netdisk
   provider: baidu
   rule_count: 2
-  sha256: 2c2e8dbb591339a6dc5d4ce47c832ca49696148abc167f74510e9ed9cee73c35
+  sha256: 2c7fc635b5041427e5044a4aa9a37c3575fd761d7f78ff3e4a00dd44f2494602
 - path: baidu/baidutieba/baidutieba.yaml
   entity: service
   id: baidutieba
   display_name: Baidu Tieba
   provider: baidu
   rule_count: 32
-  sha256: 00694817a9d1565b660245020edf1ba099ea458b9d49df8d9550ed37afa6dce1
+  sha256: 94d5926f9026d5dab8491d1d388d7bcf8b12a8fad767fd9706e687d9ee88d7da
 - path: baidu/baiduwenku/baiduwenku.yaml
   entity: service
   id: baiduwenku
   display_name: 百度文库
   provider: baidu
   rule_count: 1
-  sha256: b32bdc9fcd56f83c6fb3aa48e0e791e0ea4eb406b37b554dbd351b16b4b8cf5e
+  sha256: 35ed5730fdffbf0fd36b833f9aebeb90cb611403f3bf1b1483098bda279e12fb
 - path: bbc/bbc/bbc.yaml
   entity: service
   id: bbc
   display_name: BBC
   provider: bbc
   rule_count: 34
-  sha256: ab98c95c9c5053ef80c03ac5f37bce18c9c358cfe8f357547400acfe87abf916
+  sha256: 70ba12f82b2fe94d50d1bfafc25444cd1d0a9a7c545757c816c8b83ad35697d6
 - path: bbc/bbc_aggregate/bbc_aggregate.yaml
   entity: provider_aggregate
   id: bbc_aggregate
   display_name: BBC
   provider: bbc
   rule_count: 34
-  sha256: 4f7853f96610181e2dc6e25023bba71b41e791651f6a86296cadb9204d218d6b
+  sha256: 504237eb244d3ba3aa3e81623196212825804ea539a69c95990cbec7202d2545
 - path: beike/beike/beike.yaml
   entity: service
   id: beike
   display_name: 贝壳
   provider: beike
   rule_count: 2
-  sha256: 2c16c4837ae0532d11dfa56e0cb89bca3843ef7734e3175c34e1ffb7a3aa7db7
+  sha256: 79b9db0394879887caf76cd48a46b6b0072baac07e1ffe68a66928880c099114
 - path: beike/beike_aggregate/beike_aggregate.yaml
   entity: provider_aggregate
   id: beike_aggregate
   display_name: 贝壳
   provider: beike
   rule_count: 2
-  sha256: b63646761284374b46e676f73667791c2563c56e42d80e553fbfc85752ae3c30
+  sha256: 0e3ffa0d1334b88b065692fab1dc05e89acf9dcd8c518eed317fddbfaebe825c
 - path: bilibili/bilibili/bilibili.yaml
   entity: service
   id: bilibili
   display_name: Bilibili
   provider: bilibili
   rule_count: 135
-  sha256: 35ae3f37b7f0ea7cb9330627d8e59dfa0315371f5c4736477195865ac824d4fc
+  sha256: c4fa47978cc650f59b24140b4795a26d1b6f06eb85dca232df9661fded85a914
 - path: bilibili/bilibili_aggregate/bilibili_aggregate.yaml
   entity: provider_aggregate
   id: bilibili_aggregate
   display_name: Bilibili
   provider: bilibili
   rule_count: 135
-  sha256: b33a5f7dbe6703838dcc2bb0d9df5436c704487d65eddd13813878dd1261d4d5
+  sha256: 78adb1ad4d909635414793ad9b3072e55b969bf07ed6b25411713f91198a1d2b
 - path: binance/binance/binance.yaml
   entity: service
   id: binance
   display_name: Binance
   provider: binance
   rule_count: 12
-  sha256: c395cd86d3fe37bac0f2f9ec3a5e993a807e5d36ea5d8df509b12d556a9d09b0
+  sha256: 92ea929455af9443748033fd6fd007c0731bfb53514779788b73e6b3211fb378
 - path: binance/binance_aggregate/binance_aggregate.yaml
   entity: provider_aggregate
   id: binance_aggregate
   display_name: Binance
   provider: binance
   rule_count: 12
-  sha256: 90d367eebf0b2e816639ebd3e2ff00ebd9ab1d58561931735532bebf1bda772c
+  sha256: fee0769e82c953943b004873ed044b6aab210983ca648ce0f25a1dbd75080675
 - path: birentech/birentech/birentech.yaml
   entity: service
   id: birentech
   display_name: 壁仞科技
   provider: birentech
   rule_count: 2
-  sha256: 4b0712ec0c698c2d1b2c7c376347ca5eafd3a51258751eed0d9bda207cb5d47f
+  sha256: 8da2468b00d4c695f57e2fd9edc6256ef50b645f3908a408d97fc017ccf1557b
 - path: birentech/birentech_aggregate/birentech_aggregate.yaml
   entity: provider_aggregate
   id: birentech_aggregate
   display_name: 壁仞科技
   provider: birentech
   rule_count: 2
-  sha256: c0b42e7d9cd23a8ed92001d329983e20e4af788e7a16830dbd14e91f61fdaf8e
+  sha256: a0570b4e5eafefa3e95efdf7ab3d08ac037bcde7899dfe745f5f46d210598527
 - path: blizzard/battlenet/battlenet.yaml
   entity: service
   id: battlenet
   display_name: Battle.net
   provider: blizzard
   rule_count: 62
-  sha256: 60e26cfe8f63bb8faba1bd55731e448e827d51337e40d9fa985219008b17909c
+  sha256: 99f8ab909a17abb8fe21d1522500a15bd854a0148dc66df60d2a55047027a7e6
 - path: blizzard/blizzard_aggregate/blizzard_aggregate.yaml
   entity: provider_aggregate
   id: blizzard_aggregate
   display_name: Blizzard Entertainment
   provider: blizzard
   rule_count: 62
-  sha256: f653bd971b1ba5372f0be8febab32e080203eec1e858ee14fa365b38b642d559
+  sha256: 6cde3cb9052163cc41dc5c09de9f2b007a04b51ba9856c3bea15013d909c79fe
 - path: block/block/block.yaml
   entity: service
   id: block
   display_name: Block
   provider: block
   rule_count: 2
-  sha256: 234ad6d96dac5fe4fde1a8ded4b699349d2f72bb2cb360ff80a8a8201690597c
+  sha256: 7bd459d1511c8aa2a0fb23487a328b729454aac09d830dc9f901a7613771629c
 - path: block/block_aggregate/block_aggregate.yaml
   entity: provider_aggregate
   id: block_aggregate
   display_name: Block
   provider: block
   rule_count: 2
-  sha256: f4fb1807eb65f89dca4eb7ea4cbc12f14f2d2c2c6df01b3058355e61e7f5440e
+  sha256: d8682f3503da146a32b6bab548870e2ead978f9e631a23452909fe260225010b
 - path: bluesky/bluesky/bluesky.yaml
   entity: service
   id: bluesky
   display_name: Bluesky
   provider: bluesky
   rule_count: 3
-  sha256: 8d051565108eb479a1f27c5f72b07e07ec7b31576d2d7af2e2262026f27c146c
+  sha256: 5dd0269e825f61af8c63ebc53fbae79d149474bc91fdc82b205940f32223766e
 - path: bluesky/bluesky_aggregate/bluesky_aggregate.yaml
   entity: provider_aggregate
   id: bluesky_aggregate
   display_name: Bluesky
   provider: bluesky
   rule_count: 3
-  sha256: 69ecf63bd3ebeb257d60a2014ac34c1d465a1931498260f6e6394ba02133719c
+  sha256: 5ceeb0f07e8b5134b4681c7964f1c69062eb34a1ed26e8c8402bb86a9bc2879a
 - path: boc/boc/boc.yaml
   entity: service
   id: boc
   display_name: Bank of China
   provider: boc
   rule_count: 22
-  sha256: b6d52d0c63a64cf106469f76587b862b20a4a02e57f07a2f9a1e5b50484832dc
+  sha256: 627f19c5005d7e6ca72b407839b29561777314868c6c3eb63a8efa1586d22304
 - path: boc/boc_aggregate/boc_aggregate.yaml
   entity: provider_aggregate
   id: boc_aggregate
   display_name: Bank of China
   provider: boc
   rule_count: 22
-  sha256: a066d8b542f932b2977a67dfaf263568c684c0e5a085922814b2ad9b2a7ad68c
+  sha256: ac5f8b8316d11546c986e2c6e518eade4d8913a03f3fc9db981ec2f997fd4891
 - path: bocom/bocom/bocom.yaml
   entity: service
   id: bocom
   display_name: Bank of Communications
   provider: bocom
   rule_count: 6
-  sha256: 4a0b845c926a991c468fbcb9c5e9c541918a1c7e7eda36a14b5d806d3a7e8b3c
+  sha256: 93b699b0f2de85e11c7f2e97d6940ec9c438c16459e11838fdcc65fbc020830d
 - path: bocom/bocom_aggregate/bocom_aggregate.yaml
   entity: provider_aggregate
   id: bocom_aggregate
   display_name: Bank of Communications
   provider: bocom
   rule_count: 6
-  sha256: 8275e033c60c456d4150c7ab89ece15937585675a32eb8d246280b56d003d27e
+  sha256: 82a9be2f90b848bfd8efe4a08e93a25ccded17edb28831f7fb13ad2d5e065f2f
 - path: booking/booking/booking.yaml
   entity: service
   id: booking
   display_name: Booking.com
   provider: booking
   rule_count: 3
-  sha256: 43faed733135c42bbca97345a65732e2432cc0aa1bc1e6cfbfed9ed5d91ffbe1
+  sha256: 95c37f7ea21c146c49245d1c8654f4c0fc7c287c2f9a957a4db14d09a26cd3b1
 - path: booking/booking_aggregate/booking_aggregate.yaml
   entity: provider_aggregate
   id: booking_aggregate
   display_name: Booking.com
   provider: booking
   rule_count: 3
-  sha256: c82c57220a5579fc72068025408015708b04a078a9f6bedd5ab83b7f38db8fa0
+  sha256: d2f0ea5662666cb11bf65747ca63bb48faff36d371994d5e0045523d61d5a161
 - path: boss/boss/boss.yaml
   entity: service
   id: boss
   display_name: BOSS直聘
   provider: boss
   rule_count: 2
-  sha256: a344f9794ecc424ece00e3ec1da3658bfbe835e0a9a47cb3af8ad8cc2b2a2c9d
+  sha256: cd0ea14c40d5f9fd7b488055c0951d70ab59ce288cba500d1095a2c4a088fec1
 - path: boss/boss_aggregate/boss_aggregate.yaml
   entity: provider_aggregate
   id: boss_aggregate
   display_name: BOSS直聘
   provider: boss
   rule_count: 2
-  sha256: e6f4a991d10a10425edfcb985f45310760f5594200073423f596f38ff4a3f117
+  sha256: ad3ee6c711eb98e3ca740948820a2c42d848eb51d912b63fad7360e57c76a9b5
 - path: broadcom/broadcom/broadcom.yaml
   entity: service
   id: broadcom
   display_name: Broadcom
   provider: broadcom
   rule_count: 2
-  sha256: 20f31d5ba9bdd50801943b6181f684cefe5f127c92312c089a3af344bf898001
+  sha256: 97432a5f5c3fd76474732a839e51fe4c0022dc63dc2772435e59ce69e0d57b8f
 - path: broadcom/broadcom_aggregate/broadcom_aggregate.yaml
   entity: provider_aggregate
   id: broadcom_aggregate
   display_name: Broadcom
   provider: broadcom
   rule_count: 2
-  sha256: d96947873574ee3f5ad1a3b5aa4b6de9c28eb97e81c30702ab6697c4f493cd27
+  sha256: 259caa212fafb4f818c6ff729283a8dfce679e4f00e0f70db3cc5d12bf2e1670
 - path: byd/byd/byd.yaml
   entity: service
   id: byd
   display_name: BYD
   provider: byd
   rule_count: 2
-  sha256: 85124f422caed5776f6cc4242ed9ea26fe77d0127a53083884c7766ad34f9637
+  sha256: be76f0e9bb624306611fa356f6d2e2f185a60f05ca15df0e7291bd1d58c310bd
 - path: byd/byd_aggregate/byd_aggregate.yaml
   entity: provider_aggregate
   id: byd_aggregate
   display_name: BYD
   provider: byd
   rule_count: 2
-  sha256: be3509fff1acae84be23d02c0009b53d7df2567090ef83e0c52577e6c20dc06e
+  sha256: 6d64e849c1d40c0d50e4bbf1e1953a0e4c91f854b8566687496093d7f5d5b7cf
 - path: bytedance/bytedance/bytedance.yaml
   entity: provider_aggregate
   id: bytedance
   display_name: ByteDance
   provider: bytedance
   rule_count: 1105
-  sha256: 8bbb47aae691ede4d453ba7918c6258b369ed048e60107b378bb9a0a2170c4b9
+  sha256: 6caeb85167c1338d18eb0c622aff1d19f65445488141a2beaf2c2f07e7ce668e
 - path: bytedance/capcut/capcut.yaml
   entity: service
   id: capcut
   display_name: 剪映/CapCut
   provider: bytedance
   rule_count: 2
-  sha256: f5f94ad33e7cdf8ffda19bea468588fd9078bc391dcd71c8d273fbcc9095502e
+  sha256: 4d6c5d90b7440f00a6eb344c3f0d06b3a13828cdcf429e81a4222f069a2aaf8d
 - path: bytedance/doubao/doubao.yaml
   entity: service
   id: doubao
   display_name: Doubao
   provider: bytedance
   rule_count: 4
-  sha256: 6ab7795f388a169d5ba88242615b6983e1d52e60e77aa80c67cc9e9f2109c880
+  sha256: 56921b13aec0b2a6ff3445d731d66239eb046b56ad4326acf3be3966ea337563
 - path: bytedance/douyin/douyin.yaml
   entity: service
   id: douyin
   display_name: Douyin
   provider: bytedance
   rule_count: 13
-  sha256: 4153ed8bfbd15eebbe23f095476dd3663d42e797c094d8d16de57022d1ee5b95
+  sha256: 013de5b2eb5f0052039ff1befe28ed3d0daa949555295b70f656566883de0207
 - path: bytedance/feishu/feishu.yaml
   entity: service
   id: feishu
   display_name: Feishu
   provider: bytedance
   rule_count: 43
-  sha256: 9b0a4b5b549b8839a2c47ddf980731614e6881b9ab10187fe32663830725a3d6
+  sha256: 6e82e72e091a33469c080323d566cd3a91bcd3373243bebbd3d6e04506d0b150
 - path: bytedance/jianying/jianying.yaml
   entity: service
   id: jianying
   display_name: Jianying
   provider: bytedance
   rule_count: 2
-  sha256: bd8d799318e06adfade5e125e5aa2a51bb1e939990625781b0f1ba08c4b5f80f
+  sha256: 321acbde308c556d6ea6a2de5f6d5d11154b579950fb42bf648c15dda51040df
 - path: bytedance/lark/lark.yaml
   entity: service
   id: lark
   display_name: Lark
   provider: bytedance
   rule_count: 2
-  sha256: fb7316a63580fd4e97fead878de056fd621f3cdb3bf4c46ec67680a9c672bbdc
+  sha256: ed1f1c687be9ed39af567f4de9d659a983c778144882dd58fae23d44fc47c4e8
 - path: bytedance/tiktok/tiktok.yaml
   entity: service
   id: tiktok
   display_name: TikTok
   provider: bytedance
   rule_count: 29
-  sha256: 8baaa30e28f699cba03857ebbb0296adab0b1a76c1cfbbd691c38a6f7d99f802
+  sha256: bfe08927a2d860d41091938835f202c9c18d5feb46098db5e35815f46678a8ac
 - path: bytedance/toutiao/toutiao.yaml
   entity: service
   id: toutiao
   display_name: Toutiao
   provider: bytedance
   rule_count: 2
-  sha256: 5de856df40ddb9e0cbf681b8e107e9118fb3bfeb073d8fdcc9119794f7c9f932
+  sha256: c35776bcce25bbce19f57b2108302deeb525d208bc0ce996933af2b0101e24fe
 - path: bytedance/volcengine/volcengine.yaml
   entity: service
   id: volcengine
   display_name: 火山引擎
   provider: bytedance
   rule_count: 2
-  sha256: 3185d343ac172eef0d9c9cc31587925926356b349a18a0483b5a91ff807de300
+  sha256: 34ba4bf8d1659aecc775f31fa6ab376951a449a3ea01ccd5413ab0181d2664b6
 - path: bytedance/xigua/xigua.yaml
   entity: service
   id: xigua
   display_name: Xigua Video
   provider: bytedance
   rule_count: 2
-  sha256: 4a972244c73fd2b6cc72237a30208f7e9cbd0a85eca8684fee66815c458979d0
+  sha256: f08b3dda556889361ff75e0a79c5027a8d4812887433ec8c088ac22b57fa6cc3
 - path: cadence/cadence/cadence.yaml
   entity: service
   id: cadence
   display_name: Cadence
   provider: cadence
   rule_count: 2
-  sha256: 56a5a96c7e3f6b7ed2b5da4b71ff67b70c5c77a3ebf158409b8483cfd677a7ad
+  sha256: c8c62b6462aba35858349d96287231444e46b1480e1c6bc6f9d4fce5f19f5c47
 - path: cadence/cadence_aggregate/cadence_aggregate.yaml
   entity: provider_aggregate
   id: cadence_aggregate
   display_name: Cadence
   provider: cadence
   rule_count: 2
-  sha256: f9d820f5e0097e70a5d092a8859539f7c6fb473902810e6249dd5a69c9b4764f
+  sha256: abfee0f6e882574b1add213d6f7eb12621cef51432afd55ffe310eaf4afbc036
 - path: cambricon/cambricon/cambricon.yaml
   entity: service
   id: cambricon
   display_name: 寒武纪
   provider: cambricon
   rule_count: 2
-  sha256: 338f9227d2ca7163c23b7bac72e4d05fb7eddbeb3006c1d28df271bd8f1a491e
+  sha256: b7fc34bf35d9e429414514aa1e411f39574201f0f0cfcf79f185812418ddb919
 - path: cambricon/cambricon_aggregate/cambricon_aggregate.yaml
   entity: provider_aggregate
   id: cambricon_aggregate
   display_name: 寒武纪
   provider: cambricon
   rule_count: 2
-  sha256: 94ec8d7fae6d451829607883c046b03c7ee8e819f77fc70b01599bad306fcf8b
+  sha256: e3a9e465ec53cc3977560f6935e3fa8b54cbb6a6abdc018cc1b5ea6228e05f08
 - path: canva/canva/canva.yaml
   entity: service
   id: canva
   display_name: Canva
   provider: canva
   rule_count: 6
-  sha256: 911f91bae77f4f3c96d6e1965da060226afd1de5d4c03bd99d613e8ed801b4f2
+  sha256: dba199f4dd5f869ab2be874e49a7b74762f01a49657c9d35b5b7563cc973ecb5
 - path: canva/canva_aggregate/canva_aggregate.yaml
   entity: provider_aggregate
   id: canva_aggregate
   display_name: Canva
   provider: canva
   rule_count: 6
-  sha256: e914fe76f0797491b43cef6174f8c2d1f7da7c9dbe10b83356e303f85f495b97
+  sha256: 76ae87507df7a8960fb1573f6da94a121489e88b51b431b9020f38a6a49ece82
 - path: caocao/caocao/caocao.yaml
   entity: service
   id: caocao
   display_name: 曹操出行
   provider: caocao
   rule_count: 2
-  sha256: 4199bbbb7712218206317af8e12e9a008f0d533e605e95235e86bc5643cfafdf
+  sha256: 2bb8b9a9764675a298c9e9ece2988a2510e19d94685774912d1c879a3be22ee7
 - path: caocao/caocao_aggregate/caocao_aggregate.yaml
   entity: provider_aggregate
   id: caocao_aggregate
   display_name: 曹操出行
   provider: caocao
   rule_count: 2
-  sha256: 8f89bf066f01896ab75793f4bb9a91ec5b0cc57af8c51053b2ffa37201ead976
+  sha256: 8382a7cc5dc1ecddba3e038ef285be65cf6d07aa65af1680efb734024414fef0
 - path: category/developer/developer.yaml
   entity: category
   id: developer
   display_name: Developer Ecosystem
   provider: null
   rule_count: 286
-  sha256: 34039a476e0db9cb9962d3940eb574d447d80dc072209fe1756d6bf9d4b7f7b3
+  sha256: a0c546b5ce9a40d4c360d0369dd655b8645381071da4e762510350813c2b7946
 - path: ccb/ccb/ccb.yaml
   entity: service
   id: ccb
   display_name: China Construction Bank
   provider: ccb
   rule_count: 18
-  sha256: 1bd3f91600c147327c90c00402b6a8f3cc747aff844b72802af396101b264476
+  sha256: e3739c913f56666290182c54137ae0deffa1cd7bcb5b3ee737a3158c4a43bedf
 - path: ccb/ccb_aggregate/ccb_aggregate.yaml
   entity: provider_aggregate
   id: ccb_aggregate
   display_name: China Construction Bank
   provider: ccb
   rule_count: 18
-  sha256: 5d6ec03b9e1b65e8832b2518594378726d1243b3cae79a7688a2777615392b38
+  sha256: da15f744a1d2153fc0128db8303ea8b0d2733858b71132f625332e6599f749e6
 - path: cctv/cctv/cctv.yaml
   entity: service
   id: cctv
   display_name: CCTV
   provider: cctv
-  rule_count: 44
-  sha256: 31e69285c3786dc744750bc683f9e7881f860f5c2504c5f2cfe2229854e17d06
+  rule_count: 47
+  sha256: 61569fce37f4e2b498ab2505b870af87870d6c60aa423ba134f04438ce95d71b
 - path: cctv/cctv_aggregate/cctv_aggregate.yaml
   entity: provider_aggregate
   id: cctv_aggregate
   display_name: CCTV
   provider: cctv
-  rule_count: 44
-  sha256: c75a1347a03de7ab6704846fe10b38809a1e6c7703fa0a448b372cba843d58c0
+  rule_count: 47
+  sha256: 66f6afb0f548d47be49133a6f14bd8f83a221c1e77b1173e276df12a16a852d6
 - path: ceb/ceb/ceb.yaml
   entity: service
   id: ceb
   display_name: China Everbright Bank
   provider: ceb
   rule_count: 15
-  sha256: 0c7850e03b584e31ed89c82267b18e7b87c716604c061d9a522b04c4d8d0335c
+  sha256: 1232d00d0a6b0311022555ac3494e60a418ab4c433c5fe880b6be94d339aea34
 - path: ceb/ceb_aggregate/ceb_aggregate.yaml
   entity: provider_aggregate
   id: ceb_aggregate
   display_name: China Everbright Bank
   provider: ceb
   rule_count: 15
-  sha256: c36273e943e97c8ad1ac66053ff9a9e2f5204b769db66adf15440bd841718800
+  sha256: 81d2072d088d4b7b95275636dffa4ad1ff1053d98fa9372e0cb8d80708b0860e
 - path: china/china.yaml
   entity: domestic_aggregate
   id: china
   display_name: China
   provider: null
   rule_count: 110479
-  sha256: 21faa895040ffd94c42cbf6ecb9ed8b262c17d53d17d34741aace4d426ec89fb
+  sha256: 3c2b9760dfc0520abbf6594f3d464686d48230863cd9a83b4d831a5c93df57dc
 - path: chinamobile/chinamobile/chinamobile.yaml
   entity: service
   id: chinamobile
   display_name: China Mobile
   provider: chinamobile
   rule_count: 38
-  sha256: 7de319bbb9874d048fa9e1a736a3089b319268182b4ea8965ea68534a4238deb
+  sha256: 1fdb283c553dcda1f726df736285f67109fc34f08edaa21544e49b086f02687a
 - path: chinamobile/chinamobile_aggregate/chinamobile_aggregate.yaml
   entity: provider_aggregate
   id: chinamobile_aggregate
   display_name: China Mobile
   provider: chinamobile
   rule_count: 38
-  sha256: aef2d29e8c5efb5abf79bf55667528845306a892e2ab407d5e060dd9cc876a91
+  sha256: 8b749d6ea764fa29e0bcfc298f0d04ba683564c510f73fc8d67f7c539f17a3bc
 - path: chinatelecom/chinatelecom/chinatelecom.yaml
   entity: service
   id: chinatelecom
   display_name: China Telecom
   provider: chinatelecom
   rule_count: 83
-  sha256: 7c155433df63a860a4b37ccfccf6705e3320219fa7bc6fb48afee9a3316a5fc1
+  sha256: 8e4b2cba9a67a0da30fe6d00e83a79cabe342b0482addabfe4563286435d0a03
 - path: chinatelecom/chinatelecom_aggregate/chinatelecom_aggregate.yaml
   entity: provider_aggregate
   id: chinatelecom_aggregate
   display_name: China Telecom
   provider: chinatelecom
   rule_count: 83
-  sha256: 7086b440fa6d4a07513aa8b0723b2d3412ca3ee147c673db554f528d4ecaf95c
+  sha256: ca65af1c4b2d0c80d4d534def1e4c228cba16eec25a50f4c5b2b9375f3f21dec
 - path: chinaunicom/chinaunicom/chinaunicom.yaml
   entity: service
   id: chinaunicom
   display_name: China Unicom
   provider: chinaunicom
   rule_count: 34
-  sha256: d688dbd9d86551c2d33d5ca94aafd600177fe480190f8c4e0b74a89c9abd7529
+  sha256: 9c1a310a333c11629afb70a002fabee20382c7fdc74f9362a8581d192ab88270
 - path: chinaunicom/chinaunicom_aggregate/chinaunicom_aggregate.yaml
   entity: provider_aggregate
   id: chinaunicom_aggregate
   display_name: China Unicom
   provider: chinaunicom
   rule_count: 34
-  sha256: 3058eab51b3e9c92275abd68ffb6c6aa24941fcd2ec7544047a4978f0f4b3a9f
+  sha256: 1d7dc7930857d63c5bd1557a02c705d7b2eebed986acc789ff414ce8e9c1cfa2
 - path: cisco/cisco/cisco.yaml
   entity: service
   id: cisco
   display_name: Cisco
   provider: cisco
   rule_count: 2
-  sha256: 7fd6ac51e0d9dabd4ed1f9d9afe990f1c379dab6249e84b3497e5cb01053315f
+  sha256: 6fd38bd70242a4aedc699f5b36b2000e0ca11569bdeaf77de84ed55aa4367966
 - path: cisco/cisco_aggregate/cisco_aggregate.yaml
   entity: provider_aggregate
   id: cisco_aggregate
   display_name: Cisco
   provider: cisco
   rule_count: 2
-  sha256: fefa90ca3b2ce37bbf93fa262a40eb8d12bb2022117b3fdfe0a36296e7bfa82d
+  sha256: 6223e860a6ad0e0e879992e64f1c534e2e298c76a78040d0ec851b5c9897d8e2
 - path: cloudflare/cloudflare/cloudflare.yaml
   entity: provider_aggregate
   id: cloudflare
   display_name: Cloudflare
   provider: cloudflare
-  rule_count: 98
-  sha256: c08f233d660bcbd33bb179fb9756add7dc7aef1933ab6ed2722bdf3a76ac9055
+  rule_count: 18
+  sha256: 22bfd13b404e9a9be0cca1947eb438e1882033b5d86f7cca68fd27b23fccb5e2
 - path: cmb/cmb/cmb.yaml
   entity: service
   id: cmb
   display_name: China Merchants Bank
   provider: cmb
   rule_count: 38
-  sha256: e83f58d473660608865d193e951934489d4d2825dd854270bca933028f3a850a
+  sha256: e65843b71a8646d013e91a32f95018fe120a7f7f8ac30af8690cb5bfcc71ce3d
 - path: cmb/cmb_aggregate/cmb_aggregate.yaml
   entity: provider_aggregate
   id: cmb_aggregate
   display_name: China Merchants Bank
   provider: cmb
   rule_count: 38
-  sha256: 615a1bed92ae3380ca806197034a85718009a13fd4d838c66cf64e70bbfe7d57
+  sha256: 3dff20f67f69437a086552203f41cb94740e950ed5b5dcf3dbbf98c5b77127ba
 - path: coinbase/coinbase/coinbase.yaml
   entity: service
   id: coinbase
   display_name: Coinbase
   provider: coinbase
   rule_count: 2
-  sha256: b7f03123d60cb0b7e332e4784d18dd3ee48e4cb30944a9b8e6d24bb3de28792c
+  sha256: 3ed48d18bf8be9d46c92dfd4122a2a9267a6d4b978fdbc4fe5d45c2a71960750
 - path: coinbase/coinbase_aggregate/coinbase_aggregate.yaml
   entity: provider_aggregate
   id: coinbase_aggregate
   display_name: Coinbase
   provider: coinbase
   rule_count: 2
-  sha256: bd59f3aa431b6aae965a458abb3ab8ec7452d332ed27e4adedff1d025f5ce247
+  sha256: 2ae241024f20f8a37d2a9bc6ccbfb5e0d6297dc448635bb7b6ef305629807fba
 - path: coupang/coupang/coupang.yaml
   entity: service
   id: coupang
   display_name: Coupang
   provider: coupang
   rule_count: 2
-  sha256: 52d8e2a0ebeaba3a9e94a1f96a7996bc3d3069ba172a1e9372b54cff39f3326f
+  sha256: f0d06481e8f75045748e680a00ec649ab088abb54c54fd3d93ec73337dac3b1b
 - path: coupang/coupang_aggregate/coupang_aggregate.yaml
   entity: provider_aggregate
   id: coupang_aggregate
   display_name: Coupang
   provider: coupang
   rule_count: 2
-  sha256: b9e669de4b3819d36dae0827770e2b552ced0fa916ff577243878369bb135ec1
+  sha256: c874a6f2fc3ea05cbea49d86392cd7420181a6be0ea4ffdd8fe311df2b5bd43e
 - path: crowdstrike/crowdstrike/crowdstrike.yaml
   entity: service
   id: crowdstrike
   display_name: CrowdStrike
   provider: crowdstrike
   rule_count: 2
-  sha256: e02998f98fc260ecf0ba67b3220823e0a05aa613acc6433bd47611529a6de078
+  sha256: 97149100417fa3d060071bfbc027d3ac8c38de6087e8c09a2f2af11190f96dd2
 - path: crowdstrike/crowdstrike_aggregate/crowdstrike_aggregate.yaml
   entity: provider_aggregate
   id: crowdstrike_aggregate
   display_name: CrowdStrike
   provider: crowdstrike
   rule_count: 2
-  sha256: eccfff41fac5f7a289a49c4bfea7235e9f54f59c8f1132be3d4985c7a949c20c
+  sha256: 58f28e9087e9c7b12fada6bcea4f098939e2913029f1d99eabf3f62a5a41ce7f
 - path: ctrip/ctrip/ctrip.yaml
   entity: service
   id: ctrip
   display_name: Trip.com
   provider: ctrip
   rule_count: 29
-  sha256: dd0ae14b4fdc5380c472760ed5af2b907b7f6485ce7f93de461a37f87347c308
+  sha256: baf66d7c800c4c6c15ab58a9025d73c2bb3050a1ecda30b2d6bc699909e9b0da
 - path: ctrip/ctrip_aggregate/ctrip_aggregate.yaml
   entity: provider_aggregate
   id: ctrip_aggregate
   display_name: Trip.com
   provider: ctrip
   rule_count: 29
-  sha256: ed429751a2b62d207c816b9b223c2c66e77c06d07d53df5f2bf95d73350dd023
+  sha256: 036d7e01d00b4f4e8b42c5b030bfed4ff9cf04643211a27b4af4f6e88feebade
 - path: ctyun/ctyun/ctyun.yaml
   entity: service
   id: ctyun
   display_name: 天翼云
   provider: ctyun
   rule_count: 2
-  sha256: 87c6f6fc2a90d21cdfb12891a73cf35445dc1dd3b2279388351b8a5434eeafcb
+  sha256: ce90ffd43e17033046b4811d848ad34a52670b3e3aaefc0c9bead1caca7ddeee
 - path: ctyun/ctyun_aggregate/ctyun_aggregate.yaml
   entity: provider_aggregate
   id: ctyun_aggregate
   display_name: 天翼云
   provider: ctyun
   rule_count: 2
-  sha256: 116597c92eceae8a15448989109f8a239a4ab617bb2980bf7d8edd8705e756e3
+  sha256: 590680ea85c82edb1a28b0ca457ca3bb2017f23a36b077fa2803330f252f6111
 - path: cursor/cursor/cursor.yaml
   entity: service
   id: cursor
   display_name: Cursor
   provider: cursor
   rule_count: 5
-  sha256: bf4e3d6378b455d9a7df72af52d4d9a51f98795fac2ff3c994ce8f7e1a085f0c
+  sha256: 8d7c79d1e0712dbf3faf13d2ea4876c5a3b37c2ceb829b68b156e7f70a7b3baf
 - path: cursor/cursor_aggregate/cursor_aggregate.yaml
   entity: provider_aggregate
   id: cursor_aggregate
   display_name: Cursor
   provider: cursor
   rule_count: 5
-  sha256: 8d69e4f3d15e66bf1e8c53e54fba685f3b6545e08ba522ce273782b6b77b4cf6
+  sha256: 70fc659ad13955359ef5a9dd56a288dda7048872b171cb5eadf6a6cea8db2774
 - path: dahua/dahua/dahua.yaml
   entity: service
   id: dahua
   display_name: 大华股份
   provider: dahua
   rule_count: 2
-  sha256: bdd821542ab4272c4592a051fbbb3b01819a11c6315af33548b0e5cb4c2d647d
+  sha256: 507f94483a3c26edada33443d694fc42d303ae33f22a30c651af86d94757b59d
 - path: dahua/dahua_aggregate/dahua_aggregate.yaml
   entity: provider_aggregate
   id: dahua_aggregate
   display_name: 大华股份
   provider: dahua
   rule_count: 2
-  sha256: 29c859a9646a16be5eac33756916575717d789258e3f849ac6e2bc81cd5abd3f
+  sha256: c5fd232c5622e080f4b9403f585a3515b84483f8fe2db5df850e7179ab7699c7
 - path: dassault/dassault/dassault.yaml
   entity: service
   id: dassault
   display_name: Dassault Systèmes
   provider: dassault
   rule_count: 2
-  sha256: fb1d39cfafefe5071f94a60f31d08e9cb9537fd36fad3d940f48cabb36795e85
+  sha256: 0427737099e93d93fb1f77c9b5a5217fce6dc89cb0c079380ffff94dfcc28e25
 - path: dassault/dassault_aggregate/dassault_aggregate.yaml
   entity: provider_aggregate
   id: dassault_aggregate
   display_name: Dassault Systèmes
   provider: dassault
   rule_count: 2
-  sha256: 1511d50d8fb24d1a1391f0c23e0f5c71f25d6c4e4270ccb0c7a7871ea01794b8
+  sha256: b49e86c7aae2c2c328b4733b4f99ecef876576f39dacfb4756c3f734a659cc8c
 - path: databricks/databricks/databricks.yaml
   entity: service
   id: databricks
   display_name: Databricks
   provider: databricks
   rule_count: 2
-  sha256: 33c64df4120041ff2caee268f7a1533fea9bf72638209813a0a25e2b29a5bf23
+  sha256: a505d61c3cb347c0f4bc628d92df6bf044f57fa1ad7e550ab792c0004912e644
 - path: databricks/databricks_aggregate/databricks_aggregate.yaml
   entity: provider_aggregate
   id: databricks_aggregate
   display_name: Databricks
   provider: databricks
   rule_count: 2
-  sha256: 0800c8d42fbd66a93dc66eeb2615cff8259833408cee88cb8e239f15b8d15cff
+  sha256: 9fae5d13ded69c7f7ca81665ba638595a026a5f9cd619077687f918f9adf0570
 - path: datadog/datadog/datadog.yaml
   entity: service
   id: datadog
   display_name: Datadog
   provider: datadog
   rule_count: 2
-  sha256: 2eb73fa47459be4bab1b5f3313a06d5765fc62f1a151df9d6222f3faa62f6c95
+  sha256: b9e02996565344adb9a7cff9becd6664b2169d9b317d167e26fb02b52be2ce0a
 - path: datadog/datadog_aggregate/datadog_aggregate.yaml
   entity: provider_aggregate
   id: datadog_aggregate
   display_name: Datadog
   provider: datadog
   rule_count: 2
-  sha256: cc1fd0f99681075b497fb532463153b538f23f850f45bdb68e685a9474ee03fd
+  sha256: b85025c7ce7eadd06a2cf6349935e4ff4b5c8b6bbd8d37772e4fb95d634fab82
 - path: deepseek/deepseek/deepseek.yaml
   entity: service
   id: deepseek
   display_name: DeepSeek
   provider: deepseek
   rule_count: 2
-  sha256: 04d48334cf1be71fb743a84440583a31feaa1abdd67a07fafaab9d928eb7d319
+  sha256: 05e1578ba5ea461d5df46a0af1e99b45d5461ce61d67177443e47c6346bf1ca5
 - path: deepseek/deepseek_aggregate/deepseek_aggregate.yaml
   entity: provider_aggregate
   id: deepseek_aggregate
   display_name: DeepSeek
   provider: deepseek
   rule_count: 2
-  sha256: a6b5f94a448af299cd7427bccb97a812930c51cba10531e09b9346062a604fe7
+  sha256: 020a4752e1a4e84cadb938126eba1510dae0fcda2dfd4c3fa60af96acea204ff
 - path: dell/dell/dell.yaml
   entity: service
   id: dell
   display_name: Dell
   provider: dell
   rule_count: 2
-  sha256: 3a4a2def821b18d9c91da1f983fd96bdb06d35af7fa636b3959d4feb37e5e303
+  sha256: 7ca9d486eabc828946145a9f7d62d1948012f99cbd393790aa8cb979abbaf8a3
 - path: dell/dell_aggregate/dell_aggregate.yaml
   entity: provider_aggregate
   id: dell_aggregate
   display_name: Dell
   provider: dell
   rule_count: 2
-  sha256: 4cbc127fce23a1b274433a9aedf00716e745f8d9a7adc627b33ae5949a55da97
+  sha256: 0a71b6cc4446c569e6c23a7396f22e06c3948007e3131a5e04a185cea63d3372
 - path: dewu/dewu/dewu.yaml
   entity: service
   id: dewu
   display_name: Dewu
   provider: dewu
   rule_count: 45
-  sha256: e1ed84f88faf80c61ddfa60338c216b449c2152504288406aad5e3aa7401b7fd
+  sha256: 2e9c73ff4a67592884ffe580d525ea67d627aa12289b714b9d41ee5f1e839200
 - path: dewu/dewu_aggregate/dewu_aggregate.yaml
   entity: provider_aggregate
   id: dewu_aggregate
   display_name: Dewu
   provider: dewu
   rule_count: 45
-  sha256: d9ee960ed24d157c32e57b21866059437f9d012732021ad389f3206d22365ddf
+  sha256: 9c201f30eb87ce76a96720c54e6ac72addc86438a5758dc75bf2cbb4e993a39d
 - path: didi/didi/didi.yaml
   entity: service
   id: didi
   display_name: DiDi
   provider: didi
   rule_count: 25
-  sha256: 47fc5023ad190a6a2f0eb013ed9b6a20d805ad67ba8e6828af0d0d1b9a49f0f6
+  sha256: 522b81d06e4cae9ec71a6de424208c2869bc8c363040046ba056c180a2a928e0
 - path: didi/didi_aggregate/didi_aggregate.yaml
   entity: provider_aggregate
   id: didi_aggregate
   display_name: DiDi
   provider: didi
   rule_count: 25
-  sha256: b94bd64f608a2a6cf5501740f511bdef024eb40a972e3652ddda95e98b25a685
+  sha256: 7e99e084ca04ce53ea64806ad2e852484dcb9beeb7be36964b4766eb0bc55ec1
 - path: digitalocean/digitalocean/digitalocean.yaml
   entity: service
   id: digitalocean
   display_name: DigitalOcean
   provider: digitalocean
   rule_count: 6
-  sha256: a01618c6c4fd5978ac77f958aa7b0b0ec6d89ec43fba313bc8d9b0458181beb7
+  sha256: 3fde800cb4f0574537306f061aa70681955a9a5278bb96d85ea46c6f99271433
 - path: digitalocean/digitalocean_aggregate/digitalocean_aggregate.yaml
   entity: provider_aggregate
   id: digitalocean_aggregate
   display_name: DigitalOcean
   provider: digitalocean
   rule_count: 6
-  sha256: f7b0d8658602aa68c2af4b97d140a379f959f2a585697c1063ca7d6788ecb56d
+  sha256: a32f2c6b7648454b685e731c3e083bdaa68acf94db60a541e11c4331e2ef54cd
 - path: discord/discord/discord.yaml
   entity: service
   id: discord
   display_name: Discord
   provider: discord
   rule_count: 28
-  sha256: 651fb4b86bb12c34af982f615f0b83652850d77bce525e5edf2f9f02acb5090f
+  sha256: fbbc0296818f2b8593ad04b36a46a541b88da5c4a5785b886a22b54c04a340e9
 - path: discord/discord_aggregate/discord_aggregate.yaml
   entity: provider_aggregate
   id: discord_aggregate
   display_name: Discord
   provider: discord
   rule_count: 28
-  sha256: da45b88e039a0820abf37273e8f51502d62b328f994152686b5bac5af236c6d7
+  sha256: 34af086370b4203799f354df78dcf2cd888764fac7200e7cc44998a180859fe5
 - path: disney/disney/disney.yaml
   entity: service
   id: disney
   display_name: Disney
   provider: disney
   rule_count: 181
-  sha256: 15685c7cc0a81b0a4cce4b2f24460d760eee9e5cc3940cfecb2978ef662439a7
+  sha256: fc1d7ad63576353626682e7e60e8cfd37380e1a7a799d9228bd11a3778c84f1a
 - path: disney/disney_aggregate/disney_aggregate.yaml
   entity: provider_aggregate
   id: disney_aggregate
   display_name: Disney
   provider: disney
   rule_count: 240
-  sha256: 1c045c69df96038e73fe70fd006e5f6ef89778ae4897ad720d9142da96bf8cbd
+  sha256: 034b41a2b6c3543ec173ac0910720356dd3271a964403221dd07e7bb9f7722d5
 - path: disney/hulu/hulu.yaml
   entity: service
   id: hulu
   display_name: Hulu
   provider: disney
   rule_count: 59
-  sha256: cba327085570e959b969097ebf4c54b64681de2cc060dbea66acc36dfaa06622
+  sha256: cc4447c0987265645ec8ab06833f9a99156a85e4c22e10569b62c98019188843
 - path: dji/dji/dji.yaml
   entity: service
   id: dji
   display_name: 大疆
   provider: dji
   rule_count: 2
-  sha256: 8492bbfb0df889b738e31b1339474c3a10e2d0b0b4dbb5d46355c7da457c6fd3
+  sha256: cef503d2694f6c7463fea6c1be66cd8125091290a60f71d419f149b1f03b77f8
 - path: dji/dji_aggregate/dji_aggregate.yaml
   entity: provider_aggregate
   id: dji_aggregate
   display_name: 大疆
   provider: dji
   rule_count: 2
-  sha256: 4917badc803db347dca77b7de1d2b9871c0df9a42701ace524cc5ef1e4439b4d
+  sha256: 8271720c1568d14f06bd00da61d8d44cee71847d88015a8f26927c95c413013b
 - path: docker/docker/docker.yaml
   entity: service
   id: docker
   display_name: Docker
   provider: docker
   rule_count: 12
-  sha256: 609c3f4cd0aadf054188498bde32d2c7ad41d33571e5a3b5d015713f3bbf3100
+  sha256: a385e3e10899bb62f5d68417f03fb7aa0ed3a74fc0bed482015411e983afaf5f
 - path: docker/docker_aggregate/docker_aggregate.yaml
   entity: provider_aggregate
   id: docker_aggregate
   display_name: Docker
   provider: docker
   rule_count: 12
-  sha256: a11a21b6942d534808a1f05aa0388af082c37774993a6788527feb08fedc2f3d
+  sha256: 8e7b7ad684d1d795354977fa4073a1b2d50a69443a88ce9368b457cab1415722
 - path: douyu/douyu/douyu.yaml
   entity: service
   id: douyu
   display_name: DouYu
   provider: douyu
   rule_count: 13
-  sha256: 7908169aec4a5fb744a157ba12608127cb55c95d0978419f9e6d21c55136b2ab
+  sha256: 9da43378a34f7738dec08ac6a87bcfea38dcc2543d721b2feef6c8a15e68428a
 - path: douyu/douyu_aggregate/douyu_aggregate.yaml
   entity: provider_aggregate
   id: douyu_aggregate
   display_name: DouYu
   provider: douyu
   rule_count: 13
-  sha256: 24ff7f01a46986a283d7566b3d3ac0933212c8f55c566f6fa05b4ba5a25f50d0
+  sha256: 0520cdefd8c1a799f9bbf667d2e9b98301e1212c11897bf1a26dfb7168806ba2
 - path: dreame/dreame/dreame.yaml
   entity: service
   id: dreame
   display_name: 追觅
   provider: dreame
   rule_count: 2
-  sha256: 8301dfc35f7e509e4a73862524a1deb9eb037cff7a37b7e65e8c53f44eb1af74
+  sha256: 5c301626de154ddfe3fdc47244c8c7d165eb5c331e7eb54a4733d38d2b2d7903
 - path: dreame/dreame_aggregate/dreame_aggregate.yaml
   entity: provider_aggregate
   id: dreame_aggregate
   display_name: 追觅
   provider: dreame
   rule_count: 2
-  sha256: a8e47395a1a561af0eec92efd86b3bc86d35fafd269eb3d4a150d4b506b62cd0
+  sha256: ade9c17d25ca7c788ad5dad7748808709ec0df8ddeaa086e8cd88621ece09a04
 - path: dropbox/dropbox/dropbox.yaml
   entity: service
   id: dropbox
   display_name: Dropbox
   provider: dropbox
   rule_count: 17
-  sha256: 094a26e192ad3c9ce0e8de75ae721b7cb0f93d8c9b18c12b96cafab7bfd7105c
+  sha256: 5228fc5757ecd9bea8c1447817454a4991787735a2c226c482f58f114b1b6ff3
 - path: dropbox/dropbox_aggregate/dropbox_aggregate.yaml
   entity: provider_aggregate
   id: dropbox_aggregate
   display_name: Dropbox
   provider: dropbox
   rule_count: 17
-  sha256: c990e764276b983b28d3cd9fd50dd5fa788bfbaf45bec84e9e14930b83ca128f
+  sha256: d76c722f74d8216282e4f3c05f8bd9ac627d5e7ccec3f00d267626d17c25837a
 - path: ea/ea/ea.yaml
   entity: service
   id: ea
   display_name: Electronic Arts
   provider: ea
   rule_count: 2
-  sha256: 479c01d7c635f83a0a71ff65161c06302c059295719ae78d0ce1a3542895d56f
+  sha256: fa91713a7080212704fde7bdd78b2b406b9925835d834ecb35147a01f6b7c3c2
 - path: ea/ea_aggregate/ea_aggregate.yaml
   entity: provider_aggregate
   id: ea_aggregate
   display_name: Electronic Arts
   provider: ea
   rule_count: 2
-  sha256: 9d7ddd937771118de0037213237472748e3cef5977260cc8e0f97ed5406b70dc
+  sha256: 3aab271cc5e860a872971da9c0c066d3666b95f999e4f07c0e4be4d8bded1adb
 - path: eastmoney/eastmoney/eastmoney.yaml
   entity: service
   id: eastmoney
   display_name: 东方财富
   provider: eastmoney
   rule_count: 2
-  sha256: 7e3c70964179dd56045e06108b654a71f9cc8a505ae0fe2b6cccb1a2facccf78
+  sha256: a6e26bf7ceef5efab437ca904ed2a55bce1c3e7fd416af79053afddb6edfb51d
 - path: eastmoney/eastmoney_aggregate/eastmoney_aggregate.yaml
   entity: provider_aggregate
   id: eastmoney_aggregate
   display_name: 东方财富
   provider: eastmoney
   rule_count: 2
-  sha256: 071cd160669e2d3d857178a93d0a57f5244bda3cf5d5b7ba2aba75b12f216049
+  sha256: f67f06cbf20aeb9f2c22d2bef1e6f1f7211b17b7200f15db1c9939b84c6689f4
 - path: ebay/ebay/ebay.yaml
   entity: service
   id: ebay
   display_name: eBay
   provider: ebay
   rule_count: 370
-  sha256: 688df17bc0d66743d65616c15e81ae5fcc3c71c47f783a6a5fa116b152319e8a
+  sha256: ad62317ed582dff5782c02ed9ae7dab33d343f742d4ad85e5eaf653eaae75e38
 - path: ebay/ebay_aggregate/ebay_aggregate.yaml
   entity: provider_aggregate
   id: ebay_aggregate
   display_name: eBay
   provider: ebay
   rule_count: 370
-  sha256: 8cf720fba3b2335e0c2eb863bc10c92fa877b94cd1f5167ec5dd85f3059833a0
+  sha256: fde7840509a4cbc093be21ee6428616d748937e78feb4bb72054ac290d48aa57
 - path: elevenlabs/elevenlabs/elevenlabs.yaml
   entity: service
   id: elevenlabs
   display_name: ElevenLabs
   provider: elevenlabs
   rule_count: 3
-  sha256: 6001fb2b27c92a9efba04ee8cb7b144de539a9037236b48c60a442517914e139
+  sha256: fe8b769d3660f18b17f70b5f44f4fdcf9e9f18fe5d79d2dd002c6fe2c2feda6e
 - path: elevenlabs/elevenlabs_aggregate/elevenlabs_aggregate.yaml
   entity: provider_aggregate
   id: elevenlabs_aggregate
   display_name: ElevenLabs
   provider: elevenlabs
   rule_count: 3
-  sha256: 503535739fb6f6bb6e01a00fd188f3b30f34e0da53d347e8ded34a5591fef7e1
+  sha256: 73aa86c51a792a2890c0855ce4af2ebc1df7a21e1d6a4a51564f378b6f84fea9
 - path: emby/emby/emby.yaml
   entity: service
   id: emby
   display_name: Emby
   provider: emby
   rule_count: 52
-  sha256: 21d3aa47a35f724fdeffec0ff3e3f1a526e5cc20d150ad413256342a5d4ce0d8
+  sha256: 81d375ae61cf20ae2d9210ca42394e392a4f6eb2d9ee0ffdd2ce888aae1b9974
 - path: emby/emby_aggregate/emby_aggregate.yaml
   entity: provider_aggregate
   id: emby_aggregate
   display_name: Emby
   provider: emby
   rule_count: 52
-  sha256: 977f27cec3a80a0f4f0bb9770ab78a04c533c530d1cb54f2131c52230210928f
+  sha256: 13c4be0276a29b27808077397625af0fcbf9461fac89f11ddcda4b06637e3da5
 - path: epic/epic/epic.yaml
   entity: service
   id: epic
   display_name: Epic Games
   provider: epic
   rule_count: 15
-  sha256: d830e44be21ac4b76af0bbd1547692f1ff742dd3c16a33583e657503c1240181
+  sha256: 8b3b904b0e8d375879106ab588e9248252df19cc0236ac8b4bc3a9550edbbcd5
 - path: epic/epic_aggregate/epic_aggregate.yaml
   entity: provider_aggregate
   id: epic_aggregate
   display_name: Epic Games
   provider: epic
   rule_count: 15
-  sha256: 241ac899467ba1ad300bed9020256778fa1b1f1ae10043c54d232ab31584f210
+  sha256: a9f6007b70d47b3d676fc7489ab6edf3748c5c241caf08dd74be2fe34c575251
 - path: epicgames/epicgames/epicgames.yaml
   entity: service
   id: epicgames
   display_name: Epic Games
   provider: epicgames
   rule_count: 3
-  sha256: 00c2f182c53099a4b40e53c7995ad2198216e54ac4e00fd702d68fa695fb6505
+  sha256: 8a1de61dfe26c34dca93c7e8a13250e44a8e4df0daafc20717b7df3bb6e13f67
 - path: epicgames/epicgames_aggregate/epicgames_aggregate.yaml
   entity: provider_aggregate
   id: epicgames_aggregate
   display_name: Epic Games
   provider: epicgames
   rule_count: 3
-  sha256: cb9c00f5332a79512e8fce1aac25bc97ae77a81570f7b6dc83d7fc1818833bd3
+  sha256: 904630ea8443df4db30c416e3e6fdda3b7fec4997cce2a68c944ffefa350837a
 - path: equinix/equinix/equinix.yaml
   entity: service
   id: equinix
   display_name: Equinix
   provider: equinix
   rule_count: 2
-  sha256: 62ef55edc511422136fe3a51ac3a642ab086716394041b7a26d589f86b2baed1
+  sha256: 51b8117b6e2e89282a23a3fa27d48768df154a7386b921f652f019baad8d55f4
 - path: equinix/equinix_aggregate/equinix_aggregate.yaml
   entity: provider_aggregate
   id: equinix_aggregate
   display_name: Equinix
   provider: equinix
   rule_count: 2
-  sha256: d304e5b3871b0136c2e51f794de5e9dfe8d37d73bd37fd6ab929c1fa656170d3
+  sha256: 209f9dbfd189d8a1f85ab9f127ac4158f786d654cdc1d4822c67472331c43e45
 - path: ericsson/ericsson/ericsson.yaml
   entity: service
   id: ericsson
   display_name: Ericsson
   provider: ericsson
   rule_count: 2
-  sha256: 321facfa4bdc374da0327a9ad903b5f2a130086d42dafb2b563caf1d732f5106
+  sha256: bf89253baaa1987fc9f939da11f679363b89c95407205f8b1a21b078e0db7e9c
 - path: ericsson/ericsson_aggregate/ericsson_aggregate.yaml
   entity: provider_aggregate
   id: ericsson_aggregate
   display_name: Ericsson
   provider: ericsson
   rule_count: 2
-  sha256: 40f22eca3dee295e4343f9137e44199c4d01af76e732d1024b8a28a514a0c62c
+  sha256: b2d8812491660c8b920592896f98bcdacdc35940f1ac2b223f13003f54256424
 - path: figma/figma/figma.yaml
   entity: service
   id: figma
   display_name: Figma
   provider: figma
   rule_count: 1
-  sha256: 4092455ee10dbb850134fe39046bc89dc0ea1e23de20a931c0069ddc2ff522fe
+  sha256: 301a54bcfad1c3eecf876347fa6ebffd22e2f634c1529a9278d6ea250ea5163b
 - path: figma/figma_aggregate/figma_aggregate.yaml
   entity: provider_aggregate
   id: figma_aggregate
   display_name: Figma
   provider: figma
   rule_count: 1
-  sha256: 1765fa11b319ac817136ac2b2b7b5a1883bc10b95f798ed91d773fb3439b1cda
+  sha256: 614b7f3c14d5cb2efeda63c23215b19c25e59351c467f43cd09f1370177398f1
 - path: fortinet/fortinet/fortinet.yaml
   entity: service
   id: fortinet
   display_name: Fortinet
   provider: fortinet
   rule_count: 2
-  sha256: 57eebf630b88f3f935491f0dea244eb58b38e0b50fd2e29907804e9ff4a36e97
+  sha256: e14026f9f7057927e8cce95caf61819388f66b413d2ce0049772e9ef2e4089da
 - path: fortinet/fortinet_aggregate/fortinet_aggregate.yaml
   entity: provider_aggregate
   id: fortinet_aggregate
   display_name: Fortinet
   provider: fortinet
   rule_count: 2
-  sha256: a8d93ec8a605991a8e016f32078687f15c1249f389e47fc2a28f8b99a5c8efc1
+  sha256: f26772c7446bf61cfc3746701f8e0006b0d1c69acf74a83e6c0f3596949c73d8
 - path: fujitsu/fujitsu/fujitsu.yaml
   entity: service
   id: fujitsu
   display_name: Fujitsu
   provider: fujitsu
   rule_count: 2
-  sha256: 1457324f0245b08c5a89e663618a721dbdeb7c942ed60b87a89953788c85af52
+  sha256: b54638f17b67100865c473ba0954ea46ca185995cce1ac182e9e21c14a0314ef
 - path: fujitsu/fujitsu_aggregate/fujitsu_aggregate.yaml
   entity: provider_aggregate
   id: fujitsu_aggregate
   display_name: Fujitsu
   provider: fujitsu
   rule_count: 2
-  sha256: cc04f19ce6bfb1db24921ba117f397086943d7975938db45168472aaa1e58df0
+  sha256: 5bf3e6bccdb9051f43df6d435ce856adaf7b2bb889ca871827587a0e7c8b0e83
 - path: garena/garena/garena.yaml
   entity: service
   id: garena
   display_name: Garena
   provider: garena
   rule_count: 15
-  sha256: 02701bf50c562c98afe964d97149fba423f5ec9a0be3ee14a9dbbea2e88c34c8
+  sha256: df8399e2402ea895f72e9042c2d95759f2c48dc4a27ce315ca95b3692b9d19fd
 - path: garena/garena_aggregate/garena_aggregate.yaml
   entity: provider_aggregate
   id: garena_aggregate
   display_name: Garena
   provider: garena
   rule_count: 15
-  sha256: f8e897973aca5bf30ce963faf88043e2f955a08b69fb3ddc00157784a0427d4b
+  sha256: 8b9ae48438dc0df6e1c99e0864c87698abc57e60d3bd64df66fef7cccb2fd474
 - path: gitlab/gitlab/gitlab.yaml
   entity: service
   id: gitlab
   display_name: GitLab
   provider: gitlab
   rule_count: 6
-  sha256: 27592dddcb6439876de75b54c371e98cedf0ea988719b9a87b6833c58b608313
+  sha256: b3a091cf2bb678e3945e1e2f6222e636d0cfd5eb6c290010dc05775912385177
 - path: gitlab/gitlab_aggregate/gitlab_aggregate.yaml
   entity: provider_aggregate
   id: gitlab_aggregate
   display_name: GitLab
   provider: gitlab
   rule_count: 6
-  sha256: 4242d66ae647e48d13cc1d98818847af4b86a001ccf41042f24ee2af77c70cf9
+  sha256: af04914967aa55cac7c34f3b7845842ec10ab20d100995db4c82c4e36e1cf0c5
 - path: globalfoundries/globalfoundries/globalfoundries.yaml
   entity: service
   id: globalfoundries
   display_name: GlobalFoundries
   provider: globalfoundries
   rule_count: 2
-  sha256: dee11da35af681e7b892b92f0023afff1e8f848a0796b12b15840ed2db4965d3
+  sha256: 00f0387769b67d7c9aaf5cf6ef12e71b3fa427d757eae739d002a1eff9d49e7f
 - path: globalfoundries/globalfoundries_aggregate/globalfoundries_aggregate.yaml
   entity: provider_aggregate
   id: globalfoundries_aggregate
   display_name: GlobalFoundries
   provider: globalfoundries
   rule_count: 2
-  sha256: aca427243a935122c2867ae284404fad6f4aea30e00e6757d5a0ecd6844f093d
+  sha256: e03b0e881545c5b6defad695ec84158270b5d28ad190db0cef23de4aa2412819
 - path: google/firebase/firebase.yaml
   entity: service
   id: firebase
   display_name: Firebase
   provider: google
   rule_count: 2
-  sha256: d3618f901dc0357cad827aae1ed2bbdb49f7f91130c9bb8c6788a4ecf8700229
+  sha256: 9138d192d78f7efb7e00644136098ca6a521f91230eef91c2a1bf5a24d3e82a1
 - path: google/gemini/gemini.yaml
   entity: service
   id: gemini
   display_name: Gemini
   provider: google
   rule_count: 9
-  sha256: 051217cc13e8e092e634d58ccdfdade58e5c4a9eccfc26bd924caabb7a4a4e39
+  sha256: 128a77819f85d8674bd19501341eaa603251e525533a3375c569e13985315ab6
 - path: google/gmail/gmail.yaml
   entity: service
   id: gmail
   display_name: Gmail
   provider: google
   rule_count: 1
-  sha256: 8539bdaf71db87ad1928136a0d78d4d497bd60c00043cab08b81b9e5df99136e
+  sha256: e3dfe4aac0126dab38a171ae516c600d0c832160acb0bd6abf45ce26bb909028
 - path: google/google-calendar/google-calendar.yaml
   entity: service
   id: google-calendar
   display_name: Google Calendar
   provider: google
   rule_count: 1
-  sha256: b72ba59a1987c494c0a54e17ee5bb3c803f97ad03f71ed15a3fba8df46a1074c
+  sha256: ca29f4bbb19783a62b42f92fe1278f58098ca4e66228e9659e0514823ad86b1b
 - path: google/google-chat/google-chat.yaml
   entity: service
   id: google-chat
   display_name: Google Chat
   provider: google
   rule_count: 1
-  sha256: 1b2c07c5e152300a6647aecc8ece33cd736132fddb29977a99cc7a85d764a865
+  sha256: 2e2a4a41efe2afb5399587586fe9eea74b3fc0cf0864460a4a2143bc5248a90c
 - path: google/google-contacts/google-contacts.yaml
   entity: service
   id: google-contacts
   display_name: Google Contacts
   provider: google
   rule_count: 1
-  sha256: 960002512628245051d43f30db00dee9deaae9809b0623dd26d203de2d1e48ab
+  sha256: abfdcae251b816b3cc3a128f373aa27c7bd713bec63bd267946f6ca8b6b20c7d
 - path: google/google-docs/google-docs.yaml
   entity: service
   id: google-docs
   display_name: Google Docs
   provider: google
   rule_count: 1
-  sha256: cd77f178452d74cdaf8562fb1707c1ecd2b300ca97693a157034e740081338bd
+  sha256: d5974b8c1d4c46eb65b3dcdc22af0fa13016bc929403af76b74e5556cb61ec68
 - path: google/google-earth/google-earth.yaml
   entity: service
   id: google-earth
   display_name: Google Earth
   provider: google
   rule_count: 1
-  sha256: 8b06f1e5f341adbe1a38dce53d9233c3069679e76bbb3ac462af48cdfef39e33
+  sha256: 3973d7acc1aeb12e385d620799fc690a61e1aee1adf3af87b0db0c977dc8f453
 - path: google/google-forms/google-forms.yaml
   entity: service
   id: google-forms
   display_name: Google Forms
   provider: google
   rule_count: 1
-  sha256: 54610ec64475b294c98446e5fe58d4dd8a6ed3bb0220bccc44b63aa82aef3bce
+  sha256: cf677997af6458f1d6f2040b8dc351d88d0cd4c91bdc22bedc94a0ce849dc735
 - path: google/google-groups/google-groups.yaml
   entity: service
   id: google-groups
   display_name: Google Groups
   provider: google
   rule_count: 1
-  sha256: 38f52bc3a66c664690227e782e75e3a8d4d03e742179719c32af2cebb3fe305b
+  sha256: fc0705e7dc0d6fcdf5102e2d5689a8af5fa49a59fb0e1d44e94714fac17b8468
 - path: google/google-maps/google-maps.yaml
   entity: service
   id: google-maps
   display_name: Google Maps
   provider: google
   rule_count: 1
-  sha256: 479741651d45600c9fa413505994772137abb8cfadaaa210071e017631d85c6d
+  sha256: 676ed098a25fcbefb3a721a2c76414dd1373aba860d812930c9dd85cb79b21f0
 - path: google/google-meet/google-meet.yaml
   entity: service
   id: google-meet
   display_name: Google Meet
   provider: google
   rule_count: 1
-  sha256: fcd8739ddb8467f1e0d79514a145faf6aa382e6c43ba4510baa80fcf27dee2ae
+  sha256: 6db6a1fd16c9b1d29abc9ce7e4ece1fd13a39eb7c7aa6bdc599993fc9708b606
 - path: google/google-news/google-news.yaml
   entity: service
   id: google-news
   display_name: Google News
   provider: google
   rule_count: 1
-  sha256: c3f7644f96ec66d1f67f381fc1e763baa565eb6ade1dd4ad2922a04a6ef27b91
+  sha256: 34f8c0ae5d3410a8b3743b667ed3a1d42e1dd8685d60d6ecd2754b90fec25890
 - path: google/google-photos/google-photos.yaml
   entity: service
   id: google-photos
   display_name: Google Photos
   provider: google
   rule_count: 1
-  sha256: e1f0af0264ae2e432085df7c265c8e7446e8ffd71d3f732432dc30d5997e35f3
+  sha256: 9b841fd3d8e9883e3a85810f440fc3d9a4525db698e910a7538c14e055dcc262
 - path: google/google-play/google-play.yaml
   entity: service
   id: google-play
   display_name: Google Play
   provider: google
   rule_count: 1
-  sha256: a46528d923e1676622d18a2c862335969925e34f3f448e2a7510ec38c82f8425
+  sha256: 9a4b00dfdfecd6283b61434341a605a2814ff66325a5483f078441dd13be8d61
 - path: google/google-search/google-search.yaml
   entity: service
   id: google-search
   display_name: Google Search
   provider: google
   rule_count: 1
-  sha256: 2cc2d7d1f7e94c62e6ad4699654b28a693a83c2a23797124ed21927c276b1e7b
+  sha256: 31a8bbb94188fe8c30759283295fca7d82242aa79587141f09abf4f049be2dfc
 - path: google/google-sheets/google-sheets.yaml
   entity: service
   id: google-sheets
   display_name: Google Sheets
   provider: google
   rule_count: 1
-  sha256: 3ea390b0fbf5b27f64908bb59e167e1dfdf022f0e01557249fd32ba47da633b6
+  sha256: f00daad9d540cee51d7fcd2dce525d9781b3dd12fcc28bf4f2c6b62cb87f0eab
 - path: google/google-sites/google-sites.yaml
   entity: service
   id: google-sites
   display_name: Google Sites
   provider: google
   rule_count: 1
-  sha256: 41942a1e555a9f64b2a27514e0f08844e21767c3e254f9666d702eae6ad66f43
+  sha256: 1a9a907f6ec26956edb932aa207880ccf2bf4c047519353c8b2c737c3529896d
 - path: google/google-slides/google-slides.yaml
   entity: service
   id: google-slides
   display_name: Google Slides
   provider: google
   rule_count: 1
-  sha256: 2ae2880febef5df53535ae2d9ccc837deb336a45c2e490e92820540b080cadf0
+  sha256: b284bb0966b81637890f3600bc68025554b16f71cb53365860873e4520d42eed
 - path: google/google-vids/google-vids.yaml
   entity: service
   id: google-vids
   display_name: Google Vids
   provider: google
   rule_count: 1
-  sha256: fc230524d781d3e56aea336a4b8b78d4d8ce0503a899963d1429c3f356fabba0
+  sha256: 5c2e3d46ef5385960d812bd85244505e0275f1ad65926e914dbc4805bb3e997d
 - path: google/google-voice/google-voice.yaml
   entity: service
   id: google-voice
   display_name: Google Voice
   provider: google
   rule_count: 1
-  sha256: 98dda560cfa1b2106aee070de669fc731cbc70ffa0d58d85bc733250f62dd5e3
+  sha256: 683515ea7d9576279ecc6668228a4472c6bbbb93e05566bec1073f40a03c9861
 - path: google/google-workspace-studio/google-workspace-studio.yaml
   entity: service
   id: google-workspace-studio
   display_name: Google Workspace Studio
   provider: google
   rule_count: 1
-  sha256: f75bfba9be8c87219b5e7e746e625d580b5a9b682fb98da02bd77c3b86b55d03
+  sha256: 47e187d96c62c6fc8918e1363bcc2739daa54ad790f223c2969f7dff6a9ade69
 - path: google/google/google.yaml
   entity: provider_aggregate
   id: google
   display_name: Google
   provider: google
   rule_count: 1523
-  sha256: 1185b474efaffb244c18087664b88625011d847ce6b8c925e335b87aa64d862b
+  sha256: 1d14df87663765ca29eaf107ac285facfeed41c1e9dc32163d27c9e6875f603a
 - path: google/googlecloud/googlecloud.yaml
   entity: service
   id: googlecloud
   display_name: Google Cloud
   provider: google
   rule_count: 5
-  sha256: 42af324a64b525228c36a2485b9b55cab61d4f7d7d7599b27f1029d30a93efea
+  sha256: 3ca0922680e8ddff9d4fb781b6aa99e93ad835b0d40c6e1de7bc97c67c67fa1f
 - path: google/googledrive/googledrive.yaml
   entity: service
   id: googledrive
   display_name: Google Drive
   provider: google
   rule_count: 4
-  sha256: 42b3895c03053d919dc3a85c9fc1732433383cce400d1afafd985df6c940e664
+  sha256: de9d65cc73dea2e6e382c1fc59c3746f65616793b787ab025eeabbdbb52ff9c6
 - path: google/googleearth/googleearth.yaml
   entity: service
   id: googleearth
   display_name: Google Earth
   provider: google
   rule_count: 16
-  sha256: dac29764d6e1a197b36cfa86e133deef2c0d62f32015acd3ad19fa7a1d6d2868
+  sha256: 9c963a14251a774edb117d49b05b072efdd936202d66a9b0ed0a4a2c54c52f6e
 - path: google/googlefcm/googlefcm.yaml
   entity: service
   id: googlefcm
   display_name: Google FCM
   provider: google
   rule_count: 13
-  sha256: 8ec3da4c62c3a7d726fc7b0416b40929deed87d9e4981fd3ddd7d00f11b566cf
+  sha256: 61da1bff198cde35dce239f04cbcd91ea034cedc32c16919c904e8a6e5ccb21d
 - path: google/googlevoice/googlevoice.yaml
   entity: service
   id: googlevoice
   display_name: Google Voice
   provider: google
   rule_count: 1
-  sha256: d69709e7ecab1cb7f92f4b156c0c62395ca2c951049da532340f248225521a4e
+  sha256: 0d8cf447f9a96515a7e074a95abc553a24f520b1afc4b06198e3c3afb1e41380
 - path: google/scholar/scholar.yaml
   entity: service
   id: scholar
   display_name: Google Scholar
   provider: google
   rule_count: 250
-  sha256: 26178d2e32fcaf975d49d4829989420931248bd032abfc7d32cb4a9bc395dae7
+  sha256: ee1dfa569f5f01a54daa29ffc2c5f07cf87aec2202769a2cac63d2be3a3da029
 - path: google/youtube/youtube.yaml
   entity: service
   id: youtube
   display_name: YouTube
   provider: google
   rule_count: 175
-  sha256: b293b589bbbe525f0dc303ced0c144bf1b775a289774af00f97dcbbf8d42c89b
+  sha256: 5876a6e157ea46f26a79d03116339118ec018c3d44333a4012452430e9912744
 - path: google/youtubemusic/youtubemusic.yaml
   entity: service
   id: youtubemusic
   display_name: YouTube Music
   provider: google
   rule_count: 1
-  sha256: e648489ccf72673459408cb99475e2eccc77b602e261fcccd6f0622298f31e12
+  sha256: be2ddd44529b6f2a389f73eb8698ccf2f8537d46c6047ed33d2af085bb111483
 - path: grab/grab/grab.yaml
   entity: service
   id: grab
   display_name: Grab
   provider: grab
   rule_count: 2
-  sha256: 34487b7802497f1e09e7f44f766a60b0d214ece6dfc794687035a58e7b266b74
+  sha256: 6851fdd15c8afef1dd3c98b9e2e50ae899fdefa379de9278ba1c28b01fd048d5
 - path: grab/grab_aggregate/grab_aggregate.yaml
   entity: provider_aggregate
   id: grab_aggregate
   display_name: Grab
   provider: grab
   rule_count: 2
-  sha256: 8bcd1bce84413445d4c13628d928b6f438c97fd3a9ecfa94057721b5fd2da14b
+  sha256: b1d6007983b2cc63082e2469edaee6154aa1c37fdacb052727c0286cb184cdad
 - path: groq/groq/groq.yaml
   entity: service
   id: groq
   display_name: Groq
   provider: groq
   rule_count: 1
-  sha256: f36536f2d5cbdbe65afd4a1e669b3ba3d1746c2f25e9736be296e7ab55de3995
+  sha256: 76ff39a1167601488f3ec401eb7a109bcc71e0c9f9e31a01405034587c0aaf88
 - path: groq/groq_aggregate/groq_aggregate.yaml
   entity: provider_aggregate
   id: groq_aggregate
   display_name: Groq
   provider: groq
   rule_count: 1
-  sha256: 19bc718ee233db5fb74897ad44bf3160f049d22e2a9f6772ba090988a5140f44
+  sha256: ace4b831474eb00f34ef1b1e4df1bd1b8dad3495eacf63ea6e99acae04cb25ac
 - path: haier/haier/haier.yaml
   entity: service
   id: haier
   display_name: 海尔智家
   provider: haier
   rule_count: 2
-  sha256: 0fc387c79ed0f2c7672b0ff95aa96d8650fd71147737e501864ca0fd6553e131
+  sha256: 38f5bd94bf4e15fea7bc849dfbac3accffe9458da6a7a82102a1627d8656528c
 - path: haier/haier_aggregate/haier_aggregate.yaml
   entity: provider_aggregate
   id: haier_aggregate
   display_name: 海尔智家
   provider: haier
   rule_count: 2
-  sha256: c41a172f388f86ec3133be29464748aebaf2f9134c953e9c873e67b99f7d58ec
+  sha256: 709a95ec5ad35aee24a7502e9d226b731f1d394f55bff847287309c35d39f46f
 - path: hbo/hbo/hbo.yaml
   entity: service
   id: hbo
   display_name: HBO
   provider: hbo
   rule_count: 48
-  sha256: 13d8adc2cb00afb4552a5c4b2ea5315d137711c88079cfcd74517b1deca1129b
+  sha256: ece57507ff74e379f58ae95be36d1a1a3d09ef4172e1e701c3c3935b505a7a3e
 - path: hbo/hbo_aggregate/hbo_aggregate.yaml
   entity: provider_aggregate
   id: hbo_aggregate
   display_name: HBO
   provider: hbo
   rule_count: 48
-  sha256: 0310e88ec40d31636977521ec859577b3f0512136ff15eea4a63dfa81d27501d
+  sha256: 7af5106766486f130d9fd1d0a00fec8c3a40590c5b47a29e9d05a1379882180f
 - path: hellobike/hellobike/hellobike.yaml
   entity: service
   id: hellobike
   display_name: 哈啰
   provider: hellobike
   rule_count: 2
-  sha256: 723add03042691ef93a73671b59a9deac7675f5bcfe4d8d132c2ef9def3752a0
+  sha256: eeb4cb8c8c2d01bd774fa7e839a636ba9d7b18ad5e58bbb49354c3086fcc835f
 - path: hellobike/hellobike_aggregate/hellobike_aggregate.yaml
   entity: provider_aggregate
   id: hellobike_aggregate
   display_name: 哈啰
   provider: hellobike
   rule_count: 2
-  sha256: fa70eb1e0963ea44604ed56efa3d890a5876a7a5cb257b91920fbc040eba4fc4
+  sha256: 3d5cf522b2d1803343aff29cf9895618c4d3db870dda67e203ec1bb7ebac5e82
 - path: heytap/heytap/heytap.yaml
   entity: service
   id: heytap
   display_name: HeyTap
   provider: heytap
   rule_count: 2
-  sha256: a42ffad2e9b399c39306a74e6a7a451a87e735a399d1b7682dd5978fd71a4866
+  sha256: bca01ae2f81a6696bb75f9eb4369bd15c22cbeef16d3544cc4dcbeaad21c411c
 - path: heytap/heytap_aggregate/heytap_aggregate.yaml
   entity: provider_aggregate
   id: heytap_aggregate
   display_name: HeyTap
   provider: heytap
   rule_count: 2
-  sha256: 3c652444c1d3b608d4905c140c5e8a6b8c5c9b4d4bf17741dcf3282016ba5a9d
+  sha256: d76b3dd5113cb5ec73309018f1b3076d3bee9ca9d45ea18193317d7f01274ba0
 - path: hikvision/hikvision/hikvision.yaml
   entity: service
   id: hikvision
   display_name: 海康威视
   provider: hikvision
   rule_count: 2
-  sha256: 16ea90aa2f4384cba55679be2a8dd96361c421ec364de8616c612556f33ca247
+  sha256: 1a9ae97750caee7e41b324a13e7d88434c6df2a698ab2b9a1baba643b4549072
 - path: hikvision/hikvision_aggregate/hikvision_aggregate.yaml
   entity: provider_aggregate
   id: hikvision_aggregate
   display_name: 海康威视
   provider: hikvision
   rule_count: 2
-  sha256: 8689685b00a7327e134dcad76d165c8acc34f4437a02a9be86e0ddb1f11cc70d
+  sha256: bcf823befe1cc4cfc5165fc827027e9e8193ab0966e988e28a77cb049a7cad60
 - path: himalaya/himalaya/himalaya.yaml
   entity: service
   id: himalaya
   display_name: Himalaya
   provider: himalaya
   rule_count: 17
-  sha256: bae73c8529525af6f7549c664a5fd143d2809d4441b9427901e583f5caa00669
+  sha256: b0071db2813d8b603f744d3039c03e640eb0855339319932845863bb47f7efe0
 - path: himalaya/himalaya_aggregate/himalaya_aggregate.yaml
   entity: provider_aggregate
   id: himalaya_aggregate
   display_name: Himalaya
   provider: himalaya
   rule_count: 17
-  sha256: 5d33542be52cae8ef8fc28a9012c584c4415dbf41441cb9b317ac97b28d8728b
+  sha256: 2a0adee403015821a60645149119f445b9ef17d08802e645806cff0c670da6c3
 - path: hitachi/hitachi/hitachi.yaml
   entity: service
   id: hitachi
   display_name: Hitachi
   provider: hitachi
   rule_count: 2
-  sha256: 504a70089fb2f2060c6f3d5f6381bf2600484ff2b3f6862f32e2e6b3ec8a1c79
+  sha256: 29faae90e695cc0183a25491b9de7b29a8454a5dc7ced78f4f9bcaba985ad75e
 - path: hitachi/hitachi_aggregate/hitachi_aggregate.yaml
   entity: provider_aggregate
   id: hitachi_aggregate
   display_name: Hitachi
   provider: hitachi
   rule_count: 2
-  sha256: 73bd6b5d2984f36dbffeb7d1f07ba751cbbfc00fbfe8090989a3ca43b8e3cb35
+  sha256: 540f0b2e910b716783c6e9e78a8a9f03f2e3c0ba1b164c0d69f4a716da599d94
 - path: honor/honor/honor.yaml
   entity: service
   id: honor
   display_name: Honor
   provider: honor
   rule_count: 2
-  sha256: 15171a9aa3799d087cb3194cafff2513de4b5e27a2297f19a18162c21b0feb40
+  sha256: 12eaaa555add19f10e6880c5afd19027d0b404726a1bc471c5eeb28928b74009
 - path: honor/honor_aggregate/honor_aggregate.yaml
   entity: provider_aggregate
   id: honor_aggregate
   display_name: Honor
   provider: honor
   rule_count: 2
-  sha256: edf101b9cc0a7923d720c8d8ffaf7ee63aff99f1b4619546abada6f6f8dcdaf5
+  sha256: 476590c8301033f97ee5b4980fc0959d40410f51eab05ce4dbddb6031a92d934
 - path: hoyoverse/hoyoverse/hoyoverse.yaml
   entity: provider_aggregate
   id: hoyoverse
   display_name: HoYoverse
   provider: hoyoverse
   rule_count: 15
-  sha256: edf07b14ccbb695498f73eac94eecc6163071a7983c5b8bd1d5153d88ec2c995
+  sha256: a1acb54eae80b1252e2ceb7241d17e929919996e63f820a64a361e8cf81bc40b
 - path: hpe/hpe/hpe.yaml
   entity: service
   id: hpe
   display_name: HPE
   provider: hpe
   rule_count: 2
-  sha256: 73062825dd916526c57e6ecc0cc40ec8b5c7bdc7beccfd41455f62fbc89a2259
+  sha256: b33ef3651740940c77cbaea9d78dd1990784914ba3d0e850b322930ffd902081
 - path: hpe/hpe_aggregate/hpe_aggregate.yaml
   entity: provider_aggregate
   id: hpe_aggregate
   display_name: HPE
   provider: hpe
   rule_count: 2
-  sha256: 2764a9569ba4c47fc261618869148b68e45c517ee604a178774972a8955c25bc
+  sha256: 515c13e4b6440a2be540426104e63584415e374077f6db43148ea6d37027708c
 - path: huawei/huawei-appgallery/huawei-appgallery.yaml
   entity: service
   id: huawei-appgallery
   display_name: 华为应用市场
   provider: huawei
   rule_count: 1
-  sha256: 39c7ddba406acbab2b49a643871067e41993978a23c05e1df8d29e3ba87804da
+  sha256: d5ef3f5d705e3c5cbe63766337d7563ac9f6a3f773cb273dfc0a6251535e3077
 - path: huawei/huawei-cloud/huawei-cloud.yaml
   entity: service
   id: huawei-cloud
   display_name: Huawei Cloud
   provider: huawei
   rule_count: 1
-  sha256: 41ea48e4bd2e6db5626fbebf02632400702080781026ec217bc67763b4fe56e6
+  sha256: 90f7869d1cb41bd4c33a1fad14d35e4e5f4a37d5c6af5fc40f51d4eb5c93a550
 - path: huawei/huawei/huawei.yaml
   entity: provider_aggregate
   id: huawei
   display_name: Huawei
   provider: huawei
   rule_count: 404
-  sha256: 02913a6ed276f0fcf13bc15295c01b4fde92320b56d23981ccaa28a1cfed845e
+  sha256: b6be5de1d30ba97068f9d59ee8ad69868cc552bc382db41a55fb2fcb64474d29
 - path: hubspot/hubspot/hubspot.yaml
   entity: service
   id: hubspot
   display_name: HubSpot
   provider: hubspot
   rule_count: 2
-  sha256: 3fcb943f1cabc9861d0d7309df9b7ced5dc34c135c37c12d5b1e8e96882a34de
+  sha256: de2cd1feb7fdf2816de4f3fcd76c265320ba7ddbe74b2fd08b14eda32a2829c1
 - path: hubspot/hubspot_aggregate/hubspot_aggregate.yaml
   entity: provider_aggregate
   id: hubspot_aggregate
   display_name: HubSpot
   provider: hubspot
   rule_count: 2
-  sha256: b7a538fd0551cacb766155de21df9ca993a41ba01033fea79284e69ed3f30f63
+  sha256: 119b9bd16e2a9d9f4608e902e0bb0f6fa99c355151cf8150f0818cf0a72b7af4
 - path: huggingface/huggingface/huggingface.yaml
   entity: service
   id: huggingface
   display_name: Hugging Face
   provider: huggingface
   rule_count: 3
-  sha256: 1386868ffceba5f96a2d5f42a7a273c88e3e566066f2da0412dd22b78b5438a9
+  sha256: ef96518a49f373c5b00518a8004ac97c59d7d349f6949f3f1bbd7dcc71c681db
 - path: huggingface/huggingface_aggregate/huggingface_aggregate.yaml
   entity: provider_aggregate
   id: huggingface_aggregate
   display_name: Hugging Face
   provider: huggingface
   rule_count: 3
-  sha256: 569d8510552a455307409e53ba17eab533b1943611c63ed45458651629a247a5
+  sha256: 4d982ec26bd9c1cfe0e989cac322bd22e590dad15ca63cfb4f162471678a1dcb
 - path: huolala/huolala/huolala.yaml
   entity: service
   id: huolala
   display_name: 货拉拉
   provider: huolala
   rule_count: 2
-  sha256: a1b2952036da5f7ded4c8362cc4ee6c29087d23dc48134952f8612451b8172af
+  sha256: cba620e319700d4c62210601e5a7f7e6e4209c7f198c41829948549faf332dbc
 - path: huolala/huolala_aggregate/huolala_aggregate.yaml
   entity: provider_aggregate
   id: huolala_aggregate
   display_name: 货拉拉
   provider: huolala
   rule_count: 2
-  sha256: fa88368eead4941a4afc490709fc9dd359c278ffd28a536eadb65041c7eda098
+  sha256: 08ab00b1cee929018b893d1b243a5611e48c36834040de5d7b9d36a398ee2bca
 - path: huya/huya/huya.yaml
   entity: service
   id: huya
   display_name: Huya
   provider: huya
   rule_count: 5
-  sha256: 66e3cd929739de0b8d6df504eaf08a668a5d40d18d4b9265e3bf3f37689c54d3
+  sha256: ac1cc68ab785d22a6244c911d86ffdffec2d742332c378d3391ea99a311702db
 - path: huya/huya_aggregate/huya_aggregate.yaml
   entity: provider_aggregate
   id: huya_aggregate
   display_name: Huya
   provider: huya
   rule_count: 5
-  sha256: 494ef0af5f77b01c72f317fc79e65e3cc24b09e0401dabae1b6b9b1677626afd
+  sha256: 0ae0f8d0b0fb389a3e6a12c0a0dad4e0cb7164c4e5e961e56ca5838c55291d6d
 - path: ibm/hashicorp/hashicorp.yaml
   entity: service
   id: hashicorp
   display_name: HashiCorp
   provider: ibm
   rule_count: 8
-  sha256: 89d041c5f18cc0e2391548d4b3f3556c1aef46bd343a90a3c4b1de9960fed313
+  sha256: bda65b759de78cf15ea8ed3f69d28e6e6bfe0034d22be85c6f06e55375f0df00
 - path: ibm/ibm/ibm.yaml
   entity: service
   id: ibm
   display_name: IBM
   provider: ibm
   rule_count: 2
-  sha256: 1e748cd28f0ccf11680d1a7bda23966631efd46501ddc005989f0a4598be6c1b
+  sha256: 4592182aaf5c0b98d6d01e37eb3b94aa3b502695424debbc173ba36969295eb7
 - path: ibm/ibm_aggregate/ibm_aggregate.yaml
   entity: provider_aggregate
   id: ibm_aggregate
   display_name: IBM
   provider: ibm
   rule_count: 10
-  sha256: 6972ba96f190c1bedab3afd391770ce2f35c5ed36e19ff93dc0af1cb8a68b08e
+  sha256: 428c80bdbeaafc63557e7dbc75d382614821585c9b299c7e7c1defaa8836257b
 - path: icbc/icbc/icbc.yaml
   entity: service
   id: icbc
   display_name: Industrial and Commercial Bank of China
   provider: icbc
   rule_count: 58
-  sha256: 10624dbd2dd47ae7e705cf4765818099d8c9a5cd5ce51f021dfdd736f6f47b64
+  sha256: 20e80eb3e0e1ce03bc3a760f331e0bc5841770fd0b41edc6a08b396acaf1bbeb
 - path: icbc/icbc_aggregate/icbc_aggregate.yaml
   entity: provider_aggregate
   id: icbc_aggregate
   display_name: Industrial and Commercial Bank of China
   provider: icbc
   rule_count: 58
-  sha256: 5cda2bd612b0482dd67cce179465b93e3a080aea81094ca735c0b9d4b21eb740
+  sha256: d7509fbe25e5bf2290db8c908506f79b2a3eb33a2e232f42af57097e757b0b5f
 - path: iflytek/iflytek/iflytek.yaml
   entity: service
   id: iflytek
   display_name: 科大讯飞
   provider: iflytek
   rule_count: 2
-  sha256: 4b51e14b3b3d31cf0a85683b19c3bf6b623afc66d76819b972628d424af3e6be
+  sha256: e0e39c8bf2b3ffac09b87cdd7b4ed832c91f0608c8592102896929573374a4e6
 - path: iflytek/iflytek_aggregate/iflytek_aggregate.yaml
   entity: provider_aggregate
   id: iflytek_aggregate
   display_name: 科大讯飞
   provider: iflytek
   rule_count: 2
-  sha256: c1eb307bf784907a2829f55bd0e81f32f63a8317f14b988963729db432699454
+  sha256: 78a02818e03f8aa3c3481f6e2a2e564383b390e044a4a1934ca9ded810bd4948
 - path: intel/intel/intel.yaml
   entity: service
   id: intel
   display_name: Intel
   provider: intel
   rule_count: 2
-  sha256: d8e405b4de9f9ca01acb4203216b2a4c42118632889318701e17b9d56612e82c
+  sha256: d155c5b806402c98f2a7f3b96cb8953703340633962af1d736f430a6af25ff9f
 - path: intel/intel_aggregate/intel_aggregate.yaml
   entity: provider_aggregate
   id: intel_aggregate
   display_name: Intel
   provider: intel
   rule_count: 2
-  sha256: 36200715de965ca83764f98e16d444def49fb718cc28aaa1cd7eb9ed61377c23
+  sha256: a54e6b5aed6ce1ed5477d8494d071af84fea370ad17867d05624298ec0004f8d
 - path: internlm/internlm/internlm.yaml
   entity: service
   id: internlm
   display_name: 书生InternLM
   provider: internlm
   rule_count: 1
-  sha256: 9d76b9e507c5fe6db9d59d19dd3195302c99ff66fb0481ed4310424a04b88c71
+  sha256: 7988ddd5b31b49bbcf1aa517373f4c361a6faf1db9c041445ee1428a0bcb1fed
 - path: internlm/internlm_aggregate/internlm_aggregate.yaml
   entity: provider_aggregate
   id: internlm_aggregate
   display_name: 书生InternLM
   provider: internlm
   rule_count: 1
-  sha256: dfb703e4461c662ed57444dd5ab1e7301f1629a979a72929fd52aa86ec9646d1
+  sha256: 7845e5a7f1450d2709b84175522965fce8039b15d2341b63a66147e5b6cbd29e
 - path: intuit/intuit/intuit.yaml
   entity: service
   id: intuit
   display_name: Intuit
   provider: intuit
   rule_count: 2
-  sha256: fdcf66c83acd012142fdf99c693aa8eb7cc38d228c5287efa528ad60c1472e85
+  sha256: 022918aa0c0fbcdd39e6e98cd38c1c927f7508a2463085b481f4db188c700798
 - path: intuit/intuit_aggregate/intuit_aggregate.yaml
   entity: provider_aggregate
   id: intuit_aggregate
   display_name: Intuit
   provider: intuit
   rule_count: 2
-  sha256: a5c6e0787ac87bf155e5acadc1ce57cb60c3104b190e5af42960f2d692e9dfd1
+  sha256: f20f81129f0ea5e3bc0e7b8ca03e15073d4d56306fb09c112ac97e0cb9f2951a
 - path: iqiyi/iqiyi/iqiyi.yaml
   entity: service
   id: iqiyi
   display_name: iQIYI
   provider: iqiyi
   rule_count: 67
-  sha256: 50833fd23225e15a7ef99c88808edc3b3968ac03a8051fc1ca5cf612846667ce
+  sha256: 563ba068750a43210a4db84f1c789fff1cc858a7e23b4f1a55f624e2cb05420b
 - path: iqiyi/iqiyi_aggregate/iqiyi_aggregate.yaml
   entity: provider_aggregate
   id: iqiyi_aggregate
   display_name: iQIYI
   provider: iqiyi
   rule_count: 67
-  sha256: fd891f8cbb88fcab3ea820ecbfc4f51361756949606cfeabd4b3514a01dc7652
+  sha256: f9a66ad6291d04104d130bedbe16a6744d66a43277d6308a09efc31f74d57b13
 - path: jetbrains/jetbrains/jetbrains.yaml
   entity: service
   id: jetbrains
   display_name: JetBrains
   provider: jetbrains
   rule_count: 25
-  sha256: 1d8ccf481e4bed0c2db286a76eb1656b445ede4d7f0b526aadd171b041fefe51
+  sha256: 5062caa79f20276e68e0376eeaea048503be05b21df93788ba19e55f255bbf8b
 - path: jetbrains/jetbrains_aggregate/jetbrains_aggregate.yaml
   entity: provider_aggregate
   id: jetbrains_aggregate
   display_name: JetBrains
   provider: jetbrains
   rule_count: 25
-  sha256: 5895ed5021bdfb7b95ec16e77c51d8d8b7a67014313bf6d8ebfa8a2bf3d7e235
+  sha256: 7f9a9c47e518bd3c349fae04e6375e3238a1309e7aabacadbe69aad9e4ccf73e
 - path: jingdong/jd-cloud/jd-cloud.yaml
   entity: service
   id: jd-cloud
   display_name: JD Cloud
   provider: jingdong
   rule_count: 1
-  sha256: ccb2ff56844a2c6abebab894b789268515300bbd75137edec047070fc03bfa3f
+  sha256: f3406aa8c63153140b6f1201c6927bc273f5e72722daed53aa3a632b1378a90c
 - path: jingdong/jdcloud/jdcloud.yaml
   entity: service
   id: jdcloud
   display_name: 京东云
   provider: jingdong
   rule_count: 2
-  sha256: 8fede8a9a2693beb9dab88343581e6e8deeb73ddfce545a09e295e4177302810
+  sha256: 895198dff23ddf2e01b852015fc3eaccd71bf6f52e94989102836fb2bdb5ea0b
 - path: jingdong/jingdong/jingdong.yaml
   entity: service
   id: jingdong
   display_name: JingDong
   provider: jingdong
   rule_count: 277
-  sha256: 242582a979a30cdb2a7e059baa1170eafa1b2297518cb0e21e2d54c7318058ca
+  sha256: 8bc412a905643bc770cf416e37b4bf05a959543b8d9ed1d86f875c4862978f46
 - path: jingdong/jingdong_aggregate/jingdong_aggregate.yaml
   entity: provider_aggregate
   id: jingdong_aggregate
   display_name: JingDong
   provider: jingdong
   rule_count: 278
-  sha256: e650f98a4706bbdd3464d1715cefae0f0be4042b8de5e7979d190732b5bfc449
+  sha256: 64ebd1598db082fec1c9dc6097f7a5ed6bdfa81957a131c4a0a724dc6bb56fa5
 - path: kakao/kakao/kakao.yaml
   entity: service
   id: kakao
   display_name: Kakao
   provider: kakao
   rule_count: 2
-  sha256: 4c8b79aa21a7086d334dd62fa502826d9f24dbb662c5fc537d615e22ae323900
+  sha256: 4d02f836a683005cfb387203898ea01d6105bb026cf411d23bdf5caa86ed7782
 - path: kakao/kakao_aggregate/kakao_aggregate.yaml
   entity: provider_aggregate
   id: kakao_aggregate
   display_name: Kakao
   provider: kakao
   rule_count: 2
-  sha256: e4f4ac1ebc7f16523f0ba04f4dae2f25ad545d74e047f9b10d5388a97bb0a527
+  sha256: a664394faf012ec460fb2c9a2a895fcf45b79a221ea0c01365d08d9e1bb9e550
 - path: kakaotalk/kakaotalk/kakaotalk.yaml
   entity: service
   id: kakaotalk
   display_name: KakaoTalk
   provider: kakaotalk
   rule_count: 15
-  sha256: 3d86b6fbd5e5542433e9dddbb773aefbba154e850fdde877b7119e06ec38c414
+  sha256: 6fe652dda2e801103dd06643fa6195304a9fe06a3754993f0929e01180b04d3f
 - path: kakaotalk/kakaotalk_aggregate/kakaotalk_aggregate.yaml
   entity: provider_aggregate
   id: kakaotalk_aggregate
   display_name: KakaoTalk
   provider: kakaotalk
   rule_count: 15
-  sha256: 4be3b618884092781107ea0441838a6d4592893e0b74572fe2684e0784cca16d
+  sha256: 11619b897b8b3968b048d8f70e9ece231f0972544fd10a6e872139ddbbf7506d
 - path: kingdee/kingdee/kingdee.yaml
   entity: service
   id: kingdee
   display_name: 金蝶
   provider: kingdee
   rule_count: 2
-  sha256: 9bdd97e97cb006eac9d2a3e02f1b982ffba967725c1b385f13bdbbabf8ffd94b
+  sha256: a5dd106b3b87aa5d6eeba5113c5fb2bd0df6589c743f0c6983922111c0ea310e
 - path: kingdee/kingdee_aggregate/kingdee_aggregate.yaml
   entity: provider_aggregate
   id: kingdee_aggregate
   display_name: 金蝶
   provider: kingdee
   rule_count: 2
-  sha256: e13303eebf03ed916b0a2f05f212e42b2cd51688233d3b8568045f78a11aba64
+  sha256: 84e2125bbc1e36e736d231449b46ed0ff295cf8331d50d9cf56128536362d731
 - path: kingsoft/kingsoft_aggregate/kingsoft_aggregate.yaml
   entity: provider_aggregate
   id: kingsoft_aggregate
   display_name: Kingsoft
   provider: kingsoft
   rule_count: 2
-  sha256: 8e68aa0129adec0e232998809d55ba5a52a4cef177181085b065cef19f9e8cc3
+  sha256: f75dfc84f955240d276014c04ac123be779ee14170884e246e97f4b0642fb2df
 - path: kingsoft/wps/wps.yaml
   entity: service
   id: wps
   display_name: WPS
   provider: kingsoft
   rule_count: 2
-  sha256: c4e1de59ee483a7a6e5ee51c02d36971d8ae01d2545d935c2b119907bf18684a
+  sha256: 8433910a191c35cbd8b2ddb6e241d0d23c0d4e9ec654d4cf8333c79942b66a9e
 - path: kla/kla/kla.yaml
   entity: service
   id: kla
   display_name: KLA
   provider: kla
   rule_count: 2
-  sha256: 61f059c1fd00c751482439a70f3f3ae807d35de04900abe34777c9fbd459499d
+  sha256: b01f51fd139f13550436bdfd8e8b0bc24a8d5337ea8c9679e4f2335d0e136cca
 - path: kla/kla_aggregate/kla_aggregate.yaml
   entity: provider_aggregate
   id: kla_aggregate
   display_name: KLA
   provider: kla
   rule_count: 2
-  sha256: d68af6d665982db60e6d72d222676de5d42dfe730eed626546df2bbc223b8503
+  sha256: fdc4034c6eaafdbc1f43cfa9444a4bf9871f447e55a8affdaecd0d41a68f2e6d
 - path: kuaishou/kuaishou-open/kuaishou-open.yaml
   entity: service
   id: kuaishou-open
   display_name: 快手开放平台
   provider: kuaishou
   rule_count: 1
-  sha256: 22fed8b8c7e6b99aa1e0ec994236ffdd8af6c75401988544996187ab36574e14
+  sha256: 27c76ae287f5d44f04ed9f788c2dbea5f95b0db5277cb232b1df7d3b35643f94
 - path: kuaishou/kuaishou/kuaishou.yaml
   entity: service
   id: kuaishou
   display_name: Kuaishou
   provider: kuaishou
   rule_count: 1
-  sha256: 0eaf240d518be5b787e3cd0bbca6ebc5192832ff15d49c45b4b293a939a9e97e
+  sha256: 8a06e97c9e41a73457e78cfb5f925433518b5dbc2a6adcd2f790147183f28a8a
 - path: kuaishou/kuaishou_aggregate/kuaishou_aggregate.yaml
   entity: provider_aggregate
   id: kuaishou_aggregate
   display_name: Kuaishou
   provider: kuaishou
   rule_count: 2
-  sha256: cef9026df9773dda3a7a3ba3ff8e25c81674c3f509d24c957d212fd0b1141c05
+  sha256: f02640f54c3be52113f5e19b0177520abfe3299914a05a76823cc64f331c001c
 - path: kugou/kugou/kugou.yaml
   entity: service
   id: kugou
   display_name: KuGou
   provider: kugou
   rule_count: 1
-  sha256: 21e2cb8ce4d875985cba5486ea1b26aa81d27ba8c825dd6baba61d04c6f9d7b9
+  sha256: 36599fee53e6f6b0c18dfaf51d680d89095a14efc535ecb1828becb1600dba32
 - path: kugou/kugou_aggregate/kugou_aggregate.yaml
   entity: provider_aggregate
   id: kugou_aggregate
   display_name: KuGou
   provider: kugou
   rule_count: 1
-  sha256: 6fa8e1cff801f0c960631e81d42096edfcddc152bc3ce0380912f5352889ab71
+  sha256: 36479345dea2ffec7546b9346810a1c6e099b47ccbb3b80bf178204ce26bdd9e
 - path: kunlunxin/kunlunxin/kunlunxin.yaml
   entity: service
   id: kunlunxin
   display_name: 昆仑芯
   provider: kunlunxin
   rule_count: 2
-  sha256: c24c09f4ef6c7ef5c9591cf30f969f30241e25a1f2ff37d7a37555bba9d1bf1a
+  sha256: 2f523e76c400f0fcf8f4704ab56ac0fe2b6346d1247343d02b1b4c18cd476732
 - path: kunlunxin/kunlunxin_aggregate/kunlunxin_aggregate.yaml
   entity: provider_aggregate
   id: kunlunxin_aggregate
   display_name: 昆仑芯
   provider: kunlunxin
   rule_count: 2
-  sha256: ef5eb5c3006c5c7d1c795564a8a3c532c4efea91b9258fd4bf234f746916749a
+  sha256: c36c572ee3e2463c6a38ddf90d759a5a2eb544baad2ea769de2607c37ecd21de
 - path: kuwo/kuwo/kuwo.yaml
   entity: service
   id: kuwo
   display_name: Kuwo
   provider: kuwo
   rule_count: 1
-  sha256: 2d38f55ab02851304b90d402d99cdad1737b4294622a3668aec2540e4925c864
+  sha256: 39c3e877986db6ab6bf3ffa7b1f8969e9adec9d930df532494f264a8ba816c34
 - path: kuwo/kuwo_aggregate/kuwo_aggregate.yaml
   entity: provider_aggregate
   id: kuwo_aggregate
   display_name: Kuwo
   provider: kuwo
   rule_count: 1
-  sha256: 42f5a0c83fa4994fcec25a951d0f87bc9965ed54ba324047f5b15018f45c64c1
+  sha256: 5735dd05092b8dca228b9365387980cf3580658a742f6986e33982c94f73bb06
 - path: lamresearch/lamresearch/lamresearch.yaml
   entity: service
   id: lamresearch
   display_name: Lam Research
   provider: lamresearch
   rule_count: 2
-  sha256: 9d908f05295dde304da10254361f8115c21864e919060fd030a2eb4357e48b98
+  sha256: 434f9c78e7f56d80ca4cc023d00049cf0458cc33af5650476ce6d96ab824ce7a
 - path: lamresearch/lamresearch_aggregate/lamresearch_aggregate.yaml
   entity: provider_aggregate
   id: lamresearch_aggregate
   display_name: Lam Research
   provider: lamresearch
   rule_count: 2
-  sha256: 4dc20e086b391b93f88ca43adb7bd5c0d3b32bd800d582c0a588b9e4219fc34b
+  sha256: 3faaa668648f53f7c1cf168c313134c27fa8c75cdc5303bb8024daa874f6ac36
 - path: lenovo/lenovo/lenovo.yaml
   entity: service
   id: lenovo
   display_name: Lenovo
   provider: lenovo
   rule_count: 2
-  sha256: be050f28e4a9cd51bfe3a905a0231ff5daba811b44e3e96f61c2515d597e15a5
+  sha256: 1a8543012c45df48591b45157802506e4572d1816e1a87472dfb50bd571f21c0
 - path: lenovo/lenovo_aggregate/lenovo_aggregate.yaml
   entity: provider_aggregate
   id: lenovo_aggregate
   display_name: Lenovo
   provider: lenovo
   rule_count: 2
-  sha256: 027f96108d813fd394b78f9d7e2ca22e874f3a0dfec356e641dbb4aa46840637
+  sha256: 88f318798aad66cfab0158153a141e5e0460ac8610a1f25fb1fba3c46c4915f3
 - path: letv/letv/letv.yaml
   entity: service
   id: letv
   display_name: LeTV
   provider: letv
   rule_count: 13
-  sha256: 33c4720df977e4c0ec95f39ec56e47e73494d96e58fbb17c95d1d462eebcddbc
+  sha256: a7bacd1b37ed8a4adff0c28f5510a1399e899b64987adeae4d10048fb65b78d2
 - path: letv/letv_aggregate/letv_aggregate.yaml
   entity: provider_aggregate
   id: letv_aggregate
   display_name: LeTV
   provider: letv
   rule_count: 13
-  sha256: 14b47070af844848127092ec16654630410b9536a127c4ea7fab03c5e17c89c7
+  sha256: 4ce6ff4929a88c68e735d0ccf2e4f98cd108b1433c8f8359a1247ffac99b25ee
 - path: lg/lg/lg.yaml
   entity: service
   id: lg
   display_name: LG
   provider: lg
   rule_count: 2
-  sha256: 35c9365ab4121eb35700bcca1223c9a3ad3f9ac4a7b7ec1309c7e5b80af9aef1
+  sha256: b6bca20e119ecde6d84f0cfd75cb7db9a9a229bebd4714f891639b11ccdf3bbd
 - path: lg/lg_aggregate/lg_aggregate.yaml
   entity: provider_aggregate
   id: lg_aggregate
   display_name: LG
   provider: lg
   rule_count: 2
-  sha256: c40d82e88a0d89c1be7c60681f5c5df7557d01e1ef52032666619aca52516c64
+  sha256: db67b1634401679eddd848eb18107c9f2c52de50ad2f250d4e1b8204327fa82d
 - path: line/line/line.yaml
   entity: service
   id: line
   display_name: LINE
   provider: line
   rule_count: 37
-  sha256: a8692275c2ef9a93c34e33f28a6377f19f9ca5af7fb00eb5e8ac0f55fd326c26
+  sha256: 6e102ec19e1e3cd8ab77fa4f504ce252ba2c0a03e18bb748f2ad2d14f3168a11
 - path: line/line_aggregate/line_aggregate.yaml
   entity: provider_aggregate
   id: line_aggregate
   display_name: LINE
   provider: line
   rule_count: 37
-  sha256: aedf1582e00ae90de844158b04ec702b3974772065a6e8ac29dfd6d1f604b427
+  sha256: 5663a292db3de7227211f43e0f87b275662b36dfc67103a65c77b219a353d4fa
 - path: linecorp/linecorp/linecorp.yaml
   entity: service
   id: linecorp
   display_name: LINE
   provider: linecorp
   rule_count: 2
-  sha256: 016a9b001e4eaf5f3013dbf1f161268081a6c49e894cd2a2c0f85916ad433c8a
+  sha256: 569a1e80d4dc92b0c48ca3666c46926613c7c8d6ea80dae62c8acf0e6bcaa939
 - path: linecorp/linecorp_aggregate/linecorp_aggregate.yaml
   entity: provider_aggregate
   id: linecorp_aggregate
   display_name: LINE
   provider: linecorp
   rule_count: 2
-  sha256: 097b46cda276b27a2bed7a3dcf4b5de1081cde45cd665cf9a0188716340f4518
+  sha256: a8535ab9c2fe58c6559f95178e0d7668b8a7d80ec88d96c8e1c8ddf0318c6832
 - path: lufax/lufax/lufax.yaml
   entity: service
   id: lufax
   display_name: 陆金所
   provider: lufax
   rule_count: 2
-  sha256: d8f7877368aebabae9c426e40e5414bd091afce7075fd2ce898dee257f7790e3
+  sha256: eb1b548c06d0e382a6b35cc3df3714905578bbca0b8f5c5293bd451c8dff835a
 - path: lufax/lufax_aggregate/lufax_aggregate.yaml
   entity: provider_aggregate
   id: lufax_aggregate
   display_name: 陆金所
   provider: lufax
   rule_count: 2
-  sha256: 70b2187f14699f7eea94cef650bfbf029c9c3f2df6e53d5cc39e19e7baf3107f
+  sha256: be48e14410f03141e057fba42b1b9ce688f2378d283c9f7bdee45805d824bc7a
 - path: manbang/manbang/manbang.yaml
   entity: service
   id: manbang
   display_name: 满帮
   provider: manbang
   rule_count: 2
-  sha256: c8305430d9ca4bf42ba893220af06b237243ab15b0ebdd8b0481a9e0557ca35b
+  sha256: 995eb4fa133f59a18928a025a3a4fd5d0314f989f897f841ed30caf47d3f2c5d
 - path: manbang/manbang_aggregate/manbang_aggregate.yaml
   entity: provider_aggregate
   id: manbang_aggregate
   display_name: 满帮
   provider: manbang
   rule_count: 2
-  sha256: 2d401d9dda417c11a61b2ca4dbfac117207711bd945690633ddddaf7264d86f9
+  sha256: 562fccb0450c94ccf486a80ee2ef871163759c36ef3e767c325840d3998ccae8
 - path: mediatek/mediatek/mediatek.yaml
   entity: service
   id: mediatek
   display_name: MediaTek
   provider: mediatek
   rule_count: 2
-  sha256: f4cbcba4e5bd624541bbafadd51a51485a69019fa11364d2d6b7cd23b88f6793
+  sha256: 94403c018ef795c105d355e4c0a03568b767540dffa69b4886655bac0d8169f1
 - path: mediatek/mediatek_aggregate/mediatek_aggregate.yaml
   entity: provider_aggregate
   id: mediatek_aggregate
   display_name: MediaTek
   provider: mediatek
   rule_count: 2
-  sha256: ad27d14c9ea2a96d28ed6bbb9d641dd0c37160294c7ef238414311aca9055bb8
+  sha256: 7c586e8c09c1ec8f3893a03474228102ce13e008e1529f519ef377139240f5ad
 - path: meituan/meituan/meituan.yaml
   entity: service
   id: meituan
   display_name: Meituan
   provider: meituan
   rule_count: 7
-  sha256: 8662938f0fe5a331783a8a5fb297a8fc8a571a7bd6a21309b3e05544020e618e
+  sha256: a9fa12bb501774fa0f695f021ac19a6a477b239584f8118fe67b1a6e2843d448
 - path: meituan/meituan_aggregate/meituan_aggregate.yaml
   entity: provider_aggregate
   id: meituan_aggregate
   display_name: Meituan
   provider: meituan
   rule_count: 7
-  sha256: af8f0156be9ad32176b28e90ea31e578fa8a2288cf0f56c6da7d8f7188be8eb3
+  sha256: 2d4f3f5e23a0493d653479e95b5d1ec962b1de767b7b94c984debeda930bbe6a
 - path: mercadolibre/mercadolibre/mercadolibre.yaml
   entity: service
   id: mercadolibre
   display_name: Mercado Libre
   provider: mercadolibre
   rule_count: 2
-  sha256: 7d7006e85d0d72edfdaa873242c889421f7d19e0e037fb6713ced5f1011cdd24
+  sha256: 9e14fef06589fc06498a4984e73e734432efa2b794250cb82a572668a088b43d
 - path: mercadolibre/mercadolibre_aggregate/mercadolibre_aggregate.yaml
   entity: provider_aggregate
   id: mercadolibre_aggregate
   display_name: Mercado Libre
   provider: mercadolibre
   rule_count: 2
-  sha256: 068fc33479b85e8c57e88a6a656862bb5d9a711c929f82a815b99b166b376938
+  sha256: 5beffeaf7c16a8bdb584cc08e96732f0fe43b024739a9509faf3fc5840f8d3a0
 - path: meta/facebook/facebook.yaml
   entity: service
   id: facebook
   display_name: Facebook
   provider: meta
   rule_count: 576
-  sha256: 39021270af995d614c58039012efddfcc331a88bb69c54fdd6c1c459f8825310
+  sha256: af7eee0b4262ba526949fed255b0815e1d2f8eeef9f03915ca5f8c80ff3faefa
 - path: meta/instagram/instagram.yaml
   entity: service
   id: instagram
   display_name: Instagram
   provider: meta
   rule_count: 76
-  sha256: 99c6fb543d0db7c12d69846865b537dfd1e6c762225707e5041a89e9e3117ffe
+  sha256: 41d8f76977c237c5eea1712490f819b8181f5f6bb0d262b0a8510277526a9446
 - path: meta/messenger/messenger.yaml
   entity: service
   id: messenger
   display_name: Messenger
   provider: meta
   rule_count: 4
-  sha256: 2b0b2a523ac03bad9e3bce5b86fe1768372e8d7839b322cad4ca69680f130e7a
+  sha256: b635dfa8139002dae6ee2096e4b0d84974f1ef8703287bbd92808cb0cc8a2caa
 - path: meta/meta/meta.yaml
   entity: provider_aggregate
   id: meta
   display_name: Meta
   provider: meta
   rule_count: 594
-  sha256: 95b6930319c732c930d1b1bcc8e9f28d6bb72c25322952b1062935c7d9fa6fdd
+  sha256: 9be2c8d30f98b8627f3c0bf878f3d6482b1672458e3893dd2138b8f715d9bd7e
 - path: meta/threads/threads.yaml
   entity: service
   id: threads
   display_name: Threads
   provider: meta
   rule_count: 1
-  sha256: 1b2e63589911b4c6c939c8de6822f67d8460465ec2cde9a6d6d05951fe6a917e
+  sha256: 7c0a45a1141ba28142d62d3fe4344e99fe65cf81a4f416fce90afa881e0f90a1
 - path: meta/whatsapp/whatsapp.yaml
   entity: service
   id: whatsapp
   display_name: WhatsApp
   provider: meta
   rule_count: 26
-  sha256: 8387cd58105f2f33c63e8a59e3ee33976d93a74bf915af3205ee7542b19b3990
+  sha256: d42215dd2dabf30e9251639ba94c5dcdb5091108243ebaa02743ad0b20eec0fe
 - path: mgtv/mgtv/mgtv.yaml
   entity: service
   id: mgtv
   display_name: 芒果TV
   provider: mgtv
   rule_count: 2
-  sha256: f668786218502467a626a20ee856c3b69c104acf301c535aabdfaa1372d487c6
+  sha256: 80c4813c63fd17b9b38ac7ba47ea91499668c617d2d44ce4f4972eb4fe750285
 - path: mgtv/mgtv_aggregate/mgtv_aggregate.yaml
   entity: provider_aggregate
   id: mgtv_aggregate
   display_name: 芒果TV
   provider: mgtv
   rule_count: 2
-  sha256: 7a9dcdec40a8aa8d1321f64d294c8153292542eefb18a2c40ab718bb4f5031b0
+  sha256: 06bf149dcf24f181d1226e1150f653ae6efe5ef42cd84fcbc43aff622e43f4cf
 - path: micron/micron/micron.yaml
   entity: service
   id: micron
   display_name: Micron
   provider: micron
   rule_count: 2
-  sha256: ad4ead5cb060ca68e69e6af17e2f21eeb7239674c937f4186af8b05760f6cacb
+  sha256: cdbd0dfa9737f84e4b86d46fe8fbcff0d3bd00c8d04da44c6798d74b15116774
 - path: micron/micron_aggregate/micron_aggregate.yaml
   entity: provider_aggregate
   id: micron_aggregate
   display_name: Micron
   provider: micron
   rule_count: 2
-  sha256: 175309901505b2c1954d7cf144954b078a6ccf97425e5eb96157831d2af4dde4
+  sha256: 18f1c1f91ae63498efc65e90a9e7cbb357f899919ad1aedcbfe50f07034a1368
 - path: microsoft/azure/azure.yaml
   entity: service
   id: azure
   display_name: Microsoft Azure
   provider: microsoft
   rule_count: 149
-  sha256: b2f0fef44e070043463fe95e04f5eb99e617d9e4cc9d42758179748183b23f14
+  sha256: e49b98d836cf75e280a6614951be352a1130b620603663d42114f482a2c208cb
 - path: microsoft/bing/bing.yaml
   entity: service
   id: bing
   display_name: Bing
   provider: microsoft
   rule_count: 9
-  sha256: d56b7273155cf3675fc3e7d85abc3b5c0a509d01caf5bb518855e1ceee7be914
+  sha256: 5f063a4d7f20705c875c2724b5a5b902c92c3676cddd2512d20aa918c91ce6ee
 - path: microsoft/copilot/copilot.yaml
   entity: service
   id: copilot
   display_name: Microsoft Copilot
   provider: microsoft
   rule_count: 45
-  sha256: 703d2bc5fbb7c868c012787dc72a69f302cc6833569e4ed033e62ec0e79c18db
+  sha256: 4ab86f2fd198850894c1b6d0e573d406aba848aa8a10108008a17e197dafbf89
 - path: microsoft/github/github.yaml
   entity: service
   id: github
   display_name: GitHub
   provider: microsoft
   rule_count: 29
-  sha256: d59e6f88c4e4ef3d01ee226969fb18fc94f3bc22473a145f7aa4159361d019d3
+  sha256: d0fe9784d0a8b70f11d2e150ea946f1b5e743bb249f2404183b8929ed904e3cf
 - path: microsoft/linkedin/linkedin.yaml
   entity: service
   id: linkedin
   display_name: LinkedIn
   provider: microsoft
   rule_count: 2
-  sha256: 3a407e69eede3b6767408203debac39b3aaabcf27bbfccd32d42ec4182bd865e
+  sha256: b1b2cf027bc181929abe3165b749850b983f4f31d885a4ca6ac1e0fbff21efb5
 - path: microsoft/microsoft/microsoft.yaml
   entity: provider_aggregate
   id: microsoft
   display_name: Microsoft
   provider: microsoft
   rule_count: 1036
-  sha256: e1676031e46d4201731a697eed85521db63cb8d86bb99b15ee0caec5c08fa76d
+  sha256: b233d40a21f12a80809007a6cad9f09cdea70dee765c7a4cf7f2d1622401bb67
 - path: microsoft/microsoftedge/microsoftedge.yaml
   entity: service
   id: microsoftedge
   display_name: Microsoft Edge
   provider: microsoft
   rule_count: 4
-  sha256: 612d2a81077868cc075008205195d6a94ae78eaf1cdc1c7f161b232d7c31a1de
+  sha256: d5ebfc278b91ec4a3d692e23f9684f46747f7ccb5fc705f33fa5096d8861f5e8
 - path: microsoft/minecraft/minecraft.yaml
   entity: service
   id: minecraft
   display_name: Minecraft
   provider: microsoft
   rule_count: 6
-  sha256: 4649aaa9ba059028ec1816dbb0ba885ec9acb53611e008824637fc62b2bf6c43
+  sha256: efd3734f75fac263f94b3e2b1ef8998536e8551d6e433b209fa5584b55fa6133
 - path: microsoft/ms365-excel/ms365-excel.yaml
   entity: service
   id: ms365-excel
   display_name: Excel
   provider: microsoft
   rule_count: 1
-  sha256: ea067569d7f44878c7690bbed89ebfb4beb7196814385e35cb7dba81807cc805
+  sha256: c85d6019246ed54f63414a58413d9c7a5e0fec9c39decb97a8e7a0b2b738d830
 - path: microsoft/ms365-loop/ms365-loop.yaml
   entity: service
   id: ms365-loop
   display_name: Loop
   provider: microsoft
   rule_count: 1
-  sha256: 3e0637c63984f9964413c3c59cba17baf4defe2d78d6f03fd2b9d8ef7b7b2071
+  sha256: e5ebef5ba9b188ebe141c9e5c74f36a0e7164615f89ee4756885081ccb3891d8
 - path: microsoft/ms365-mesh/ms365-mesh.yaml
   entity: service
   id: ms365-mesh
   display_name: Mesh
   provider: microsoft
   rule_count: 1
-  sha256: dd5386856ba3df94d1d9f2c67cedeffd7d9cb405828d2510e33970322147a945
+  sha256: 5c39b5ea59e3fde60621df09552840d5fa963ea87483752c936ca42908ebf1c5
 - path: microsoft/ms365-onenote/ms365-onenote.yaml
   entity: service
   id: ms365-onenote
   display_name: OneNote
   provider: microsoft
   rule_count: 1
-  sha256: 64194c815f36b12029943be067cadf2dc1433be6825122594ec53b3c6c8ac25c
+  sha256: 3dab95df5f3cf73861803fab99d8083e639b5481fe236590d681ff9ae7e00a33
 - path: microsoft/ms365-planner/ms365-planner.yaml
   entity: service
   id: ms365-planner
   display_name: Planner
   provider: microsoft
   rule_count: 1
-  sha256: 7604bbf1c230199e2614f0af20a5ae8d478458c4d4b29b7481b94edf0fcbd3f1
+  sha256: ea6cbcb88b7816f20bd2d0fcb90473d56fef7fd2ac88b45f49ebda86b563a336
 - path: microsoft/ms365-powerpoint/ms365-powerpoint.yaml
   entity: service
   id: ms365-powerpoint
   display_name: PowerPoint
   provider: microsoft
   rule_count: 1
-  sha256: 28766a362e88eefaa46da0d2cdfa34d96160ebcd44201e7ed3ec28dee1bd89ed
+  sha256: 83681fd00fd659476a2c79fc96ce2b910181078d8ff09551bc6bfd9f5c280b47
 - path: microsoft/ms365-word/ms365-word.yaml
   entity: service
   id: ms365-word
   display_name: Word
   provider: microsoft
   rule_count: 1
-  sha256: c9ef821a53fac15666d0824cdb59df80904a3a3451e204ee1b55fabb361f0978
+  sha256: 09ed3bee3e3b6a49062a0df4913db84c8ce865aab12cf6f7dbec60e831893df7
 - path: microsoft/office/office.yaml
   entity: service
   id: office
   display_name: Microsoft Office
   provider: microsoft
   rule_count: 2
-  sha256: 2a525b6246b850b498445401f79c1291f04184a151dd96e30d6c17f68b424859
+  sha256: 3bb8bce118e623ae2f7bd2288c7fc7870b0f4f8ddc9c6f4275fb79ce657d5139
 - path: microsoft/onedrive/onedrive.yaml
   entity: service
   id: onedrive
   display_name: OneDrive
   provider: microsoft
   rule_count: 13
-  sha256: 0b16034cd7848964ba78b48c0ab8eb295e448f6f63dbcd7f0040589299172586
+  sha256: 95db0061d616eb15e26b3995ac51795af183af9477af89c3c80e3a71a5f3c1f1
 - path: microsoft/outlook/outlook.yaml
   entity: service
   id: outlook
   display_name: Microsoft Outlook
   provider: microsoft
   rule_count: 4
-  sha256: 962e55c3802e82e17ee950c6052480787af9531fa117980f56258652e4dbca58
+  sha256: 8226086ec89c292fe85346f63b1bd678744356eabec8714cbb5f5a7f8fc4f6d3
 - path: microsoft/powerbi/powerbi.yaml
   entity: service
   id: powerbi
   display_name: Power BI
   provider: microsoft
   rule_count: 2
-  sha256: 6581b20765808b98fba28fbd5ca0792f975bb39aa7ff5f9bc6f8fd5463b0fb6d
+  sha256: 7a9d1e316c4e520d07db0e2b95573cbacfc68f2d0ee581d329d9a9d29e3481d6
 - path: microsoft/sharepoint/sharepoint.yaml
   entity: service
   id: sharepoint
   display_name: SharePoint
   provider: microsoft
   rule_count: 2
-  sha256: 143ddf0ab5a9df055ee68c81c510a6c9f1a4aaf79a7d9fb8162e6625555ebe05
+  sha256: d9678223e120dc619dd47947b4263dd68665bf21722bd9239088c0f562d32e8d
 - path: microsoft/teams/teams.yaml
   entity: service
   id: teams
   display_name: Microsoft Teams
   provider: microsoft
   rule_count: 4
-  sha256: 59f14a7911c31542cb6c499deb78ad08dca99fce049dc4e0b95444de68ecddd8
+  sha256: 9182d9b023202d695f416026d73625f70c152d05633674138239b742c5ac51e0
 - path: microsoft/xbox/xbox.yaml
   entity: service
   id: xbox
   display_name: Xbox
   provider: microsoft
   rule_count: 42
-  sha256: 01a67b7c507e632a831bad6eb72368f2ce024fbcdeedfd2e95c1a5f2d07a6e37
+  sha256: fd50bbdd0bf1954b229a727d110ffed2cf91fdbc55e5ee456430609a65859f86
 - path: migu/migu/migu.yaml
   entity: service
   id: migu
   display_name: 咪咕
   provider: migu
   rule_count: 2
-  sha256: 6e5af9059e88c8f88c0265da1e43d92911a26192bd229036f3dc88c83018b1ce
+  sha256: 3833a7cdff111c06b85dac84ab22a4cd31f5437d73d68af70ccac1362f84745c
 - path: migu/migu_aggregate/migu_aggregate.yaml
   entity: provider_aggregate
   id: migu_aggregate
   display_name: 咪咕
   provider: migu
   rule_count: 2
-  sha256: 5558e5e20dd778d2d6a2ddf6d1ccbe2216cb62395a14b882f2ef099de4f1eb39
+  sha256: 6dd560ec4400223442cf484e147469e089cff737607a76f491694fd706a28fd0
 - path: minimax/minimax/minimax.yaml
   entity: service
   id: minimax
   display_name: MiniMax
   provider: minimax
   rule_count: 2
-  sha256: e12cb1d15b8f9916ad9c9469283c471777525d0c2940046171c14e3c2d181cf8
+  sha256: a88cbd4d0a65b6d1c87ce2ac217464198b4e56c15d65d2672d15b411c01e3bf6
 - path: minimax/minimax_aggregate/minimax_aggregate.yaml
   entity: provider_aggregate
   id: minimax_aggregate
   display_name: MiniMax
   provider: minimax
   rule_count: 2
-  sha256: 35123c632d654214a534894b4fa0a7c2b1e495409dd92374756acd1349423eac
+  sha256: 783c345b45677f4f29be06fae357f684b0db5bd15ee5100122bb13ce7aea34b9
 - path: mongodb/mongodb/mongodb.yaml
   entity: service
   id: mongodb
   display_name: MongoDB
   provider: mongodb
   rule_count: 2
-  sha256: 5d5a4ebf9ce4caa34ba7fe5034f43e0f5fccb01ab338e6beb318ea5e4921c431
+  sha256: abf8a9162b17fe5576ffd67f80560b77ecb97b985e4a4f65e46177bb835d7b8e
 - path: mongodb/mongodb_aggregate/mongodb_aggregate.yaml
   entity: provider_aggregate
   id: mongodb_aggregate
   display_name: MongoDB
   provider: mongodb
   rule_count: 2
-  sha256: 5fc5cda3a2054dbec76a848649301dd85c84895d7f046b4f65f6d0db0b4a02b9
+  sha256: 8a2892b133a2dbe89d3e656e937878e2e7fbd2102c52639424406e847d99e709
 - path: moonshot/moonshot/moonshot.yaml
   entity: service
   id: moonshot
   display_name: 月之暗面
   provider: moonshot
   rule_count: 2
-  sha256: 14ec6f2dad56f99b06f4b590a8ee88d0cacc3915e2ac52adafeaf2863794f578
+  sha256: ca22c7ef2fc2ec637919474b858caf0784654811eff265a5d1e19b7bd5bae8af
 - path: moonshot/moonshot_aggregate/moonshot_aggregate.yaml
   entity: provider_aggregate
   id: moonshot_aggregate
   display_name: 月之暗面
   provider: moonshot
   rule_count: 2
-  sha256: f2cadc4763ec621ae3171a0d5540702e7b7bd2259335aa39b648b798f9500974
+  sha256: 82909c12e98c803c10c4f6b8240cc15ed956f04c50eb8637af63a631c3d1b804
 - path: nec/nec/nec.yaml
   entity: service
   id: nec
   display_name: NEC
   provider: nec
   rule_count: 2
-  sha256: 315d4f80ed430fc35bf35a1089edfb5ca6bc126cafaaca3c9d990e09dd500beb
+  sha256: 0ebfb53e33ef4d69964c09ff9644bba1c213e3df4db517cf94a23d9050b8b85b
 - path: nec/nec_aggregate/nec_aggregate.yaml
   entity: provider_aggregate
   id: nec_aggregate
   display_name: NEC
   provider: nec
   rule_count: 2
-  sha256: b55443e5dadca42577d9ce371d36e3328aa9a06ef4a58fdefc4bcd82d57046ca
+  sha256: 948fb450840f65b06bacf4b3fc5c32b82c11e372db58978edcb502b6b5603a92
 - path: netapp/netapp/netapp.yaml
   entity: service
   id: netapp
   display_name: NetApp
   provider: netapp
   rule_count: 2
-  sha256: 65d28d86c03f9cb4ed5a0510484acf7cf5e7a93df775bef77bf9f269cb74362f
+  sha256: 8c3e2d485d81e404d127315ae01b07937ad0dfb92d264751a88611271f30d375
 - path: netapp/netapp_aggregate/netapp_aggregate.yaml
   entity: provider_aggregate
   id: netapp_aggregate
   display_name: NetApp
   provider: netapp
   rule_count: 2
-  sha256: aa34bef5022bb457564fb096b7fb5ad85d937de60611642963de441ef25d9ecd
+  sha256: cdde11459a7a58b7e06105b6e51278815e471d9971efbe086f3970529431c4b6
 - path: netease/netease/netease.yaml
   entity: provider_aggregate
   id: netease
   display_name: NetEase
   provider: netease
   rule_count: 101
-  sha256: 69776d93941af565da1abbb940c8dabddf21861e8616e1d3f2288949fbece525
+  sha256: 436546fae0bdbe1a9c4406845341ec98451eec3d3bb9646adbe21a074048488b
 - path: netease/neteasemail/neteasemail.yaml
   entity: service
   id: neteasemail
   display_name: NetEase Mail
   provider: netease
   rule_count: 3
-  sha256: 4248c33a369c62e931ce23c40eebe20607415911bf7b286ac590b5e82371fcd5
+  sha256: f61c3e6f3d7129e68333c229a52d1b4a53fb11e6c1102de1490287b8f69cffbb
 - path: netease/neteasemusic/neteasemusic.yaml
   entity: service
   id: neteasemusic
   display_name: NetEase Cloud Music
   provider: netease
   rule_count: 10
-  sha256: 5b5a5d9478706721cf3b2581156416d4b72e0df1a0d6933fdf77fbba3bb50044
+  sha256: e3080566611d3c679d3dcb43aa21b110ab55f33825088c0699da3bec4e049501
 - path: netease/youdao/youdao.yaml
   entity: service
   id: youdao
   display_name: Youdao
   provider: netease
   rule_count: 15
-  sha256: ac159d8d9d54788067586568ad505bfb443a8f83e8d1f8820b8071a899675c27
+  sha256: 9211feaa750e8638d83672ffb24eeeb2aecc90a12e7714363355791bd29e0f8d
 - path: netflix/netflix/netflix.yaml
   entity: service
   id: netflix
   display_name: Netflix
   provider: netflix
   rule_count: 31
-  sha256: dba2efa74c3f80ab4a8cb4359fa280ad8b570143249b12e25fa6e4d430c8a9ef
+  sha256: 0957c6436833bc1bbdbcdbd6234d179047b54206ce9fec77bdcb6d305471e7bc
 - path: netflix/netflix_aggregate/netflix_aggregate.yaml
   entity: provider_aggregate
   id: netflix_aggregate
   display_name: Netflix
   provider: netflix
   rule_count: 31
-  sha256: 9b1a39d4c7fb4e9d53e3956534f36f94a123718d48e12b558c0911cc9e707b94
+  sha256: 37606eb6b92652deca372817ba1eb0217f260ea13f4e73c9f38c3ffce1966214
 - path: netlify/netlify/netlify.yaml
   entity: service
   id: netlify
   display_name: Netlify
   provider: netlify
   rule_count: 10
-  sha256: dbd3456a132e8bb24b38f004fe66240b193b11d337f2801b2290458c97154494
+  sha256: f6500ce3aedd0aae04034dbd740a5d3cbaedb0b8599f18a823b5918deb2d52de
 - path: netlify/netlify_aggregate/netlify_aggregate.yaml
   entity: provider_aggregate
   id: netlify_aggregate
   display_name: Netlify
   provider: netlify
   rule_count: 10
-  sha256: cb469d7078a86bc9301f6d0baae30ab67e01d7dd8e25da4e1a4e32cc622845ca
+  sha256: e3e887c2b546b2c52f01782120629e5d49fa833960263e14e3a1466fc54298b0
 - path: nintendo/nintendo/nintendo.yaml
   entity: service
   id: nintendo
   display_name: Nintendo
   provider: nintendo
   rule_count: 2
-  sha256: 944f01e97f0ef588736f7af5fdaaa6922c80f82a66b4315a5e4ab1fb313e95ff
+  sha256: 46fae5deadfa17f817e494ca7935f92e82619ebaaf34cf29920073fdc9cb886c
 - path: nintendo/nintendo_aggregate/nintendo_aggregate.yaml
   entity: provider_aggregate
   id: nintendo_aggregate
   display_name: Nintendo
   provider: nintendo
   rule_count: 2
-  sha256: b4e1f5ce2ffb30a5e2668df7d2dfc8957253122b9bc52382e493423d9b69a7d8
+  sha256: bebfd5ac8ff137caa4d6cf5a0aff43fe369cd1a0f8dedb969f56a2d9ce4a5592
 - path: nokia/nokia/nokia.yaml
   entity: service
   id: nokia
   display_name: Nokia
   provider: nokia
   rule_count: 2
-  sha256: a1c7fdcfd6f999e73471fdd02b68473ec24cbb749e592eff7cbf8285c08a80b8
+  sha256: c6a42bfcbcb342c96d0d175d4655695a2f0a57f0d76b9b497a062bc51f9a61ad
 - path: nokia/nokia_aggregate/nokia_aggregate.yaml
   entity: provider_aggregate
   id: nokia_aggregate
   display_name: Nokia
   provider: nokia
   rule_count: 2
-  sha256: 3c7cd9d991b1f19602d9f877232a4d2d55f9c8ffad6160cbed72b1282388f5e1
+  sha256: 32c35400b230f0278ebe801d55f00c5f5d5c135cc42d800408d56f7e5d49c19e
 - path: notion/notion/notion.yaml
   entity: service
   id: notion
   display_name: Notion
   provider: notion
   rule_count: 8
-  sha256: 7d89e3a4d3ae87355b478bf90956519e4e1744620ace21c4f4ab2065ab4effaa
+  sha256: 4d965f3b70dcbb3074177a08dbfa55d627cbbf486c5dd57cc63b98b10ea3f716
 - path: notion/notion_aggregate/notion_aggregate.yaml
   entity: provider_aggregate
   id: notion_aggregate
   display_name: Notion
   provider: notion
   rule_count: 8
-  sha256: 3e67ab918838e5d8efde4369d77af512ba88f86f5e1c9b189742961fa9855bcb
+  sha256: 8494abab7798c162dc348884570c62c2fc56c8030fbb5525689048acafb9f64b
 - path: nvidia/nvidia/nvidia.yaml
   entity: service
   id: nvidia
   display_name: NVIDIA
   provider: nvidia
   rule_count: 3
-  sha256: d015d8056d6d34ea76b7329b6a68c9df4b7e9510a13aa34de4385484773c1aaf
+  sha256: 5537c8949a4d565b7b223472311e3d1544b8510b1610087f171d45d7164cf877
 - path: nvidia/nvidia_aggregate/nvidia_aggregate.yaml
   entity: provider_aggregate
   id: nvidia_aggregate
   display_name: NVIDIA
   provider: nvidia
   rule_count: 3
-  sha256: 038a14c5564c612371501dbbb3f9d9004f4d9d584910eb4202932767c1991d84
+  sha256: 5774e0dc808efe953ff198d0b1334a02c8690cd111263e8ab36ef0cf63f4508e
 - path: okta/okta/okta.yaml
   entity: service
   id: okta
   display_name: Okta
   provider: okta
   rule_count: 2
-  sha256: 226300f070bafad8dd49ca3ff2a25a0a7008a0fb9c909e6c75f13e8bc5af8e91
+  sha256: bb66d37ab4678f806ea9ddf44ac505777bc9bdede8a62363f2b20eff2f5433dd
 - path: okta/okta_aggregate/okta_aggregate.yaml
   entity: provider_aggregate
   id: okta_aggregate
   display_name: Okta
   provider: okta
   rule_count: 2
-  sha256: 39b91ca32d8bc45a615ccc7846acc08aa3b546ea576bf7c32a8b31dfe8917fc3
+  sha256: d070d53ab03ec89ef1de1adb1d8ad91b522f71021017193d61317751b2713349
 - path: okx/okx/okx.yaml
   entity: service
   id: okx
   display_name: OKX
   provider: okx
   rule_count: 3
-  sha256: 64771ab84b91d3c117483ef1a37dc60ba239af61a83048989dda76cd53ddad34
+  sha256: 61f24b9c33faf7aecc57200b7522aacd9e2be82b78233bfd376d9bac49f52f64
 - path: okx/okx_aggregate/okx_aggregate.yaml
   entity: provider_aggregate
   id: okx_aggregate
   display_name: OKX
   provider: okx
   rule_count: 3
-  sha256: 620451c896ef7d78c3c2994dc290ef5b32a0ae20d4e92c66edeb4c11f4277fad
+  sha256: 267e876983eb0623fdc9e0fc32571116fdc26480b8ee52656abdd2e28d7bad24
 - path: ookla/ookla_aggregate/ookla_aggregate.yaml
   entity: provider_aggregate
   id: ookla_aggregate
   display_name: Ookla
   provider: ookla
   rule_count: 8
-  sha256: 28dc0aac36b78f43a04eacfbf1f3ba6e12ddabbb76fc2f5a278f2331c8658f19
+  sha256: 1afc0cac9e4fe9bfcbf36fab16fcfc0e0d129709f47a74674ecfb9b38fb36ed2
 - path: ookla/speedtest/speedtest.yaml
   entity: service
   id: speedtest
   display_name: Speedtest
   provider: ookla
   rule_count: 8
-  sha256: c00a4787c530c294886c80d12beafb557e8d60a9c11a97ca96cf4a38d8b524c7
+  sha256: d2afcfbc249ca2140490a5cc236a84fffde12639a3709b56ba96bd9de66839af
 - path: openai/chatgpt/chatgpt.yaml
   entity: service
   id: chatgpt
   display_name: ChatGPT
   provider: openai
   rule_count: 1
-  sha256: ce036683000f455680b147e5d1a40a1e00e38d203ea231d6961dcb2bd90ecd12
+  sha256: ce457416dd8bb370bb4603025433d273c585d576f3eb6a476437c1c02d99836e
 - path: openai/openai-api/openai-api.yaml
   entity: service
   id: openai-api
   display_name: OpenAI API
   provider: openai
   rule_count: 1
-  sha256: 40b4b10eeba1417eb2e50eda1c1c1ed3b60326d83a8c691ea97c84657fa68f37
+  sha256: af6d0556c27f665675f1005f75b27fe74b0f62d864cd3bf9b6a214626f4bd549
 - path: openai/openai-platform/openai-platform.yaml
   entity: service
   id: openai-platform
   display_name: OpenAI Platform
   provider: openai
   rule_count: 1
-  sha256: 4aae7fe59665c86f17df5297850d49acf23f0d937fa0d9be89875991e3f75666
+  sha256: 93ed641ade610469c80f4acf0edf518c6386068ec01eaedb12325398f3eb0039
 - path: openai/openai/openai.yaml
   entity: service
   id: openai
   display_name: OpenAI
   provider: openai
   rule_count: 31
-  sha256: 532d5366dd94c3f9b6f05422b0ded176ce57ece0d08e03a76ff3b0be25cf1691
+  sha256: c1c8c7e45d225c431ffb2c467bf5aa2820ef0230f93d57ec18984c36f1b14e58
 - path: openai/openai_aggregate/openai_aggregate.yaml
   entity: provider_aggregate
   id: openai_aggregate
   display_name: OpenAI
   provider: openai
   rule_count: 33
-  sha256: 6d47c1823b99bb82bae5d10199294c84fd36c4fe4cafcbe95e559d3228e9eb0c
+  sha256: be10a232f508991360514253af676a51e2fcf35bf4dd5506c3d2e0e3b59b8a03
 - path: oppo/oppo/oppo.yaml
   entity: service
   id: oppo
   display_name: OPPO
   provider: oppo
   rule_count: 56
-  sha256: 98bd758c895051ca68d82fd747770e6be8a77251aecaaf4db2441c31e6deba4f
+  sha256: b4a1ef5e63b4429ee7e266511e299ddebb19dd52f7a073651713e052e8873794
 - path: oppo/oppo_aggregate/oppo_aggregate.yaml
   entity: provider_aggregate
   id: oppo_aggregate
   display_name: OPPO
   provider: oppo
   rule_count: 56
-  sha256: 4090f22f8a7afa5b59bae499abcc9179a0fb14f24cb02dd67b047f81a7d1474a
+  sha256: 56308b8428dd6f56d01f6cc248ab9a81e47aea69f1f92731d7b7923a25203c6e
 - path: oracle/oracle/oracle.yaml
   entity: service
   id: oracle
   display_name: Oracle
   provider: oracle
   rule_count: 27
-  sha256: 99a1eccf9c4b79e35a16455f2f28039fd0c24d7573fca47d9b127d05cdb3d5ba
+  sha256: 993d58d6a79cb7d36522b0dab3e2325cc171566b7d20b592a7823e1e1696972c
 - path: oracle/oracle_aggregate/oracle_aggregate.yaml
   entity: provider_aggregate
   id: oracle_aggregate
   display_name: Oracle
   provider: oracle
   rule_count: 27
-  sha256: 0185a5dc404cef6ab6e5aaee8ef8b1b9886a4d547ff32decf69d19256b9165d5
+  sha256: 0467962d80e36593d28845e3dfe5f12ce245ba22a2f9d1f544f0fa407e390ca6
 - path: palantir/palantir/palantir.yaml
   entity: service
   id: palantir
   display_name: Palantir
   provider: palantir
   rule_count: 2
-  sha256: 7a97188bc84155eb1a0113d6e4991be2f4d08af29b625d0f95fa90efd948b3c0
+  sha256: 4e1fd32e95d0371c958fb54192586d3c89b4d99535d9205bb5ecc4880c4c6004
 - path: palantir/palantir_aggregate/palantir_aggregate.yaml
   entity: provider_aggregate
   id: palantir_aggregate
   display_name: Palantir
   provider: palantir
   rule_count: 2
-  sha256: 3d3f8ad9b9bf24dce8e0426ed14f6653da8a5610911f29077f5484e731548167
+  sha256: f6ab60b15df424d717e758f3417be6f5a8356c7e095a27e90e46a6b5f1d6176e
 - path: paloalto/paloalto/paloalto.yaml
   entity: service
   id: paloalto
   display_name: Palo Alto Networks
   provider: paloalto
   rule_count: 2
-  sha256: 8d63135f0307a29f8d80bfa88f12bd93ab5df285b26d40f34105547825d1f621
+  sha256: 205a1e3fb8f90bb2ebbbe837cf5682aa2e94a9259cf64dbeea6257d199a0afed
 - path: paloalto/paloalto_aggregate/paloalto_aggregate.yaml
   entity: provider_aggregate
   id: paloalto_aggregate
   display_name: Palo Alto Networks
   provider: paloalto
   rule_count: 2
-  sha256: 150f31ded0d83ce02d310d9163df92d4d2ced18ba2b47ef6e61a30acf0fd089c
+  sha256: a1eda444742ca65d2b84e2eb6fba4bd5b59a7472c0bcddd792a61dd816ef9bda
 - path: panasonic/panasonic/panasonic.yaml
   entity: service
   id: panasonic
   display_name: Panasonic
   provider: panasonic
   rule_count: 2
-  sha256: 88c80cd50524d8d1cba8456eeb35d68f403b58a89ceb3ddf2e0ad0ec0dec98c7
+  sha256: af2d1859523cba4d78f8f68d32f4b0122a232c4538d67a35835009a7546f4869
 - path: panasonic/panasonic_aggregate/panasonic_aggregate.yaml
   entity: provider_aggregate
   id: panasonic_aggregate
   display_name: Panasonic
   provider: panasonic
   rule_count: 2
-  sha256: 946a1f7a1c3d76525082f47aba3f844645ffbd459ed0b9c282247d4193fc5534
+  sha256: c8a3768019a8aa83c2e21483469dcc08e313d1de1557b8b553fc5a8a1c6197fa
 - path: paypal/paypal/paypal.yaml
   entity: service
   id: paypal
   display_name: PayPal
   provider: paypal
   rule_count: 247
-  sha256: 13e42d3085409e0df4e32d6fbacfb982c6c79550d8440084eda18193e84f6a5a
+  sha256: 5299c1fde625d973e789a069f94eabc489d7f783bdda9e62336f654857311e24
 - path: paypal/paypal_aggregate/paypal_aggregate.yaml
   entity: provider_aggregate
   id: paypal_aggregate
   display_name: PayPal
   provider: paypal
   rule_count: 247
-  sha256: ba6a3d2100ad0c549b67bc553a9afca2a9ce07c9e4c3322e32ae1ee4bf7094e9
+  sha256: d1b2e05c1dccca4acc7466f2ffdbcea0dd1a394da344da6fe49778b76e023747
 - path: paypal/venmo/venmo.yaml
   entity: service
   id: venmo
   display_name: Venmo
   provider: paypal
   rule_count: 1
-  sha256: ddb2433a9326e40396c860fabef85c99740790a305da257dfa4bd1699fdfe925
+  sha256: 27b979bbb26f2f81eab9a80c2aff4b6f222a3f00280482f9c8957feb7807e374
 - path: perfectworld/perfectworld/perfectworld.yaml
   entity: service
   id: perfectworld
   display_name: 完美世界
   provider: perfectworld
   rule_count: 2
-  sha256: ccf6c05595c7a1246e8689af0bb7bc6233be293281db2a740392995fe2063433
+  sha256: 64bec41e5f975b73bb0a832c7e9bf416be87954f13cd0a76c6badf19ea2bbeee
 - path: perfectworld/perfectworld_aggregate/perfectworld_aggregate.yaml
   entity: provider_aggregate
   id: perfectworld_aggregate
   display_name: 完美世界
   provider: perfectworld
   rule_count: 2
-  sha256: 5aa36d800db01aa9aca8ffcd4652a7a67f256a9783683fa4dda3b53f80fc9279
+  sha256: 8d6c0562ff7623d6c371472d3d340e55ed86902def3f7d5b917440dd2996022d
 - path: perplexity/perplexity/perplexity.yaml
   entity: service
   id: perplexity
   display_name: Perplexity
   provider: perplexity
   rule_count: 4
-  sha256: eb0359aa965957178c6602cf33f9603a1d5ed7634ac0eb7ad353f74fa0fc5a7b
+  sha256: 05ab6f99859bcb1224a924be51ba7be4bee7957e3d4ab1eeaf19d5e99327837a
 - path: perplexity/perplexity_aggregate/perplexity_aggregate.yaml
   entity: provider_aggregate
   id: perplexity_aggregate
   display_name: Perplexity
   provider: perplexity
   rule_count: 4
-  sha256: ea5c3d6bce74392455485d8533e5fea26f37c7b5690261f8aebd4f83dea698ca
+  sha256: 83c5253cc3bebeb0c1000f1c43bb72dba212452fc1bded23e4806a6c912df9e8
 - path: pinduoduo/pinduoduo/pinduoduo.yaml
   entity: service
   id: pinduoduo
   display_name: Pinduoduo
   provider: pinduoduo
   rule_count: 3
-  sha256: 79fc44ff19f459d0dca689f307538a19088da8c5639d2e9ac63330485873584d
+  sha256: 6dfd0f53fcf92133590291cca858fde9ed5ddd1f033333abd1bc171311a72de5
 - path: pinduoduo/pinduoduo_aggregate/pinduoduo_aggregate.yaml
   entity: provider_aggregate
   id: pinduoduo_aggregate
   display_name: Pinduoduo
   provider: pinduoduo
   rule_count: 3
-  sha256: 4466b5c46cf2718ae74be072edd425e90d886443addd7f85459226cbac742eec
+  sha256: 265a0c0eee3470266cc6d58d795dc05fa29ec1442ad1347a5261a8b9d6f94cb9
 - path: pingan/pingan/pingan.yaml
   entity: service
   id: pingan
   display_name: 平安科技
   provider: pingan
   rule_count: 2
-  sha256: f9a8035678d04eec08e6395b41db3170b6b4673062c53fa185f1621eaaabf86f
+  sha256: e5e0d18e2d78c6bf07a11231d1355f7fd94ec6487555d88e0fb85efaccc3179e
 - path: pingan/pingan_aggregate/pingan_aggregate.yaml
   entity: provider_aggregate
   id: pingan_aggregate
   display_name: Ping An
   provider: pingan
   rule_count: 2
-  sha256: 0e3d317a52c313203c07820110899aeb96d2d73e816a343def27d160b98125de
+  sha256: 6504fe13cd2b8507239c3e85dc460ee9d6221e6e4fee736a3208b571e0c66ebe
 - path: pinterest/pinterest/pinterest.yaml
   entity: service
   id: pinterest
   display_name: Pinterest
   provider: pinterest
   rule_count: 23
-  sha256: a56068153e25aadcbea458add2159684c3c7f8209a0a97dc37859bdfaa4989a9
+  sha256: 0e92506684336c93c304a00544a386fb53e5787792d93f8253ff2f9b4f0c5645
 - path: pinterest/pinterest_aggregate/pinterest_aggregate.yaml
   entity: provider_aggregate
   id: pinterest_aggregate
   display_name: Pinterest
   provider: pinterest
   rule_count: 23
-  sha256: 78252c7e9da81d30ac80e01e1fc71ea6b253b359411299414d48b32bba3888bc
+  sha256: 99bb688f3cb37812e3201d923844d1be976eb2d1e9d5994fd23b3ed96a47addc
 - path: playstation/playstation/playstation.yaml
   entity: service
   id: playstation
   display_name: PlayStation
   provider: playstation
   rule_count: 4
-  sha256: e33c6cb525eface888990d3d00dcecf78a237ed54fe8e8cb103e6bc9c91193e1
+  sha256: 8de6a950eacd210fdf197657b3ce4f44745e90e6c4eae28438e6240541b2d7a1
 - path: playstation/playstation_aggregate/playstation_aggregate.yaml
   entity: provider_aggregate
   id: playstation_aggregate
   display_name: PlayStation
   provider: playstation
   rule_count: 4
-  sha256: 0a7bfc02f86099c5b372ae01fd7bd621c7bd3cbc230d56a0288e3328ca03647d
+  sha256: dcfe5ea42e288dfd165445c34a0e1dc7a4b2d8219bb7846755d973904d20baa4
 - path: pptv/pptv/pptv.yaml
   entity: service
   id: pptv
   display_name: PPTV
   provider: pptv
   rule_count: 19
-  sha256: e5ec7a7a4f7a54b02b1be52b2850e2bb4f62bb1990e90e6521e81e36122bef5e
+  sha256: 7a8984d18079f2bd84e8a9375d83d7cf39d37295d3dcbee27964be87a05e9eb4
 - path: pptv/pptv_aggregate/pptv_aggregate.yaml
   entity: provider_aggregate
   id: pptv_aggregate
   display_name: PPTV
   provider: pptv
   rule_count: 19
-  sha256: 87124f1bd85d71432db94ea871fbf37305cf9855b387d4bf69bcbf33c4f87f7a
+  sha256: e66b25850223e8657d6e7d13be3bf2412c9620d7a0af7bfb72bea6c9e5d537f2
 - path: psbc/psbc/psbc.yaml
   entity: service
   id: psbc
   display_name: Postal Savings Bank of China
   provider: psbc
   rule_count: 3
-  sha256: a20d5b3646d0f16a7dd79daad16a6943484a7049bdb11cde857defdd94ba07bd
+  sha256: 36b665dc5cb477edd7d028345f9a820c73a57da1806552d190a229a4a277554d
 - path: psbc/psbc_aggregate/psbc_aggregate.yaml
   entity: provider_aggregate
   id: psbc_aggregate
   display_name: Postal Savings Bank of China
   provider: psbc
   rule_count: 3
-  sha256: 26fda541167498ae37941a4c26517ed0fda48559433af3a96a9066e7a8286247
+  sha256: b46e2181de75b52af6a7241078e7851fe738e19b76ab74b24766ac6c83e9dede
 - path: qihoo360/qihoo360/qihoo360.yaml
   entity: service
   id: qihoo360
   display_name: '360'
   provider: qihoo360
   rule_count: 2
-  sha256: 803684e12c6eae72818c97cfe8ac115bdc1f60eb0fe6c6426fc50c0f0fd55f5f
+  sha256: f9a6592a562050d4c4f6e581744585611ab6b4b71d3ee06a62fb063a40d207fb
 - path: qihoo360/qihoo360_aggregate/qihoo360_aggregate.yaml
   entity: provider_aggregate
   id: qihoo360_aggregate
   display_name: '360'
   provider: qihoo360
   rule_count: 2
-  sha256: 6293d5cf5e309884346990c3c8bcbf1f6294be6fe8151ae2dcc529d5e8c5813f
+  sha256: 99ca1fd32b7ee91a7453898bd67a792bb8ddcf9a90ead1cde2f2685791bad011
 - path: qualcomm/qualcomm/qualcomm.yaml
   entity: service
   id: qualcomm
   display_name: Qualcomm
   provider: qualcomm
   rule_count: 2
-  sha256: 633805b84edf0229ca41ec40261870515a3bf38892cab977e503a2c69ac4b02b
+  sha256: 5f11d8ed122119a5311358a143b89c8e6756ea0fbb68fc096831758123cd2a93
 - path: qualcomm/qualcomm_aggregate/qualcomm_aggregate.yaml
   entity: provider_aggregate
   id: qualcomm_aggregate
   display_name: Qualcomm
   provider: qualcomm
   rule_count: 2
-  sha256: 636f1b43de1baac81f7a28b4573bbf64405dbeb71a078a0ef4f32dda4c28d6a4
+  sha256: af3dcf6b25b0c16e7c39305f0937404d8dea6c636c3883e50eb47da01de5dd1c
 - path: qunar/qunar/qunar.yaml
   entity: service
   id: qunar
   display_name: 去哪儿
   provider: qunar
   rule_count: 2
-  sha256: ac4137dba2b3db8ba67da642d98f20bea774885fb81781df7b45362486afaf34
+  sha256: 0e826b474d90bef14b325b8d10ded4de300f91c6841540d7804c1d16d62fc8e9
 - path: qunar/qunar_aggregate/qunar_aggregate.yaml
   entity: provider_aggregate
   id: qunar_aggregate
   display_name: 去哪儿
   provider: qunar
   rule_count: 2
-  sha256: 3fa005efe037abb45abfeddb319f00ca4c4ad045be97aea9886fd2a64abd6024
+  sha256: 504ddfd8e45b57884dba9140366899a1f2f2ea1520c60946c44ee7fce19fe43b
 - path: rakuten/rakuten/rakuten.yaml
   entity: service
   id: rakuten
   display_name: Rakuten
   provider: rakuten
   rule_count: 2
-  sha256: 53e6c0bf9fb13ba20a08dbac8a57e1c67d0dc9ea9de51047ca9d0c1da7a7d83c
+  sha256: c190ce912c73e67876945f67b44d1e845f72fb78ee025850f6b0a7384d48d7c9
 - path: rakuten/rakuten_aggregate/rakuten_aggregate.yaml
   entity: provider_aggregate
   id: rakuten_aggregate
   display_name: Rakuten
   provider: rakuten
   rule_count: 2
-  sha256: d68faa9379a6e9a8deeb4efd6e9bb356360be93d9fded135b4732a2c809ade7d
+  sha256: 3f538f9f88f0e4c4b7dbae268c45553d3ca865768c9a32c61744e849da6cad5c
 - path: reddit/reddit/reddit.yaml
   entity: service
   id: reddit
   display_name: Reddit
   provider: reddit
   rule_count: 15
-  sha256: b9fc2c05795c3f74e66c9219cf2f24c8248e36dde11aae175d6db9fc536e9356
+  sha256: 8e633184bccf8f7bd3cc00b95b3790288f9e19b1d8bfcd086a7bd259f26fd11d
 - path: reddit/reddit_aggregate/reddit_aggregate.yaml
   entity: provider_aggregate
   id: reddit_aggregate
   display_name: Reddit
   provider: reddit
   rule_count: 15
-  sha256: f5f0b959def5620727ffcf3cdef4364526d69ab9532802d2e71754a564c60d6f
+  sha256: 94dff5c585c40258b4b1c1c53ab67be03c52f15cd1beeee1d6bfdbd7d19e7816
 - path: riotgames/riotgames/riotgames.yaml
   entity: service
   id: riotgames
   display_name: Riot Games
   provider: riotgames
   rule_count: 55
-  sha256: e64f3a941106ad843571fb1ae48344b8e07e08eb99bdfd25e258e5f962487841
+  sha256: e2d45cb3cf868be1bf2e8017b60e1cec1b7721e26e91d76b90ce5119976dfce3
 - path: riotgames/riotgames_aggregate/riotgames_aggregate.yaml
   entity: provider_aggregate
   id: riotgames_aggregate
   display_name: Riot Games
   provider: riotgames
   rule_count: 55
-  sha256: dccd43b5d34d304eb33c47e6f98b0c60a78be4bae4582547122d79c7ea6f29b4
+  sha256: 96db37507a6d77f0b22315e4f2ba118a79b1273f8f36d2f5e857997ef148881d
 - path: roblox/roblox/roblox.yaml
   entity: service
   id: roblox
   display_name: Roblox
   provider: roblox
   rule_count: 47
-  sha256: e14d61aca7b4c898b4cff1b4a6341a27f7c2ef8ba6b0560b1fe9689c63452e7c
+  sha256: d8cb6b95897d15bd8b170a9a868f7335ac1fa904c8a9873a0942b0ad9f013abe
 - path: roblox/roblox_aggregate/roblox_aggregate.yaml
   entity: provider_aggregate
   id: roblox_aggregate
   display_name: Roblox
   provider: roblox
   rule_count: 47
-  sha256: 45de00547e34d52e8d24fa063148f4d07526c40eca9f15b8b9d9f529803529d1
+  sha256: 54885d103a411d0d2350f5d169020df4a4841036b6507c9bf182c7168c43da53
 - path: roborock/roborock/roborock.yaml
   entity: service
   id: roborock
   display_name: 石头科技
   provider: roborock
   rule_count: 2
-  sha256: b510502bfa5b3b17918efbd5237da903d73babef9de16798cf776ea39c13d1bc
+  sha256: 52262010889e8528eb2c76e266484c1c7247e02e3188d8cca52c1d5ad775a5c6
 - path: roborock/roborock_aggregate/roborock_aggregate.yaml
   entity: provider_aggregate
   id: roborock_aggregate
   display_name: 石头科技
   provider: roborock
   rule_count: 2
-  sha256: 8a5c952a101b4c14503d4fa675a0a12c62591c09bfe14a45b2d8ab548bfac61a
+  sha256: d364ecf9f8fd8e30e7469e3d48b949add1bc1947a33e689204684ad3a1ba28eb
 - path: rockstar/rockstar/rockstar.yaml
   entity: service
   id: rockstar
   display_name: Rockstar Games
   provider: rockstar
   rule_count: 5
-  sha256: e15f1bd02360f4b5165a7d8f63d28481cc5ff6d94415f4087d096b0291b23fbb
+  sha256: d912ea887345e0a437d882ccee32f631d26a105fbb2362184ebd8065058d2cf9
 - path: rockstar/rockstar_aggregate/rockstar_aggregate.yaml
   entity: provider_aggregate
   id: rockstar_aggregate
   display_name: Rockstar Games
   provider: rockstar
   rule_count: 5
-  sha256: c64639c17d6a7119d5d9370685d4557750ed35c5b2b2f48081a6d7fc4b70dfe7
+  sha256: d99bb46908aec49c05fe9e3028a82fd44a6d86c92da5730b2c249345f27f99c6
 - path: salesforce/heroku/heroku.yaml
   entity: service
   id: heroku
   display_name: Heroku
   provider: salesforce
   rule_count: 12
-  sha256: 3564e01ebc13e62788b50f989b1bf18bf816a967b760345d632a2750fef53f1f
+  sha256: d8230cd517192ea204de593e1b1a560b61ff97422b1f9c2f3a68b9f5c0910d7d
 - path: salesforce/salesforce/salesforce.yaml
   entity: service
   id: salesforce
   display_name: Salesforce
   provider: salesforce
   rule_count: 2
-  sha256: 35254454e563725e8e65a9c90520c158ae72219802406a9e278e5c29b1a01075
+  sha256: c842cf12be3672ca3459a201ba6e0a430d1a3f3713f1039c4f9a2d117eff5313
 - path: salesforce/salesforce_aggregate/salesforce_aggregate.yaml
   entity: provider_aggregate
   id: salesforce_aggregate
   display_name: Salesforce
   provider: salesforce
   rule_count: 25
-  sha256: c09f9939ff7b7a5133595bde26039da87f24f8f0ebf0e075750e2b37f16950a3
+  sha256: 90bbfee1b6c828db4f0d061ef7d5827af5e1aafd0c70b1d04e1908d814fe276d
 - path: salesforce/slack/slack.yaml
   entity: service
   id: slack
   display_name: Slack
   provider: salesforce
   rule_count: 11
-  sha256: dfa17e3a60677af963e3490060b943f9f0eb4ae0bf2b9bf36617d3b5a94b9639
+  sha256: d15459de0b6c19107acade8a9b18e2a1b07e7810c502afe70f0551ea1d53d91d
 - path: samsung/samsung/samsung.yaml
   entity: service
   id: samsung
   display_name: Samsung
   provider: samsung
   rule_count: 2
-  sha256: 4696febbaa19aa2399528e99e9e0cdbdede6c1aa309e291cb5511a4afab302f6
+  sha256: c3da6346ce1f1a550672d5f64db9daad6025498d755267b4b84eaf88569c2e5b
 - path: samsung/samsung_aggregate/samsung_aggregate.yaml
   entity: provider_aggregate
   id: samsung_aggregate
   display_name: Samsung
   provider: samsung
   rule_count: 2
-  sha256: d02930b6bd3186277551586001c06bbac5254bf4e673de02305412fbf0227ad7
+  sha256: d68f39246dda6ec51f1fc7b5da8ce73695b7e0a2700fb169bd48005334da1708
 - path: sangfor/sangfor/sangfor.yaml
   entity: service
   id: sangfor
   display_name: 深信服
   provider: sangfor
   rule_count: 2
-  sha256: 97404e68adf97db53ff3828b23388790b5cc66242d78c4baedf7195fb08e6e15
+  sha256: 77129a06d13a9fd1c0b62d8472299f1e0222b28e83d5cb9d49337fc01b020a67
 - path: sangfor/sangfor_aggregate/sangfor_aggregate.yaml
   entity: provider_aggregate
   id: sangfor_aggregate
   display_name: 深信服
   provider: sangfor
   rule_count: 2
-  sha256: f08a063e274b4a49e8127450a67ac39582d4c954c854ed6997df652bd516460f
+  sha256: d822d200dc4f797b977d0d38248d6cbf784850ef243ede150096932df2a223f3
 - path: sap/sap/sap.yaml
   entity: service
   id: sap
   display_name: SAP
   provider: sap
   rule_count: 2
-  sha256: 95be9358e217bab649b1340a4281f12e9f0cf2d6481f26e7a0e798efdb6b5c21
+  sha256: bb5e6449038e540e0c1349fe261aa7fcc7c62594c502b7cf4d5f71db13975a7a
 - path: sap/sap_aggregate/sap_aggregate.yaml
   entity: provider_aggregate
   id: sap_aggregate
   display_name: SAP
   provider: sap
   rule_count: 2
-  sha256: a7932ef0bba6ffb27c7a468412fab20edf217ed18fe1464167b991d7898a0f68
+  sha256: 2618466a2a7f2160fc4d093a8a20d7011792b7ffc8ea1ebdfa0cec338d56d042
 - path: schneider/schneider/schneider.yaml
   entity: service
   id: schneider
   display_name: Schneider Electric
   provider: schneider
   rule_count: 2
-  sha256: 133ea3bd3fca830d6552687f5e9634e8a543d36a8e0ec878fed13a1d4344fc98
+  sha256: 7390a54f708623689097d8a16e5fff3c5d63628519b7a8fae49112e86be71f65
 - path: schneider/schneider_aggregate/schneider_aggregate.yaml
   entity: provider_aggregate
   id: schneider_aggregate
   display_name: Schneider Electric
   provider: schneider
   rule_count: 2
-  sha256: 2337a9722bfd180a7bbffb38160511292e1fe79c94d3f355726e62553e03219f
+  sha256: f029f2b17e48db32f4a50b00e38632090e6ba111454f9675940cd66c7dae9c00
 - path: sensetime/sensetime/sensetime.yaml
   entity: service
   id: sensetime
   display_name: 商汤科技
   provider: sensetime
   rule_count: 2
-  sha256: 06ed0c725ca46f51c549594705936e6c4e221e54ff43270f0ad2ded822d04feb
+  sha256: ed36734a296fd1d1b353dcbb45b545c405822d7c3538ade71d1a210d1ece78ec
 - path: sensetime/sensetime_aggregate/sensetime_aggregate.yaml
   entity: provider_aggregate
   id: sensetime_aggregate
   display_name: 商汤科技
   provider: sensetime
   rule_count: 2
-  sha256: ea27563ff00fa5ac0b85e3d3260d5696117748c1bf024fdeded8015b91954d3e
+  sha256: 47d95a191739832e39ca15a9ea09a0f57c4077b1ebe4ff433b86ca9e9b660529
 - path: servicenow/servicenow/servicenow.yaml
   entity: service
   id: servicenow
   display_name: ServiceNow
   provider: servicenow
   rule_count: 2
-  sha256: 7dfe4f78e6d5cc83bbc4c76db7991fec7a692cc2327b74fc15989daa272ca8e8
+  sha256: d3f758f78488c979d5750b0af46f91abbad65ba0d75541ea95f5a6c141b77359
 - path: servicenow/servicenow_aggregate/servicenow_aggregate.yaml
   entity: provider_aggregate
   id: servicenow_aggregate
   display_name: ServiceNow
   provider: servicenow
   rule_count: 2
-  sha256: 300f9e713d52806f028265b5df7bb9d096b300a5c7b89e6b4652b207f05839ad
+  sha256: d68d6e9b69c5aad8f4e92d1b765067d291042a4ab718a6685a35fc80e8502501
 - path: sfexpress/sfexpress/sfexpress.yaml
   entity: service
   id: sfexpress
   display_name: 顺丰
   provider: sfexpress
   rule_count: 2
-  sha256: e9c80d3a78db43aeba936b322fb9560fef692a83cf7c8c55c9efd70ce40f3b01
+  sha256: 62adea733d3590ed07952d7ec651afd25763094210c4f882aa0e5dcaafdf32b7
 - path: sfexpress/sfexpress_aggregate/sfexpress_aggregate.yaml
   entity: provider_aggregate
   id: sfexpress_aggregate
   display_name: 顺丰
   provider: sfexpress
   rule_count: 2
-  sha256: 4123be7f22ed8b3a86505cf1ae6cf506e680851968d147ed52ae29cc6433b185
+  sha256: c2c656cfeecf9177f6cbbeaf82b31cc38dfba8489213dfd3d8b0729730448522
 - path: shiji/shiji/shiji.yaml
   entity: service
   id: shiji
   display_name: 世纪华通
   provider: shiji
   rule_count: 2
-  sha256: 23cd094f6a4d84c9247c79a6629b2834dd7cc1b315fd3de8d867af1dc08bcdd7
+  sha256: d35839eb3ac3130fc1b3bd7cffcaa65388bc0bcc127005ec8e88d96ec07ac116
 - path: shiji/shiji_aggregate/shiji_aggregate.yaml
   entity: provider_aggregate
   id: shiji_aggregate
   display_name: 世纪华通
   provider: shiji
   rule_count: 2
-  sha256: da76a0464b60e769ff8fbcb82fc596278a474d6a239f4ea9116a77300b67b5bc
+  sha256: 97003562347ce33b6d0b82c3eefcbbfaa6e85c81cd88836efc9836ca84083986
 - path: shimo/shimo/shimo.yaml
   entity: service
   id: shimo
   display_name: 石墨文档
   provider: shimo
   rule_count: 1
-  sha256: 78b6a93634a309fda72d4591418260fb05aef7a113133f9ec0d973d4245966f7
+  sha256: 39b9bb3fc8b4a5dc46e2e638d7c22ef0edbf361e135d739de897b09df785e74a
 - path: shimo/shimo_aggregate/shimo_aggregate.yaml
   entity: provider_aggregate
   id: shimo_aggregate
   display_name: 石墨文档
   provider: shimo
   rule_count: 1
-  sha256: 741bfc258903e7f32fd257e829cc7643f80926e70d050af4a6d257c58fde96e3
+  sha256: f02615f07f98e891ab29c70ed1b1fe16efbf674596abbb2ae7e1fa102525e349
 - path: shopee/shopee/shopee.yaml
   entity: service
   id: shopee
   display_name: Shopee
   provider: shopee
   rule_count: 2
-  sha256: a47e375ba8ce59b97caec575ccf47f8f9ef6897e7ca0eff41880163280aa2a93
+  sha256: c4c90c5d1bbd43338a96989997c4097eb60b032e0c9202a4a804a5da99173c4d
 - path: shopee/shopee_aggregate/shopee_aggregate.yaml
   entity: provider_aggregate
   id: shopee_aggregate
   display_name: Shopee
   provider: shopee
   rule_count: 2
-  sha256: d20b73878b7757c596536ce8fe596ea83752a6a217d19ce35cda9439504a0bec
+  sha256: 4eae5c3d36634361ef426d6ee9696268248e732da34d1f3cc9a3b05f91504fe1
 - path: shopify/shopify/shopify.yaml
   entity: service
   id: shopify
   display_name: Shopify
   provider: shopify
   rule_count: 8
-  sha256: c398e4af87f51b859c6d3e6fe1f84e4dadd24361a8de86049edae8f181e85433
+  sha256: ad28042c3eb9b1fde7229e9a16c1bc48101f03a5a34d9d07d7a037488cc5e623
 - path: shopify/shopify_aggregate/shopify_aggregate.yaml
   entity: provider_aggregate
   id: shopify_aggregate
   display_name: Shopify
   provider: shopify
   rule_count: 8
-  sha256: 86593810ec9c6b0e3b69e51bee1d5e5b7b04136ab468de86d0b80cf2d1a17877
+  sha256: 87b2413742a5c8e37ec570fdfe1129322d1f8bfff775d7167a7ea5bbe2d76a92
 - path: siemens/siemens/siemens.yaml
   entity: service
   id: siemens
   display_name: Siemens
   provider: siemens
   rule_count: 2
-  sha256: 2f05eacad1cda2f5119b536e4781c20f75ccf1923f8daeee7458166d1f89ec4b
+  sha256: e098cad26fa1bdd059ba69d46d67b8dacf65abc0c07e22e021551dfebc8db134
 - path: siemens/siemens_aggregate/siemens_aggregate.yaml
   entity: provider_aggregate
   id: siemens_aggregate
   display_name: Siemens
   provider: siemens
   rule_count: 2
-  sha256: 642bce4d6268cc64ea71bc7295011b068db78414000552a987d7c89b60ba4448
+  sha256: 253f425d649d151610e23c33d5d7911cd82e756c8e6acf35c90b2047f220ad80
 - path: signal/signal/signal.yaml
   entity: service
   id: signal
   display_name: Signal
   provider: signal
   rule_count: 8
-  sha256: acad874225daae6936a784b160e18deb37e9c8b3eb0725301b768d42f6f21708
+  sha256: b747f6a58aafdd3f044bacb6adb756083012a87def27f1a106b53522716f7a2b
 - path: signal/signal_aggregate/signal_aggregate.yaml
   entity: provider_aggregate
   id: signal_aggregate
   display_name: Signal
   provider: signal
   rule_count: 8
-  sha256: ae71b72b193342a4e5313dc8dac08b0e3bb55de4c995e46ed8c133ddfe305f74
+  sha256: aaa152376664e7dba0cf93c07b12ea19fcd523fa083dd304fad988c1695e0543
 - path: skhynix/skhynix/skhynix.yaml
   entity: service
   id: skhynix
   display_name: SK hynix
   provider: skhynix
   rule_count: 2
-  sha256: 5da80c67a544d82594c37204f647a450b884adee02ef39a053bf97bddd0b1885
+  sha256: 24d92f75032c033b9ac25898612ec1ba24d345eb82fa7a25f0e7489bbc4c66cd
 - path: skhynix/skhynix_aggregate/skhynix_aggregate.yaml
   entity: provider_aggregate
   id: skhynix_aggregate
   display_name: SK hynix
   provider: skhynix
   rule_count: 2
-  sha256: 416c5584ec248bcadf860b78a0edcbac4e0ec8727a918331c92c5db59c20d123
+  sha256: 917ef1c89fd50b3c17bd9567a586fc26ed966f49f589639dc8990274cebbef7d
 - path: snap/snap/snap.yaml
   entity: provider_aggregate
   id: snap
   display_name: Snap
   provider: snap
   rule_count: 9
-  sha256: f954a59b3a06ac0eb6833fd14e1c4e2c613981324557a3892d8245556d09a4fb
+  sha256: e9d7e45d731a6b6b522128411b4b39e0679a0a5369ebf703e22745f4c19ab700
 - path: snap/snapchat/snapchat.yaml
   entity: service
   id: snapchat
   display_name: Snapchat
   provider: snap
   rule_count: 9
-  sha256: 72f983e1cc010093f1fe52d7127c05f1467bb142c5f3e5d0c05757da621896b7
+  sha256: 02c322eec40566e7abb570ce7992dbf7771e37d8ed0ea7d7361bb48eae23ccf5
 - path: snowflake/snowflake/snowflake.yaml
   entity: service
   id: snowflake
   display_name: Snowflake
   provider: snowflake
   rule_count: 2
-  sha256: c72f02edfdc2e8b64931123b1452e7d7b11e7c0317f4d9084c4b011104aef693
+  sha256: 0d7a8c8660976e103bca80b1fa89633bd966624a4eab14adabd91ff37226b0df
 - path: snowflake/snowflake_aggregate/snowflake_aggregate.yaml
   entity: provider_aggregate
   id: snowflake_aggregate
   display_name: Snowflake
   provider: snowflake
   rule_count: 2
-  sha256: bba5a4f71990a5d3f5c9c74d641847408cf6b441c3a0d5edaa25594aca46f15d
+  sha256: 7b7a67816e226569024badf5197d6c81a066d489b1708de071515dae5c7a3551
 - path: sohu/sohu/sohu.yaml
   entity: service
   id: sohu
   display_name: Sohu
   provider: sohu
   rule_count: 53
-  sha256: 9d09e7c48e5bc4b1a4471e39f058ba4ef06c3dba3966fe648f8fe6a89c0c596e
+  sha256: 23874f1d3507c4c112574ffbe787530fc55c366f806870bbbd1cb67547ae17b2
 - path: sohu/sohu_aggregate/sohu_aggregate.yaml
   entity: provider_aggregate
   id: sohu_aggregate
   display_name: Sohu
   provider: sohu
   rule_count: 53
-  sha256: 2171081c9ecb9cb1cc303e19d4688e2589a7829dc562f24732dcdb310ad25bf6
+  sha256: 718284105d043f59c4c08efcf4b2fde94a9df4e28b193f598eaea62abe49f359
 - path: sony/sony/sony.yaml
   entity: service
   id: sony
   display_name: Sony
   provider: sony
   rule_count: 2
-  sha256: f2da557a76105eff7545ea8988cd59244c211a61f7dd5516828c61727c81d338
+  sha256: b406fceca326537291ab40573e25a2f1b57f2ec52b407be2174a0e8129c5b5ff
 - path: sony/sony_aggregate/sony_aggregate.yaml
   entity: provider_aggregate
   id: sony_aggregate
   display_name: Sony
   provider: sony
   rule_count: 2
-  sha256: d17532f41a20433f2e920cb92c5fb42c79fa34ec2794fcd3288b72b595344510
+  sha256: 10b278b0c042ad49a38ddac59834376b48154355247997bbf72428f736a1910b
 - path: soundcloud/soundcloud/soundcloud.yaml
   entity: service
   id: soundcloud
   display_name: SoundCloud
   provider: soundcloud
   rule_count: 5
-  sha256: fe81d1f62537de93d506f33446d1fc6aaec15074cca36c5e3dba17339752a6d1
+  sha256: bb688860e1c49ac5129c94534c2a59b3e7cf6911c11770dd50407cc4b7784ab9
 - path: soundcloud/soundcloud_aggregate/soundcloud_aggregate.yaml
   entity: provider_aggregate
   id: soundcloud_aggregate
   display_name: SoundCloud
   provider: soundcloud
   rule_count: 5
-  sha256: 69ccddb3fc97983aabf062ac33155480e11ca7e000e25870dec896e8fe122009
+  sha256: 50c8837842effbc804be9d0f8fb9a2f65a53b195a4fcfb11aa7618c223c85637
 - path: spacex/spacex/spacex.yaml
   entity: service
   id: spacex
   display_name: SpaceX
   provider: spacex
   rule_count: 2
-  sha256: 1ca38c7a65118fb843e24ec163bbb60ce9467fcfe98c84014c0260f1ad8fa629
+  sha256: ed40838f5a4b75704eb91518f78fdcd26e28c5fe1df85a2256d31b026c900dd9
 - path: spacex/spacex_aggregate/spacex_aggregate.yaml
   entity: provider_aggregate
   id: spacex_aggregate
   display_name: SpaceX
   provider: spacex
   rule_count: 2
-  sha256: 4af1fbea8f6d0fd43899173e371e13e3592cd4e3a1ea9756007d39375857a014
+  sha256: 98ce6c8abbf010eae4ffe05ec4ed86adb0be384acdb9e6fd48f8d853d5302fbf
 - path: special/ai/ai.yaml
   entity: service
   id: ai
   display_name: AI
   provider: special
-  rule_count: 219
-  sha256: 0ae8eb168ba4cff171b3048eb5ff52fb8f3de1ad98e4428736c3945991603117
+  rule_count: 223
+  sha256: ab079c105dd75600cc909ec1a0fec00d1c8228711deb005387b7abd981d730ed
 - path: special/aisuite/aisuite.yaml
   entity: service
   id: aisuite
   display_name: AI Suite
   provider: special
   rule_count: 193
-  sha256: 3c8deefadb2c45700308da8a5dccf9706f1dea020fd45de3d307b1917ee7ef8c
+  sha256: 7c7b8f96549c3eb0e4504457396c22386060a9e0307d8246af50667c82c8aea1
 - path: special/private/private.yaml
   entity: service
   id: private
   display_name: Private
   provider: special
   rule_count: 248
-  sha256: 50896c188901bb70fe95fc99c302ee2414d46b536e733e25b880c5b16c326cf0
+  sha256: 587461ba30784a7ef576b2fb044d36308711c495ca18d6e600cef378efaa6235
 - path: special/restricted/restricted.yaml
   entity: service
   id: restricted
   display_name: Restricted
   provider: special
   rule_count: 6663
-  sha256: b432dc00f25a10210374d0a25d115171e2664f628b8e35c0c22650c9feffeb12
+  sha256: ebd77c6a8dc1cedf1485ee8fdd7ca9567555fe2636797da5f4b763e952c6d992
 - path: special/special/special.yaml
   entity: provider_aggregate
   id: special
   display_name: Special / Generic
   provider: special
-  rule_count: 7619
-  sha256: 014df1c4798e74e7f6b7c979a8c6981f5178cb68f8c3c41f30845aa1c0958ba2
+  rule_count: 7623
+  sha256: e50816cd5537e2d383729f1f96577870b015b9801215f09523002fb60632a00b
 - path: special/stun/stun.yaml
   entity: service
   id: stun
   display_name: STUN
   provider: special
   rule_count: 366
-  sha256: 651c2c2c16cf62dee56e6152052b353a80f37c461e82b840108d8f90491f48d7
+  sha256: 628c0d08f8abee51834509b19a5e487639f6a7504fd4e02e01508591e159b540
 - path: spotify/spotify/spotify.yaml
   entity: service
   id: spotify
   display_name: Spotify
   provider: spotify
   rule_count: 39
-  sha256: 9ddfb1e07b0bc52a0ba26f6d1ec201d2af465e5a7148f0bead4133dedf27b5b0
+  sha256: 221cbdbec97d42760defc349e8fd4bfba0eebc6ceab6f4e6d45d2b6f7ec0263c
 - path: spotify/spotify_aggregate/spotify_aggregate.yaml
   entity: provider_aggregate
   id: spotify_aggregate
   display_name: Spotify
   provider: spotify
   rule_count: 39
-  sha256: 2bf0cb4f55f57c75b21fef839e3293d29659401bb9e9eac4819bf45be312c495
+  sha256: cf445b28f573925098a116998c5259135faa3b9ab263ad661b0d813e263dc457
 - path: starlink/starlink/starlink.yaml
   entity: service
   id: starlink
   display_name: Starlink
   provider: starlink
   rule_count: 2
-  sha256: 6540e0bdb9e71529116f39105464a90ec9d6a68ee092f94c02b9741b3883014d
+  sha256: c06d908ed235cba010591fb3a65a11957c7c7ca162ae08c6d56a854b71c786b2
 - path: starlink/starlink_aggregate/starlink_aggregate.yaml
   entity: provider_aggregate
   id: starlink_aggregate
   display_name: Starlink
   provider: starlink
   rule_count: 2
-  sha256: 6998b4c0d5fa2f45532e49540be8e6e12068d3cdcacf09c510c1f90b8ad0840a
+  sha256: 48fe43f447a67f5859700c36034500b31a3220b2cba8882ce9b878c07ad8ef9c
 - path: steam/steam/steam.yaml
   entity: service
   id: steam
   display_name: Steam
   provider: steam
   rule_count: 97
-  sha256: c0e5ebb4f488c039e9be89f2da44a81bc0f857a8b081f877e193d23672b2cf08
+  sha256: df0a5d4ba04f20c425daf945a334f07db38db94509f04da34256ebbbcdbef90b
 - path: steam/steam_aggregate/steam_aggregate.yaml
   entity: provider_aggregate
   id: steam_aggregate
   display_name: Steam
   provider: steam
   rule_count: 97
-  sha256: 79bc4e75d217ce768db6570e15b785e08ac30e8f590b88ebac56a4330310d1e5
+  sha256: b6b850ee6d7e86ee0770cdee3f048d99955cfe7e1d35fa771ba9f7c293954481
 - path: stripe/stripe-dashboard/stripe-dashboard.yaml
   entity: service
   id: stripe-dashboard
   display_name: Stripe Dashboard
   provider: stripe
   rule_count: 1
-  sha256: 6361a74bc1cd82f026f9ad24f60a40c8011b4986f88e6f3a97f59c3ee8edb52c
+  sha256: 1b99c4d8c6a3cfd98e20f9d35282f927e7f860d23aba6d018129841c4d5640e2
 - path: stripe/stripe/stripe.yaml
   entity: service
   id: stripe
   display_name: Stripe
   provider: stripe
   rule_count: 1
-  sha256: 098a829fb97974de472eac453a91cadd6151de405627e6ebdf61d56edd68f07e
+  sha256: 5efa62a9e92a0baa4202d469ccbe1c889756be43b195bfe785cab730b0edc8fb
 - path: stripe/stripe_aggregate/stripe_aggregate.yaml
   entity: provider_aggregate
   id: stripe_aggregate
   display_name: Stripe
   provider: stripe
   rule_count: 2
-  sha256: ba72acc6557b07049f29f7e8d91ae27694949433727a03b32eb5e1086dae4304
+  sha256: 14ec9c26d8e926e6fd34cd3cefbba46cc91b8b02a551b91cfb16e80ccf579e09
 - path: supermicro/supermicro/supermicro.yaml
   entity: service
   id: supermicro
   display_name: Supermicro
   provider: supermicro
   rule_count: 2
-  sha256: 31e5e4c3648b840eb1f42588b1647f5262fa582db6d152bef58bdb7420e829d0
+  sha256: 92ad3eb9822c34fe2a18b9c31933099fd5b72eb8cb6b2550b6c57e9d0bd6d492
 - path: supermicro/supermicro_aggregate/supermicro_aggregate.yaml
   entity: provider_aggregate
   id: supermicro_aggregate
   display_name: Supermicro
   provider: supermicro
   rule_count: 2
-  sha256: b57eed7b8a3e64ff40514215352439bcf5a94a11e30513c0e29ad93e80eb648e
+  sha256: 82831c3924ef2503a62ddc3034005aab8bc22755f3b9eb759f20562df599f925
 - path: synopsys/synopsys/synopsys.yaml
   entity: service
   id: synopsys
   display_name: Synopsys
   provider: synopsys
   rule_count: 2
-  sha256: 2a79776eb8c1e5a1b20c9dcfa650bddc1f8e81b256caec9f3c69eb90539296e9
+  sha256: 9ca6a05e13cdbee3484a3fc354122443149c1c97c1c65d72b7e1e5a072357610
 - path: synopsys/synopsys_aggregate/synopsys_aggregate.yaml
   entity: provider_aggregate
   id: synopsys_aggregate
   display_name: Synopsys
   provider: synopsys
   rule_count: 2
-  sha256: 89990cbeebe4b6bfc00fe0b5533c62ef13f2f10daccd4cedcece440055f26584
+  sha256: d0f63210014b867553969398bc0bd323fad949ca106589d76bf3d000f4753215
 - path: t3go/t3go/t3go.yaml
   entity: service
   id: t3go
   display_name: T3出行
   provider: t3go
   rule_count: 2
-  sha256: c88d57c056797c4925a83cff7a81b366c1bbccb00b56b6af65e8e2954aacd1d7
+  sha256: 7542a66387e0fa692152921ee3955b74149c04f170eaaec52e58c599b728fb97
 - path: t3go/t3go_aggregate/t3go_aggregate.yaml
   entity: provider_aggregate
   id: t3go_aggregate
   display_name: T3出行
   provider: t3go
   rule_count: 2
-  sha256: e4d1f6c10e3ba51016bc5a09f0f806119ccb6b7a959957e269705b72c0455cc2
+  sha256: 55e846c4545f7ef43b23c6219e0e4e5a7be72ccf36f1d90fa30f87f7e49b731d
 - path: take2/take2/take2.yaml
   entity: service
   id: take2
   display_name: Take-Two
   provider: take2
   rule_count: 2
-  sha256: fa422488335406f856f952e377d74a5267461db6ad089274dcdbdd8614f6bdd2
+  sha256: a65fb0089afa6003e7ec876631cdd86db07d64e6958580d6eb862ffb400e1c76
 - path: take2/take2_aggregate/take2_aggregate.yaml
   entity: provider_aggregate
   id: take2_aggregate
   display_name: Take-Two
   provider: take2
   rule_count: 2
-  sha256: 7d6964bbd114b5f6cbae67c7bd445c4cc153ce7e9995879f12e145da20dc3970
+  sha256: 887754ce940661b6795fce4fdd6574c91dbc8c6c473e7dd001626a55e7b4ef7e
 - path: telegram/telegram/telegram.yaml
   entity: service
   id: telegram
   display_name: Telegram
   provider: telegram
   rule_count: 24
-  sha256: 0e851c8a42122829fb5977ef714d50eafc00efd59dad36eafa6e6aa760d85be9
+  sha256: 6b2bd42fafee1990779ce1329e2d2716773db03738c9e5ed77b0bdf1ca9d39aa
 - path: telegram/telegram_aggregate/telegram_aggregate.yaml
   entity: provider_aggregate
   id: telegram_aggregate
   display_name: Telegram
   provider: telegram
   rule_count: 24
-  sha256: 937d416cfc2a25148470705919b06d9a3f4e98e44d85f1255842a2d7bf479198
+  sha256: 49a81cfadf4c5104ab6beca78a19c6d80b16b6a870ea6cf9d36199d78d879bd0
 - path: temu/temu/temu.yaml
   entity: service
   id: temu
   display_name: Temu
   provider: temu
   rule_count: 2
-  sha256: cf7c9ce41de6544255e09a0d9e7d558b53d7bc949b016cf01055ba9661d7da33
+  sha256: 06b50ac719b63c0b34c7e078450f3887d70d5580a25710fef5b3ca17701b167b
 - path: temu/temu_aggregate/temu_aggregate.yaml
   entity: provider_aggregate
   id: temu_aggregate
   display_name: Temu
   provider: temu
   rule_count: 2
-  sha256: b3b530c6fcdc8d957934ad522bc9426be0995ff8d57a8b8fb1139848f1abfc2f
+  sha256: 235747fc3345350b9bc7d20f14f5c7b8edf81f3f8150466f5cb71d43881394a5
 - path: tencent/honorofkings_cn/honorofkings_cn.yaml
   entity: service
   id: honorofkings_cn
   display_name: 王者荣耀（国服）
   provider: tencent
   rule_count: 1
-  sha256: 0cb7207304fe360bce7c7862ce1f606f5b8277c57b0041e5fdf11437c605a630
+  sha256: 9a1f0f6b288e0c6ab05c21e12446bbd03bc2f44267c7a4880bf615e9c1b54a77
 - path: tencent/honorofkings_global/honorofkings_global.yaml
   entity: service
   id: honorofkings_global
   display_name: Honor of Kings Global
   provider: tencent
   rule_count: 2
-  sha256: 435d584905b7e913e29281badac2940136bc684b7834f52bdfedbc8f66d6cf1e
+  sha256: 95aa7e0ae895444f8a34b7cdf5d52243c53e428dda80743660b65bb5dfc4b75a
 - path: tencent/qq/qq.yaml
   entity: service
   id: qq
   display_name: QQ
   provider: tencent
   rule_count: 1
-  sha256: 6e5c439d81b7f9a127a7627b468609bc9d175d607df96d40f84ec894511709ea
+  sha256: ee438ed1cc4786ccc9b36f68a83092a073ff8a18ec1227aee845bb7615a2b3d0
 - path: tencent/qqbrowser/qqbrowser.yaml
   entity: service
   id: qqbrowser
   display_name: QQ Browser
   provider: tencent
   rule_count: 1
-  sha256: bf87b3341eb26abbe267acd5a121515f4cce1e51bf7e9be6ecce959c342372b7
+  sha256: 265f90a54b058a7a308c139cb93b43cb6a8e0792c4038faf5453816a811b7e53
 - path: tencent/qqdoc/qqdoc.yaml
   entity: service
   id: qqdoc
   display_name: 腾讯文档
   provider: tencent
   rule_count: 1
-  sha256: a9f577b647356104f2fb93a85c1fd31cffb503414a491a977ef352c634b3fd8c
+  sha256: a36a1c6074c45f9764004fc09bf64e86b1daea807755b7ebe60fd5ae6c1eb790
 - path: tencent/qqmail/qqmail.yaml
   entity: service
   id: qqmail
   display_name: QQ Mail
   provider: tencent
   rule_count: 1
-  sha256: 06b91caa2b29b29de6d5c53c35206a49b4ed09a99d97a1c282d93f4616ea067a
+  sha256: 3077278478b1c021dae65abe61b7f9937cabcd638222628757d70b77ab43f388
 - path: tencent/qqmusic/qqmusic.yaml
   entity: service
   id: qqmusic
   display_name: QQ Music
   provider: tencent
   rule_count: 1
-  sha256: d161ed5041eb1ca0dc10bb4a0df8c24ec2c0f163d4cc690a90d1f541f72f1759
+  sha256: 247477e7468d92239082c292814ffd3b3aa75757e3e85bc646fc0656d7717673
 - path: tencent/quanmin-k-ge/quanmin-k-ge.yaml
   entity: service
   id: quanmin-k-ge
   display_name: 全民K歌
   provider: tencent
   rule_count: 1
-  sha256: 1259039dcb3500858a9ac547d0d506a0445431154392358c3de244f7ef2054b4
+  sha256: f3b957f698b94f6e311fb10993e7b4252c8e9abcd8013ff9701566af300d67db
 - path: tencent/tencent/tencent.yaml
   entity: provider_aggregate
   id: tencent
   display_name: Tencent
   provider: tencent
   rule_count: 761
-  sha256: c0914ef7ce3b65f02d3c7ed22f4b2da4cbd4820e6526435a90d71d750df1f5c6
+  sha256: 4b5b695d5bebe263482b0c9efcbcee8e21d1d37a63dccfa25b552a1c4e0cb250
 - path: tencent/tencentcloud/tencentcloud.yaml
   entity: service
   id: tencentcloud
   display_name: Tencent Cloud
   provider: tencent
   rule_count: 1
-  sha256: 2ef31f47acdae6ecc0b09c64eca7c04eb1489c28c0fab98ee6ef6165c405bd38
+  sha256: 92a0bc968625fc2c304515e83f981842f5fdbbbb541bef6184fd6988ba5936a8
 - path: tencent/tencentdocs/tencentdocs.yaml
   entity: service
   id: tencentdocs
   display_name: Tencent Docs
   provider: tencent
   rule_count: 1
-  sha256: f24ec19255148136441fae35c329bb986d34118630550b648723afee1c785c9b
+  sha256: 16efbab74577c0a21417e2451aa8540aa9b4bc6535ad5f580c25ce50f6f0ad03
 - path: tencent/tencentmeeting/tencentmeeting.yaml
   entity: service
   id: tencentmeeting
   display_name: Tencent Meeting
   provider: tencent
   rule_count: 3
-  sha256: 528b2c215bea73180f627b711ceb8c44b2a1f0b0c0ac11a96e5dd54c8e825fa8
+  sha256: 3463d6a68bad19a62e1de6af38fe015158c4656f0e1da35ca6fc1d1a18807c66
 - path: tencent/tencentvideo/tencentvideo.yaml
   entity: service
   id: tencentvideo
   display_name: Tencent Video
   provider: tencent
   rule_count: 17
-  sha256: 386f56eb75b08c9c5cd48ef07bff6b291cee00b8b0785f368af0beca84773c7f
+  sha256: 5842ad8106b24575e0cae6e6f6fb45c7721d85a3d61940a719c6731143303ed2
 - path: tencent/wechat/wechat.yaml
   entity: service
   id: wechat
   display_name: WeChat
   provider: tencent
   rule_count: 28
-  sha256: 32445b66273f7301745045c22e1b4c8c7a255b0c49fe6172aaa19b05578421ae
+  sha256: 663e55a061c1822c278800806a77a48d4e0848f98af2eef747ca661d0042a951
 - path: tencent/wecom/wecom.yaml
   entity: service
   id: wecom
   display_name: WeCom
   provider: tencent
   rule_count: 3
-  sha256: e36766fb8d29a09b196bb91609cbf7a25253f20800292e1638bd6e3b1ab12764
+  sha256: 11cc02a9433157e089a77c761481292ec1daccf9750ff9c96d28b62073c90fb7
 - path: tencent/wegame/wegame.yaml
   entity: service
   id: wegame
   display_name: WeGame
   provider: tencent
   rule_count: 2
-  sha256: d66c8cd35015540ba045eb71842fd60ca761a8af4fb91e132da51eae5fe7a549
+  sha256: a37558284776756fc380e24de51ab4935ba84aacc4be703e6223f4c91b29e5e8
 - path: tencent/wetv/wetv.yaml
   entity: service
   id: wetv
   display_name: WeTV
   provider: tencent
   rule_count: 2
-  sha256: d9d3056317a08ad37cb5d9bb44da37f9bcc2ef85906f5f28f91297544706379e
+  sha256: 34f50dcafe8e612876e22fa9009b590c2523d5593ca3046773c8f23c25b865d2
 - path: tesla/tesla/tesla.yaml
   entity: service
   id: tesla
   display_name: Tesla
   provider: tesla
   rule_count: 2
-  sha256: 0f2292564b43d99f734ee1af4e7f06110980daddbf67735f35137c24e5d39305
+  sha256: 5e124927adbbd6cf0083481337f509b4ea38ea536764ba53d1c21e76fb7a4a5e
 - path: tesla/tesla_aggregate/tesla_aggregate.yaml
   entity: provider_aggregate
   id: tesla_aggregate
   display_name: Tesla
   provider: tesla
   rule_count: 2
-  sha256: 756b206988ce2933016bba84e7b7994198e51c104e35a1e88c5e363d9b3288cd
+  sha256: a809a847e7e7b256b4a0a811bd6100d1b4839bd0f234a000263d6c9249505c74
 - path: ti/ti/ti.yaml
   entity: service
   id: ti
   display_name: Texas Instruments
   provider: ti
   rule_count: 2
-  sha256: 438bbfaccc375733dc0e2d93a8a955929ffcd025adbd1501562ee10245a88d96
+  sha256: 90fde100dd370b5baf273d824f097849de5ed6ae47f7509d6f23dad60070d3c3
 - path: ti/ti_aggregate/ti_aggregate.yaml
   entity: provider_aggregate
   id: ti_aggregate
   display_name: Texas Instruments
   provider: ti
   rule_count: 2
-  sha256: 9ac66bb772139fd4b276e6a94f6d858ccf84f46a416e8b53085712200bc01d80
+  sha256: 5cb323e62561e2ed3ca565c27e3c79ed625816a8535e0b5740c79186399cfbfa
 - path: tidal/tidal/tidal.yaml
   entity: service
   id: tidal
   display_name: TIDAL
   provider: tidal
   rule_count: 3
-  sha256: f7af4274e1a60bace7c2c0636ad925234953e72430c522c929935871660828e5
+  sha256: 21b164fea9d5b1435881b28edfd667b095e97f3f1b677ba74f160b11b00af387
 - path: tidal/tidal_aggregate/tidal_aggregate.yaml
   entity: provider_aggregate
   id: tidal_aggregate
   display_name: TIDAL
   provider: tidal
   rule_count: 3
-  sha256: 35e1e3a2ba129b3965b0f241ec3237259d08653f8206902096ff94a768466f35
+  sha256: fa0a38a841cc80bd3082a3eed36f37abf11e57e86f58c89c4a5b4a1084f4e041
 - path: tongcheng/tongcheng/tongcheng.yaml
   entity: service
   id: tongcheng
   display_name: Tongcheng
   provider: tongcheng
   rule_count: 2
-  sha256: 8c9655fd3007f5a777ca629b5db743a0f0cca834f3cb65a0e37aaad09f028eb5
+  sha256: 16bbcc90905aab09e62cab71d65f4f862e480ee22ad03f97b1d4c4a47e941046
 - path: tongcheng/tongcheng_aggregate/tongcheng_aggregate.yaml
   entity: provider_aggregate
   id: tongcheng_aggregate
   display_name: Tongcheng
   provider: tongcheng
   rule_count: 2
-  sha256: 340c2cc890cbf05e66938150efeb4174b511055d8b4b24a720db38cb27350700
+  sha256: 5d1949289f62559c9ac2f983e8998962780bd9261c3fb5c7d672e2b7788cbe9d
 - path: tonghuashun/tonghuashun/tonghuashun.yaml
   entity: service
   id: tonghuashun
   display_name: 同花顺
   provider: tonghuashun
   rule_count: 2
-  sha256: 774b12fced3412c1afa47e26e2d61306ec9ffe728448a79f098f30889738e3d9
+  sha256: 46ca35438546c28e3544791c018eb7d144ff8b34cf6f4e9fb15695f3c02f613f
 - path: tonghuashun/tonghuashun_aggregate/tonghuashun_aggregate.yaml
   entity: provider_aggregate
   id: tonghuashun_aggregate
   display_name: 同花顺
   provider: tonghuashun
   rule_count: 2
-  sha256: 016c2b0afc4324580cbd6d17650fc288c9e361aed5b46bea3b25d70793e180d9
+  sha256: 394b1b852710977e8e6c204f1ee700bb18f4401d309ae5d900ae9a6d52b7a0eb
 - path: transsion/transsion/transsion.yaml
   entity: service
   id: transsion
   display_name: 传音
   provider: transsion
   rule_count: 2
-  sha256: 324000a415cf9a03e060b48d89a2aaa3d0eaa9b9e1d05fa62f2060bdb743b5c0
+  sha256: da80e7b1565bf3bb2807b177257af2b6609e68c00db2ac0f286a6df259135868
 - path: transsion/transsion_aggregate/transsion_aggregate.yaml
   entity: provider_aggregate
   id: transsion_aggregate
   display_name: 传音
   provider: transsion
   rule_count: 2
-  sha256: 8628cd69ada2ceeb92260d3147f4e249fcb414467e3c166c91169b1392538daf
+  sha256: a0ac48cc50fd69204ab179ed9b803e5dda3505ce35d2e0f0cb7d593bddceb097
 - path: tsmc/tsmc/tsmc.yaml
   entity: service
   id: tsmc
   display_name: TSMC
   provider: tsmc
   rule_count: 2
-  sha256: fab51adebf85fb8bce701c093b5a88ef53364534bc88e15369a9b65e1822404c
+  sha256: 419fe2040dc8a52cb41eaebdbc2e7d60963daae94a97242de20e041d4d72d5bf
 - path: tsmc/tsmc_aggregate/tsmc_aggregate.yaml
   entity: provider_aggregate
   id: tsmc_aggregate
   display_name: TSMC
   provider: tsmc
   rule_count: 2
-  sha256: 315a60d5c039b9c6ec19e7f3b4f2b46f5a47a600585d8758ca1071a8e2eee5f7
+  sha256: 0bb7f191d0d5180442784fbfdb0a3319b9e1aff3e82c61547204d8df2010c7d6
 - path: tuya/tuya/tuya.yaml
   entity: service
   id: tuya
   display_name: 涂鸦智能
   provider: tuya
   rule_count: 2
-  sha256: dcf365c991926eafaa14b4af3cd6627a0f88ab15a2c014cf75ca5a7cd1e24c81
+  sha256: c204063acceba6f59af88221dbd2ad8cc886d5c73d24dada6b844cbd52a3c924
 - path: tuya/tuya_aggregate/tuya_aggregate.yaml
   entity: provider_aggregate
   id: tuya_aggregate
   display_name: 涂鸦智能
   provider: tuya
   rule_count: 2
-  sha256: fc3a297dec6095c78d62f1f54558c8dbe29ac3c210f7eedbbf3cb1c2aa79420a
+  sha256: ef83c8f0794e4a91467f5fbfd3e74be62d62b6a4149b130fbb71cf381f4a63c7
 - path: twilio/twilio/twilio.yaml
   entity: service
   id: twilio
   display_name: Twilio
   provider: twilio
   rule_count: 2
-  sha256: ede0e1662eae3d629c8f6927727d4d0aa44f436b0f9caf5b2958369cf442c226
+  sha256: 35f61d7dd7d97189551b6f70ceed489d0902acd8084d7781c7a913763d955776
 - path: twilio/twilio_aggregate/twilio_aggregate.yaml
   entity: provider_aggregate
   id: twilio_aggregate
   display_name: Twilio
   provider: twilio
   rule_count: 2
-  sha256: e73091ba2c9c6e6b873d314d1fc77abb8af905a88c492227da86a2eb975c0791
+  sha256: 5af91d730906d02bbbbc70335e9856c19b9ef77865051313b465c6cffca0f866
 - path: twitter/twitter/twitter.yaml
   entity: service
   id: twitter
   display_name: Twitter
   provider: twitter
   rule_count: 34
-  sha256: a74477fbd24107a56eaa7dc05a998eb73da33b922f28ed591ac64c613f5ecb0f
+  sha256: 64655478edd6f196f42147ba4e86d845a31297f69f7293595207ee1a18d6f7b3
 - path: twitter/twitter_aggregate/twitter_aggregate.yaml
   entity: provider_aggregate
   id: twitter_aggregate
   display_name: Twitter
   provider: twitter
   rule_count: 34
-  sha256: 92df8d05fa97f2191471e39c9f423148fdc5c5c696f48a3c09c003673e5f5c4d
+  sha256: a729cc478f8f521b765ab68a5f15dcb9730cd35941662ca347e82e1a4be3858c
 - path: uber/uber/uber.yaml
   entity: service
   id: uber
   display_name: Uber
   provider: uber
   rule_count: 3
-  sha256: 768f96295ac3dcdab76cd2ad2ff10893213d90017953c7ae8bb7e19da4b7732f
+  sha256: 2b3e75517f6ca61185b4ed4b7ed9e858037489a09c43afc781cc19f2bb6e2eeb
 - path: uber/uber_aggregate/uber_aggregate.yaml
   entity: provider_aggregate
   id: uber_aggregate
   display_name: Uber
   provider: uber
   rule_count: 3
-  sha256: d3a0a53773bac43af4a134eeab365773f39fa98c0fe7ba1be36a986292f37142
+  sha256: f3f30d696ed30ae1f37e9c9c1dfdcbee7c165e1c10b7b19a56f2d70dd232a764
 - path: ubisoft/ubisoft/ubisoft.yaml
   entity: service
   id: ubisoft
   display_name: Ubisoft
   provider: ubisoft
   rule_count: 1
-  sha256: ed9ceac0ab14486a7e330c31f15119e2643df7da9a23fcf819a00c270bcb0ded
+  sha256: 548f69b9baed9c417628137054b6922506bad2460eb5b250ec22b27e7658b3d8
 - path: ubisoft/ubisoft_aggregate/ubisoft_aggregate.yaml
   entity: provider_aggregate
   id: ubisoft_aggregate
   display_name: Ubisoft
   provider: ubisoft
   rule_count: 1
-  sha256: 71633883e75507a4b45a3f5a55575c6661e50cb72bce53099f9697598c261861
+  sha256: a2fd879fd79c0f53e920bf8a1c410acf78b08163097746cb3a9512b24be8600d
 - path: umc/umc/umc.yaml
   entity: service
   id: umc
   display_name: UMC
   provider: umc
   rule_count: 2
-  sha256: 6eabf771859039493b59412a3c3e5af34751295ac7ae0683e77b85d7a0ae2d33
+  sha256: 642e7ea79526775f7eaa5a90a09f8464b62e87c5924a48487f92a6b54c0356ae
 - path: umc/umc_aggregate/umc_aggregate.yaml
   entity: provider_aggregate
   id: umc_aggregate
   display_name: UMC
   provider: umc
   rule_count: 2
-  sha256: 24c01741d264b902026dabeb0e8abb1fffe9027a533a59cac5e2f4d9a523cdbe
+  sha256: 500333740aed2a993b7315e143172affa9f146dbe998d96d2ac01d4b795d7875
 - path: unionpay/unionpay/unionpay.yaml
   entity: service
   id: unionpay
   display_name: UnionPay
   provider: unionpay
   rule_count: 16
-  sha256: 3237a2b4236ce3663787bce556a3d815266f3926a809b92df2e1ec5722d1cc7b
+  sha256: 61b857da6c0161d950b9de768a500c29a6925df5f12ad8ed53a76ae131553c34
 - path: unionpay/unionpay_aggregate/unionpay_aggregate.yaml
   entity: provider_aggregate
   id: unionpay_aggregate
   display_name: UnionPay
   provider: unionpay
   rule_count: 16
-  sha256: 731514afd4f15ffa3760314b14096154f1e296466270d3884c815a4648acf301
+  sha256: 834d7cd415a116e735d584f45071e55ca346a556609d674e9267cdc70d67a5a4
 - path: unity/unity/unity.yaml
   entity: service
   id: unity
   display_name: Unity
   provider: unity
   rule_count: 2
-  sha256: 73e17eb521b9fd46f697e3c934c55c55367eb27161b6b266eed8e79558413111
+  sha256: 3d2d3fadba1f4dba5e23c0a2d076661f02300fd7d680cb9e95adde4e053628ed
 - path: unity/unity_aggregate/unity_aggregate.yaml
   entity: provider_aggregate
   id: unity_aggregate
   display_name: Unity
   provider: unity
   rule_count: 2
-  sha256: 1cea8326d05490a4fb27736c91115bba160e7f20739c9ba39fff04535f48d2a5
+  sha256: 8fd2bd0be9d8f063cd19bbca8fc600dd234abb095a73f6b0dcc5838d55bea646
 - path: vercel/vercel/vercel.yaml
   entity: service
   id: vercel
   display_name: Vercel
   provider: vercel
   rule_count: 27
-  sha256: 382c47876524addbe41ea037080470b81a81ef0f63d917596dc514eb70c2830e
+  sha256: b0c36406cd5e2036f1158b4d42be0151ccc91731fc71780d022dde2477dd0391
 - path: vercel/vercel_aggregate/vercel_aggregate.yaml
   entity: provider_aggregate
   id: vercel_aggregate
   display_name: Vercel
   provider: vercel
   rule_count: 27
-  sha256: 22e053f1b165376475e9c697fac2e057f86eda6c57bfcb24a26e626a12f456a6
+  sha256: a02c72d662a83deafbb393d22b1c98bbd9c48f249a8b2a68ceee849002874213
 - path: vipshop/vipshop/vipshop.yaml
   entity: service
   id: vipshop
   display_name: 唯品会
   provider: vipshop
   rule_count: 2
-  sha256: fd4935770dfa3809322cbc4cabb8c284bff452265237e6a9787c6b1c2dd6dd2a
+  sha256: 8cbced672c1b060accbebf5845ad0b75332e5b1ac1a885504e93931e639b3d4b
 - path: vipshop/vipshop_aggregate/vipshop_aggregate.yaml
   entity: provider_aggregate
   id: vipshop_aggregate
   display_name: 唯品会
   provider: vipshop
   rule_count: 2
-  sha256: 2e363af4fedc58a41f4c4770d87a70c5ca2968e73e502ded2f813f1f86a4cdc0
+  sha256: baa17ce184a7437c040f54fa0d05e7df38e9555004319d5d9355fa2721e0e014
 - path: vivo/vivo/vivo.yaml
   entity: service
   id: vivo
   display_name: vivo
   provider: vivo
   rule_count: 14
-  sha256: e0ac185ab2fcc6eb02c1bd29c56539d4979eb53f4a1b473cdcee3faa871b25a1
+  sha256: 30213d6738d8071398ee96bbe0ce44d70c1271ebb379a9602ee7eed0d7e47be4
 - path: vivo/vivo_aggregate/vivo_aggregate.yaml
   entity: provider_aggregate
   id: vivo_aggregate
   display_name: vivo
   provider: vivo
   rule_count: 14
-  sha256: e7e80c098650adf6c8e352eeb45c8000d0ae409aa8f9e2d05d431ef91cc80160
+  sha256: 0b2a598013b4ebf259ffef6d33807cdecd427a9a8d9d2039bcd3b00c279302d5
 - path: walmart/walmart/walmart.yaml
   entity: service
   id: walmart
   display_name: Walmart
   provider: walmart
   rule_count: 10
-  sha256: ad8f96c9daa6fd4658f6b5cb5d2010484e2275f0d1c7de988bfb02c42817f239
+  sha256: d5098f7a47de99136093d8eb1fac19fd6d371729edd4b4b8cba5ead05e43e066
 - path: walmart/walmart_aggregate/walmart_aggregate.yaml
   entity: provider_aggregate
   id: walmart_aggregate
   display_name: Walmart
   provider: walmart
   rule_count: 10
-  sha256: 9cb26d9e95ede28995868bb6d28a1f3f8d7d9c7fc3da637feb79bf473d9bb700
+  sha256: 5c66c76c9aed3babab1af78fd7f6c6755dead4998801cf0072685a8ea08a14a0
 - path: wangsu/wangsu/wangsu.yaml
   entity: service
   id: wangsu
   display_name: 网宿科技
   provider: wangsu
   rule_count: 2
-  sha256: af4b40598413c16f78eb56f8d47aa67c34af351370d0efd2f88865fec8497730
+  sha256: fa2cc40ebd8aab8e0911dba9e3b87e6c8be04af8985d1e2ed2425222cf9e64be
 - path: wangsu/wangsu_aggregate/wangsu_aggregate.yaml
   entity: provider_aggregate
   id: wangsu_aggregate
   display_name: 网宿科技
   provider: wangsu
   rule_count: 2
-  sha256: 0d76a8112ef18f4de7b28ea14f010885d58968d968bfbd6b17b722561d2c8983
+  sha256: a50bea186b88562359580d045967b6700dee8c57ebbc0c58824216f575cb7007
 - path: wanmei/wanmei/wanmei.yaml
   entity: service
   id: wanmei
   display_name: 完美世界
   provider: wanmei
   rule_count: 2
-  sha256: 312b110dbca19b4ad830ff6b299b61223080d7a9bd8a3f5409d32e0fc9e0265b
+  sha256: fae38c02fee22b8b66a998c63e483f8e994aa4833f0b47e3b1fe9222a778f8e5
 - path: wanmei/wanmei_aggregate/wanmei_aggregate.yaml
   entity: provider_aggregate
   id: wanmei_aggregate
   display_name: 完美世界
   provider: wanmei
   rule_count: 2
-  sha256: 00ba9227fa97f0d8edc3d6b49a33bbc655919fdbfef9a2e6151a637f91655f22
+  sha256: acf5d1199c93deab490466b5e65f58c39c261f94cadbffa794c11bb68d468c68
 - path: weibo/weibo/weibo.yaml
   entity: service
   id: weibo
   display_name: Weibo
   provider: weibo
   rule_count: 4
-  sha256: e670b33bb0571b6ec9ed8c424c80bd5faed553958c5182a9fe3efefff4884fc0
+  sha256: fa9f93adf32ec76d846869f65726ca7bb1b5b98ebfa0321e321c0b6ce343938a
 - path: weibo/weibo_aggregate/weibo_aggregate.yaml
   entity: provider_aggregate
   id: weibo_aggregate
   display_name: Weibo
   provider: weibo
   rule_count: 4
-  sha256: 4e335304942d1aba84cea0cd03da4f406f83ebce9e22b4f3becde579b931f0b6
+  sha256: aca39414d47ee2d931aefc953c5aab7a8483ffe9b3d775b3f0b5e65e9333d17a
 - path: wikimedia/wikimedia_aggregate/wikimedia_aggregate.yaml
   entity: provider_aggregate
   id: wikimedia_aggregate
   display_name: Wikimedia
   provider: wikimedia
   rule_count: 12
-  sha256: 17ed8af6e0fa5970a7ab33ab4e440999db880762ad4163947d745fa2f8002db6
+  sha256: 1cbcdb67d4c7695e7fd3a60ddc4f817bcc532571dd04e5052cfb08d20f5c8950
 - path: wikimedia/wikipedia/wikipedia.yaml
   entity: service
   id: wikipedia
   display_name: Wikipedia
   provider: wikimedia
   rule_count: 12
-  sha256: 046701892fe6b5c7055b130d5db01bd22ee95e8bc482e7604918cd5bd379e650
+  sha256: 75693011dcd46194d590dbb4e736a03038eb1693dbedfd0af35da74827568fba
 - path: wise/wise/wise.yaml
   entity: service
   id: wise
   display_name: Wise
   provider: wise
   rule_count: 2
-  sha256: 89f90a8e78e315a93e00d6abe21c5332542644bbbca59c29678f072ff82a1de2
+  sha256: 6a7ed7bc2e3ef4519458dc14f7ac7d64a00c994bbe45c4e9cd235d7473a1bc65
 - path: wise/wise_aggregate/wise_aggregate.yaml
   entity: provider_aggregate
   id: wise_aggregate
   display_name: Wise
   provider: wise
   rule_count: 2
-  sha256: e952dc7adcac1c5b40567fb2951fee1ac22d2172f074c16ea15a48e1034bb81e
+  sha256: 30bbcd1b401a2c2690597d404de591ef92bf97ae93c4dec381d94ef9739d84e1
 - path: workday/workday/workday.yaml
   entity: service
   id: workday
   display_name: Workday
   provider: workday
   rule_count: 2
-  sha256: e03903f3db3e2035ee4a2118c72dbd3b301fe5358ec984ee18095aac2ccfab9a
+  sha256: 8d8045b594794740397b033a2388b6a6f575898603ab74d58286336b1d9cb3bb
 - path: workday/workday_aggregate/workday_aggregate.yaml
   entity: provider_aggregate
   id: workday_aggregate
   display_name: Workday
   provider: workday
   rule_count: 2
-  sha256: c332cf8cfdc373e31b448ffe737caa6e9af48c20a4e52a59b5b35851b65244c8
+  sha256: 03a229ad813ea833ab4466c0158bee7aea2e71cd75669a51d70f89c9c8d2604a
 - path: woyun/woyun/woyun.yaml
   entity: service
   id: woyun
   display_name: 联通云
   provider: woyun
   rule_count: 2
-  sha256: a01b24ef280068c56191b945aafbf2c07690d1e129e556dafe9ecdd127b34fe3
+  sha256: 81a170ff34d5acf4a08f8e9962128ae884e0cd01847ef483f48cae6daf8ed77a
 - path: woyun/woyun_aggregate/woyun_aggregate.yaml
   entity: provider_aggregate
   id: woyun_aggregate
   display_name: 联通云
   provider: woyun
   rule_count: 2
-  sha256: 9443995fb43a60feb02d82921860a81d0c25f3aa83aa47e30a93210a6acd0921
+  sha256: 029bffb10ebae098c2ed793d3b7dd7f8fef7a5b859f4fd2c5bf5aaa795ed523f
 - path: wuba/wuba/wuba.yaml
   entity: service
   id: wuba
   display_name: 58同城
   provider: wuba
   rule_count: 2
-  sha256: 21fb3c10f4b4b430a7969c96a5f592ecc3caab86d73879e65383c1729b811ce2
+  sha256: 40b226f85a48191ca0d5df81059b36f4b863953dc76ee590386126a7aafb3333
 - path: wuba/wuba_aggregate/wuba_aggregate.yaml
   entity: provider_aggregate
   id: wuba_aggregate
   display_name: 58同城
   provider: wuba
   rule_count: 2
-  sha256: b4de44823ba1fac357206555124a509ca566c13933e887909c807bb7d64e7563
+  sha256: d1a52475e77762432915e159ce7e8385754aa38c8839d6c43e5eebb8d3735fe9
 - path: xai/xai-grok/xai-grok.yaml
   entity: service
   id: xai-grok
   display_name: Grok
   provider: xai
   rule_count: 1
-  sha256: c493fc7b7274c7192d0a750de693d23e11a83fc00a5e4e8199b2690cebde5b7b
+  sha256: 7ccc4eb93b6a52260f41e669027d9d52844dbd8fdf53a70b91dcb8ba5ace5d68
 - path: xai/xai/xai.yaml
   entity: provider_aggregate
   id: xai
   display_name: xAI
   provider: xai
   rule_count: 5
-  sha256: 688f1f527c1b81f4ed9f69ae50458c8cf3c92b86be00e0af2c5072fd26aee130
+  sha256: fff2f5b6f15a1d0005ba15745c8a04f6587f67b726c110a7789ce26000a938ad
 - path: xgimi/xgimi/xgimi.yaml
   entity: service
   id: xgimi
   display_name: 极米
   provider: xgimi
   rule_count: 2
-  sha256: 633b367ca6e28ce3b016c65019e1d33226d6598d780de7ca255687b78ee6cbc1
+  sha256: 15c9de32483fe6d85b1f2adc03f32fbfb05258617ababb59d9d90ce667620fd3
 - path: xgimi/xgimi_aggregate/xgimi_aggregate.yaml
   entity: provider_aggregate
   id: xgimi_aggregate
   display_name: 极米
   provider: xgimi
   rule_count: 2
-  sha256: d894fdcb66fb3b6ff2c6d404164d379e430b2e06650ec3187f0ffecf379488d0
+  sha256: 07cacccc8aa2ce7c500f83301f875f0a7796d19b1e15fa25da85e81dbadf07ee
 - path: xiaohongshu/xiaohongshu/xiaohongshu.yaml
   entity: service
   id: xiaohongshu
   display_name: Xiaohongshu
   provider: xiaohongshu
   rule_count: 4
-  sha256: 668dfd660651c75d0938ca8b2af632d660da34a9ee35e4b599dfc61f3cf70993
+  sha256: 7de85b0116d1657864a709147e9be28de4cce4917ec6a43b2ff344f2386df800
 - path: xiaohongshu/xiaohongshu_aggregate/xiaohongshu_aggregate.yaml
   entity: provider_aggregate
   id: xiaohongshu_aggregate
   display_name: Xiaohongshu
   provider: xiaohongshu
   rule_count: 4
-  sha256: 6df2656a1b3d35ee2af9d792cf239cc409d746fdcfa2978eeb406722f84a52df
+  sha256: 40c2968f6a69b9b5aa7e18d70aaf4f6aa34221a130ee57821d13a993ca7bdec7
 - path: xiaomi/getapps/getapps.yaml
   entity: service
   id: getapps
   display_name: GetApps
   provider: xiaomi
   rule_count: 1
-  sha256: a4f72ee5e41cb10b7708958927623a20997d3878efbcafc8257a257d094e52d0
+  sha256: bc5a1d362e35bdd5aac227ded661d4754376abe5620ac697360ce0b89994e04f
 - path: xiaomi/mi-cloud/mi-cloud.yaml
   entity: service
   id: mi-cloud
   display_name: Mi Cloud
   provider: xiaomi
   rule_count: 1
-  sha256: fab5372b7efcba095685c662e0e00c242afc4888d46b080b6470399dd3232223
+  sha256: a259bf789e8c0da8e7058f2cc3a442f54fa92214cd9fc86ce2739eb32617a71d
 - path: xiaomi/mihome/mihome.yaml
   entity: service
   id: mihome
   display_name: 米家
   provider: xiaomi
   rule_count: 1
-  sha256: 53f1e6270ff6d43bfddec0dca3fd3253904e3fd847168b001293f02abdb45697
+  sha256: 3adf3a1a11c2009e6ab0c0d8ae07ccf650314bb4c78deb965f84dd80733e1ba0
 - path: xiaomi/xiaomi/xiaomi.yaml
   entity: provider_aggregate
   id: xiaomi
   display_name: Xiaomi
   provider: xiaomi
   rule_count: 162
-  sha256: 9e43cf0407295ebd2157cd09354bc0e39df69bf36bb51775af23858530a7e8af
+  sha256: 2ed3b1b73ee90f34cf546861a1b17e8178af6c752a173929941c261395947243
 - path: ximalaya/ximalaya/ximalaya.yaml
   entity: service
   id: ximalaya
   display_name: Ximalaya
   provider: ximalaya
   rule_count: 5
-  sha256: e6e13a473d58b864da2ceaf55d63728bed807f51626d7a45a460f54dcb0492e9
+  sha256: bd0472d6f510c4ac7e833d3f12153f66d8654c7ac9022b7cbd620e7023442ec6
 - path: ximalaya/ximalaya_aggregate/ximalaya_aggregate.yaml
   entity: provider_aggregate
   id: ximalaya_aggregate
   display_name: Ximalaya
   provider: ximalaya
   rule_count: 5
-  sha256: d4a43b0f895584ab95d27ad2b44255ce25d268b7f06e923a846d474a6116d4f6
+  sha256: 6956a0b5a9496c3885c2c2fbe15600167b7623be79997d9674282a61d24e6782
 - path: xunlei/xunlei/xunlei.yaml
   entity: service
   id: xunlei
   display_name: 迅雷
   provider: xunlei
   rule_count: 2
-  sha256: 153167f233ec067ea602435ce90ea3be833ed36f7822d3cb7de9c9465287ba21
+  sha256: 5b612fbb897bf7e02ae362dc1c5db6d8bf80597f5b46e0b1489acb79a582fde0
 - path: xunlei/xunlei_aggregate/xunlei_aggregate.yaml
   entity: provider_aggregate
   id: xunlei_aggregate
   display_name: 迅雷
   provider: xunlei
   rule_count: 2
-  sha256: 4c00962ee2513cb7c3503ab285de8d777ffd2d55347191affaae1e21df5d38ed
+  sha256: 095cc844518f5621e780f118198b7b303ae2b4e3009681c44621f6fa45d91826
 - path: yi/yi/yi.yaml
   entity: service
   id: yi
   display_name: 零一万物
   provider: yi
   rule_count: 2
-  sha256: 3669dda234ac42693357610ee8ee74689892d2362f4b0e5a17d1769b1fc96788
+  sha256: 41ba177cc5a26d14303734419312f6e5cfe253c90c0a76a1352a383832bb9507
 - path: yi/yi_aggregate/yi_aggregate.yaml
   entity: provider_aggregate
   id: yi_aggregate
   display_name: 零一万物
   provider: yi
   rule_count: 2
-  sha256: da50107129121e4e5265d133c803617f4c132177788810b174e343af590b1eff
+  sha256: fd3fb86685ecf8b6a7d70b3d8fd9c45bc13f5732bd7e135bec65cbd1e0e9b40a
 - path: yonyou/yonyou/yonyou.yaml
   entity: service
   id: yonyou
   display_name: 用友
   provider: yonyou
   rule_count: 2
-  sha256: 03f4df81734ed930d6281adc7d083c0061b7a184a2a58ebb29a83073a81a14cf
+  sha256: 0c8ad5299d6d030e6a375c9805b8e009aa917809dce8fea708e9a64c8296bab3
 - path: yonyou/yonyou_aggregate/yonyou_aggregate.yaml
   entity: provider_aggregate
   id: yonyou_aggregate
   display_name: 用友
   provider: yonyou
   rule_count: 2
-  sha256: 69b515c43d038fa3e1814242f3a54d4bf0e48780eae0b039c3a382b865036236
+  sha256: c0d524c9458a8c40b1c92a1088badd93e75f2c57808d61ed6ac5ef56d118e359
 - path: zhaopin/zhaopin/zhaopin.yaml
   entity: service
   id: zhaopin
   display_name: 智联招聘
   provider: zhaopin
   rule_count: 2
-  sha256: eac890c0db06c0e9550c1614c5a9c0f1ed6970dc45113edac5a0acb2f4c790e2
+  sha256: cf08f4e8a5cebfc7fc963785e4b36d17988ef9c073cac68e464cf46b039728bc
 - path: zhaopin/zhaopin_aggregate/zhaopin_aggregate.yaml
   entity: provider_aggregate
   id: zhaopin_aggregate
   display_name: 智联招聘
   provider: zhaopin
   rule_count: 2
-  sha256: 22faa2b8e7d93dc222578f6296f4655939d553f580d6eb7ae41c527f46411b36
+  sha256: d84af9a217487aea5fdf44cb24e9f929533e0a9c8a995156bef273446d1fdbb4
 - path: zhihu/zhihu/zhihu.yaml
   entity: service
   id: zhihu
   display_name: Zhihu
   provider: zhihu
   rule_count: 7
-  sha256: 460c7c71928429a578ff61d7e05cb8ac3562c1a6c4ea2bce798c557df2c934d3
+  sha256: 989d92064d2aa5127883c821e6e2630662640cab3a999d4e2a911a0d170153e5
 - path: zhihu/zhihu_aggregate/zhihu_aggregate.yaml
   entity: provider_aggregate
   id: zhihu_aggregate
   display_name: Zhihu
   provider: zhihu
   rule_count: 7
-  sha256: e13aba10dc9b9ed13cfa25243d401ca35653a61ccfacf051b8dc2a8c699bed81
+  sha256: fffcd884e493075a571077ed9de5a9e906a3361c7f14f501e27fafede7da302c
 - path: zhipin/zhipin/zhipin.yaml
   entity: service
   id: zhipin
   display_name: BOSS直聘
   provider: zhipin
   rule_count: 2
-  sha256: 2a1bb5f9b61fe21baacc61b69bd23629ca1b6d49f94384fb5e22712441153875
+  sha256: 254a88b1690ef0acab2d19168c3961aeae0b59a0db7431dd53d53e649ed40ae6
 - path: zhipin/zhipin_aggregate/zhipin_aggregate.yaml
   entity: provider_aggregate
   id: zhipin_aggregate
   display_name: BOSS直聘
   provider: zhipin
   rule_count: 2
-  sha256: aa114f1fb6b4345d289e841170172a2f46d6a70f0e9ad92a07f52fcbb05481e4
+  sha256: 8715af10c53b28c3a44dedd2bc4a7065f1348482d1a436fa2a82345d2401ed8b
 - path: zhipu/zhipu/zhipu.yaml
   entity: service
   id: zhipu
   display_name: 智谱AI
   provider: zhipu
   rule_count: 3
-  sha256: 4d15baf469a7c641fadfca8c6b0ca0975c6a40bb52a2f5f4e14bdcb4a68e776f
+  sha256: d3b20c05a5e04a341dab090e6ad822eb624e500fa82273bc4ae4523d1c56ce80
 - path: zhipu/zhipu_aggregate/zhipu_aggregate.yaml
   entity: provider_aggregate
   id: zhipu_aggregate
   display_name: 智谱AI
   provider: zhipu
   rule_count: 3
-  sha256: 83b5e6b96bec0b738efb184d07aa06351916ba3f8d2518fb674b891521fda789
+  sha256: 05a06cbfc4470deceaae4ff89551b0989afb4a524551b2558cdde2ff4c134627
 - path: zoom/zoom/zoom.yaml
   entity: service
   id: zoom
   display_name: Zoom
   provider: zoom
   rule_count: 3
-  sha256: e5558ed3819261c9f2d4711bb069e27caa08378fba782686116705550821689f
+  sha256: 8b71bbd40a3f8ed22570331117f0a296572361af54fcf40796994d0cfd01351b
 - path: zoom/zoom_aggregate/zoom_aggregate.yaml
   entity: provider_aggregate
   id: zoom_aggregate
   display_name: Zoom
   provider: zoom
   rule_count: 3
-  sha256: c045e1a73881ccc191accb21851f304b81aa770cca12990bcd372396af4bc862
+  sha256: 66e9707de0f01bd2e5b9b065cf4d26f6ed2bfbebee9459254c56ce99ad473a9c
 - path: zte/zte/zte.yaml
   entity: service
   id: zte
   display_name: ZTE
   provider: zte
   rule_count: 2
-  sha256: 0a1d9362c7279817ff1c71c06c3771e3fc0cfb61ba1f049743b52f232ef168d4
+  sha256: 071f8d98a07590a4d6061d85368d8576443a8a240bb1c608d3208f7b2fc4bd70
 - path: zte/zte_aggregate/zte_aggregate.yaml
   entity: provider_aggregate
   id: zte_aggregate
   display_name: ZTE
   provider: zte
   rule_count: 2
-  sha256: 6ec0fda956a769de032184ff8332cef665969c11bc09c523f41c12a899aadcbc
+  sha256: 5551f84d05900f52024c808b891c36e61973799f21baadbaeea4637935bdebf4

@@ -4,9 +4,9 @@ entity: provider_aggregate
 id: beike_aggregate
 display_name: 贝壳
 generated_from:
-  run_id: 20261203T053437352311Z-run
+  run_id: 20261203T214529898493Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: 43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436
+  ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
 stats:
   total: 2
   by_type:
