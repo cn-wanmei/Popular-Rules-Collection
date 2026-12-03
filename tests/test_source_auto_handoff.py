@@ -124,6 +124,11 @@ def test_handoff_workflow_propagates_python_pipeline_failures() -> None:
         ".github/workflows/source-auto-handoff.yml",
     } <= set(push.get("paths", []))
 
+    assert triggers.get("schedule", []) == [{"cron": "7,22,37,52 * * * *"}]
+    concurrency = workflow["concurrency"]
+    assert concurrency["group"] == "source-auto-handoff-main"
+    assert concurrency["cancel-in-progress"] is False
+
     jobs = workflow["jobs"]
     steps = jobs["handoff"]["steps"]
     step = next(item for item in steps if item.get("name") == "Materialize and verify current Source durable seal")
