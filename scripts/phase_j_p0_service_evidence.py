@@ -313,11 +313,12 @@ def main() -> int:
     golden = load_json(run / "golden" / "report.json")
     release = load_json(run / "release" / "manifest.json")
     identities = load_yaml(args.root / "config" / "p0_service_identity.yaml")
-    identity_ids = {
-        str(item.get("id"))
+    identity_meta = {
+        str(item.get("id")): item
         for item in identities.get("services") or []
         if isinstance(item, dict) and item.get("id")
     }
+    identity_ids = set(identity_meta)
     meta = p0_meta(args.root)
     ids = p0_ids(args.root)
     global_golden = golden.get("all_pass") is True
@@ -334,7 +335,13 @@ def main() -> int:
             "probes": [],
             "reasons": ["independent_source_missing"],
         }
-        present, artifacts = client_presence(build_report, sid)
+        # P0 identity IDs may be stable legacy labels while Collection's
+        # generated tree uses a different canonical service ID. Resolve only
+        # explicit mappings from the identity SSOT; never infer aliases.
+        collection_service_id = str(
+            identity_meta.get(sid, {}).get("collection_service_id") or sid
+        ).strip()
+        present, artifacts = client_presence(build_report, collection_service_id)
         identity_pass = sid in identity_ids
         source_pass = source is not None and bool(source_text.strip())
         canonical_pass = source_pass and bool(parsed)
@@ -343,6 +350,7 @@ def main() -> int:
         # Overlap is computed after all service canonical rules/probes are loaded.
         rows[sid] = {
             "service_id": sid,
+            "collection_service_id": collection_service_id,
             "identity": "pass" if identity_pass else "blocked",
             "source": {
                 "status": "pass" if source_pass else "blocked",
