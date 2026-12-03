@@ -1,10 +1,10 @@
 {
   "schema": "popular_rules_ecosystem_release_lock_v1",
-  "generated_at": "2026-12-03T05:52:08.894066+00:00",
+  "generated_at": "2026-12-03T09:25:39.608391+00:00",
   "collection": {
-    "commit": "dd6a49b0eb9d84dbc0b96dcfbc5ef874b3bb3a49",
+    "commit": "11f535d0adf7eab4e59446919fddc3e333c21809",
     "index_sha256": "263140f9501b1bc1a8c3a3a1f3be235a99641f96cc9b6640b7f61a6f4f1db735",
-    "run_id": "20261203T053437352311Z-run"
+    "run_id": null
   },
   "source": {
     "repository": "cn-wanmei/Popular-Rules-Source",
