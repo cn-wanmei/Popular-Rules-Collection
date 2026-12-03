@@ -16,14 +16,14 @@
 | Provider | `himalaya` |
 | 规则浏览路径 | `rule/himalaya/himalaya/himalaya.yaml` |
 | 规则数量（_index） | **17** |
-| SHA-256 | `bae73c8529525af6f7549c664a5fd143d2809d4441b9427901e583f5caa00669` |
+| SHA-256 | `b0071db2813d8b603f744d3039c03e640eb0855339319932845863bb47f7efe0` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261203T053437352311Z-run` |
-| IR digest | `43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436` |
+| Run ID | `20261203T214529898493Z-run` |
+| IR digest | `eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

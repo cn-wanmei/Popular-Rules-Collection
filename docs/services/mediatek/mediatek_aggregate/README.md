@@ -16,14 +16,14 @@
 | Provider | `mediatek` |
 | 规则浏览路径 | `rule/mediatek/mediatek_aggregate/mediatek_aggregate.yaml` |
 | 规则数量（_index） | **2** |
-| SHA-256 | `ad27d14c9ea2a96d28ed6bbb9d641dd0c37160294c7ef238414311aca9055bb8` |
+| SHA-256 | `7c586e8c09c1ec8f3893a03474228102ce13e008e1529f519ef377139240f5ad` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261203T053437352311Z-run` |
-| IR digest | `43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436` |
+| Run ID | `20261203T214529898493Z-run` |
+| IR digest | `eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

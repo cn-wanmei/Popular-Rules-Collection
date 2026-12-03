@@ -16,14 +16,14 @@
 | Provider | `perplexity` |
 | 规则浏览路径 | `rule/perplexity/perplexity_aggregate/perplexity_aggregate.yaml` |
 | 规则数量（_index） | **4** |
-| SHA-256 | `ea5c3d6bce74392455485d8533e5fea26f37c7b5690261f8aebd4f83dea698ca` |
+| SHA-256 | `83c5253cc3bebeb0c1000f1c43bb72dba212452fc1bded23e4806a6c912df9e8` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261203T053437352311Z-run` |
-| IR digest | `43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436` |
+| Run ID | `20261203T214529898493Z-run` |
+| IR digest | `eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

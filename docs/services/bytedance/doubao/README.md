@@ -16,14 +16,14 @@
 | Provider | `bytedance` |
 | 规则浏览路径 | `rule/bytedance/doubao/doubao.yaml` |
 | 规则数量（_index） | **4** |
-| SHA-256 | `6ab7795f388a169d5ba88242615b6983e1d52e60e77aa80c67cc9e9f2109c880` |
+| SHA-256 | `56921b13aec0b2a6ff3445d731d66239eb046b56ad4326acf3be3966ea337563` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261203T053437352311Z-run` |
-| IR digest | `43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436` |
+| Run ID | `20261203T214529898493Z-run` |
+| IR digest | `eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

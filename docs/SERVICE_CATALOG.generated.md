@@ -1,7 +1,7 @@
 # Service Catalog (generated)
 
-Run: `20261203T053437352311Z-run`  
-IR: `43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436`  
+Run: `20261203T214529898493Z-run`  
+IR: `eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e`  
 Services: **651**  
 Icon release: `icon-2026.10.06.full1`
 
@@ -23,7 +23,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `adobe-firefly` | Adobe Firefly | `adobe` | service | 1 | 7 | [adobe-firefly](rules/adobe-firefly.md) |
 | `adobe-fonts` | Adobe Fonts | `adobe` | service | 1 | 7 | [adobe-fonts](rules/adobe-fonts.md) |
 | `adobe-stock` | Adobe Stock | `adobe` | service | 1 | 7 | [adobe-stock](rules/adobe-stock.md) |
-| `ai` | AI | `special` | service | 219 | 7 | [ai](rules/ai.md) |
+| `ai` | AI | `special` | service | 223 | 7 | [ai](rules/ai.md) |
 | `airbnb` | Airbnb | `airbnb` | service | 83 | 7 | [airbnb](rules/airbnb.md) |
 | `airbnb_aggregate` | Airbnb | `airbnb` | provider_aggregate | 83 | 7 | [airbnb_aggregate](rules/airbnb_aggregate.md) |
 | `aisuite` | AI Suite | `special` | service | 193 | 7 | [aisuite](rules/aisuite.md) |
@@ -126,8 +126,8 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `capcut` | 剪映/CapCut | `bytedance` | service | 2 | 7 | [capcut](rules/capcut.md) |
 | `ccb` | China Construction Bank | `ccb` | service | 18 | 7 | [ccb](rules/ccb.md) |
 | `ccb_aggregate` | China Construction Bank | `ccb` | provider_aggregate | 18 | 7 | [ccb_aggregate](rules/ccb_aggregate.md) |
-| `cctv` | CCTV | `cctv` | service | 44 | 7 | [cctv](rules/cctv.md) |
-| `cctv_aggregate` | CCTV | `cctv` | provider_aggregate | 44 | 7 | [cctv_aggregate](rules/cctv_aggregate.md) |
+| `cctv` | CCTV | `cctv` | service | 47 | 7 | [cctv](rules/cctv.md) |
+| `cctv_aggregate` | CCTV | `cctv` | provider_aggregate | 47 | 7 | [cctv_aggregate](rules/cctv_aggregate.md) |
 | `ceb` | China Everbright Bank | `ceb` | service | 15 | 7 | [ceb](rules/ceb.md) |
 | `ceb_aggregate` | China Everbright Bank | `ceb` | provider_aggregate | 15 | 7 | [ceb_aggregate](rules/ceb_aggregate.md) |
 | `chatgpt` | ChatGPT | `openai` | service | 1 | 7 | [chatgpt](rules/chatgpt.md) |
@@ -141,7 +141,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `cisco` | Cisco | `cisco` | service | 2 | 7 | [cisco](rules/cisco.md) |
 | `cisco_aggregate` | Cisco | `cisco` | provider_aggregate | 2 | 7 | [cisco_aggregate](rules/cisco_aggregate.md) |
 | `claude` | Claude | `anthropic` | service | 3 | 7 | [claude](rules/claude.md) |
-| `cloudflare` | Cloudflare | `cloudflare` | provider_aggregate | 98 | 7 | [cloudflare](rules/cloudflare.md) |
+| `cloudflare` | Cloudflare | `cloudflare` | provider_aggregate | 18 | 7 | [cloudflare](rules/cloudflare.md) |
 | `cmb` | China Merchants Bank | `cmb` | service | 38 | 7 | [cmb](rules/cmb.md) |
 | `cmb_aggregate` | China Merchants Bank | `cmb` | provider_aggregate | 38 | 7 | [cmb_aggregate](rules/cmb_aggregate.md) |
 | `coinbase` | Coinbase | `coinbase` | service | 2 | 7 | [coinbase](rules/coinbase.md) |
@@ -526,7 +526,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `soundcloud_aggregate` | SoundCloud | `soundcloud` | provider_aggregate | 5 | 7 | [soundcloud_aggregate](rules/soundcloud_aggregate.md) |
 | `spacex` | SpaceX | `spacex` | service | 2 | 7 | [spacex](rules/spacex.md) |
 | `spacex_aggregate` | SpaceX | `spacex` | provider_aggregate | 2 | 7 | [spacex_aggregate](rules/spacex_aggregate.md) |
-| `special` | Special / Generic | `special` | provider_aggregate | 7619 | 7 | [special](rules/special.md) |
+| `special` | Special / Generic | `special` | provider_aggregate | 7623 | 7 | [special](rules/special.md) |
 | `speedtest` | Speedtest | `ookla` | service | 8 | 7 | [speedtest](rules/speedtest.md) |
 | `spotify` | Spotify | `spotify` | service | 39 | 7 | [spotify](rules/spotify.md) |
 | `spotify_aggregate` | Spotify | `spotify` | provider_aggregate | 39 | 7 | [spotify_aggregate](rules/spotify_aggregate.md) |
