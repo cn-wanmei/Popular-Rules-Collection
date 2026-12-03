@@ -1,4 +1,6 @@
 import hashlib
+
+import pytest
 import subprocess
 import sys
 from pathlib import Path
@@ -195,7 +197,7 @@ def test_explicit_collection_service_id_resolves_grok_client_artifact_path(tmp_p
 
 def test_collection_service_id_defaults_to_the_p0_service_id():
     assert gate.collection_service_id({"id": "qqmail"}, "qqmail") == "qqmail"
-    with __import__("pytest").raises(ValueError, match="must not be empty"):
+    with pytest.raises(ValueError, match="must not be empty"):
         gate.collection_service_id(
             {"id": "grok", "collection_service_id": "  "}, "grok"
         )
