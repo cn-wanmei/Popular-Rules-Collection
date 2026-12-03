@@ -59,11 +59,11 @@ bindings:
   qqmail:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: production
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/qqmail/domains.txt
     release_path: releases/qqmail/snap-qqmail-013babbee1bf9cf46a1741a1/release.json
     snapshot_id: snap-qqmail-013babbee1bf9cf46a1741a1
@@ -77,11 +77,11 @@ bindings:
   qqmusic:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: production
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/qqmusic/domains.txt
     release_path: releases/qqmusic/snap-qqmusic-421df9f4465ad7fb35ed9c06/release.json
     snapshot_id: snap-qqmusic-421df9f4465ad7fb35ed9c06
@@ -374,11 +374,11 @@ bindings:
   applenews:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/applenews/domains.txt
     release_path: releases/applenews/snap-applenews-5b92e365d4fca996fc468b19/release.json
     snapshot_id: snap-applenews-5b92e365d4fca996fc468b19
@@ -392,11 +392,11 @@ bindings:
   baidu:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/baidu/domains.txt
     release_path: releases/baidu/snap-baidu-584ae9eeb87fa1dabd00d11f/release.json
     snapshot_id: snap-baidu-584ae9eeb87fa1dabd00d11f
@@ -410,11 +410,11 @@ bindings:
   bing:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/bing/domains.txt
     release_path: releases/bing/snap-bing-3f36698777489885ba7fdbfd/release.json
     snapshot_id: snap-bing-3f36698777489885ba7fdbfd
@@ -461,11 +461,11 @@ bindings:
   copilot:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/copilot/domains.txt
     release_path: releases/copilot/snap-copilot-9f6da111d1453ad19fc927d2/release.json
     snapshot_id: snap-copilot-9f6da111d1453ad19fc927d2
@@ -494,11 +494,11 @@ bindings:
   gemini:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/gemini/domains.txt
     release_path: releases/gemini/snap-gemini-9e01a42e8140aafccd75f9ea/release.json
     snapshot_id: snap-gemini-9e01a42e8140aafccd75f9ea
@@ -527,11 +527,11 @@ bindings:
   telegram:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/telegram/domains.txt
     release_path: releases/telegram/snap-telegram-ae2063026508ed946661df66/release.json
     snapshot_id: snap-telegram-ae2063026508ed946661df66
@@ -545,11 +545,11 @@ bindings:
   discord:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/discord/domains.txt
     release_path: releases/discord/snap-discord-e5a47c19f5c45c25c613f6f6/release.json
     snapshot_id: snap-discord-e5a47c19f5c45c25c613f6f6
@@ -563,11 +563,11 @@ bindings:
   netflix:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/netflix/domains.txt
     release_path: releases/netflix/snap-netflix-267e5983ab57eeda50034b48/release.json
     snapshot_id: snap-netflix-267e5983ab57eeda50034b48
@@ -596,11 +596,11 @@ bindings:
   testflight:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/testflight/domains.txt
     release_path: releases/testflight/snap-testflight-922accff387fa39f172c3c41/release.json
     snapshot_id: snap-testflight-922accff387fa39f172c3c41
@@ -644,11 +644,11 @@ bindings:
   googledrive:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/googledrive/domains.txt
     release_path: releases/googledrive/snap-googledrive-a3f033b61b8bc0b99e39f7ca/release.json
     snapshot_id: snap-googledrive-a3f033b61b8bc0b99e39f7ca
@@ -662,11 +662,11 @@ bindings:
   youtubemusic:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/youtubemusic/domains.txt
     release_path: releases/youtubemusic/snap-youtubemusic-0e39136672e2e05e52470bd5/release.json
     snapshot_id: snap-youtubemusic-0e39136672e2e05e52470bd5
@@ -680,11 +680,11 @@ bindings:
   onedrive:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/onedrive/domains.txt
     release_path: releases/onedrive/snap-onedrive-241ab9a1831b3f0a3affb85a/release.json
     snapshot_id: snap-onedrive-241ab9a1831b3f0a3affb85a
@@ -698,11 +698,11 @@ bindings:
   teams:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/teams/domains.txt
     release_path: releases/teams/snap-teams-b7790f52024c56ece9273ef3/release.json
     snapshot_id: snap-teams-b7790f52024c56ece9273ef3
@@ -716,11 +716,11 @@ bindings:
   wechat:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/wechat/domains.txt
     release_path: releases/wechat/snap-wechat-84a8d3ac3ff682614f4d7470/release.json
     snapshot_id: snap-wechat-84a8d3ac3ff682614f4d7470
@@ -734,11 +734,11 @@ bindings:
   baidutieba:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/baidutieba/domains.txt
     release_path: releases/baidutieba/snap-baidutieba-9badf818529f1807c7959832/release.json
     snapshot_id: snap-baidutieba-9badf818529f1807c7959832
@@ -812,11 +812,11 @@ bindings:
   neteasemusic:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/neteasemusic/domains.txt
     release_path: releases/neteasemusic/snap-neteasemusic-34efc854219f96a2aa121d84/release.json
     snapshot_id: snap-neteasemusic-34efc854219f96a2aa121d84
@@ -830,11 +830,11 @@ bindings:
   douyin:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/douyin/domains.txt
     release_path: releases/douyin/snap-douyin-3780b3c2b6ee1a9abdccf245/release.json
     snapshot_id: snap-douyin-3780b3c2b6ee1a9abdccf245
@@ -863,11 +863,11 @@ bindings:
   findmy:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/findmy/domains.txt
     release_path: releases/findmy/snap-findmy-5dbfa7a125855e4ee11e3daf/release.json
     snapshot_id: snap-findmy-5dbfa7a125855e4ee11e3daf
@@ -896,11 +896,11 @@ bindings:
   feishu:
     status: active
     source_id: popular-rules-source
-    source_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
-    verified_input_commit: 9ee2d95c3e4e66cd3af1ddffc2c4fb99a0dd8cc8
-    lifecycle_ref: 0c062df370fea2ba4cc4611a55be2d9f43fd6dd2
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
     lifecycle_state: verified
-    lifecycle_config_sha256: 34d5f8b4c41e21e695d75547b5f91a10ebc301189aa1b021f43aa4b1cfda501d
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
     artifact_path: generated/source/feishu/domains.txt
     release_path: releases/feishu/snap-feishu-dd8e2cd8a4ac32fa8b355226/release.json
     snapshot_id: snap-feishu-dd8e2cd8a4ac32fa8b355226
@@ -4316,3 +4316,21 @@ bindings:
     release_digest: 2459988d6c7729cae68826d08a878041e7239ed1c30f4de9e89aaec6036b4d45
     release_identity_version: '2'
     expected_sha256: 69d9a917187b0cacc54a0f4b6dc50031bfa7ee76110e5175d156f62a20326c8d
+  cloudflare:
+    status: active
+    source_id: popular-rules-source
+    source_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    verified_input_commit: b1f3d3e390900171b9295552005278f4a0edca82
+    lifecycle_ref: b469c0011d2fec34239fda9b6d965e652056b8c8
+    lifecycle_state: verified
+    lifecycle_config_sha256: 4edbf7d517840f939fde663b3bcb3e11a4fa9095ea039d7d461142f1c53e23cd
+    artifact_path: generated/source/cloudflare/domains.txt
+    release_path: releases/cloudflare/snap-cloudflare-fdf5a805526919b73e8f3901/release.json
+    snapshot_id: snap-cloudflare-fdf5a805526919b73e8f3901
+    content_digest: 610b115ae77f34c4e4aa35f0b508da6400f6590b70820986b0184259a64b083f
+    evidence_digest: dbe5bcd717bebe4e2f4818d60924396dba19e55856236bf1c16603b2d36a8e5b
+    policy_digest: b0b1780db8649335175d521a89ccf545bc4da134a107579053dffa09ae1a0a7c
+    generator_digest: 4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a
+    release_digest: fdf5a805526919b73e8f39019e3472f5a2a692ac7211c31c7eeb1bdcf2515b8b
+    release_identity_version: '2'
+    expected_sha256: f3ae4e6cf50067cc7fb8d871b663bbca893286aaa4f6bd7aee31f77c63cd7aa8
