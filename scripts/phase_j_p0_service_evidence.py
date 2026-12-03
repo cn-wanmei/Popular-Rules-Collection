@@ -144,6 +144,7 @@ def find_source(
     )
     return ranked[0][-1]
 
+
 def parse_rules(text: str) -> list[dict[str, str]]:
     rules: list[dict[str, str]] = []
     seen: set[tuple[str, str]] = set()
