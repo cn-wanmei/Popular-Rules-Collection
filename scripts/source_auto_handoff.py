@@ -137,6 +137,43 @@ def _release_handoff_eligible(release: dict) -> bool:
     return "handoff_eligible" not in validation or validation.get("handoff_eligible") is True
 
 
+def _phase2_handoff_eligibility(
+    record: dict | None, item: dict, lifecycle_state: str
+) -> tuple[bool, str]:
+    """Require exact Source-ref Phase-2 identity before replacing any binding."""
+    if not isinstance(record, dict):
+        return False, "phase2_record_missing"
+    blockers = record.get("blockers")
+    if record.get("verified") is not True:
+        return False, "phase2_not_verified"
+    if not isinstance(blockers, list) or blockers:
+        return False, "phase2_blockers"
+    if str(record.get("declared_state") or "") != lifecycle_state:
+        return False, "phase2_declared_state_mismatch"
+    if str(record.get("snapshot_id") or "") != str(item.get("snapshot_id") or ""):
+        return False, "phase2_snapshot_id_mismatch"
+    if str(record.get("release_digest") or "") != str(item.get("release_digest") or ""):
+        return False, "phase2_release_digest_mismatch"
+    activated = record.get("production_activated")
+    if lifecycle_state == "production" and activated is not True:
+        return False, "phase2_production_not_activated"
+    if lifecycle_state == "verified" and activated is True:
+        return False, "phase2_verified_state_has_production_activation"
+    return True, ""
+
+
+def _get_source_phase2(source_ref: str) -> dict:
+    report = _get_json(
+        f"{SOURCE_ROOT}/{source_ref}/reports/generated/phase2_service_completion.json"
+    )
+    if report.get("schema") != "phase2_service_completion_derived_v1":
+        raise RuntimeError("Source Phase-2 report missing or unsupported at immutable source_ref")
+    services = report.get("services")
+    if not isinstance(services, dict):
+        raise RuntimeError("Source Phase-2 services must be a mapping at immutable source_ref")
+    return services
+
+
 def _load_registry() -> dict:
     value = yaml.safe_load(REGISTRY_PATH.read_text(encoding="utf-8")) or {}
     if not isinstance(value, dict):
@@ -202,6 +239,7 @@ def main() -> None:
     source_ref = str(report["persistence_commit"])
     verified_input = str(report["verified_input_commit"])
     lifecycle, lifecycle_digest = _get_source_lifecycle(source_ref)
+    phase2_services = _get_source_phase2(source_ref)
     durable_services = set(report.get("services") or {})
 
     registry = _load_registry()
@@ -211,6 +249,7 @@ def main() -> None:
 
     changed_services: list[str] = []
     skipped_ineligible: dict[str, str] = {}
+    skipped_phase2_ineligible: dict[str, str] = {}
     retired_services: list[str] = []
     # Bind only PERSISTED services whose lifecycle SSOT at the same immutable
     # Source commit is enabled and explicitly production/verified. Preserve all
@@ -224,6 +263,15 @@ def main() -> None:
         if not _lifecycle_eligible(lifecycle_record):
             state = lifecycle_record.get("state", "MISSING") if isinstance(lifecycle_record, dict) else "MISSING"
             skipped_ineligible[sid] = str(state)
+            continue
+        lifecycle_state = str(lifecycle_record.get("state") or "")
+        phase2_ok, phase2_reason = _phase2_handoff_eligibility(
+            phase2_services.get(sid), item, lifecycle_state
+        )
+        if not phase2_ok:
+            # Preserve an existing binding byte-for-byte as Last Known Good.
+            # A candidate without an exact Phase-2 tuple must never replace it.
+            skipped_phase2_ineligible[sid] = phase2_reason
             continue
         binding = _build_binding(source_ref, verified_input, sid, item, lifecycle, lifecycle_digest)
         if bindings.get(sid) != binding:
@@ -267,6 +315,8 @@ def main() -> None:
         "changed_services": changed_services,
         "retired_services": retired_services,
         "skipped_ineligible": skipped_ineligible,
+        "skipped_phase2_ineligible": skipped_phase2_ineligible,
+        "phase2_report_ref": source_ref,
         "lifecycle_config_sha256": lifecycle_digest,
         "services": sorted(durable_persisted),
     }, ensure_ascii=False, indent=2))
