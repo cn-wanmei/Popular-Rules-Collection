@@ -86,40 +86,63 @@ def latest_backup(root: Path) -> Path | None:
     return max(candidates, key=lambda p: p.name) if candidates else None
 
 
-def service_token_match(filename: str, sid: str) -> bool:
+def service_token_match(
+    filename: str, sid: str, aliases: list[str] | None = None,
+) -> bool:
+    """Match only the P0 service ID or an explicit alias from its SSOT row."""
     stem = Path(filename).stem.casefold()
-    wanted = sid.casefold()
-    if stem in {wanted, f"geosite_{wanted}", f"v2fly_{wanted}", f"dler_{wanted}"}:
-        return True
-    return bool(re.search(rf"(^|[_\-.]){re.escape(wanted)}($|[_\-.])", stem))
+    tokens = [sid, *(aliases or [])]
+    for token in tokens:
+        wanted = str(token).strip().casefold()
+        if not wanted:
+            continue
+        if stem in {wanted, f"geosite_{wanted}", f"v2fly_{wanted}", f"dler_{wanted}"}:
+            return True
+        if re.search(rf"(^|[_\\-.]){re.escape(wanted)}($|[_\\-.])", stem):
+            return True
+    return False
 
 
-def find_source(root: Path, sid: str, hints: list[str]) -> Path | None:
+def find_source(
+    root: Path, sid: str, hints: list[str], aliases: list[str] | None = None,
+) -> Path | None:
     backup = latest_backup(root)
     if backup is None:
         return None
     ranked: list[tuple[int, int, str, Path]] = []
     hint_rank = {str(name).casefold(): i for i, name in enumerate(hints)}
+    alias_tokens = [str(x).strip().casefold() for x in (aliases or []) if str(x).strip()]
+    expected_tokens = [sid.casefold(), *alias_tokens]
+    exact_stems = {
+        token
+        for token in expected_tokens
+    }
+    exact_stems.update(
+        f"{prefix}_{token}"
+        for token in expected_tokens
+        for prefix in ("geosite", "v2fly", "dler")
+    )
     for path in (backup / "sources").rglob("*"):
         if not path.is_file() or not path.stat().st_size:
             continue
-        if not service_token_match(path.name, sid):
+        if not service_token_match(path.name, sid, aliases):
             continue
         parent = path.parts[-2].casefold() if len(path.parts) >= 2 else ""
         rank = hint_rank.get(parent, 100)
-        exact = 0 if Path(path.name).stem.casefold() in {
-            sid.casefold(),
-            f"geosite_{sid}".casefold(),
-            f"v2fly_{sid}".casefold(),
-            f"dler_{sid}".casefold(),
-        } else 1
+        exact = 0 if Path(path.name).stem.casefold() in exact_stems else 1
         ranked.append((rank, exact, path.as_posix(), path))
     if not ranked:
         return None
     format_rank = {".list": 0, ".txt": 1, "": 1, ".yaml": 2, ".yml": 2, ".json": 3}
-    ranked.sort(key=lambda item: (item[0], format_rank.get(Path(item[-1].name).suffix.casefold(), 2), item[1], item[2]))
+    ranked.sort(
+        key=lambda item: (
+            item[0],
+            format_rank.get(Path(item[-1].name).suffix.casefold(), 2),
+            item[1],
+            item[2],
+        )
+    )
     return ranked[0][-1]
-
 
 def parse_rules(text: str) -> list[dict[str, str]]:
     rules: list[dict[str, str]] = []
@@ -327,7 +350,8 @@ def main() -> int:
     rows: dict[str, dict[str, Any]] = {}
     for sid in ids:
         hints = list(meta.get(sid, {}).get("source_hints") or [])
-        source = find_source(args.root, sid, hints)
+        aliases = list(meta.get(sid, {}).get("source_aliases") or [])
+        source = find_source(args.root, sid, hints, aliases)
         source_text = source.read_text(encoding="utf-8", errors="ignore") if source else ""
         parsed = canonicalize(parse_rules(source_text)) if source else []
         semantic = semantic_audit(parsed) if parsed else {
