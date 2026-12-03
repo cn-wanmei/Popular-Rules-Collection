@@ -144,3 +144,32 @@ def test_report_only_with_pinned_missing_run_is_structural_failure():
     )
     assert result.returncode != 0
     assert "run not found" in result.stdout
+
+def test_p0_grok_identity_declares_the_canonical_collection_service_id():
+    from scripts.phase_j_p0_service_evidence import load_yaml
+
+    identities = load_yaml(ROOT / "config" / "p0_service_identity.yaml")
+    grok = next(item for item in identities["services"] if item["id"] == "grok")
+    assert grok["collection_service_id"] == "xai-grok"
+
+
+def test_p0_grok_canonical_service_id_finds_all_seven_client_artifacts():
+    from scripts.phase_j_p0_service_evidence import CLIENTS, client_presence, load_yaml
+
+    identities = load_yaml(ROOT / "config" / "p0_service_identity.yaml")
+    grok = next(item for item in identities["services"] if item["id"] == "grok")
+    build_report = {
+        "clients": {
+            client: {"paths": [f"xai/xai-grok/xai-grok{extension}"]}
+            for client, extension in CLIENTS.items()
+        }
+    }
+
+    present, artifacts = client_presence(
+        build_report, grok["collection_service_id"]
+    )
+    assert set(present) == set(CLIENTS)
+    assert all(artifacts[client] for client in CLIENTS)
+
+    # The legacy P0 label does not match the canonical generated path by itself.
+    assert client_presence(build_report, "grok")[0] == []
