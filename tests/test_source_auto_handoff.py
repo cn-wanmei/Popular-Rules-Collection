@@ -137,6 +137,67 @@ def test_handoff_workflow_propagates_python_pipeline_failures() -> None:
 
 
 
+def test_phase2_handoff_requires_exact_snapshot_and_release_tuple() -> None:
+    from scripts.source_auto_handoff import _phase2_handoff_eligibility
+
+    item = {"snapshot_id": "snap-service-exact", "release_digest": "a" * 64}
+    record = {
+        "verified": True, "blockers": [], "declared_state": "production",
+        "snapshot_id": "snap-service-exact", "release_digest": "a" * 64,
+        "production_activated": True,
+    }
+    assert _phase2_handoff_eligibility(record, item, "production") == (True, "")
+
+
+@pytest.mark.parametrize(
+    ("field", "value", "reason"),
+    [
+        ("verified", False, "phase2_not_verified"),
+        ("blockers", ["release_state:REVIEW"], "phase2_blockers"),
+        ("declared_state", "review", "phase2_declared_state_mismatch"),
+        ("snapshot_id", "snap-newer-candidate", "phase2_snapshot_id_mismatch"),
+        ("release_digest", "b" * 64, "phase2_release_digest_mismatch"),
+        ("production_activated", False, "phase2_production_not_activated"),
+    ],
+)
+def test_phase2_handoff_skips_mismatched_candidate_tuple(field, value, reason) -> None:
+    from scripts.source_auto_handoff import _phase2_handoff_eligibility
+
+    item = {"snapshot_id": "snap-service-exact", "release_digest": "a" * 64}
+    record = {
+        "verified": True, "blockers": [], "declared_state": "production",
+        "snapshot_id": "snap-service-exact", "release_digest": "a" * 64,
+        "production_activated": True,
+    }
+    record[field] = value
+    ok, why = _phase2_handoff_eligibility(record, item, "production")
+    assert not ok
+    assert why == reason
+
+
+def test_phase2_handoff_skips_missing_record() -> None:
+    from scripts.source_auto_handoff import _phase2_handoff_eligibility
+
+    ok, reason = _phase2_handoff_eligibility(
+        None, {"snapshot_id": "snap-service-exact", "release_digest": "a" * 64}, "verified"
+    )
+    assert not ok
+    assert reason == "phase2_record_missing"
+
+
+@pytest.mark.parametrize(("state", "activated"), [("verified", False), ("production", True)])
+def test_phase2_handoff_accepts_correct_activation_semantics(state, activated) -> None:
+    from scripts.source_auto_handoff import _phase2_handoff_eligibility
+
+    item = {"snapshot_id": "snap-service-exact", "release_digest": "a" * 64}
+    record = {
+        "verified": True, "blockers": [], "declared_state": state,
+        "snapshot_id": "snap-service-exact", "release_digest": "a" * 64,
+        "production_activated": activated,
+    }
+    assert _phase2_handoff_eligibility(record, item, state) == (True, "")
+
+
 def test_lifecycle_handoff_allows_only_enabled_verified_or_production() -> None:
     assert _lifecycle_eligible({"state": "production", "enabled": True})
     assert _lifecycle_eligible({"state": "verified", "enabled": True})
