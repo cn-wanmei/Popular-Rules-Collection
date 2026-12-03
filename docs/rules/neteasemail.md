@@ -16,14 +16,14 @@
 | Provider | `netease` |
 | 规则浏览路径 | `rule/netease/neteasemail/neteasemail.yaml` |
 | 规则数量（_index） | **3** |
-| SHA-256 | `366d22734f5bc8a380724127f7f4d1afa56b1a15a6e367ea596f47c3fccfd289` |
+| SHA-256 | `4248c33a369c62e931ce23c40eebe20607415911bf7b286ac590b5e82371fcd5` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261126T042144760067Z-run` |
-| IR digest | `f6c1f457c372ac45f59607e75030e5e63b169353b4b5bcc9860f678abd1ec7ed` |
+| Run ID | `20261203T053437352311Z-run` |
+| IR digest | `43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

@@ -16,14 +16,14 @@
 | Provider | `netapp` |
 | 规则浏览路径 | `rule/netapp/netapp_aggregate/netapp_aggregate.yaml` |
 | 规则数量（_index） | **2** |
-| SHA-256 | `558bb0565f67e8db1c37a903eb9d97ab2931dc027bb2ca96860c3d1e865cdf2e` |
+| SHA-256 | `aa34bef5022bb457564fb096b7fb5ad85d937de60611642963de441ef25d9ecd` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261126T042144760067Z-run` |
-| IR digest | `f6c1f457c372ac45f59607e75030e5e63b169353b4b5bcc9860f678abd1ec7ed` |
+| Run ID | `20261203T053437352311Z-run` |
+| IR digest | `43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

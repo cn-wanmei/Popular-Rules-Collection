@@ -14,14 +14,14 @@
 | Provider | `xai` |
 | 规则浏览路径 | `rule/xai/xai/xai.yaml` |
 | 规则数量（_index） | **5** |
-| SHA-256 | `cad678e7092ffdc9f2c53ec782cd3b5af39a7b87461b29bdc4743e84eb25c9c0` |
+| SHA-256 | `688f1f527c1b81f4ed9f69ae50458c8cf3c92b86be00e0af2c5072fd26aee130` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261126T042144760067Z-run` |
-| IR digest | `f6c1f457c372ac45f59607e75030e5e63b169353b4b5bcc9860f678abd1ec7ed` |
+| Run ID | `20261203T053437352311Z-run` |
+| IR digest | `43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

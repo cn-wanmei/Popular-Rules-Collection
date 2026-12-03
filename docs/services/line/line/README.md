@@ -16,14 +16,14 @@
 | Provider | `line` |
 | 规则浏览路径 | `rule/line/line/line.yaml` |
 | 规则数量（_index） | **37** |
-| SHA-256 | `1900d2c38347327c1e4096412c0d9b87a8e6ed0441af185c5c23b6ba5514dcd8` |
+| SHA-256 | `a8692275c2ef9a93c34e33f28a6377f19f9ca5af7fb00eb5e8ac0f55fd326c26` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261126T042144760067Z-run` |
-| IR digest | `f6c1f457c372ac45f59607e75030e5e63b169353b4b5bcc9860f678abd1ec7ed` |
+| Run ID | `20261203T053437352311Z-run` |
+| IR digest | `43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

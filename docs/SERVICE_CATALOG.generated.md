@@ -1,7 +1,7 @@
 # Service Catalog (generated)
 
-Run: `20261126T042144760067Z-run`  
-IR: `f6c1f457c372ac45f59607e75030e5e63b169353b4b5bcc9860f678abd1ec7ed`  
+Run: `20261203T053437352311Z-run`  
+IR: `43b04c44f712130788532dd4fc62120d2bce4ef54a1a82ef6aece0290d398436`  
 Services: **651**  
 Icon release: `icon-2026.10.06.full1`
 
@@ -27,7 +27,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `airbnb` | Airbnb | `airbnb` | service | 83 | 7 | [airbnb](rules/airbnb.md) |
 | `airbnb_aggregate` | Airbnb | `airbnb` | provider_aggregate | 83 | 7 | [airbnb_aggregate](rules/airbnb_aggregate.md) |
 | `aisuite` | AI Suite | `special` | service | 193 | 7 | [aisuite](rules/aisuite.md) |
-| `alibaba` | Alibaba | `alibaba` | provider_aggregate | 543 | 7 | [alibaba](rules/alibaba.md) |
+| `alibaba` | Alibaba | `alibaba` | provider_aggregate | 544 | 7 | [alibaba](rules/alibaba.md) |
 | `alibabacloud` | Alibaba Cloud | `alibaba` | service | 12 | 7 | [alibabacloud](rules/alibabacloud.md) |
 | `aliexpress` | AliExpress | `alibaba` | service | 2 | 7 | [aliexpress](rules/aliexpress.md) |
 | `alipay` | Alipay | `alibaba` | service | 2 | 7 | [alipay](rules/alipay.md) |
@@ -374,7 +374,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `mi-cloud` | Mi Cloud | `xiaomi` | service | 1 | 7 | [mi-cloud](rules/mi-cloud.md) |
 | `micron` | Micron | `micron` | service | 2 | 7 | [micron](rules/micron.md) |
 | `micron_aggregate` | Micron | `micron` | provider_aggregate | 2 | 7 | [micron_aggregate](rules/micron_aggregate.md) |
-| `microsoft` | Microsoft | `microsoft` | provider_aggregate | 1034 | 7 | [microsoft](rules/microsoft.md) |
+| `microsoft` | Microsoft | `microsoft` | provider_aggregate | 1036 | 7 | [microsoft](rules/microsoft.md) |
 | `microsoftedge` | Microsoft Edge | `microsoft` | service | 4 | 7 | [microsoftedge](rules/microsoftedge.md) |
 | `migu` | 咪咕 | `migu` | service | 2 | 7 | [migu](rules/migu.md) |
 | `migu_aggregate` | 咪咕 | `migu` | provider_aggregate | 2 | 7 | [migu_aggregate](rules/migu_aggregate.md) |
