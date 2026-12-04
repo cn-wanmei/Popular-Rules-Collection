@@ -1,0 +1,159 @@
+name: Branch cleanup
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [closed]
+
+
+jobs:
+  cleanup-audited-refs:
+    permissions:
+      contents: write
+      pull-requests: read
+    if: "github.event_name == 'push' && startsWith(github.event.head_commit.message, 'chore(repo): cleanup remote branches')"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete audited stale branches only
+        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # pinned github-script
+        with:
+          script: |
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            // Static allowlist audited against the 2026-12-04 branch inventory.
+            // Never delete main, protected refs, or heads used by an open same-repo PR.
+            const candidates = [
+              "automation/post-handoff-binding-sync-7d5b49052c",
+              "automation/post-handoff-binding-sync-c84634240c",
+              "automation/post-handoff-binding-sync-cd6d801bde",
+              "automation/source-handoff-0c062df370fea2ba4cc4611a55be2d9f43fd6dd2",
+              "automation/source-handoff-4452ae321d306efef7cd45e67310adbd749195f9",
+              "automation/source-handoff-b469c0011d2fec34239fda9b6d965e652056b8c8",
+              "automation/source-handoff-ee11dab3cbb0004c89eb6a535c6b78becb6034ba",
+              "automation/source-handoff-f5a3291c5020368f886064bcca026c836801ba3d",
+              "automation/source-handoff-refresh-4452ae321d306efef7cd45e67310adbd749195f9",
+              "automation/source-handoff-refresh-4452ae321d306efef7cd45e67310adbd749195f9-main-f21f59a",
+                "chore/refresh-28-immutable-bindings-4452-on-main-20261119",
+              "chore/source-handoff-ee11dab-owner-current",
+              "feat-collection-huawei-cloud-api-review-nodes",
+              "fix/ecosystem-identity-freshness-2026-11",
+              "fix/ecosystem-lock-pinned-main-index",
+              "fix/handoff-skip-phase2-mismatched-candidates-20261203",
+              "fix/handoff-trigger-source-registry-changes-20261203",
+              "fix/hold-legacy-lkg-out-of-runtime-collection-20261204",
+              "fix/icon-identity-pinned-collection-index-20261203",
+              "fix/p0-grok-canonical-client-id-20261203",
+              "fix/p0-immutable-source-repository-resolution",
+              "fix/p0-source-auto-handoff-stale-watchdog",
+              "fix/phase2-lifecycle-eligibility-gate-20261118",
+              "fix/phase2-provenance-gate-reconcile-20261119",
+              "fix/reconcile-baseline-pointer-2026-11",
+              "fix/safe-retention-planner-2026-11",
+              "fix/source-auto-handoff-v3-schema-fail-closed",
+              "fix/source-auto-handoff-v3-schema-fail-closed-main",
+              "fix/source-handoff-existing-branch-audit-20261117",
+              "fix/source-handoff-schedule-jitter-20261203",
+              "fix/source-handoff-schedule-jitter-20261203-mainline",
+              "fix/source-handoff-stale-branch-recovery-20261118",
+              "fix/source-lifecycle-handoff-gate",
+              "maintenance/retention-size-gate-2026-11-07",
+              "ops/retention-postmerge-dryrun-20261109",
+              "owner/cloudflare-source-mapping-20261203",
+              "owner/source-handoff-0c062df-20261203",
+              "repair/ci-pinned-collection-index-20261126",
+              "repair/ci-pinned-collection-index-20261129",
+              "repair/publish-refresh-ecosystem-status-20261203"
+            ];
+            const [openPulls, branchRows] = await Promise.all([
+              github.paginate(github.rest.pulls.list, { owner, repo, state: "open", per_page: 100 }),
+              github.paginate(github.rest.repos.listBranches, { owner, repo, per_page: 100 })
+            ]);
+            const openHeads = new Set(
+              openPulls
+                .filter(pr => pr.head.repo?.full_name === `${owner}/${repo}`)
+                .map(pr => pr.head.ref)
+            );
+            const byName = new Map(branchRows.map(branch => [branch.name, branch]));
+            let deleted = 0;
+            let skipped = 0;
+            for (const branch of candidates) {
+              if (branch === "main" || openHeads.has(branch)) {
+                core.info(`SKIP protected project head: ${branch}`);
+                skipped++;
+                continue;
+              }
+              const ref = byName.get(branch);
+              if (!ref) {
+                core.info(`ABSENT: ${branch}`);
+                continue;
+              }
+              if (ref.protected) {
+                core.info(`SKIP protected branch: ${branch}`);
+                skipped++;
+                continue;
+              }
+              try {
+                await github.rest.git.deleteRef({ owner, repo, ref: `heads/${branch}` });
+                core.info(`DELETED: ${branch}`);
+                deleted++;
+              } catch (error) {
+                if (error.status === 404 || error.status === 422) {
+                  core.info(`ALREADY ABSENT / UNDELETABLE: ${branch}`);
+                  skipped++;
+                } else {
+                  throw error;
+                }
+              }
+            }
+            core.summary.addHeading("Branch cleanup");
+            core.summary.addRaw(`Deleted ${deleted}; skipped ${skipped}; allowlist size ${candidates.length}.`);
+            await core.summary.write();
+
+  delete-merged-pr-head:
+    permissions:
+      contents: write
+      pull-requests: read
+    if: github.event_name == 'pull_request' && github.event.action == 'closed' && github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete merged same-repository PR head
+        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # pinned github-script
+        with:
+          script: |
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const pr = context.payload.pull_request;
+            const branch = pr.head.ref;
+            if (pr.head.repo?.full_name !== pr.base.repo?.full_name) {
+              core.info("Cross-repository head; leave it untouched.");
+              return;
+            }
+            if (branch === "main" || branch === pr.base.ref) {
+              core.info(`Protected base branch; leave ${branch} untouched.`);
+              return;
+            }
+            const [openPulls, branchRows] = await Promise.all([
+              github.paginate(github.rest.pulls.list, { owner, repo, state: "open", per_page: 100 }),
+              github.paginate(github.rest.repos.listBranches, { owner, repo, per_page: 100 })
+            ]);
+            if (openPulls.some(item => item.head.repo?.full_name === `${owner}/${repo}` && item.head.ref === branch)) {
+              core.info(`Branch ${branch} still backs another open PR; leave it.`);
+              return;
+            }
+            const ref = branchRows.find(item => item.name === branch);
+            if (!ref) {
+              core.info(`Already absent: ${branch}`);
+              return;
+            }
+            if (ref.protected) {
+              core.info(`Protected branch; leave ${branch} untouched.`);
+              return;
+            }
+            try {
+              await github.rest.git.deleteRef({ owner, repo, ref: `heads/${branch}` });
+              core.info(`Deleted merged PR head: ${branch}`);
+            } catch (error) {
+              if (error.status === 404 || error.status === 422) core.info(`Already absent / not deletable: ${branch}`);
+              else throw error;
+            }
