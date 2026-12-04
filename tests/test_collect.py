@@ -62,6 +62,11 @@ def test_immutable_binding_requires_complete_exact_eligible_lifecycle_attestatio
     review = _binding("review", ref="e" * 40)
     canary = _binding("canary", ref="f" * 40)
     partial = {"status": "active", "source_ref": "1" * 40, "lifecycle_ref": "1" * 40}
+    phase2_lkg = {
+        **_binding("production", ref="4452ae321d306efef7cd45e67310adbd749195f9"),
+        "snapshot_id": "snap-1688-222302f3a20ecb7c08c72ed0",
+        "release_digest": "222302f3a20ecb7c08c72ed09a2942e0ae41aa83c1a0086b47ddd9c0679ac776",
+    }
     monkeypatch.setattr(
         collect,
         "load_immutable_registry",
@@ -73,6 +78,7 @@ def test_immutable_binding_requires_complete_exact_eligible_lifecycle_attestatio
                 "review": review,
                 "canary": canary,
                 "partial": partial,
+                "1688": phase2_lkg,
             }
         },
     )
@@ -83,6 +89,8 @@ def test_immutable_binding_requires_complete_exact_eligible_lifecycle_attestatio
     assert collect.immutable_binding_for("review") is None
     assert collect.immutable_binding_for("canary") is None
     assert collect.immutable_binding_for("partial") is None
+    # Exact Phase-2 LKG exceptions are preserved but never re-consumed as new input.
+    assert collect.immutable_binding_for("1688") is None
 
 
 def test_rules_for_excludes_legacy_and_nonproduction_lkg_bindings(monkeypatch):
