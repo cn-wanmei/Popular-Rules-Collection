@@ -8,11 +8,9 @@ from urllib.request import Request, urlopen
 
 import yaml
 
-SOURCE_REPORT_URL = (
-    "https://raw.githubusercontent.com/cn-wanmei/"
-    "Popular-Rules-Source/main/reports/durable-bridge/latest.json"
-)
 SOURCE_ROOT = "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Source"
+SOURCE_REPORT_PATH = "reports/durable-bridge/latest.json"
+SOURCE_REPORT_REF_ENV = "SOURCE_AUTO_HANDOFF_REPORT_REF"
 REGISTRY_PATH = Path("sources/immutable_registry.yaml")
 # Lineage-protected services that must always be present in durable seal.
 LINEAGE_SERVICES = (
@@ -46,6 +44,28 @@ def _get_json(url: str, timeout: int = 45) -> dict:
     if not isinstance(value, dict):
         raise RuntimeError(f"expected JSON object: {url}")
     return value
+
+
+def _source_report_ref(value: str | None = None) -> str:
+    """Resolve the Source repository commit that contains the durable-seal report.
+
+    Scheduled and ordinary push runs default to the current Source main branch.
+    Manual runs may pin an exact 40-character Source commit for reproducibility.
+    The report's own persistence_commit remains the separate exact ref used for
+    Lifecycle, Phase-2, Release, and artifact verification.
+    """
+    candidate = value if value is not None else os.environ.get(SOURCE_REPORT_REF_ENV, "main")
+    candidate = str(candidate or "main").strip()
+    if candidate != "main" and not SHA40.fullmatch(candidate):
+        raise RuntimeError(
+            f"{SOURCE_REPORT_REF_ENV} must be 'main' or an exact 40-character Source commit SHA"
+        )
+    return candidate
+
+
+def _source_report_url(source_report_ref: str | None = None) -> str:
+    ref = _source_report_ref(source_report_ref)
+    return f"{SOURCE_ROOT}/{ref}/{SOURCE_REPORT_PATH}"
 
 
 def _validate_source_seal_report(report: dict) -> dict:
@@ -107,8 +127,8 @@ def _validate_source_seal_report(report: dict) -> dict:
     return report
 
 
-def _get_source_seal() -> dict:
-    return _validate_source_seal_report(_get_json(SOURCE_REPORT_URL))
+def _get_source_seal(source_report_ref: str | None = None) -> dict:
+    return _validate_source_seal_report(_get_json(_source_report_url(source_report_ref)))
 
 
 def _get_source_lifecycle(source_ref: str) -> tuple[dict, str]:
@@ -235,7 +255,8 @@ def _build_binding(source_ref: str, verified_input: str, sid: str, item: dict, l
 
 
 def main() -> None:
-    report = _get_source_seal()
+    source_report_ref = _source_report_ref()
+    report = _get_source_seal(source_report_ref)
     source_ref = str(report["persistence_commit"])
     verified_input = str(report["verified_input_commit"])
     lifecycle, lifecycle_digest = _get_source_lifecycle(source_ref)
@@ -309,6 +330,7 @@ def main() -> None:
     )
     print(json.dumps({
         "schema": "source_auto_handoff_v2",
+        "source_report_ref": source_report_ref,
         "source_ref": source_ref,
         "verified_input_commit": verified_input,
         "changed": bool(changed_services or retired_services),
