@@ -10,6 +10,8 @@ from typing import Any
 
 import yaml
 
+from src.engine.collection.source_binding_policy import source_binding_runtime_eligibility
+
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "sources" / "registry.yaml"
 IMMUTABLE = ROOT / "sources" / "immutable_registry.yaml"
@@ -124,14 +126,46 @@ def main() -> int:
     failures: list[str] = []
     verified: dict[str, Any] = {}
     historical: list[str] = []
+    held_lkg: list[str] = []
 
     for service, binding in sorted(bindings.items()):
         rule = rules.get(service)
-        if not rule or rule.get("enabled") is not True:
-            failures.append(f"{service}: immutable binding active but registry rule is not enabled")
+        if not rule:
+            failures.append(f"{service}: active immutable binding has no Source registry rule")
             continue
 
         item = by_service.get(service)
+        runtime_eligible, eligibility_reason = source_binding_runtime_eligibility(binding)
+        if not runtime_eligible:
+            if eligibility_reason not in {"legacy_lkg_unattested", "lifecycle_not_eligible"}:
+                failures.append(
+                    f"{service}: active immutable binding has invalid runtime lifecycle attestation "
+                    f"({eligibility_reason})"
+                )
+                continue
+            if item:
+                failures.append(
+                    f"{service}: held Last Known Good binding was unexpectedly acquired "
+                    f"({eligibility_reason})"
+                )
+                continue
+            held_lkg.append(service)
+            verified[service] = {
+                "status": "held_lkg_not_consumed",
+                "lineage_mode": "held_lkg",
+                "hold_reason": eligibility_reason,
+                "source_ref": binding.get("source_ref"),
+                "release_path": binding.get("release_path"),
+                "snapshot_id": binding.get("snapshot_id"),
+                "content_digest": binding.get("content_digest"),
+                "expected_sha256": binding.get("expected_sha256"),
+            }
+            continue
+
+        if rule.get("enabled") is not True:
+            failures.append(f"{service}: runtime-eligible immutable binding has a disabled registry rule")
+            continue
+
         if not item:
             if args.allow_missing_current:
                 verified[service] = {
@@ -218,16 +252,20 @@ def main() -> int:
         "schema": "immutable_source_lineage_gate_v2",
         "collection_root": args.collection_root,
         "binding_count": len(bindings),
-        "verified_count": len(verified),
+        "verified_count": len(verified) - len(held_lkg),
+        "held_lkg_count": len(held_lkg),
+        "held_lkg_services": held_lkg,
         "historical_count": len(historical),
         "historical_services": historical,
         "status": "PASS" if not failures and len(verified) == len(bindings) else "FAIL",
         "failures": failures,
         "services": verified,
         "note": (
-            "Historical collection backups are validated for their own immutable integrity but "
-            "are not required to equal a newer active Source binding. Current Source provenance "
-            "is validated separately by source_provenance_gate.py."
+            "Lifecycle-attested verified/production bindings are acquired and checked against "
+            "their immutable identity. Legacy or non-production active bindings remain preserved "
+            "as Last Known Good but must be absent from new collection manifests. Historical "
+            "collection artifacts are validated against their own immutable lineage; current "
+            "Source provenance is validated separately by source_provenance_gate.py."
         ),
     }
     print(json.dumps(report, ensure_ascii=False, indent=2, sort_keys=True))
