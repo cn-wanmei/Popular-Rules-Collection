@@ -7,13 +7,17 @@ import hashlib
 import json
 import re
 from pathlib import Path
+import sys
 from urllib.request import Request, urlopen
 
 import yaml
 
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
 from src.engine.collection.source_binding_policy import PHASE2_LKG_EXCEPTIONS, is_exact_phase2_lkg
 
-ROOT = Path(__file__).resolve().parents[1]
 SOURCE_ROOT = "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Source"
 SHA40 = re.compile(r"^[0-9a-f]{40}$")
 SHA64 = re.compile(r"^[0-9a-f]{64}$")
