@@ -98,43 +98,76 @@ jobs:
           PYTHONPATH=. python scripts/production_collection_gate.py \
             --collection-root "${{ steps.source.outputs.source_root }}"
 
-      - name: Preflight — active bindings vs collection snapshot
+      - name: Preflight — runtime-eligible bindings vs collection snapshot
         shell: bash
         run: |
           set -euo pipefail
           ROOT="${{ steps.source.outputs.source_root }}"
           python - <<'PY'
+          import json
           import yaml
           from pathlib import Path
+
           root = Path("${{ steps.source.outputs.source_root }}")
           im = yaml.safe_load(Path("sources/immutable_registry.yaml").read_text(encoding="utf-8")) or {}
-          active = [k for k,v in (im.get("bindings") or {}).items() if isinstance(v, dict) and v.get("status") == "active"]
+          active = [
+              k for k, v in (im.get("bindings") or {}).items()
+              if isinstance(v, dict) and v.get("status") == "active"
+          ]
           reg = yaml.safe_load(Path("sources/registry.yaml").read_text(encoding="utf-8")) or {}
           rules = []
           for src in reg.get("sources") or []:
               if src.get("id") == "popular-rules-source":
                   rules = [r for r in (src.get("rules") or []) if r.get("enabled") is True]
+
           manifest = root / "manifests" / "popular-rules-source.json"
-          files = 0
-          if manifest.is_file():
-              import json
-              data = json.loads(manifest.read_text(encoding="utf-8"))
-              files = len(data.get("files") or [])
-          print(f"active_bindings={len(active)} enabled_prs_rules={len(rules)} collection_manifest_files={files} root={root}")
-          missing_enable = [s for s in active if not any(str(r.get("service")) == s for r in rules)]
+          lineage_path = root / "manifests" / "immutable-source-lineage-build.json"
+          if not manifest.is_file():
+              raise SystemExit(f"ERROR: missing collection source manifest: {manifest}")
+          if not lineage_path.is_file():
+              raise SystemExit(f"ERROR: missing immutable lineage report: {lineage_path}")
+
+          data = json.loads(manifest.read_text(encoding="utf-8"))
+          lineage = json.loads(lineage_path.read_text(encoding="utf-8"))
+          files = len(data.get("files") or [])
+          binding_count = int(lineage.get("binding_count", -1))
+          runtime_eligible = int(lineage.get("verified_count", -1))
+          held_lkg = int(lineage.get("held_lkg_count", -1))
+          preexisting_lkg = int(lineage.get("preexisting_lkg_count", -1))
+
+          print(
+              f"active_bindings={len(active)} lineage_binding_count={binding_count} "
+              f"runtime_eligible_bindings={runtime_eligible} held_lkg_bindings={held_lkg} "
+              f"preexisting_lkg_bindings={preexisting_lkg} enabled_prs_rules={len(rules)} "
+              f"collection_manifest_files={files} root={root}"
+          )
+
+          if binding_count != len(active):
+              raise SystemExit(
+                  f"ERROR: immutable lineage report is stale: "
+                  f"lineage_binding_count={binding_count} active_bindings={len(active)}"
+              )
+          if min(runtime_eligible, held_lkg, preexisting_lkg) < 0:
+              raise SystemExit("ERROR: immutable lineage report has invalid eligibility counts")
+
+          missing_enable = [
+              service for service in active
+              if not any(str(rule.get("service")) == service for rule in rules)
+          ]
           if missing_enable:
               print("ERROR: active binding without enabled registry rule:")
-              for s in missing_enable[:40]:
-                  print(f"  - {s}")
+              for service in missing_enable[:40]:
+                  print(f"  - {service}")
               raise SystemExit(1)
-          if files < len(active):
-              print(
-                  f"ERROR: collection snapshot incomplete for Build: "
-                  f"manifest_files={files} < active_bindings={len(active)}. "
-                  f"Run Collect Upstream after handoff, then re-run Build."
+
+          if files != runtime_eligible:
+              raise SystemExit(
+                  "ERROR: collection snapshot does not match runtime-eligible bindings: "
+                  f"manifest_files={files} runtime_eligible_bindings={runtime_eligible} "
+                  f"held_lkg_bindings={held_lkg} preexisting_lkg_bindings={preexisting_lkg}. "
+                  "Held LKG bindings are intentionally retained and excluded from new acquisition."
               )
-              raise SystemExit(1)
-          print("preflight OK")
+          print("preflight OK: collected files exactly match runtime-eligible immutable bindings")
           PY
 
       - name: Immutable Source Lineage Gate
