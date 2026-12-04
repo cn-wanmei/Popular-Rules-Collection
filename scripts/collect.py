@@ -20,6 +20,7 @@ from src.engine.collection.acquisition_cas import load as cas_load, store as cas
 from src.engine.collection.manifest import seal  # noqa: E402
 from src.engine.collection.scheduler import ScheduleDecision, decide, next_retry_at  # noqa: E402
 from src.engine.collection.source_state import FetchStateStore  # noqa: E402
+from src.engine.collection.source_binding_policy import source_binding_runtime_eligibility  # noqa: E402
 
 REGISTRY_PATH = ROOT / "sources" / "registry.yaml"
 HEALTH_PATH = ROOT / "sources" / "health.yaml"
@@ -45,9 +46,8 @@ def immutable_binding_for(service: str) -> dict[str, Any] | None:
          if str(key).strip().casefold() == wanted and isinstance(value, dict)),
         None,
     )
-    if not isinstance(binding, dict) or binding.get("status") != "active":
-        return None
-    return binding
+    eligible, _reason = source_binding_runtime_eligibility(binding)
+    return binding if eligible else None
 
 
 def _service_from_rule(entry: dict[str, Any]) -> str:
@@ -89,8 +89,8 @@ def source_runtime_enabled(source: dict[str, Any]) -> bool:
     # Phase 2 permits single-service production activation while the PRS
     # source itself remains globally disabled.
     if source.get("id") == "popular-rules-source":
-        # Only entries with an ACTIVE immutable Source binding are runtime-eligible.
-        # Pending/review candidates remain visible but never enter production acquisition.
+        # Child-level activation is valid only for complete, exact-ref lifecycle
+        # attestations. Legacy LKG rows remain preserved but are not acquired.
         return any(
             isinstance(entry, dict)
             and entry.get("enabled") is True
@@ -135,7 +135,7 @@ def rules_for(src: dict[str, Any]) -> list[dict[str, str]]:
         # to registry/orphan validation but are not acquired.
         if entry.get("enabled") is False:
             continue
-        # PRS production acquisition is allowed only for a durable immutable binding.
+        # PRS production acquisition requires a lifecycle-attested immutable binding.
         if src.get("id") == "popular-rules-source" and immutable_binding_for(service) is None:
             continue
         out.append({"path": str(entry["path"]), "name": local, "service": service})
