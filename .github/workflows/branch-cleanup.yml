@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   cleanup-audited-refs:
-    if: github.event_name == 'push' && startsWith(github.event.head_commit.message, 'chore(repo): cleanup remote branches')
+    if: "github.event_name == 'push' && startsWith(github.event.head_commit.message, 'chore(repo): cleanup remote branches')"
     runs-on: ubuntu-latest
     steps:
       - name: Delete audited stale branches only
