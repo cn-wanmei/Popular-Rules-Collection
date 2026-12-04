@@ -46,7 +46,7 @@ def immutable_binding_for(service: str) -> dict[str, Any] | None:
          if str(key).strip().casefold() == wanted and isinstance(value, dict)),
         None,
     )
-    eligible, _reason = source_binding_runtime_eligibility(binding)
+    eligible, _reason = source_binding_runtime_eligibility(binding, wanted)
     return binding if eligible else None
 
 
