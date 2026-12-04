@@ -143,9 +143,13 @@ def main() -> int:
             continue
 
         item = by_service.get(service)
-        runtime_eligible, eligibility_reason = source_binding_runtime_eligibility(binding)
+        runtime_eligible, eligibility_reason = source_binding_runtime_eligibility(binding, service)
         if not runtime_eligible:
-            if eligibility_reason not in {"legacy_lkg_unattested", "lifecycle_not_eligible"}:
+            if eligibility_reason not in {
+                "legacy_lkg_unattested",
+                "lifecycle_not_eligible",
+                "phase2_lkg_exception",
+            }:
                 failures.append(
                     f"{service}: active immutable binding has invalid runtime lifecycle attestation "
                     f"({eligibility_reason})"
