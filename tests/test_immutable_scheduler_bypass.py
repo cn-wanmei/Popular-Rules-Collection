@@ -1,15 +1,14 @@
 from __future__ import annotations
 
 from pathlib import Path
-import scripts.collect as collect
 
+import scripts.collect as collect
 
 
 def test_immutable_binding_is_active_only_with_exact_lifecycle_attestation(tmp_path: Path, monkeypatch) -> None:
     path = tmp_path / "immutable.yaml"
     path.write_text(
-        "bindings:\\n  1688:\\n"
-        "    status: active\\n"
+        "bindings:\\n  1688:\\n    status: active\\n"
         "    source_ref: %s\\n"
         "    lifecycle_ref: %s\\n"
         "    lifecycle_state: verified\\n"
