@@ -326,3 +326,62 @@ def test_lineage_gate_rejects_partial_lifecycle_attestation(tmp_path: Path, monk
     monkeypatch.setattr(gate, "IMMUTABLE", repo / "sources/immutable_registry.yaml")
     monkeypatch.setattr("sys.argv", ["gate", "--collection-root", "backup/2026-12-04"])
     assert main() == 1
+
+
+
+def test_lineage_gate_pr_mode_validates_preexisting_legacy_lkg_snapshot(tmp_path: Path, monkeypatch) -> None:
+    repo = tmp_path / "repo"
+    (repo / "sources").mkdir(parents=True)
+    (repo / "backup/2026-12-04/manifests").mkdir(parents=True)
+    (repo / "backup/2026-12-04/sources/popular-rules-source").mkdir(parents=True)
+    body = b"legacy-lkg.example.org\n"
+    digest = hashlib.sha256(body).hexdigest()
+    local = "sources/popular-rules-source/PRS_qq.domains.txt"
+    (repo / "backup/2026-12-04" / local).write_bytes(body)
+    historical = {
+        "source_ref": "a" * 40,
+        "release_path": "releases/qq/snap-qq-legacy/release.json",
+        "snapshot_id": "snap-qq-legacy",
+        "content_digest": "b" * 64,
+        "expected_sha256": digest,
+    }
+    (repo / "sources/immutable_registry.yaml").write_text(
+        yaml.safe_dump({"bindings": {"qq": {
+            "status": "active", "source_ref": "a" * 40,
+            "release_path": historical["release_path"],
+            "snapshot_id": historical["snapshot_id"],
+            "content_digest": historical["content_digest"],
+            "expected_sha256": digest,
+        }}}, sort_keys=False),
+        encoding="utf-8",
+    )
+    (repo / "sources/registry.yaml").write_text(
+        yaml.safe_dump({"sources": [{"id": "popular-rules-source", "rules": [
+            {"service": "qq", "name": "qq", "path": "generated/source/qq/domains.txt", "enabled": True}
+        ]}]}, sort_keys=False),
+        encoding="utf-8",
+    )
+    item = {
+        "service": "qq",
+        "path": "generated/source/qq/domains.txt",
+        "status": "ok",
+        "sha256": digest,
+        "local": local,
+        "url": f"https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Source/{historical['source_ref']}/generated/source/qq/domains.txt",
+        "immutable": historical,
+    }
+    (repo / "backup/2026-12-04/manifests/popular-rules-source.json").write_text(
+        json.dumps({"files": [item]}), encoding="utf-8"
+    )
+    (repo / "backup/2026-12-04/manifests/_collection.json").write_text(
+        json.dumps({"status": "ok"}), encoding="utf-8"
+    )
+
+    import scripts.immutable_source_lineage_gate as gate
+    monkeypatch.setattr(gate, "ROOT", repo)
+    monkeypatch.setattr(gate, "REGISTRY", repo / "sources/registry.yaml")
+    monkeypatch.setattr(gate, "IMMUTABLE", repo / "sources/immutable_registry.yaml")
+    monkeypatch.setattr("sys.argv", [
+        "gate", "--collection-root", "backup/2026-12-04", "--allow-missing-current",
+    ])
+    assert main() == 0
