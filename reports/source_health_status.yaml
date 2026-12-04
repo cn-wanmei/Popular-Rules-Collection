@@ -1,5 +1,5 @@
 schema: source_health_status_v1
-generated_at: '2026-12-04T03:31:56.260751Z'
+generated_at: '2026-12-04T03:41:38.664980Z'
 policy: config/health_policy.yaml
 lifecycle_registry: sources/lifecycle.yaml
 sources:
@@ -15,20 +15,20 @@ sources:
   blackmatrix7:
     lifecycle: active
     status: healthy
-    reason: last success 5h ago
+    reason: last success 6h ago
     last_success: '2026-12-03T21:37:12.648501+00:00'
     last_attempt: '2026-12-03T21:37:12.648495+00:00'
     failure_count: 0
-    age_hours: 5
+    age_hours: 6
     rules_declared: 154
   dler:
     lifecycle: active
     status: healthy
-    reason: last success 5h ago
+    reason: last success 6h ago
     last_success: '2026-12-03T21:38:02.886920+00:00'
     last_attempt: '2026-12-03T21:38:02.886914+00:00'
     failure_count: 0
-    age_hours: 5
+    age_hours: 6
     rules_declared: 20
   hagezi:
     lifecycle: retired
@@ -42,11 +42,11 @@ sources:
   lm-firefly:
     lifecycle: active
     status: healthy
-    reason: last success 5h ago
+    reason: last success 6h ago
     last_success: '2026-12-03T21:38:03.185740+00:00'
     last_attempt: '2026-12-03T21:38:03.185734+00:00'
     failure_count: 0
-    age_hours: 5
+    age_hours: 6
     rules_declared: 1
   loyalsoldier:
     lifecycle: retired
@@ -60,20 +60,20 @@ sources:
   metacubex:
     lifecycle: active
     status: healthy
-    reason: last success 5h ago
+    reason: last success 6h ago
     last_success: '2026-12-03T21:37:38.056742+00:00'
     last_attempt: '2026-12-03T21:37:38.056736+00:00'
     failure_count: 0
-    age_hours: 5
+    age_hours: 6
     rules_declared: 76
   popular-rules-source:
     lifecycle: active
     status: healthy
-    reason: last success 5h ago
+    reason: last success 6h ago
     last_success: '2026-12-03T21:36:21.159764+00:00'
     last_attempt: '2026-12-03T21:36:21.159757+00:00'
     failure_count: 0
-    age_hours: 5
+    age_hours: 6
     rules_declared: 282
   sukkaw:
     lifecycle: retired
@@ -87,9 +87,9 @@ sources:
   v2fly:
     lifecycle: active
     status: healthy
-    reason: last success 5h ago
+    reason: last success 6h ago
     last_success: '2026-12-03T21:37:56.364046+00:00'
     last_attempt: '2026-12-03T21:37:56.364041+00:00'
     failure_count: 0
-    age_hours: 5
+    age_hours: 6
     rules_declared: 56
