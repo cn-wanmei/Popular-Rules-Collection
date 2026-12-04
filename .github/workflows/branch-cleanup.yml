@@ -12,6 +12,9 @@ permissions:
 
 jobs:
   cleanup-audited-refs:
+    permissions:
+      contents: write
+      pull-requests: read
     if: "github.event_name == 'push' && startsWith(github.event.head_commit.message, 'chore(repo): cleanup remote branches')"
     runs-on: ubuntu-latest
     steps:
@@ -111,6 +114,9 @@ jobs:
             await core.summary.write();
 
   delete-merged-pr-head:
+    permissions:
+      contents: write
+      pull-requests: read
     if: github.event_name == 'pull_request' && github.event.action == 'closed' && github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     steps:
