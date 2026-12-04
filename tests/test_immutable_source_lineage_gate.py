@@ -29,6 +29,9 @@ def test_lineage_gate_accepts_exact_immutable_artifact(tmp_path: Path, monkeypat
                 "snapshot_id": "snap-qqmail-test",
                 "content_digest": "b" * 64,
                 "expected_sha256": digest,
+                "lifecycle_ref": "a" * 40,
+                "lifecycle_state": "verified",
+                "lifecycle_config_sha256": "c" * 64,
             }}
         }, sort_keys=False),
         encoding="utf-8",
@@ -85,14 +88,15 @@ def test_lineage_gate_rejects_digest_drift(tmp_path: Path, monkeypatch) -> None:
     (repo / "sources/immutable_registry.yaml").write_text(
         yaml.safe_dump({"bindings": {"qqmail": {
             "status": "active", "source_ref": "a"*40, "release_path": "r",
-            "snapshot_id": "s", "content_digest": "b"*64, "expected_sha256": expected
+            "snapshot_id": "s", "content_digest": "b"*64, "expected_sha256": expected,
+            "lifecycle_ref": "a"*40, "lifecycle_state": "verified", "lifecycle_config_sha256": "c"*64
         }}}, sort_keys=False), encoding="utf-8"
     )
     (repo / "sources/registry.yaml").write_text(
         yaml.safe_dump({"sources": [{"id":"popular-rules-source","rules":[{"service":"qqmail","name":"qqmail","path":"generated/source/qqmail/domains.txt","enabled":True}]}]}, sort_keys=False), encoding="utf-8"
     )
     (repo / "backup/2026-09-21/manifests/popular-rules-source.json").write_text(
-        json.dumps({"files": [{"service":"qqmail","path":"generated/source/qqmail/domains.txt","status":"skipped","sha256":actual,"local":"sources/popular-rules-source/PRS_qqmail.domains.txt"}]}),
+        json.dumps({"files": [{"service":"qqmail","path":"generated/source/qqmail/domains.txt","status":"skipped","sha256":actual,"local":"sources/popular-rules-source/PRS_qqmail.domains.txt","immutable":{"source_ref":"a"*40,"release_path":"r","snapshot_id":"s","content_digest":"b"*64,"expected_sha256":expected}}]}),
         encoding="utf-8"
     )
     (repo / "backup/2026-09-21/manifests/_collection.json").write_text(json.dumps({"status":"ok"}), encoding="utf-8")
@@ -116,7 +120,8 @@ def test_lineage_gate_rejects_main_branch_acquisition_url(tmp_path: Path, monkey
     (repo / "sources/immutable_registry.yaml").write_text(
         yaml.safe_dump({"bindings": {"qqmail": {
             "status": "active", "source_ref": ref, "release_path": "r",
-            "snapshot_id": "s", "content_digest": "b"*64, "expected_sha256": digest
+            "snapshot_id": "s", "content_digest": "b"*64, "expected_sha256": digest,
+            "lifecycle_ref": ref, "lifecycle_state": "verified", "lifecycle_config_sha256": "c"*64
         }}}, sort_keys=False), encoding="utf-8"
     )
     (repo / "sources/registry.yaml").write_text(
@@ -166,6 +171,9 @@ def test_lineage_gate_allows_integral_historical_backup_when_active_binding_is_n
                 "snapshot_id": "snap-qqmail-new",
                 "content_digest": "d" * 64,
                 "expected_sha256": digest,
+                "lifecycle_ref": new_ref,
+                "lifecycle_state": "verified",
+                "lifecycle_config_sha256": "e" * 64,
             }}
         }, sort_keys=False),
         encoding="utf-8",
@@ -206,3 +214,115 @@ def test_lineage_gate_allows_integral_historical_backup_when_active_binding_is_n
     monkeypatch.setattr(gate, "IMMUTABLE", repo / "sources/immutable_registry.yaml")
     monkeypatch.setattr("sys.argv", ["gate", "--collection-root", "backup/2026-09-21"])
     assert main() == 0
+
+
+
+def test_lineage_gate_holds_unattested_lkg_when_not_collected(tmp_path: Path, monkeypatch) -> None:
+    repo = tmp_path / "repo"
+    (repo / "sources").mkdir(parents=True)
+    (repo / "backup/2026-12-04/manifests").mkdir(parents=True)
+    (repo / "backup/2026-12-04/sources/popular-rules-source").mkdir(parents=True)
+    (repo / "sources/immutable_registry.yaml").write_text(
+        yaml.safe_dump({"bindings": {"qq": {
+            "status": "active", "source_ref": "a" * 40,
+            "release_path": "releases/qq/snap/release.json",
+            "snapshot_id": "snap-qq-legacy", "content_digest": "b" * 64,
+            "expected_sha256": "c" * 64,
+        }}}, sort_keys=False),
+        encoding="utf-8",
+    )
+    (repo / "sources/registry.yaml").write_text(
+        yaml.safe_dump({"sources": [{"id": "popular-rules-source", "rules": [
+            {"service": "qq", "name": "qq", "path": "generated/source/qq/domains.txt", "enabled": True}
+        ]}]}, sort_keys=False),
+        encoding="utf-8",
+    )
+    (repo / "backup/2026-12-04/manifests/popular-rules-source.json").write_text(
+        json.dumps({"files": []}), encoding="utf-8"
+    )
+    (repo / "backup/2026-12-04/manifests/_collection.json").write_text(
+        json.dumps({"status": "ok"}), encoding="utf-8"
+    )
+
+    import scripts.immutable_source_lineage_gate as gate
+    monkeypatch.setattr(gate, "ROOT", repo)
+    monkeypatch.setattr(gate, "REGISTRY", repo / "sources/registry.yaml")
+    monkeypatch.setattr(gate, "IMMUTABLE", repo / "sources/immutable_registry.yaml")
+    monkeypatch.setattr("sys.argv", [
+        "gate", "--collection-root", "backup/2026-12-04",
+        "--json-out", "backup/2026-12-04/manifests/lineage.json",
+    ])
+    assert main() == 0
+    report = json.loads((repo / "backup/2026-12-04/manifests/lineage.json").read_text(encoding="utf-8"))
+    assert report["held_lkg_count"] == 1
+    assert report["held_lkg_services"] == ["qq"]
+    assert report["services"]["qq"]["status"] == "held_lkg_not_consumed"
+
+
+def test_lineage_gate_rejects_unattested_lkg_if_acquired(tmp_path: Path, monkeypatch) -> None:
+    repo = tmp_path / "repo"
+    (repo / "sources").mkdir(parents=True)
+    (repo / "backup/2026-12-04/manifests").mkdir(parents=True)
+    (repo / "sources/immutable_registry.yaml").write_text(
+        yaml.safe_dump({"bindings": {"qq": {
+            "status": "active", "source_ref": "a" * 40,
+            "release_path": "releases/qq/snap/release.json",
+            "snapshot_id": "snap-qq-legacy", "content_digest": "b" * 64,
+            "expected_sha256": "c" * 64,
+        }}}, sort_keys=False),
+        encoding="utf-8",
+    )
+    (repo / "sources/registry.yaml").write_text(
+        yaml.safe_dump({"sources": [{"id": "popular-rules-source", "rules": [
+            {"service": "qq", "name": "qq", "path": "generated/source/qq/domains.txt", "enabled": True}
+        ]}]}, sort_keys=False),
+        encoding="utf-8",
+    )
+    (repo / "backup/2026-12-04/manifests/popular-rules-source.json").write_text(
+        json.dumps({"files": [{"service": "qq"}]}), encoding="utf-8"
+    )
+    (repo / "backup/2026-12-04/manifests/_collection.json").write_text(
+        json.dumps({"status": "ok"}), encoding="utf-8"
+    )
+
+    import scripts.immutable_source_lineage_gate as gate
+    monkeypatch.setattr(gate, "ROOT", repo)
+    monkeypatch.setattr(gate, "REGISTRY", repo / "sources/registry.yaml")
+    monkeypatch.setattr(gate, "IMMUTABLE", repo / "sources/immutable_registry.yaml")
+    monkeypatch.setattr("sys.argv", ["gate", "--collection-root", "backup/2026-12-04"])
+    assert main() == 1
+
+
+def test_lineage_gate_rejects_partial_lifecycle_attestation(tmp_path: Path, monkeypatch) -> None:
+    repo = tmp_path / "repo"
+    (repo / "sources").mkdir(parents=True)
+    (repo / "backup/2026-12-04/manifests").mkdir(parents=True)
+    (repo / "sources/immutable_registry.yaml").write_text(
+        yaml.safe_dump({"bindings": {"qq": {
+            "status": "active", "source_ref": "a" * 40,
+            "lifecycle_ref": "a" * 40,
+            "release_path": "releases/qq/snap/release.json",
+            "snapshot_id": "snap-qq-partial", "content_digest": "b" * 64,
+            "expected_sha256": "c" * 64,
+        }}}, sort_keys=False),
+        encoding="utf-8",
+    )
+    (repo / "sources/registry.yaml").write_text(
+        yaml.safe_dump({"sources": [{"id": "popular-rules-source", "rules": [
+            {"service": "qq", "name": "qq", "path": "generated/source/qq/domains.txt", "enabled": True}
+        ]}]}, sort_keys=False),
+        encoding="utf-8",
+    )
+    (repo / "backup/2026-12-04/manifests/popular-rules-source.json").write_text(
+        json.dumps({"files": []}), encoding="utf-8"
+    )
+    (repo / "backup/2026-12-04/manifests/_collection.json").write_text(
+        json.dumps({"status": "ok"}), encoding="utf-8"
+    )
+
+    import scripts.immutable_source_lineage_gate as gate
+    monkeypatch.setattr(gate, "ROOT", repo)
+    monkeypatch.setattr(gate, "REGISTRY", repo / "sources/registry.yaml")
+    monkeypatch.setattr(gate, "IMMUTABLE", repo / "sources/immutable_registry.yaml")
+    monkeypatch.setattr("sys.argv", ["gate", "--collection-root", "backup/2026-12-04"])
+    assert main() == 1
