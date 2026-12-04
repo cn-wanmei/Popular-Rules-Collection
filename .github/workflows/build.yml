@@ -98,45 +98,6 @@ jobs:
           PYTHONPATH=. python scripts/production_collection_gate.py \
             --collection-root "${{ steps.source.outputs.source_root }}"
 
-      - name: Preflight — active bindings vs collection snapshot
-        shell: bash
-        run: |
-          set -euo pipefail
-          ROOT="${{ steps.source.outputs.source_root }}"
-          python - <<'PY'
-          import yaml
-          from pathlib import Path
-          root = Path("${{ steps.source.outputs.source_root }}")
-          im = yaml.safe_load(Path("sources/immutable_registry.yaml").read_text(encoding="utf-8")) or {}
-          active = [k for k,v in (im.get("bindings") or {}).items() if isinstance(v, dict) and v.get("status") == "active"]
-          reg = yaml.safe_load(Path("sources/registry.yaml").read_text(encoding="utf-8")) or {}
-          rules = []
-          for src in reg.get("sources") or []:
-              if src.get("id") == "popular-rules-source":
-                  rules = [r for r in (src.get("rules") or []) if r.get("enabled") is True]
-          manifest = root / "manifests" / "popular-rules-source.json"
-          files = 0
-          if manifest.is_file():
-              import json
-              data = json.loads(manifest.read_text(encoding="utf-8"))
-              files = len(data.get("files") or [])
-          print(f"active_bindings={len(active)} enabled_prs_rules={len(rules)} collection_manifest_files={files} root={root}")
-          missing_enable = [s for s in active if not any(str(r.get("service")) == s for r in rules)]
-          if missing_enable:
-              print("ERROR: active binding without enabled registry rule:")
-              for s in missing_enable[:40]:
-                  print(f"  - {s}")
-              raise SystemExit(1)
-          if files < len(active):
-              print(
-                  f"ERROR: collection snapshot incomplete for Build: "
-                  f"manifest_files={files} < active_bindings={len(active)}. "
-                  f"Run Collect Upstream after handoff, then re-run Build."
-              )
-              raise SystemExit(1)
-          print("preflight OK")
-          PY
-
       - name: Immutable Source Lineage Gate
         shell: bash
         run: |
@@ -147,6 +108,125 @@ jobs:
             ARGS+=(--allow-missing-current)
           fi
           PYTHONPATH=. python scripts/immutable_source_lineage_gate.py "${ARGS[@]}"
+
+      - name: Preflight — runtime-eligible bindings vs collection snapshot
+        shell: bash
+        run: |
+          set -euo pipefail
+          ROOT="${{ steps.source.outputs.source_root }}"
+          python - <<'PY'
+          import json
+          import yaml
+          from pathlib import Path
+
+          root = Path("${{ steps.source.outputs.source_root }}")
+          is_pr = "${{ github.event_name == 'pull_request' }}".lower() == "true"
+          im = yaml.safe_load(Path("sources/immutable_registry.yaml").read_text(encoding="utf-8")) or {}
+          active = [
+              str(service) for service, binding in (im.get("bindings") or {}).items()
+              if isinstance(binding, dict) and binding.get("status") == "active"
+          ]
+          reg = yaml.safe_load(Path("sources/registry.yaml").read_text(encoding="utf-8")) or {}
+          rules = []
+          for source in reg.get("sources") or []:
+              if source.get("id") == "popular-rules-source":
+                  rules = [rule for rule in (source.get("rules") or []) if rule.get("enabled") is True]
+
+          manifest_path = root / "manifests" / "popular-rules-source.json"
+          lineage_path = root / "manifests" / "immutable-source-lineage-build.json"
+          if not manifest_path.is_file():
+              raise SystemExit(f"ERROR: missing collection source manifest: {manifest_path}")
+          if not lineage_path.is_file():
+              raise SystemExit(f"ERROR: missing immutable lineage report: {lineage_path}")
+
+          manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+          lineage = json.loads(lineage_path.read_text(encoding="utf-8"))
+          files = manifest.get("files") or []
+          manifest_services = [
+              str(item.get("service") or "").strip()
+              for item in files if isinstance(item, dict)
+          ]
+          if len(manifest_services) != len(files) or any(not service for service in manifest_services):
+              raise SystemExit("ERROR: Source manifest contains entries without a service id")
+          if len(set(manifest_services)) != len(manifest_services):
+              raise SystemExit("ERROR: Source manifest contains duplicate service ids")
+
+          lineage_services = lineage.get("services")
+          if not isinstance(lineage_services, dict):
+              raise SystemExit("ERROR: immutable lineage report has no services mapping")
+          materialized_statuses = {
+              "verified",
+              "verified_historical",
+              "preexisting_lkg_snapshot",
+          }
+          materialized_services = {
+              str(service)
+              for service, entry in lineage_services.items()
+              if isinstance(entry, dict) and entry.get("status") in materialized_statuses
+          }
+          pending_services = sorted(
+              str(service)
+              for service, entry in lineage_services.items()
+              if isinstance(entry, dict) and entry.get("status") == "pending_collection_snapshot"
+          )
+          held_services = sorted(
+              str(service)
+              for service, entry in lineage_services.items()
+              if isinstance(entry, dict) and entry.get("status") == "held_lkg_not_consumed"
+          )
+          manifest_set = set(manifest_services)
+          missing = sorted(materialized_services - manifest_set)
+          unexpected = sorted(manifest_set - materialized_services)
+
+          binding_count = int(lineage.get("binding_count", -1))
+          verified_count = int(lineage.get("verified_count", -1))
+          held_lkg_count = int(lineage.get("held_lkg_count", -1))
+          preexisting_lkg_count = int(lineage.get("preexisting_lkg_count", -1))
+          print(
+              f"active_bindings={len(active)} lineage_binding_count={binding_count} "
+              f"verified_count={verified_count} materialized_services={len(materialized_services)} "
+              f"pending_collection_services={len(pending_services)} held_lkg_services={len(held_services)} "
+              f"preexisting_lkg_count={preexisting_lkg_count} enabled_prs_rules={len(rules)} "
+              f"manifest_files={len(files)} root={root}"
+          )
+
+          if binding_count != len(active):
+              raise SystemExit(
+                  f"ERROR: immutable lineage report is stale: "
+                  f"lineage_binding_count={binding_count} active_bindings={len(active)}"
+              )
+          if min(verified_count, held_lkg_count, preexisting_lkg_count) < 0:
+              raise SystemExit("ERROR: immutable lineage report has invalid eligibility counts")
+
+          missing_enable = [
+              service for service in active
+              if not any(str(rule.get("service")) == service for rule in rules)
+          ]
+          if missing_enable:
+              print("ERROR: active binding without enabled registry rule:")
+              for service in missing_enable[:40]:
+                  print(f"  - {service}")
+              raise SystemExit(1)
+
+          if pending_services and not is_pr:
+              raise SystemExit(
+                  "ERROR: production collection has runtime-eligible bindings without a snapshot: "
+                  + ", ".join(pending_services[:40])
+              )
+          if missing or unexpected:
+              print("ERROR: collection manifest and immutable-lineage materialized services differ")
+              if missing:
+                  print("Missing manifest services:")
+                  for service in missing[:40]:
+                      print(f"  - {service}")
+              if unexpected:
+                  print("Unexpected manifest services:")
+                  for service in unexpected[:40]:
+                      print(f"  - {service}")
+              raise SystemExit(1)
+
+          print("preflight OK: Source manifest service ids exactly match lineage-verified materialized services")
+          PY
 
       - name: Engine — immutable build
         id: engine
