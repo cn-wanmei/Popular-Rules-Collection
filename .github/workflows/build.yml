@@ -98,12 +98,22 @@ jobs:
           PYTHONPATH=. python scripts/production_collection_gate.py \
             --collection-root "${{ steps.source.outputs.source_root }}"
 
+      - name: Immutable Source Lineage Gate
+        shell: bash
+        run: |
+          set -euo pipefail
+          ARGS=(--collection-root "${{ steps.source.outputs.source_root }}" \
+            --json-out "${{ steps.source.outputs.source_root }}/manifests/immutable-source-lineage-build.json")
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            ARGS+=(--allow-missing-current)
+          fi
+          PYTHONPATH=. python scripts/immutable_source_lineage_gate.py "${ARGS[@]}"
+
       - name: Preflight — runtime-eligible bindings vs collection snapshot
         shell: bash
         run: |
           set -euo pipefail
           ROOT="${{ steps.source.outputs.source_root }}"
-          IS_PR="${{ github.event_name == 'pull_request' }}"
           python - <<'PY'
           import json
           import yaml
@@ -217,17 +227,6 @@ jobs:
 
           print("preflight OK: Source manifest service ids exactly match lineage-verified materialized services")
           PY
-
-      - name: Immutable Source Lineage Gate
-        shell: bash
-        run: |
-          set -euo pipefail
-          ARGS=(--collection-root "${{ steps.source.outputs.source_root }}" \
-            --json-out "${{ steps.source.outputs.source_root }}/manifests/immutable-source-lineage-build.json")
-          if [ "${{ github.event_name }}" = "pull_request" ]; then
-            ARGS+=(--allow-missing-current)
-          fi
-          PYTHONPATH=. python scripts/immutable_source_lineage_gate.py "${ARGS[@]}"
 
       - name: Engine — immutable build
         id: engine
