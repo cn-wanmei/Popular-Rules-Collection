@@ -83,8 +83,6 @@ def test_get_source_seal_uses_the_selected_report_commit(monkeypatch) -> None:
     import scripts.source_auto_handoff as handoff
 
     seen = {}
-    monkeypatch.setattr(handoff, "_get_json", lambda url: seen.setdefault("url", url) or _report())
-    # setdefault returns the URL, so return a complete report on the next controlled call.
     monkeypatch.setattr(handoff, "_get_json", lambda url: (seen.update(url=url), _report())[1])
     assert handoff._get_source_seal(SOURCE_REF)["persistence_commit"] == SOURCE_REF
     assert seen["url"] == _source_report_url(SOURCE_REF)
