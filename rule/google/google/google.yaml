@@ -4,15 +4,15 @@ entity: provider_aggregate
 id: google
 display_name: Google
 generated_from:
-  run_id: 20261203T214529898493Z-run
+  run_id: 20261205T053100061042Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
+  ir_digest: 481c11612cb667fbf87d83cb6e8a7fb3a41328734dae33ea53b614eaa7fd1d39
 stats:
-  total: 1523
+  total: 1501
   by_type:
     DOMAIN: 108
     DOMAIN_KEYWORD: 6
-    DOMAIN_SUFFIX: 1398
+    DOMAIN_SUFFIX: 1376
     IP_CIDR: 4
     IP_CIDR6: 1
     PROCESS_NAME: 6
@@ -1043,9 +1043,6 @@ rules:
 - id: fcc89ec53561fe5d0246d2500cfe998df96861124bfc6cfe73e873bc89081e9a
   type: DOMAIN_SUFFIX
   value: cache.pack.google.com
-- id: 4643b6ed056845e00a108aa4b51f3f70df043209c0d8e819821022ec5f364bca
-  type: DOMAIN_SUFFIX
-  value: calendar.google.com
 - id: 9d7c3c23315c158863ce004f365db642650c5702aca539258720a10e01a2855b
   type: DOMAIN_SUFFIX
   value: cambridge.org
@@ -1082,9 +1079,6 @@ rules:
 - id: 545df31873e01dd31fcbe3a94f82e3edc90a18d8538f2b229aea29602fdbb5da
   type: DOMAIN_SUFFIX
   value: chat.gle
-- id: 5d22585390c8b933fda7456e6ce5145566cf2e538a9c568682d9de1aca70333f
-  type: DOMAIN_SUFFIX
-  value: chat.google.com
 - id: 3330959ed1dc72df16844bbd381a5fcb290cc9813fbee4cb7e7201b4905a1022
   type: DOMAIN_SUFFIX
   value: checkin.gstatic.com
@@ -1139,9 +1133,6 @@ rules:
 - id: 8a85cc43e13dc33c6634bb7cee486143b7ab8a6984d9413e83785b91cfaaf93d
   type: DOMAIN_SUFFIX
   value: clientservices.googleapis.com
-- id: a1e9bc8c6b7072093134f5605bb8a810e2f77601517dfa246e08767a6e931ae5
-  type: DOMAIN_SUFFIX
-  value: cloud.google.com
 - id: d5ebc855bf2b1c3fbdecee388deb4bcae78c10d7528ae5b0f24a15c2e9c5e81e
   type: DOMAIN_SUFFIX
   value: cloudaicompanion.googleapis.com
@@ -1187,15 +1178,9 @@ rules:
 - id: 329b14252e8eeae05cd732a06a192d34a4d8f6684f87a16ee6c6936b76e1f9eb
   type: DOMAIN_SUFFIX
   value: conscrypt.org
-- id: a256225021dff681bd4ff9b857e0fa3f929dc9dde468bb2eb4ac3d2f70b09efe
-  type: DOMAIN_SUFFIX
-  value: console.cloud.google.com
 - id: 47c22333065c3a33fa34e34180048e9b08d2fa6703c6aa7442f3816b26459c62
   type: DOMAIN_SUFFIX
   value: console.firebase.google.com
-- id: d6ba9f4ddd81e321d9ae6940e00dd9b24d5fbb1c4dc7fb5f41f1347bcb0445df
-  type: DOMAIN_SUFFIX
-  value: contacts.google.com
 - id: e2cd8dbc9c0ab9bb71c30c51a9d6d9a82940def7b66755ad5311818d9cfd4e7a
   type: DOMAIN_SUFFIX
   value: cookiechoices.org
@@ -1334,9 +1319,6 @@ rules:
 - id: 2ad607587b09e666f67ce222192630407c19711c3b969cdb9549cc25a2a05e58
   type: DOMAIN_SUFFIX
   value: dl.l.google.com
-- id: 89b85f99647aaa97d80b0322c0731fdda1bc9ab818d63ed3157e8ad1914bfe83
-  type: DOMAIN_SUFFIX
-  value: docs.cloud.google.com
 - id: 863cbc3cecc3a228f2dd339bc2a92adf647300c8ec0e507c0f6ff92862c5f0d3
   type: DOMAIN_SUFFIX
   value: docs.google.com
@@ -1514,9 +1496,6 @@ rules:
 - id: b50e4f499bd70854cb2280514dd2e51b92a7932a731f09afd02e65c41cdef00e
   type: DOMAIN_SUFFIX
   value: foofle.com
-- id: 7da6f6e41221a440242636fde9de7f54bc50d47431f2258f41ae142bd5e8da8a
-  type: DOMAIN_SUFFIX
-  value: forms.google.com
 - id: efcf3c3ac8893eaeca396c4155849b3f0d488811cbefb155cced6a9b0500742b
   type: DOMAIN_SUFFIX
   value: frontiersin.org
@@ -2495,9 +2474,6 @@ rules:
 - id: 2b22f0a1de6920e27ecd37dd536661e0a396c84699d01369fa232fec8eb97bef
   type: DOMAIN_SUFFIX
   value: gridaware.app
-- id: 3a80cc75dac8a537b98db73eff94961c1550de7c0b3d1dacfe14a3e254029c4b
-  type: DOMAIN_SUFFIX
-  value: groups.google.com
 - id: 67adc7eadbf354c1ff069d71a60143022012fa44624ccdbff92e798cfd6e0118
   type: DOMAIN_SUFFIX
   value: gsrc.io
@@ -2798,15 +2774,9 @@ rules:
 - id: 4225fd702f2402b19179a797aeb26a876295e8dad7960549f947552e1ad6eeaf
   type: DOMAIN_SUFFIX
   value: mail-ads.google.com
-- id: b316226add18ceb6d32a26d77bbd7b4bd838a65005e3a7c8ed1a0bdb45a7f292
-  type: DOMAIN_SUFFIX
-  value: mail.google.com
 - id: e34bba05f8ff0e1bbef07c2aca793362ee60d80e81912f8900ad741b9a74b56e
   type: DOMAIN_SUFFIX
   value: makersuite.google.com
-- id: 09228ca616ba473cfb631516a8a29e56e918b97d8699e532ae301b005f22a362
-  type: DOMAIN_SUFFIX
-  value: maps.google.com
 - id: a0231a6f94d46f1d8ad99804bfad5c475b7be210dc7e7e48cb19a9c3964a2664
   type: DOMAIN_SUFFIX
   value: marketingplatform.google.com
@@ -2858,9 +2828,6 @@ rules:
 - id: edec61caf3b56d24e2154f7876428e0fa7e1c60dccdb54ffac66278312327486
   type: DOMAIN_SUFFIX
   value: mdpi.com
-- id: f07992e614dd005d5c9789a9083567d697935e9c1538c20eb4bed549bd6670e9
-  type: DOMAIN_SUFFIX
-  value: meet.google.com
 - id: 8013d74758600e9bfb618d739fbdd0ebf4c109be2b7d79dab484bf3cc761a24c
   type: DOMAIN_SUFFIX
   value: meet.new
@@ -2939,9 +2906,6 @@ rules:
 - id: 17501c03d539f24c82bb27d33f655b9723a2693ba8b4465275d06dfdb1961d16
   type: DOMAIN_SUFFIX
   value: newisiknowledge.com
-- id: c67611e70ebe78899752986da733ea9127cb5cab28c8d6430a8f1b844d18ee7d
-  type: DOMAIN_SUFFIX
-  value: news.google.com
 - id: e3d30638bbbe36a6fa19defe2b89992a3717d6cb1c54218aadf82970ffa09089
   type: DOMAIN_SUFFIX
   value: nexus
@@ -3098,9 +3062,6 @@ rules:
 - id: d0dc984ef6fe96ac2f28a9161634c6aa5f92a6ad8d0dc8afd7ca74bac39b0e48
   type: DOMAIN_SUFFIX
   value: partnerad.l.google.com
-- id: ce698295fda77e6a219d17a8590db92d14b18f9da34ed0926b32580016ae48ef
-  type: DOMAIN_SUFFIX
-  value: partners.cloud.google.com
 - id: 2009416c8a15fe2b545d72adb5d32015e278735b487a8ae2f7d7a1373075e322
   type: DOMAIN_SUFFIX
   value: partylikeits1986.org
@@ -3113,9 +3074,6 @@ rules:
 - id: 1e71b6dd05163a3d138083cafc13b718f1384e1fcc709ed6cf0eb2a59d0690a4
   type: DOMAIN_SUFFIX
   value: performanceparameters.googleapis.com
-- id: c7d544adf27f341b7a269594db4e7b5f62a443870cdae99244ad61a98351be06
-  type: DOMAIN_SUFFIX
-  value: photos.google.com
 - id: 90288f7bf4a7346ef7a6a95ed88947a59af42b3dfdbab7b0b7b07c9c67d6017e
   type: DOMAIN_SUFFIX
   value: physiology.org
@@ -3152,9 +3110,6 @@ rules:
 - id: a8aaddb21bae3d72875b5742d5ddce73b4e2574719c9c4a6b70dd903f5504e95
   type: DOMAIN_SUFFIX
   value: pkulaw.com
-- id: 50ccad520cc6285a21e4a0259b1e73a0bc97adf9f42b83f45df7241719f3adf8
-  type: DOMAIN_SUFFIX
-  value: play.google.com
 - id: 761e2642499001cd676ab8f46a27c53096f7a2db9d924409420c6b32f458e0fe
   type: DOMAIN_SUFFIX
   value: plos.org
@@ -3596,9 +3551,6 @@ rules:
 - id: 3292f95a412849f21bc46cf264420506fd8a397cca66e7bbed177b9e2de3ad72
   type: DOMAIN_SUFFIX
   value: shattered.io
-- id: dbe220b95d568e26ed80e5ddb74d4cd1c655fa3ca4849402e7539edf2d629e1c
-  type: DOMAIN_SUFFIX
-  value: sheets.google.com
 - id: 724518aacbacdf4d0d1812adcaae75ed15bd25258bad147a08427ce114bf1db6
   type: DOMAIN_SUFFIX
   value: sheets.new
@@ -3617,12 +3569,6 @@ rules:
 - id: f5e249627d91c1ea9682e57bdfe0d00ae89e98495a1119aa5143843c8673768d
   type: DOMAIN_SUFFIX
   value: sipriyearbook.org
-- id: daf71aac9044f749bde4fc3ae43f22aca10a558f6fd146a9ea567ab5896b66e7
-  type: DOMAIN_SUFFIX
-  value: sites.google.com
-- id: d3901e6d06977d7226eee3c94eaa78ebc4b0bd9f382b7f4a9273b7c31c4a7ccf
-  type: DOMAIN_SUFFIX
-  value: slides.google.com
 - id: dc7ec275cbdc5a49149b2539e5f4f62ff0d3c4a1d1c48c258902d50511ff9966
   type: DOMAIN_SUFFIX
   value: slides.new
@@ -3665,18 +3611,12 @@ rules:
 - id: 9b0fbdf30e8dd145e06d7dee2a34aa82f334e1f982ca73f993b0ef77ebf384d5
   type: DOMAIN_SUFFIX
   value: statsmakemecry.com
-- id: c178b5bce7e3980290448f4a4f7602436de049ff91dfc68a4ff4d03d3fe25d86
-  type: DOMAIN_SUFFIX
-  value: status.cloud.google.com
 - id: 863ed5482a61ab16f519d8aeee3fd24dceeff62722d29012f647e13fefa66306
   type: DOMAIN_SUFFIX
   value: stcroixmosquito.com
 - id: 0396287af635a296ee8ca72bc2c3a23a22ba3a0ecef2b77643f84471b1ff99b7
   type: DOMAIN_SUFFIX
   value: stcroixmosquitoproject.com
-- id: d56a637e920098f30f8af4292660082c77723aa51ad0d75f73fc8cd3ddd01951
-  type: DOMAIN_SUFFIX
-  value: studio.workspace.google.com
 - id: 5deec9222e8f68fbace52be5e2421875840a9bf625f065bb94a49f1e3fc0319e
   type: DOMAIN_SUFFIX
   value: studywatchbyverily.com
@@ -3836,12 +3776,6 @@ rules:
 - id: 19e46208b7fa3e48ffbc303a673f879459aef92e206edbb144dc05f293719bbb
   type: DOMAIN_SUFFIX
   value: video.google.com
-- id: e29051e6d2ebb37355b81e5b385883edcd00c2ebffb71c0237adcdf162e8d53d
-  type: DOMAIN_SUFFIX
-  value: vids.google.com
-- id: abb5bbec7ffea4495efc2763ed1f77df5373d229781bb6234e39bf39b1d872ef
-  type: DOMAIN_SUFFIX
-  value: voice.google.com
 - id: db0402ee624eb114c26a9e821317f5f2271b9950dd380aa417d18064cbe4ecc0
   type: DOMAIN_SUFFIX
   value: wallet.com

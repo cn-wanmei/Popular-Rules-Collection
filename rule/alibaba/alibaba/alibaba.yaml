@@ -4,14 +4,14 @@ entity: provider_aggregate
 id: alibaba
 display_name: Alibaba
 generated_from:
-  run_id: 20261203T214529898493Z-run
+  run_id: 20261205T053100061042Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
+  ir_digest: 481c11612cb667fbf87d83cb6e8a7fb3a41328734dae33ea53b614eaa7fd1d39
 stats:
-  total: 544
+  total: 540
   by_type:
     DOMAIN-KEYWORD: 4
-    DOMAIN_SUFFIX: 485
+    DOMAIN_SUFFIX: 481
     IP_CIDR: 53
     IP_CIDR6: 1
     PROCESS_NAME: 1
@@ -1033,9 +1033,6 @@ rules:
 - id: 5196837fd6a58a476eb25de993d5ff9e8597fefbd1eab6d4aabbeb087719d732
   type: DOMAIN_SUFFIX
   value: open-uc.cn
-- id: 6b7a7f80f74dcf309541dc04ad24005cc9a6216e84798566ec97e3d117331bf3
-  type: DOMAIN_SUFFIX
-  value: open.taobao.com
 - id: d54d692a985acfd4e8076addcd82bc97e033e48aacbf00de4758475c2ced8018
   type: DOMAIN_SUFFIX
   value: optimus-ads.amap.com
@@ -1381,9 +1378,6 @@ rules:
 - id: 4de5a0293c52df2a0b758f3c981a67f19f8747033497bf9241b5cc60924c2a87
   type: DOMAIN_SUFFIX
   value: www.1688.com
-- id: 07ba2dcf95cf6eb4bc902e662b17c1d8f0ebd7db874db5664fd1f4162fc59ff4
-  type: DOMAIN_SUFFIX
-  value: www.aliexpress.com
 - id: 3549d84d45ee82fcc3a75121f81a25b391c08b57f4a778220dd04291f967ed9c
   type: DOMAIN_SUFFIX
   value: www.alipay.com
@@ -1396,15 +1390,9 @@ rules:
 - id: dae74609df43b70192b7745bbb011346654b939d3d0c9f62e1d7f8f97e5c404f
   type: DOMAIN_SUFFIX
   value: www.ele.me
-- id: ce08221542f634f067d5d0842bb54994208c59d5098a69b2eaf63d0a344b7bdc
-  type: DOMAIN_SUFFIX
-  value: www.fliggy.com
 - id: 69e971490c60a8a24166073e2d9b3fe2c427f62163d42974fad042629caf93b7
   type: DOMAIN_SUFFIX
   value: www.goofish.com
-- id: d15c914b91a95db5ba52e48f5c1aac612cb0cf0a45d17ad6a9e6d1f087e53dc9
-  type: DOMAIN_SUFFIX
-  value: www.lazada.com
 - id: da2f54947576c801fd8d8e440bc92cb277c49734c24b743e667d22447dd0de31
   type: DOMAIN_SUFFIX
   value: www.tmall.com

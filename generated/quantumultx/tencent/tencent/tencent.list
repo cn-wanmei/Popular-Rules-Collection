@@ -8,7 +8,6 @@ host-suffix, hdyxgame.com, proxy
 host-suffix, weui.io, proxy
 host-suffix, tlivesource.com, proxy
 host-suffix, oracle-tencent.net, proxy
-host-suffix, docs.qq.com, proxy
 host-suffix, fymallqa0.com, proxy
 host-suffix, wechatpay.cn, proxy
 host-suffix, qcloudcos.com, proxy
@@ -140,7 +139,6 @@ host-suffix, tcdnvodbak.com, proxy
 host-suffix, tapd.cn, proxy
 host-suffix, ludoworld.net, proxy
 host-suffix, imweb.io, proxy
-host-suffix, open.work.weixin.qq.com, proxy
 host-suffix, wegameplus.com, proxy
 host-suffix, adslvfile.qq.com, proxy
 host-suffix, na-siliconvalley.myqcloud.com, proxy
@@ -228,7 +226,6 @@ host-suffix, qcloudtt.com, proxy
 host-suffix, htrace.wetvinfo.com, proxy
 host-suffix, itopsdk.com, proxy
 host-suffix, tcloudbase.com, proxy
-host-suffix, report.meeting.tencent.com, proxy
 host-suffix, cdntips.com, proxy
 host-suffix, ap-tokyo.tencentcos.cn, proxy
 host-suffix, binglianhuajianzhan.com, proxy
@@ -271,7 +268,6 @@ host-suffix, ap-seoul.myqcloud.com, proxy
 host-suffix, wechatlegal.net, proxy
 host-suffix, rumt-zh.com, proxy
 host-suffix, na-toronto.tencentcos.com, proxy
-host-suffix, browser.qq.com, proxy
 host-suffix, rongshuxia.com, proxy
 host-suffix, tcfmglobal.com, proxy
 host-suffix, fyeds1.com, proxy
@@ -307,12 +303,10 @@ host-suffix, go2map.com, proxy
 host-suffix, adsfile.qq.com, proxy
 host-suffix, sogou-op.org, proxy
 host-suffix, my-imcloud.com, proxy
-host-suffix, kg.qq.com, proxy
 host-suffix, openapp.run, proxy
 host-suffix, dns.pub, proxy
 host-suffix, gtimg.cn, proxy
 ip-cidr, 101.32.104.41/32, proxy
-host-suffix, www.wegame.com.cn, proxy
 host-suffix, exmailgz.com, proxy
 host-suffix, video-vip-1258344701.shiply-cdn.qq.com, proxy
 host-suffix, tdnsstic1.cn, proxy
@@ -320,7 +314,6 @@ host-suffix, tcdnlivebak1.com, proxy
 host-suffix, lu.sogoucdn.com, proxy
 host-suffix, sgtmos.com, proxy
 host-suffix, ap-hongkong.myqcloud.com, proxy
-host-suffix, work.weixin.qq.com, proxy
 host-suffix, pgdt.gtimg.cn, proxy
 host-suffix, qcloudns.com, proxy
 host-suffix, ap-jakarta.tencentcos.cn, proxy
@@ -388,7 +381,6 @@ host-suffix, tcdlive.com, proxy
 host-suffix, kugouyouth.com, proxy
 host-suffix, dcloudstc.net, proxy
 host-suffix, fanxingliveshow.com, proxy
-host-suffix, honorofkings.com, proxy
 host-suffix, v.smtcdns.com, proxy
 host-suffix, eu-frankfurt.tencentcos.cn, proxy
 host-suffix, rtx.com.cn, proxy
@@ -489,13 +481,11 @@ host-suffix, igtm.pub, proxy
 ip-cidr, 150.139.143.0/32, proxy
 host-suffix, bcfmglobal.com, proxy
 host-suffix, tencentcloudcr.com, proxy
-host-suffix, cdn.meeting.tencent.com, proxy
 host-suffix, xn--owtw8cc49ajfl.cn, proxy
 host-suffix, slife.xy-asia.com, proxy
 host-suffix, tdnsv9.com, proxy
 host-suffix, mszdld.com, proxy
 host-suffix, dnsv3.com, proxy
-host-suffix, pvp.qq.com, proxy
 host-suffix, kugouringtone.com, proxy
 host-suffix, tengmed.com, proxy
 host-suffix, codm.com, proxy
@@ -557,7 +547,6 @@ host-suffix, tdnsv4.net, proxy
 host-suffix, yzyxgame.com, proxy
 host-suffix, pubgtool.com, proxy
 host-suffix, wannianqingjianzhan.com, proxy
-host-suffix, im.qq.com, proxy
 host-suffix, 17caa75e77d31e1f5a7841e0b3374569.dlied1.cdntips.net, proxy
 host-suffix, doh.pub, proxy
 host-suffix, sa-saopaulo.tencentcos.com, proxy
@@ -644,7 +633,6 @@ host-suffix, tdnsdl2.cn, proxy
 host-suffix, tencentdayu.com, proxy
 host-suffix, gaapqcloud.com, proxy
 host-suffix, wting.info, proxy
-host-suffix, meeting.tencent.com, proxy
 host-suffix, chatwrite.net, proxy
 host-suffix, tencentcloud-aiot.com, proxy
 host-suffix, acimg.cn, proxy
@@ -741,7 +729,6 @@ host-suffix, yufuid.com.cn, proxy
 host-suffix, tencentcdb.cn, proxy
 host-suffix, tcloudbi.com, proxy
 host-suffix, kglink.cn, proxy
-host-suffix, developer.work.weixin.qq.com, proxy
 host-suffix, supercellcommunity.cn, proxy
 host-suffix, ihappystudio.com, proxy
 host-suffix, ectencent.com.cn, proxy
@@ -754,7 +741,6 @@ host-suffix, map.qq.com, proxy
 host-suffix, video.qq.com, proxy
 host-suffix, qqgamedesign.com, proxy
 host-suffix, wetvinfo.com, proxy
-host-suffix, www.honorofkings.com, proxy
 host-suffix, ad.browser.qq.com, proxy
 host-suffix, tdnsv3.net, proxy
 host-suffix, bkapigw.com, proxy

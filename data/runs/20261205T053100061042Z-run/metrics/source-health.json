@@ -1,0 +1,26 @@
+{
+  "datasets": {
+    "files": 34,
+    "bytes": 65934956,
+    "errors": 0,
+    "quarantined": 0
+  },
+  "ip_sources": {
+    "files": 3,
+    "bytes": 179037,
+    "errors": 0,
+    "quarantined": 0
+  },
+  "manifests": {
+    "files": 10,
+    "bytes": 891282,
+    "errors": 0,
+    "quarantined": 0
+  },
+  "sources": {
+    "files": 335,
+    "bytes": 5321881,
+    "errors": 0,
+    "quarantined": 0
+  }
+}

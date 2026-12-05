@@ -4,13 +4,13 @@ entity: provider_aggregate
 id: jingdong_aggregate
 display_name: JingDong
 generated_from:
-  run_id: 20261203T214529898493Z-run
+  run_id: 20261205T053100061042Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
+  ir_digest: 481c11612cb667fbf87d83cb6e8a7fb3a41328734dae33ea53b614eaa7fd1d39
 stats:
-  total: 278
+  total: 277
   by_type:
-    DOMAIN_SUFFIX: 278
+    DOMAIN_SUFFIX: 277
 rules:
 - id: 9bb40a199b1d51dcf33b9c60c89cb5897564cba517059a730453d9573810ecc7
   type: DOMAIN_SUFFIX
@@ -801,9 +801,6 @@ rules:
 - id: b35f5be44adde29eac54017bfaa9f71bf1d85c1a0d8f96046b7f9bac9e60baa8
   type: DOMAIN_SUFFIX
   value: wuliujie.com
-- id: 5ead3e45e05cfd324979c30ab0c7f167ffdcebb09e24bdf702f2d297246152b4
-  type: DOMAIN_SUFFIX
-  value: www.jdcloud.com
 - id: bf96a0e651cde3a785002bbcae6594581410eb763b25b41eccd6e623290dba33
   type: DOMAIN_SUFFIX
   value: xianjiqun.com

@@ -4,15 +4,15 @@ entity: provider_aggregate
 id: adobe
 display_name: Adobe
 generated_from:
-  run_id: 20261203T214529898493Z-run
+  run_id: 20261205T053100061042Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
+  ir_digest: 481c11612cb667fbf87d83cb6e8a7fb3a41328734dae33ea53b614eaa7fd1d39
 stats:
-  total: 143
+  total: 140
   by_type:
     DOMAIN: 1
     DOMAIN_KEYWORD: 1
-    DOMAIN_SUFFIX: 141
+    DOMAIN_SUFFIX: 138
 rules:
 - id: a62e0c76af0e5d13bbc67ccf2e0cc339fbab5726cb7efdfa455c9f1dfe5de5fe
   type: DOMAIN
@@ -239,18 +239,12 @@ rules:
 - id: f9f2ab1e07113ac7c612690dae5a12819bab6785f5f32d429c54104a111a077f
   type: DOMAIN_SUFFIX
   value: fiotolia.com
-- id: 711c4af9b93c53c2820d42de4ea9727bea5e77ba20123123559e876e8b7b3e8a
-  type: DOMAIN_SUFFIX
-  value: firefly.adobe.com
 - id: b31ae11ceb270496fb2c3ee9b56048fa091c05f87bc13192a2b97e3f274220c8
   type: DOMAIN_SUFFIX
   value: foftolia.com
 - id: 245b9e33c2c85f5ae541a1e6407697fc3e013415bedb30613c1955427e8ff236
   type: DOMAIN_SUFFIX
   value: fonolia.com
-- id: 6051f90d15a513a3af4ddc910d2e4fdd9e5afd92074c6d367ef5eacb3052ff5d
-  type: DOMAIN_SUFFIX
-  value: fonts.adobe.com
 - id: a5085ef51b006fc7d7fb8df59183f393bd234eedea7b401e2b0cfef4bd3c6288
   type: DOMAIN_SUFFIX
   value: fotiolia.com
@@ -398,9 +392,6 @@ rules:
 - id: f2a50b255da531299fe2e8bdfbcedb909c6337d51d068a9349fb88d291db2061
   type: DOMAIN_SUFFIX
   value: sign.new
-- id: 3d47fbccdb5dbedb269e7ec8133153eab216f02d441ebf01ed1668ea291eecfe
-  type: DOMAIN_SUFFIX
-  value: stock.adobe.com
 - id: 26caa1409cdaf1b505033933085e98c0e707bc5446d6fe5e9f794b8ed71e11d9
   type: DOMAIN_SUFFIX
   value: sundanceignite2016.com

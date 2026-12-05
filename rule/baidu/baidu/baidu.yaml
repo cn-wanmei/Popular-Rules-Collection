@@ -4,13 +4,13 @@ entity: provider_aggregate
 id: baidu
 display_name: Baidu
 generated_from:
-  run_id: 20261203T214529898493Z-run
+  run_id: 20261205T053100061042Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
+  ir_digest: 481c11612cb667fbf87d83cb6e8a7fb3a41328734dae33ea53b614eaa7fd1d39
 stats:
-  total: 288
+  total: 283
   by_type:
-    DOMAIN_SUFFIX: 288
+    DOMAIN_SUFFIX: 283
 rules:
 - id: 423f6e31887c90db5dc5c23ab0a8784c8c985ab96946de92b2315d162cce8833
   type: DOMAIN_SUFFIX
@@ -552,9 +552,6 @@ rules:
 - id: ba2d7a5171fd87bf9fead580e54a9936e66cddc857949dac019f29beb2c2d880
   type: DOMAIN_SUFFIX
   value: lasmasas.com
-- id: fef72c8196766e92e8cacd6355a67de78d50932cc9493a5fc6f7ba906856aa51
-  type: DOMAIN_SUFFIX
-  value: map.baidu.com
 - id: 396e52dce365e59ce5cb57ca8a65fcdc67e7d85c0cdc1352635b40c2e548e078
   type: DOMAIN_SUFFIX
   value: mediago-static.cdn.bcebos.com
@@ -633,9 +630,6 @@ rules:
 - id: c7b0e18d264fa9f29476f913b47844bd5d28f386680440e2a2d43ba74dfdc03d
   type: DOMAIN_SUFFIX
   value: paddlepaddle.org.cn
-- id: 7f357d896af78ab36d7c89db052d3b6faf1ba05a8b21a08f02af7dd62e46b948
-  type: DOMAIN_SUFFIX
-  value: pan.baidu.com
 - id: d3e5b5353aea5805d752a1b28a04a0401dcce0e5ade0a58d7e631bf1b1cb5833
   type: DOMAIN_SUFFIX
   value: passport.baidu.com
@@ -747,12 +741,6 @@ rules:
 - id: 0cd3e2e6017e6e2ce30d5ca1c36193ca31936a9a6dadefb16ee02814c06dc455
   type: DOMAIN_SUFFIX
   value: webgamehome.com
-- id: f032847fc868b68a8580efad3aaaaeb9033ec7f2a294e36e0260055073aeba2d
-  type: DOMAIN_SUFFIX
-  value: webpush.pan.baidu.com
-- id: c68a36f4a4baa866bd437b5a03553cd987ba50ba807eb5d11c8510a949555669
-  type: DOMAIN_SUFFIX
-  value: wenku.baidu.com
 - id: cb7276969e6a5a850e3a752bdfb8f3f114c0d5bbec33e6eed4fcdc35afe98e39
   type: DOMAIN_SUFFIX
   value: wenku.in
@@ -864,9 +852,6 @@ rules:
 - id: 6301b94caa872e6bf8594137717c836a40d7ffeb61a7228c971e6aaf83f0bfad
   type: DOMAIN_SUFFIX
   value: yunjiasussl.com
-- id: 53202170e1c179ef9b5b2f7f6d2d538d40698d5d9fb64daf8106b135643c3d3f
-  type: DOMAIN_SUFFIX
-  value: zhidao.baidu.com
 - id: ecdd9308184008cdcd2d954a479c5a7825bd95762c1924d05c34673a8fa02ff2
   type: DOMAIN_SUFFIX
   value: zuoyebang.cc

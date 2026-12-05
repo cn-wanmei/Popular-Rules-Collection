@@ -4,14 +4,14 @@ entity: provider_aggregate
 id: netease
 display_name: NetEase
 generated_from:
-  run_id: 20261203T214529898493Z-run
+  run_id: 20261205T053100061042Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
+  ir_digest: 481c11612cb667fbf87d83cb6e8a7fb3a41328734dae33ea53b614eaa7fd1d39
 stats:
-  total: 101
+  total: 83
   by_type:
     DOMAIN: 1
-    DOMAIN_SUFFIX: 82
+    DOMAIN_SUFFIX: 64
     IP_CIDR: 18
 rules:
 - id: 264ab05773759f1b67162e9be78ad66c0b67a34fb671342c431fcee2819d2316
@@ -74,45 +74,27 @@ rules:
 - id: 522ca750c656b4542e2de1de96d6b2d2c05af77f05e444fc20b5a9dd5fb41508
   type: DOMAIN_SUFFIX
   value: ads.music.126.net
-- id: 8a69be6a3f7b780348aaa9dc55b85938c34f13217539c81abb930b4be8a64fdd
-  type: DOMAIN_SUFFIX
-  value: ai.youdao.com
 - id: 072e1c376e41d12096a97734572865a0e703f9bde8f184440ce2fcdb64b2beae
   type: DOMAIN_SUFFIX
   value: analytics.163.com
 - id: 1c7582be8b9b9f4c24119991cb310023738029493a675890c3773eb10c3508ef
   type: DOMAIN_SUFFIX
   value: api.iplay.163.com
-- id: bcc45459795f1e436398e3caec65e152333ae1b74de97d7a24bca563a207767d
-  type: DOMAIN_SUFFIX
-  value: baoku.youdao.com
-- id: 07d053b94773d11f9be6614632522ecef8e24967924d1a4a7574def13647f26f
-  type: DOMAIN_SUFFIX
-  value: c.youdao.com
 - id: f0622b9bfe456e5e2b66df6ec990258ac6fdc81e32849eba4361381c3636177c
   type: DOMAIN_SUFFIX
   value: crash.163.com
 - id: 4c1c2ebe45ae414f6580a998bb668d7d2642dd40397ecf5f245a92e11c0e8439
   type: DOMAIN_SUFFIX
   value: crashlytics.163.com
-- id: eb83432a484aa48653bc70d89400cbce45abd99b7bdb80ff33f0ededf307bd6c
-  type: DOMAIN_SUFFIX
-  value: dsp.youdao.com
 - id: d33c7fb67274986c629d4fa8df7da2f43d750fc4704a9a33ad42a6c8081115ba
   type: DOMAIN_SUFFIX
   value: easebar.com
-- id: bb8cd69f35aba17411cd00735b903d8da1cba0c260222c27304f79d88d4f95d7
-  type: DOMAIN_SUFFIX
-  value: f.youdao.com
 - id: a48cedde8757aec3fcdaf9aacdc18262976f2a2f1572f22547d799fb3a0dea2b
   type: DOMAIN_SUFFIX
   value: g.163.com
 - id: 90617e270afded6c77670c7e87091d648644ea50a9b5431ee02be20dfa92b737
   type: DOMAIN_SUFFIX
   value: haowu.link
-- id: abb1897c7235cb69a5a4c3837be9ba10eb224ad45621e6b7d59557472fa06964
-  type: DOMAIN_SUFFIX
-  value: hr.youdao.com
 - id: af21595c9293ce73a142a129e3dfefe858317ce8d0232bf4cfd90535de78f8c1
   type: DOMAIN_SUFFIX
   value: hz.netease.com
@@ -131,36 +113,18 @@ rules:
 - id: 94e3c68aa9427f7e7c98485595cabf033ed55cc9d0c77fe53d9f9e6e7fc840b8
   type: DOMAIN_SUFFIX
   value: icourse163.org
-- id: c2460994edb3def78f7568f5172847f4f75d2525c6f7b6b1acce6a8b99b4bbfc
-  type: DOMAIN_SUFFIX
-  value: ir.youdao.com
 - id: a6a9136765502056b4461cfac118b26f10f6db1835d26b65ec3c44dab247b59b
   type: DOMAIN_SUFFIX
   value: kada.com
-- id: 5b8cbab0ba80bc341496fd330a510b16616ed2994e5cf2273517f59a731a3608
-  type: DOMAIN_SUFFIX
-  value: ke.youdao.com
 - id: 50ec3b0d29fc717d33d007e988f79d9a78434f69f2adffbd08fc5e6716dc2cf2
   type: DOMAIN_SUFFIX
   value: lf126.net
 - id: f2237449f7fc29947b277d9c5d5be1ad2d4cf969d554cd3e62f82929aef76253
   type: DOMAIN_SUFFIX
   value: lf127.net
-- id: d7dc218f7c0bd07d6d361dafcc88e39322c941fe6de946c6d912312947c36490
-  type: DOMAIN_SUFFIX
-  value: lobsterai.youdao.com
 - id: 2ca88972202ebe7168d26cf84b6924963e716f0f86505a1b5c0571008defa293
   type: DOMAIN_SUFFIX
   value: lofter.com
-- id: c84fc139587d13454beed191a235171aa9198ed41eef991fdca640b098ce233e
-  type: DOMAIN_SUFFIX
-  value: mail.126.com
-- id: 8fab36b0dc7cd60e109e8465cac4c42dc6361c4b815a41bd9a56469ddfd35e08
-  type: DOMAIN_SUFFIX
-  value: mail.163.com
-- id: 21c7da4083e39160404f9a07671e2b1e57a2f48fffa04b9619b75f8b3f5490f0
-  type: DOMAIN_SUFFIX
-  value: mail.yeah.net
 - id: e9fb5c6cd20876fd3b582e57910e02cb7781a75548bdfc3be52a3c3fb1eab3f0
   type: DOMAIN_SUFFIX
   value: mam.netease.com
@@ -203,30 +167,15 @@ rules:
 - id: 57a320b45399a784a8ac4c871dadc5a30c05aac8d7407125baf5e6cdc42c600d
   type: DOMAIN_SUFFIX
   value: qiyukf.net.cn
-- id: 6b8f508eca2f5ad12ccde50c817dd311e9fedc83f4a8e4e45cb9c46e29fd4f7f
-  type: DOMAIN_SUFFIX
-  value: school.youdao.com
 - id: d7f8d25eaa905466e99bf9c3a307d0db864e9b62fefc869e750faf13861d02b5
   type: DOMAIN_SUFFIX
   value: sentry.music.163.com
-- id: 41c1c7e976afbfbe719db6b06360076bab39161bd98f0be6cc31da99f745bc57
-  type: DOMAIN_SUFFIX
-  value: shared.youdao.com
-- id: 2e7bb8da653f805dea681b7f507caa6c44afc3d650d7f244f941ae022c65f5ca
-  type: DOMAIN_SUFFIX
-  value: smart.youdao.com
 - id: ca88e177f15e85bc9df774571b3b5e026bd3f04519068a243a16cc0dce8eac6a
   type: DOMAIN_SUFFIX
   value: static163.net
-- id: e62ad7e670c27741b7054c9a2e82fdb17facebfbe9278ae89c4592caa2dcc1f5
-  type: DOMAIN_SUFFIX
-  value: tongdao.youdao.com
 - id: f4fdb15bcae83f39d896e9d628723c1ec837ababed06379eaac1f4d75e94e9a6
   type: DOMAIN_SUFFIX
   value: weiyang.cn
-- id: 948662a280d7b720b54b07fba7e8e67e0f7db439a44e90cd9e13e3c6581eeaf9
-  type: DOMAIN_SUFFIX
-  value: www.youdao.com
 - id: f508642f402875dc96157666b3124853823e3b6affc13fbce7672674caa9317a
   type: DOMAIN_SUFFIX
   value: ydshengxue.com
@@ -257,9 +206,6 @@ rules:
 - id: 0ddb101f7ed312c231582b1ba59b4b87cf7b05ce65c59a29c6daa944cb58b0e5
   type: DOMAIN_SUFFIX
   value: yysls.cn
-- id: c0f60cfc80ed98aad8224d5555d553187b7a1da6a078c81d05f9bceb19772b09
-  type: DOMAIN_SUFFIX
-  value: zhihui.youdao.com
 - id: c3a40162ffcfa3cba693b310b3c01c36ba064926c350853db42476fd1aedb15e
   type: DOMAIN_SUFFIX
   value: zhuanzfx.com

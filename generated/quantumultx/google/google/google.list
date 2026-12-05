@@ -43,7 +43,6 @@ host-suffix, synergyse.com, proxy
 host-suffix, scholar.google.com.br, proxy
 host-suffix, blogspot.hk, proxy
 host, csi.gstatic.com, proxy
-host-suffix, maps.google.com, proxy
 host-suffix, tfhub.dev, proxy
 host-suffix, google.co.nz, proxy
 host-suffix, blogspot.ie, proxy
@@ -348,7 +347,6 @@ host-suffix, blogspot.co.ke, proxy
 host-suffix, adgoogle.net, proxy
 host-suffix, youtube.md, proxy
 host-suffix, googlefiber.net, proxy
-host-suffix, groups.google.com, proxy
 host-suffix, khm3.googleapis.com, proxy
 host-suffix, youtube.com.lv, proxy
 host-suffix, googel.com, proxy
@@ -414,7 +412,6 @@ host-suffix, pagead-googlehosted.l.google.com, proxy
 host-suffix, hey.boo, proxy
 host-suffix, on2.com, proxy
 host-suffix, zynamics.com, proxy
-host-suffix, calendar.google.com, proxy
 host-suffix, prod-controlbe.floonet.goog, proxy
 host-suffix, service.urchin.com, proxy
 host-suffix, google.gm, proxy
@@ -480,7 +477,6 @@ host-suffix, youtube.com.au, proxy
 host-suffix, google.cat, proxy
 host-suffix, crashlytics.com, proxy
 host-suffix, google.com.qa, proxy
-host-suffix, play.google.com, proxy
 host-suffix, pki.goog, proxy
 host-suffix, blogspot.pt, proxy
 host-suffix, abc.xyz, proxy
@@ -551,7 +547,6 @@ host-suffix, cloudburstresearch.com, proxy
 host-suffix, get.how, proxy
 host-suffix, scholar.google.fi, proxy
 host-suffix, youtube.co.za, proxy
-host-suffix, chat.google.com, proxy
 host-suffix, youtube.by, proxy
 host-suffix, ams.org, proxy
 host-suffix, weltweitwachsen.de, proxy
@@ -718,7 +713,6 @@ host-suffix, zotero.org, proxy
 host-suffix, google.com.uy, proxy
 host-suffix, iam.soy, proxy
 host-suffix, googlevideo.com, proxy
-host-suffix, forms.google.com, proxy
 host-suffix, scholar.google.co.ve, proxy
 host-suffix, gsuite.com, proxy
 host-suffix, mtalk4.google.com, proxy
@@ -799,7 +793,6 @@ host-suffix, coova.net, proxy
 host-suffix, google.co.ls, proxy
 host-suffix, libguides.com, proxy
 host-suffix, youtubego.com, proxy
-host-suffix, docs.cloud.google.com, proxy
 host-suffix, g0.gstatic.com, proxy
 host-suffix, scholar.google.com.co, proxy
 host-suffix, clientservices.googleapis.com, proxy
@@ -965,12 +958,10 @@ host-suffix, youtube.se, proxy
 host-keyword, chrome, proxy
 host-suffix, blogspot.jp, proxy
 host-suffix, gvt6.com, proxy
-host-suffix, cloud.google.com, proxy
 host-keyword, google, proxy
 host-suffix, scholar.google.com.ni, proxy
 host-suffix, connectivitycheck.gstatic.com, proxy
 host-suffix, google.com, proxy
-host-suffix, console.cloud.google.com, proxy
 host, beacons2.gvt2.com, proxy
 host-suffix, youtube.com.tn, proxy
 host-suffix, webpkgcache.com, proxy
@@ -1020,7 +1011,6 @@ host-suffix, deps.dev, proxy
 host-suffix, doubleclick.net, proxy
 host, app-analytics-services.com, proxy
 host, www.pxcc.com, proxy
-host-suffix, voice.google.com, proxy
 host-suffix, youtube.sn, proxy
 host-suffix, doi.org, proxy
 host-suffix, html5rocks.com, proxy
@@ -1049,7 +1039,6 @@ host-suffix, youtube.ch, proxy
 host-suffix, androidtv.com, proxy
 host-suffix, mathworks.se, proxy
 host-suffix, scholar.google.ch, proxy
-host-suffix, mail.google.com, proxy
 host, googletagservices-cn.com, proxy
 host, qiao-cn.com, proxy
 host-suffix, worldbank.org, proxy
@@ -1138,7 +1127,6 @@ host-suffix, howtogetmo.co.uk, proxy
 host-suffix, google.lv, proxy
 host-suffix, alt3-mtalk.google.com, proxy
 host-suffix, scholar.l.google.com, proxy
-host-suffix, status.cloud.google.com, proxy
 host-suffix, google.lu, proxy
 host, redirector.gcpcdn.gvt1.com, proxy
 host-suffix, blink.org, proxy
@@ -1169,13 +1157,11 @@ host, www-google-analytics.l.google.com, proxy
 host-suffix, sciencenets.com, proxy
 host-suffix, googleflights-cn.net, proxy
 host, app-measurement.com, proxy
-host-suffix, news.google.com, proxy
 host-suffix, xn--9trs65b.com, proxy
 host, fontfiles.googleapis.com, proxy
 host, redirector.c.youtubeeducation.com, proxy
 host-suffix, 1ucrs.com, proxy
 host-suffix, ic.ac.uk, proxy
-host-suffix, photos.google.com, proxy
 host-suffix, fcmatch.google.com, proxy
 host-suffix, google.ventures, proxy
 host-suffix, google.com.bh, proxy
@@ -1201,7 +1187,6 @@ host, connectivitycheck.gstatic.com, proxy
 host-suffix, westlaw.com, proxy
 host-suffix, asp-cc.com, proxy
 host-suffix, xn--p8j9a0d9c9a.xn--q9jyb4c, proxy
-host-suffix, partners.cloud.google.com, proxy
 host-suffix, tiltbrush.com, proxy
 host-suffix, baselinestudy.org, proxy
 host-suffix, onefifteen.net, proxy
@@ -1240,7 +1225,6 @@ host-suffix, redirector.gcpcdn.gvt1.com, proxy
 host, cn.widevine.com, proxy
 host-suffix, google.cl, proxy
 host-suffix, google.ie, proxy
-host-suffix, slides.google.com, proxy
 host-suffix, youtube.tv, proxy
 host-suffix, youtube.ni, proxy
 host-suffix, scholar.google.com.ph, proxy
@@ -1248,7 +1232,6 @@ host-suffix, googleadapis.l.google.com, proxy
 host-suffix, mfg-inspector.com, proxy
 host-suffix, google.com.bo, proxy
 host-suffix, scholar.google.com.mx, proxy
-host-suffix, studio.workspace.google.com, proxy
 host-suffix, youtube.com.gr, proxy
 host-suffix, ytimg.com, proxy
 host-suffix, haplorrhini.com, proxy
@@ -1260,7 +1243,6 @@ host-suffix, cloudproxy.app, proxy
 host-suffix, firebaseperusertopics-pa.googleapis.com, proxy
 host-suffix, googlefiber.com, proxy
 host-suffix, docs.new, proxy
-host-suffix, contacts.google.com, proxy
 host-suffix, youtube.es, proxy
 host-suffix, blogspot.qa, proxy
 host-suffix, blogspot.com.ng, proxy
@@ -1276,7 +1258,6 @@ host-suffix, fastlane.ci, proxy
 host-suffix, google.co.ao, proxy
 host-suffix, whatbrowser.org, proxy
 host-suffix, mathworks.de, proxy
-host-suffix, sites.google.com, proxy
 host-suffix, wallet.com, proxy
 host-suffix, creativelab5.com, proxy
 host-suffix, c.pki.goog, proxy
@@ -1286,7 +1267,6 @@ host-suffix, g2.gstatic.com, proxy
 host-suffix, android.apis.google.com, proxy
 host-suffix, google.co, proxy
 host-suffix, youtube.it, proxy
-host-suffix, sheets.google.com, proxy
 host-suffix, bumptop.ca, proxy
 host-suffix, slides.new, proxy
 host-suffix, 1lib.eu, proxy
@@ -1317,7 +1297,6 @@ host-suffix, youtube.com.ec, proxy
 host, googleapps-cn.com, proxy
 host-suffix, blogspot.kr, proxy
 host-suffix, crrev.com, proxy
-host-suffix, vids.google.com, proxy
 host-suffix, blogspot.se, proxy
 host-suffix, cookiechoices.org, proxy
 host, googletraveladservices-cn.com, proxy
@@ -1417,7 +1396,6 @@ host-suffix, scholar.google.cn, proxy
 host-suffix, blogspot.com.by, proxy
 host-suffix, firebase.dev, proxy
 host-suffix, frontiersin.org, proxy
-host-suffix, meet.google.com, proxy
 host-suffix, schemer.com, proxy
 host-suffix, page.link, proxy
 host-suffix, googlemashups.com, proxy

@@ -4,16 +4,16 @@ entity: provider_aggregate
 id: amazon
 display_name: Amazon
 generated_from:
-  run_id: 20261203T214529898493Z-run
+  run_id: 20261205T053100061042Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
+  ir_digest: 481c11612cb667fbf87d83cb6e8a7fb3a41328734dae33ea53b614eaa7fd1d39
 stats:
-  total: 307
+  total: 305
   by_type:
     DOMAIN: 7
     DOMAIN_KEYWORD: 2
     DOMAIN_REGEX: 1
-    DOMAIN_SUFFIX: 268
+    DOMAIN_SUFFIX: 266
     IP_CIDR: 26
     IP_CIDR6: 1
     PROCESS_NAME: 2
@@ -612,9 +612,6 @@ rules:
 - id: 71341cecceb6b6fc2d9fd66914c161e0e48d90b9ae66318ff3a8652e9314d9de
   type: DOMAIN_SUFFIX
   value: gdansk-amazon.com
-- id: d19c17642c00e57c8128c113c995315b47e7865fbe2102086a47b2eac30e8141
-  type: DOMAIN_SUFFIX
-  value: goodreads.com
 - id: 0425e7141f08a9cb2a3eb9d007a49216c01808e64bfa7a217b0d3f0d4e53bb74
   type: DOMAIN_SUFFIX
   value: images-amazon.com
@@ -720,9 +717,6 @@ rules:
 - id: 81005d000dab13145c669c7dacbb91cd1fe3359c3dcf193fafab6606c3667dfd
   type: DOMAIN_SUFFIX
   value: msh.amazon.co.uk
-- id: cac9188771c1f9f45e7a6763c1fd8ccdbe9e292aa3a3a5bbad68d60f2c61d998
-  type: DOMAIN_SUFFIX
-  value: music.amazon.com
 - id: 33bf93a423dea55025d7987d853089103e3a94d22ba5e502f581273f84694588
   type: DOMAIN_SUFFIX
   value: nwcdcloud.cn

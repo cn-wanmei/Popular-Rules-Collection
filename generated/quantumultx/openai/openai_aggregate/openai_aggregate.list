@@ -2,7 +2,6 @@ host-suffix, browser-intake-datadoghq.com, proxy
 host-suffix, oaistatic.com, proxy
 host-suffix, algolia.net, proxy
 host-suffix, segment.io, proxy
-host-suffix, platform.openai.com, proxy
 host-suffix, openai.com, proxy
 host-suffix, sentry.io, proxy
 host-suffix, featuregates.org, proxy
@@ -20,7 +19,6 @@ host-suffix, static.cloudflareinsights.com, proxy
 host-suffix, openai-api.arkoselabs.com, proxy
 host-suffix, stripe.com, proxy
 host-suffix, oaiusercontent.com, proxy
-host-suffix, api.openai.com, proxy
 host-suffix, chat.openai.com.cdn.cloudflare.net, proxy
 host-suffix, openaicom.imgix.net, proxy
 host-suffix, intercom.io, proxy

@@ -109,7 +109,6 @@ payload:
   - DOMAIN-SUFFIX,openrasp.org.cn
   - DOMAIN-SUFFIX,xinzhi.com
   - DOMAIN-SUFFIX,mipplan.org
-  - DOMAIN-SUFFIX,zhidao.baidu.com
   - DOMAIN-SUFFIX,baidupcs.net
   - DOMAIN-SUFFIX,tiebaimg.com
   - DOMAIN-SUFFIX,dlswbr.baidu.com
@@ -159,7 +158,6 @@ payload:
   - DOMAIN-SUFFIX,baiduyundns.com
   - DOMAIN-SUFFIX,xiaodutv.cn
   - DOMAIN-SUFFIX,fhldns.com
-  - DOMAIN-SUFFIX,pan.baidu.com
   - DOMAIN-SUFFIX,baiduyuncdn.net
   - DOMAIN-SUFFIX,siteapp-static.com
   - DOMAIN-SUFFIX,fhldns.net
@@ -225,7 +223,6 @@ payload:
   - DOMAIN-SUFFIX,submusic.cn
   - DOMAIN-SUFFIX,baihangdai.cn
   - DOMAIN-SUFFIX,bce-cdn.cn
-  - DOMAIN-SUFFIX,wenku.baidu.com
   - DOMAIN-SUFFIX,paddlepaddle.org.cn
   - DOMAIN-SUFFIX,bdydns.cn
   - DOMAIN-SUFFIX,baiduxiaodai.cn
@@ -272,7 +269,6 @@ payload:
   - DOMAIN-SUFFIX,apollo.auto
   - DOMAIN-SUFFIX,mipcdn.com
   - DOMAIN-SUFFIX,baihangdai.com
-  - DOMAIN-SUFFIX,webpush.pan.baidu.com
   - DOMAIN-SUFFIX,openrasp.net.cn
   - DOMAIN-SUFFIX,bdysites.com
   - DOMAIN-SUFFIX,baidu-2img.cn
@@ -285,5 +281,4 @@ payload:
   - DOMAIN-SUFFIX,baifae.com
   - DOMAIN-SUFFIX,bdydns.com
   - DOMAIN-SUFFIX,baidustatic.com
-  - DOMAIN-SUFFIX,map.baidu.com
   - DOMAIN-SUFFIX,xiaoduzaijia.com.cn

@@ -14,7 +14,6 @@ host-suffix, ele.to, proxy
 host-suffix, v6-adashx.ut.amap.com, proxy
 host-suffix, oss-ap-southeast-2.aliyuncs.com, proxy
 host-suffix, kunlunhuf.com, proxy
-host-suffix, www.aliexpress.com, proxy
 host-suffix, alibabadesign.com, proxy
 host-suffix, cloudeagle.cn, proxy
 host-suffix, h-adashx.ut.youku.com, proxy
@@ -202,7 +201,6 @@ ip-cidr, 103.52.196.0/22, proxy
 host-suffix, imgcook.com, proxy
 host-suffix, oss-ap-northeast-1.aliyuncs.com, proxy
 host-suffix, ykimg.alicdn.com, proxy
-host-suffix, open.taobao.com, proxy
 ip-cidr, 47.52.0.0/16, proxy
 ip-cidr, 119.38.224.0/20, proxy
 host-suffix, ar.umeng.com, proxy
@@ -419,7 +417,6 @@ host-suffix, oss-eu-west-1.aliyuncs.com, proxy
 host-suffix, aliimg.com, proxy
 ip-cidr, 47.244.0.0/15, proxy
 ip-cidr, 110.76.0.0/19, proxy
-host-suffix, www.fliggy.com, proxy
 host-suffix, aliyun-inc.com, proxy
 host-suffix, anav.com, proxy
 host-suffix, alifanyi.com, proxy
@@ -433,7 +430,6 @@ host-suffix, gaode.com, proxy
 host-suffix, cnzz.com, proxy
 host-suffix, mobmore.com, proxy
 host-suffix, guanggaoad.youku.com, proxy
-host-suffix, www.lazada.com, proxy
 host-suffix, cn-hongkong.aliyuncs.com, proxy
 host-suffix, oss-cn-qingdao.aliyuncs.com, proxy
 host-suffix, alitianji.com, proxy

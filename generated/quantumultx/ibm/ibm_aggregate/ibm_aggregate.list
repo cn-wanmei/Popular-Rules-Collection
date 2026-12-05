@@ -4,7 +4,5 @@ host-suffix, nomadproject.io, proxy
 host-suffix, terraform.io, proxy
 host-suffix, consul.io, proxy
 host-suffix, vagrantcloud.com, proxy
-host-suffix, www.ibm.com, proxy
-host-suffix, ibm.com, proxy
 host-suffix, packer.io, proxy
 host-suffix, vaultproject.io, proxy

@@ -4,14 +4,14 @@ entity: provider_aggregate
 id: tencent
 display_name: Tencent
 generated_from:
-  run_id: 20261203T214529898493Z-run
+  run_id: 20261205T053100061042Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
+  ir_digest: 481c11612cb667fbf87d83cb6e8a7fb3a41328734dae33ea53b614eaa7fd1d39
 stats:
-  total: 761
+  total: 747
   by_type:
     DOMAIN: 1
-    DOMAIN_SUFFIX: 740
+    DOMAIN_SUFFIX: 726
     IP_CIDR: 20
 rules:
 - id: 367ab6988593c3371b811086523e87f3a0c1832bfb4ed038d3242ed2bd6b0a63
@@ -275,9 +275,6 @@ rules:
 - id: b63975147dfcbe2a509f6ce77499914ab5db51513830b2cbbf9b3ef75e346873
   type: DOMAIN_SUFFIX
   value: brawlstars.cn
-- id: 582512923a68cbcf5dcfaaba08c2bd2555ef10ea71316e82d9fbfa5e10bcff62
-  type: DOMAIN_SUFFIX
-  value: browser.qq.com
 - id: e68b3b34757c1c7cf14ff2465dd2578934c863f7ef5299f052601e2d7a0928ab
   type: DOMAIN_SUFFIX
   value: btrace.qq.com
@@ -296,9 +293,6 @@ rules:
 - id: 1dc6896e2c3379b475ff59f8f6c7eca63bc4db5778ff8d2cfbc4c9f111b27e3e
   type: DOMAIN_SUFFIX
   value: cdn-go.cn
-- id: aa044607b100f02ab3bfcd736268acca82b638c8816ba5f9fb6143c0094bf1ab
-  type: DOMAIN_SUFFIX
-  value: cdn.meeting.tencent.com
 - id: 9e83b3c08811998b2f05d461130581eb27f84b3062e4b311b10523d5ff762664
   type: DOMAIN_SUFFIX
   value: cdndoctor.com
@@ -428,9 +422,6 @@ rules:
 - id: 95dbd28ae69e3b3731e7509ce8e52c136cf85327394c400b31af90db6f723489
   type: DOMAIN_SUFFIX
   value: dcloudvod.net
-- id: fa90f45bda65619ab93eedf9bca43cc293d9758c2bcd89c8b61443e3207c1771
-  type: DOMAIN_SUFFIX
-  value: developer.work.weixin.qq.com
 - id: db2790f606b81b0fc352dc5e1abf2d9937d82725679e585c17b5775829a15c7c
   type: DOMAIN_SUFFIX
   value: discuz.net
@@ -521,9 +512,6 @@ rules:
 - id: 39e4666f55bc2fbd25ce17b241c031dfed1d9e0b53fd2e62550ee37aea1e25fd
   type: DOMAIN_SUFFIX
   value: dnsv5.com
-- id: 01884a95a2554f8b9d5c8f4d9a82de215d65e1ed031a83bd137f2b63ebbe143c
-  type: DOMAIN_SUFFIX
-  value: docs.qq.com
 - id: c02d830a13cda57b5cd65e583d1f2e9bfc515e1fdf6abb4fe6ef6ec3403d89cc
   type: DOMAIN_SUFFIX
   value: doh.pub
@@ -767,9 +755,6 @@ rules:
 - id: 2d356d2bbf3e632328bc321834ce465046df9d655947e3f7c402cdb4e2472d11
   type: DOMAIN_SUFFIX
   value: hongxiu.com
-- id: 81585a960aceed153878cde9cd7fb63d797f7b33e8641adbebf105e31e967fb2
-  type: DOMAIN_SUFFIX
-  value: honorofkings.com
 - id: 074b31eb1bba188cfb491d41c452b18dce96c6cf32d66262be7c8b830c04fda6
   type: DOMAIN_SUFFIX
   value: hq-tracking.qq.com
@@ -803,9 +788,6 @@ rules:
 - id: fadb01de156d04c3e5c11cddbe8081680fe68de681e5773dc2e3fb6d8ec30bc7
   type: DOMAIN_SUFFIX
   value: ihappystudio.com
-- id: bea8162bba9a2212182a5dcaaf5a3f981d3d0f21ed899070ff2f85f43e0cf758
-  type: DOMAIN_SUFFIX
-  value: im.qq.com
 - id: 3367d04418dfe3fc020c73ffb74f99b304bc85b7a9298419c609be374383103a
   type: DOMAIN_SUFFIX
   value: imqq.com
@@ -848,9 +830,6 @@ rules:
 - id: e273df550db6041b4899db3070cda8c71e75f232cf404d2c45b1f0683f599315
   type: DOMAIN_SUFFIX
   value: jrzk.net.cn
-- id: 67e40865d5f4ad96023d5223a1a90a32a9a539f0fc04411a6dad84837cb6fa0b
-  type: DOMAIN_SUFFIX
-  value: kg.qq.com
 - id: 96f7c0b650d455b369f0381f991a0503895fb1ddcdcfa6b1645f0c2ce0e18f47
   type: DOMAIN_SUFFIX
   value: kgimg.com
@@ -962,9 +941,6 @@ rules:
 - id: ccef89ec980dc1adbccd614ea1a1e7ccf361e7a15ef5289309879dbbc2ce9006
   type: DOMAIN_SUFFIX
   value: mdt.qq.com
-- id: d8dc91b1171175317b80b7ea5e6f9d1d920bb43935b7531cc6a2e26671362bc5
-  type: DOMAIN_SUFFIX
-  value: meeting.tencent.com
 - id: c2cfecbc3e9466bd2275a372aee7540bb333b6b883ae0e5fddc86088c2a1f82e
   type: DOMAIN_SUFFIX
   value: metalrevolution.com
@@ -1064,9 +1040,6 @@ rules:
 - id: 0685c27abd6ad859995ac8aefec41d2b9286ca9780c3e3d051b17b895aef1e30
   type: DOMAIN_SUFFIX
   value: onexmail.com
-- id: 277e4cadc1813f56e829baf26e819bbf866a423be8f3d9bef167657e7e2bc478
-  type: DOMAIN_SUFFIX
-  value: open.work.weixin.qq.com
 - id: 6808b181bad6d57a70fa397fcc7f190bb62bd883feb2aab49b8f8987e46e43fb
   type: DOMAIN_SUFFIX
   value: openapp.run
@@ -1127,9 +1100,6 @@ rules:
 - id: 1af417e9376b964c6bd0186d5dec48b0ffc8fddfcc78e0abd45afd29de85820e
   type: DOMAIN_SUFFIX
   value: push.qq.com
-- id: ab4fdd0cb4884615573d840f03e3ac9bb1f167ec6e93c2f1f821ca5672149440
-  type: DOMAIN_SUFFIX
-  value: pvp.qq.com
 - id: b31ea239734928ba97995e11c72b6d5dd4a3481dbcd1c8a19386155a1a655d1c
   type: DOMAIN_SUFFIX
   value: qcloud-edumall.com
@@ -1277,9 +1247,6 @@ rules:
 - id: acea21ad9a9f87a145d5c31ca749676e6c666700bbae4b7d8f7502152c1d51f6
   type: DOMAIN_SUFFIX
   value: realcybertron.com
-- id: 4735a417d28e35e3ea893e29b113491c52ef069f0f6bd76efdbe3ab44eb71039
-  type: DOMAIN_SUFFIX
-  value: report.meeting.tencent.com
 - id: 153e2825954e75e128e4d10c84d421d69e94c5ed91b9b5a0e03933521c892376
   type: DOMAIN_SUFFIX
   value: report.qqweb.qq.com
@@ -2102,9 +2069,6 @@ rules:
 - id: ba0883706560004784a348879e3e311ea650a9b4591a6642c5adad84846470fd
   type: DOMAIN_SUFFIX
   value: wit.qq.com
-- id: 6bd9835824563437a56c10b47a355ad40010157a735b6db07231570dbf247042
-  type: DOMAIN_SUFFIX
-  value: work.weixin.qq.com
 - id: d8af12c74eaa1d9521d238fd74322eb90c883c7b7a3d74b5f69c0eba987c15e1
   type: DOMAIN_SUFFIX
   value: wting.info
@@ -2114,12 +2078,6 @@ rules:
 - id: ae97a2b01919562b963f1a064102d851e0d8d2c3faf1a75009c60667cef1c5f5
   type: DOMAIN_SUFFIX
   value: wup.imtt.qq.com
-- id: ff4874b068395f614544b78677c561d0622e8e5db89b9834b58375e643222dde
-  type: DOMAIN_SUFFIX
-  value: www.honorofkings.com
-- id: 68e1baa724b35c348c63cdde06494d04719b09b6fb7e46aadfdccd657654e15e
-  type: DOMAIN_SUFFIX
-  value: www.wegame.com.cn
 - id: 00284b60d8c99bb52a9619cb13a171218e9946c0084ce1644197eb570e69983a
   type: DOMAIN_SUFFIX
   value: www.wetv.vip

@@ -4,15 +4,15 @@ entity: category
 id: developer
 display_name: Developer Ecosystem
 generated_from:
-  run_id: 20261203T214529898493Z-run
+  run_id: 20261205T053100061042Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
+  ir_digest: 481c11612cb667fbf87d83cb6e8a7fb3a41328734dae33ea53b614eaa7fd1d39
 stats:
-  total: 286
+  total: 281
   by_type:
     DOMAIN: 5
     DOMAIN_REGEX: 1
-    DOMAIN_SUFFIX: 280
+    DOMAIN_SUFFIX: 275
 rules:
 - id: 8441234e2de68cafacadaadb68bfd3e8919fb6a4afdb39f024e8ebc88f7bd9eb
   type: DOMAIN
@@ -560,9 +560,6 @@ rules:
 - id: 4b82d90d3bcfc97cc459a2dfa1f4589e989cbb051f5bcfa815559350219b71e3
   type: DOMAIN_SUFFIX
   value: chinacloudsites.cn
-- id: a1e9bc8c6b7072093134f5605bb8a810e2f77601517dfa246e08767a6e931ae5
-  type: DOMAIN_SUFFIX
-  value: cloud.google.com
 - id: ff32f07a91848f7df3ee1d6ed76a235ebd14c83d02c5b98565d05767058962ff
   type: DOMAIN_SUFFIX
   value: cloudfront-cn.net
@@ -581,9 +578,6 @@ rules:
 - id: 3aac8c07f0e2b2eae57ae6410c05820ec67de937954656170046808a73631e94
   type: DOMAIN_SUFFIX
   value: compose-spec.io
-- id: a256225021dff681bd4ff9b857e0fa3f929dc9dde468bb2eb4ac3d2f70b09efe
-  type: DOMAIN_SUFFIX
-  value: console.cloud.google.com
 - id: 47c22333065c3a33fa34e34180048e9b08d2fa6703c6aa7442f3816b26459c62
   type: DOMAIN_SUFFIX
   value: console.firebase.google.com
@@ -635,9 +629,6 @@ rules:
 - id: 5136648641bfeb00efd8e17d43788459743da7ed7f92f0d9939a7b32cf6a9fb3
   type: DOMAIN_SUFFIX
   value: dockerstatic.com
-- id: 89b85f99647aaa97d80b0322c0731fdda1bc9ab818d63ed3157e8ad1914bfe83
-  type: DOMAIN_SUFFIX
-  value: docs.cloud.google.com
 - id: e4c158a22f3a2ea042d08a53b57513ada22a664954e131329e0f4939dc8fb428
   type: DOMAIN_SUFFIX
   value: elasticbeanstalk.com
@@ -803,9 +794,6 @@ rules:
 - id: 6e35b84e84647b8e148766d89314e1c251efb3c5c44f540f2915fea550e4723c
   type: DOMAIN_SUFFIX
   value: opensource.guide
-- id: ce698295fda77e6a219d17a8590db92d14b18f9da34ed0926b32580016ae48ef
-  type: DOMAIN_SUFFIX
-  value: partners.cloud.google.com
 - id: 4cacbf2d06c67fb9ef24917fc9763651eeabca48d0550cc8356fe3a6a127133b
   type: DOMAIN_SUFFIX
   value: playfab.com
@@ -842,9 +830,6 @@ rules:
 - id: 580e453f540e2ffca5c13b940058f3eb65b610fd9cbcb59902f67b92bee69cdf
   type: DOMAIN_SUFFIX
   value: sovcloud.cn
-- id: c178b5bce7e3980290448f4a4f7602436de049ff91dfc68a4ff4d03d3fe25d86
-  type: DOMAIN_SUFFIX
-  value: status.cloud.google.com
 - id: ea39bdc88f3bd2968d5315503088a376ea21f8f7d20d5ea976c5a54c9fe93514
   type: DOMAIN_SUFFIX
   value: thegithubshop.com

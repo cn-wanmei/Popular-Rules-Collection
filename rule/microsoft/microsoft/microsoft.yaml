@@ -4,15 +4,15 @@ entity: provider_aggregate
 id: microsoft
 display_name: Microsoft
 generated_from:
-  run_id: 20261203T214529898493Z-run
+  run_id: 20261205T053100061042Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
+  ir_digest: 481c11612cb667fbf87d83cb6e8a7fb3a41328734dae33ea53b614eaa7fd1d39
 stats:
-  total: 1036
+  total: 1022
   by_type:
     DOMAIN: 60
     DOMAIN_KEYWORD: 4
-    DOMAIN_SUFFIX: 970
+    DOMAIN_SUFFIX: 956
     PROCESS_NAME: 2
 rules:
 - id: fdcbacdbedf91e5b4e0e52370b885258f742e57a1ede750bba23d1889b9ebfd6
@@ -285,9 +285,6 @@ rules:
 - id: 285831bb5f4b856877064ec70d3c1a1082c58197a462fabc3b59396e4579454b
   type: DOMAIN_SUFFIX
   value: apisof.net
-- id: fecc550509041bc0000b2814fe93c032393a82a2033a76bdd57745a4e6678ae7
-  type: DOMAIN_SUFFIX
-  value: app.powerbi.com
 - id: c79fd1bdb10cb78cf931dc65d4fc8f7096774935489f945ceb3bfc30103a7695
   type: DOMAIN_SUFFIX
   value: appcenter.ms
@@ -1050,9 +1047,6 @@ rules:
 - id: 98c4afe1509cfbfa7a05946f7c0d69939a0265cee50c63e8fe4f9b1f95477691
   type: DOMAIN_SUFFIX
   value: evoke-windowsservices-tas.msedge
-- id: 12274522887b45e5cc864b354bf0add12199e62ff2a8005ff57f61e2e52ac037
-  type: DOMAIN_SUFFIX
-  value: excel.cloud.microsoft
 - id: 42dc0fc2a8966b83db0eb3107ab14084d244584ffeea321c1360de7b8f57b2fb
   type: DOMAIN_SUFFIX
   value: exp-tas.com
@@ -1416,9 +1410,6 @@ rules:
 - id: 3a1ee1b51149a004f4debfb9520bce37827b503b7a27b601e40b1cf862890352
   type: DOMAIN_SUFFIX
   value: logincdn.msauth.net
-- id: 9497fa800bf3e4ebf98af33c90039e38ff693383aafd7e95026c2015e3c960f2
-  type: DOMAIN_SUFFIX
-  value: loop.cloud.microsoft
 - id: 2d08b39797debc216166c3ebf33a6b6fdcaf139d6ed26863390fb17ab3a9ac00
   type: DOMAIN_SUFFIX
   value: lync.cn
@@ -1470,9 +1461,6 @@ rules:
 - id: 77ab576cd1c1af4f4ec31797d8e46a58ce2bcfbfc6ecf398134a6c58e95aa416
   type: DOMAIN_SUFFIX
   value: mepn.com
-- id: dcce12056c17ffd5a4e7ce5db27e4c0bf85e1c0fd82cb13a9405208d67870b8b
-  type: DOMAIN_SUFFIX
-  value: mesh.cloud.microsoft
 - id: 36232a29316444627919b1dfdf777864ddc7cf51813c82f0cfb02162e0ab43a5
   type: DOMAIN_SUFFIX
   value: mesh.com
@@ -2301,9 +2289,6 @@ rules:
 - id: 5473e7a0834b22fbf0baee27760129cf348aff17e63bb94ffb846cae49550c18
   type: DOMAIN_SUFFIX
   value: onedriveupdater
-- id: 54a364e113d927d49a5cf8401d2a3d9478140da70801c51df1187aecdd88426f
-  type: DOMAIN_SUFFIX
-  value: onenote.cloud.microsoft
 - id: 3b148403479a83b00280ca6788f91a64f7be98db1e905f3501bcc786080d32ad
   type: DOMAIN_SUFFIX
   value: onenote.com
@@ -2367,15 +2352,6 @@ rules:
 - id: c56783a097711647f2af11e651f21c7bb09e0c62ae7a478d143253cb6d7db968
   type: DOMAIN_SUFFIX
   value: outlook.com
-- id: b8984802025a749edb28e8d9839b368081a8e5e75b90a981c3a2e1badc8a4b0f
-  type: DOMAIN_SUFFIX
-  value: outlook.live.com
-- id: 09068ad184c1934b3170a25f7a8d4dac7e3cf7f482b5784790a855c51cdd61df
-  type: DOMAIN_SUFFIX
-  value: outlook.office.com
-- id: 64bfb7c858bf047e7da7db22eb0dbdea88ebbe22a7fa8b08d62e5756a7d726e8
-  type: DOMAIN_SUFFIX
-  value: outlook.office365.com
 - id: 960d4a3fb044f8bd525314d84f164334c9651358496272b7bafd166805fcc845
   type: DOMAIN_SUFFIX
   value: outlookgroups.ms
@@ -2403,9 +2379,6 @@ rules:
 - id: 91af90b634504785e69975faf6ff9146f7ed0c20cb54b6188d89a5984d23124f
   type: DOMAIN_SUFFIX
   value: pixapp.net
-- id: 282d460eca6af9c651df6ec4e5e925e95324d85ed7e7841c3a42642ceb156e78
-  type: DOMAIN_SUFFIX
-  value: planner.cloud.microsoft
 - id: 4cacbf2d06c67fb9ef24917fc9763651eeabca48d0550cc8356fe3a6a127133b
   type: DOMAIN_SUFFIX
   value: playfab.com
@@ -2445,12 +2418,6 @@ rules:
 - id: 0e59f02efb22fa9be1a280fd779f32da56e6a7348c5e8a0f8b3a6d9e23cc8a5a
   type: DOMAIN_SUFFIX
   value: powerbi.com
-- id: 48cd587c1abf04d39c401e5a86f56f993967af5ed7b4c8a4963c269320b09127
-  type: DOMAIN_SUFFIX
-  value: powerbi.microsoft.com
-- id: 3eea07b106f564e2f98c40236d88a567f7342055f3a13e73d0861ae0e682ab7f
-  type: DOMAIN_SUFFIX
-  value: powerpoint.cloud.microsoft
 - id: 956ee17789d29db71467096f51bc23685617b47fc759f6d524ba7e2e9dadc662
   type: DOMAIN_SUFFIX
   value: powershellgallery.com
@@ -3015,9 +2982,6 @@ rules:
 - id: 9a24784f9541c95cbb19f805826ba6cc63330034d86b149f42bc07549cf251cf
   type: DOMAIN_SUFFIX
   value: wlxrs.com
-- id: bcff897079c2aa7373fd5725b670e0c89258e533817e9af2bd6672adbf08db3d
-  type: DOMAIN_SUFFIX
-  value: word.cloud.microsoft
 - id: eace14755edfbd5081b764d4a237faf6f3066551988ad1dcc54caa3b9610fa7e
   type: DOMAIN_SUFFIX
   value: working-bing-int.com
@@ -3033,12 +2997,6 @@ rules:
 - id: 68c118724e17b04532c4c4d0784ca643b8f757000de52e2cee4032e79f08fcc7
   type: DOMAIN_SUFFIX
   value: www.microsoft.com
-- id: 241da4e300d5d9afee656890f5c531df8944bdfe0ba003727960c8f156cf60f8
-  type: DOMAIN_SUFFIX
-  value: www.office.com
-- id: 446a2bea35a024973e5f8b455ae2d65f2a93f242933247e01a1b4f787aac717b
-  type: DOMAIN_SUFFIX
-  value: www.sharepoint.com
 - id: 51ebdb63c6cd17ade729d63651cd2d1ab88c679f61af1c36e1d0e14c3dbf326e
   type: DOMAIN_SUFFIX
   value: xamarin.com

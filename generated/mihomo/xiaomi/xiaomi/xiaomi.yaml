@@ -37,7 +37,6 @@ payload:
   - DOMAIN-SUFFIX,mieco.net
   - DOMAIN-SUFFIX,mifile.cn
   - DOMAIN-SUFFIX,singapore01.kuaipandata.com
-  - DOMAIN-SUFFIX,home.mi.com
   - DOMAIN-SUFFIX,duokan.com
   - DOMAIN-SUFFIX,mioffice.cn
   - DOMAIN-SUFFIX,miav-cse.avlyun.com
@@ -112,7 +111,6 @@ payload:
   - DOMAIN-SUFFIX,xiaomiinc.net
   - IP-CIDR,114.247.175.210/31
   - DOMAIN-SUFFIX,micode.cn
-  - DOMAIN-SUFFIX,global.app.mi.com
   - DOMAIN-SUFFIX,thumb-yz96.kuaipandata.com
   - DOMAIN-SUFFIX,kssdata-yz1.kuaipandata.com
   - DOMAIN-SUFFIX,mi-ae.com.cn
@@ -139,7 +137,6 @@ payload:
   - DOMAIN-SUFFIX,xiaomi.org
   - DOMAIN-SUFFIX,api-mifit-cn.huami.com
   - IP-CIDR,114.247.175.212/32
-  - DOMAIN-SUFFIX,i.mi.com
   - DOMAIN-SUFFIX,aleenote.cn
   - DOMAIN-SUFFIX,xiaomi.open.qingting.fm
   - DOMAIN-SUFFIX,i3ciebwk6ixfb.com

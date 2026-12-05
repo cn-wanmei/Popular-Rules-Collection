@@ -228,7 +228,6 @@ host-suffix, amazonbusiness.cn, proxy
 host-suffix, cloudfront.com, proxy
 host-suffix, amazoncognito.com, proxy
 host-suffix, awsapps.com.cn, proxy
-host-suffix, music.amazon.com, proxy
 host-suffix, amazon.co.za, proxy
 ip-cidr, 23.160.0.0/24, proxy
 host-suffix, awscloud.com, proxy
@@ -237,7 +236,6 @@ ip-cidr, 192.16.64.0/21, proxy
 host-suffix, awsthinkbox.com, proxy
 host-suffix, d25xi40x97liuc.cloudfront.net, proxy
 host-suffix, amazonbusinessblog.com, proxy
-host-suffix, goodreads.com, proxy
 ip6-cidr, 2402:2a80::/32, proxy
 host-suffix, amazon.de, proxy
 host-suffix, amazonpay.in, proxy

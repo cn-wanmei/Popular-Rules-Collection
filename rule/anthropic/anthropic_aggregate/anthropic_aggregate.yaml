@@ -4,14 +4,14 @@ entity: provider_aggregate
 id: anthropic_aggregate
 display_name: Anthropic
 generated_from:
-  run_id: 20261203T214529898493Z-run
+  run_id: 20261205T053100061042Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
+  ir_digest: 481c11612cb667fbf87d83cb6e8a7fb3a41328734dae33ea53b614eaa7fd1d39
 stats:
-  total: 26
+  total: 25
   by_type:
     DOMAIN: 3
-    DOMAIN_SUFFIX: 23
+    DOMAIN_SUFFIX: 22
 rules:
 - id: 6d72dcf7ef103867ae22e1c9740a91b5b42586f1331221d35288792ee6eec956
   type: DOMAIN
@@ -85,9 +85,6 @@ rules:
 - id: a49c69602ade324f7a9bdba6780a9e76826b6bcc98a9935f2b83aea88663049e
   type: DOMAIN_SUFFIX
   value: o1158394.ingest.us.sentry.io
-- id: 3d1be3873e9cfc57958bac338c6eae6461192dda06ee4bc016095e12c1d842dd
-  type: DOMAIN_SUFFIX
-  value: platform.claude.com
 - id: 5f697b4485fa19020868cccde2ed13a4be1276121f860a4e7d163e25df1548a2
   type: DOMAIN_SUFFIX
   value: servd-anthropic-website.b-cdn.net

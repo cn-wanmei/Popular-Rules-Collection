@@ -4,13 +4,13 @@ entity: provider_aggregate
 id: huawei
 display_name: Huawei
 generated_from:
-  run_id: 20261203T214529898493Z-run
+  run_id: 20261205T053100061042Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
+  ir_digest: 481c11612cb667fbf87d83cb6e8a7fb3a41328734dae33ea53b614eaa7fd1d39
 stats:
-  total: 404
+  total: 402
   by_type:
-    DOMAIN_SUFFIX: 404
+    DOMAIN_SUFFIX: 402
 rules:
 - id: 3d0260ba0a4d4470e610bb984146caeeb215053849e8a344d48bbc7ddd4de89a
   type: DOMAIN_SUFFIX
@@ -117,9 +117,6 @@ rules:
 - id: d6514dfdb227303ea701025d375fd5978b30e1fa8fc8f4e10f6d7102731a18b8
   type: DOMAIN_SUFFIX
   value: apifabric.net
-- id: 8e25a33c962732d80d189750526ae7cb6bebfb114465b245f5cec45524245e93
-  type: DOMAIN_SUFFIX
-  value: appgallery.huawei.com
 - id: bfb1ee512f33305a884d2404641a480efdd1c62b8a116a33b66f6d382b60be75
   type: DOMAIN_SUFFIX
   value: as-south-0.myhuaweicloud.com
@@ -519,9 +516,6 @@ rules:
 - id: 6e496a1a4191a1c2e8110e0e5e1d5ea0a57cb91b1cd8c74d349a548fd696c365
   type: DOMAIN_SUFFIX
   value: cloudnetb2b.com
-- id: 4dc65fcc31e04f0de66eb9df2d3736fe9c6b753d14c080a9a0f7cb9122f6ce83
-  type: DOMAIN_SUFFIX
-  value: console-intl.huaweicloud.com
 - id: ed6f9c7865f75db5d27104465716e32c1ff7173188e722e2bb6329255c084ae4
   type: DOMAIN_SUFFIX
   value: cza84.cn

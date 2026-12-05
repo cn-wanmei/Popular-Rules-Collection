@@ -4,13 +4,13 @@ entity: provider_aggregate
 id: xiaomi
 display_name: Xiaomi
 generated_from:
-  run_id: 20261203T214529898493Z-run
+  run_id: 20261205T053100061042Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e
+  ir_digest: 481c11612cb667fbf87d83cb6e8a7fb3a41328734dae33ea53b614eaa7fd1d39
 stats:
-  total: 162
+  total: 159
   by_type:
-    DOMAIN_SUFFIX: 151
+    DOMAIN_SUFFIX: 148
     IP_CIDR: 9
     PROCESS_NAME: 2
 rules:
@@ -77,24 +77,15 @@ rules:
 - id: b847f82038467d707ec0fe238b55d5c93c3ed0aea6dc8adcb188476c130ea257
   type: DOMAIN_SUFFIX
   value: fe-static.huami.com
-- id: b09c7024428c6d43e0fdbcb958d9c8c7c6ef4339b7a5efb5bcdce2acc27a92d3
-  type: DOMAIN_SUFFIX
-  value: global.app.mi.com
 - id: 81e013168f8500fbd01a01a3d4618f34e33904f14274daf07cb07b114589aa70
   type: DOMAIN_SUFFIX
   value: growth.ai.srv
 - id: 08832d7bfd76e37ae92f80565c8805f54d81a9acaf708c8010461eb141869f64
   type: DOMAIN_SUFFIX
   value: heihei.com
-- id: 2d2271f6b9cccb4ff9d29dc269f2b4e56a8d9d1ddafeb1122eb666343a24a4e0
-  type: DOMAIN_SUFFIX
-  value: home.mi.com
 - id: 1e4e5c9bed53c90e76ec411862ead952bb1b45e4dcbb108d122a0cb6d2ca97ff
   type: DOMAIN_SUFFIX
   value: hongmi.cn
-- id: d76a0377cebdbdf1857315fc3e2de31476458021fcdbee3be0651f7fd81dc43b
-  type: DOMAIN_SUFFIX
-  value: i.mi.com
 - id: e36fddc2af169dd07180af91a6b22f8bf04f63122902a73328a79f2330d612c0
   type: DOMAIN_SUFFIX
   value: i3ciebwk6ixfb.com
