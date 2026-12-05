@@ -24,6 +24,7 @@ jobs:
             // Static allowlist audited against the 2026-12-04 branch inventory.
             // Never delete main, protected refs, or heads used by an open same-repo PR.
             const candidates = [
+              "automation/source-handoff-e67f8f3e4cbdb5a437588997dcf8d68d20bd8b41",
               "automation/post-handoff-binding-sync-7d5b49052c",
               "automation/post-handoff-binding-sync-c84634240c",
               "automation/post-handoff-binding-sync-cd6d801bde",
