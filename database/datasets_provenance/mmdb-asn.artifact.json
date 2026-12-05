@@ -2,11 +2,11 @@
   "id": "mmdb-asn",
   "kind": "binary",
   "scope": "artifact",
-  "backup": "backup/2026-12-04/datasets/mmdb-asn.bin",
+  "backup": "backup/2026-12-05/datasets/mmdb-asn.bin",
   "artifact": "generated/mmdb/ASN.mmdb",
   "sha256": "424f1743841ba846eb8ad48062dfe1f9da1bd7663145933ba0b6622c5ae29e8b",
   "bytes": 9095373,
-  "fetched_at": "2026-12-04T11:04:03.862755+00:00",
+  "fetched_at": "2026-12-05T03:36:02.260254+00:00",
   "source": {
     "owner": "Loyalsoldier",
     "repo": "geoip",
