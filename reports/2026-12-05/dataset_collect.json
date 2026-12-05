@@ -11,7 +11,7 @@
       "artifact": "generated/mmdb/Country.mmdb",
       "sha256": "4d6e48b9e08fc4e7c5caa7dcda5f12d56648e515dcfc9303954b27c28963dfd9",
       "bytes": 7642495,
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -28,7 +28,7 @@
       "artifact": "generated/mmdb/ASN.mmdb",
       "sha256": "424f1743841ba846eb8ad48062dfe1f9da1bd7663145933ba0b6622c5ae29e8b",
       "bytes": 9095373,
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -45,7 +45,7 @@
       "artifact": "generated/mmdb/geoip-lite.dat",
       "sha256": "0b3e6165a886876714fd05881f3daa79093c46215f49214122dc046c4460080d",
       "bytes": 211927,
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": null,
         "repo": null,
@@ -62,7 +62,7 @@
       "artifact": "generated/mmdb/geoip.dat",
       "sha256": "00e3003d790c8e28cc5a177d296226dc0f630c296382abd00e6222064ecdc5a0",
       "bytes": 16752043,
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": null,
         "repo": null,
@@ -77,9 +77,9 @@
       "scope": "artifact",
       "backup": "backup/2026-12-05/datasets/dat-geosite.bin",
       "artifact": "generated/mmdb/geosite.dat",
-      "sha256": "65252ad08ae26b88b95e49b5fdf3f0dde7ff096eb39406372c8d8149cccf62e2",
-      "bytes": 4370823,
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "sha256": "b58492b1c74cab52a97d2ec929480fd1978f94678de55fa23cfc9c8d56139b7a",
+      "bytes": 4372505,
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": null,
         "repo": null,
@@ -95,7 +95,7 @@
       "path": "database/geoip/cn.txt",
       "lines": 5402,
       "sha256_source": "d12e10fd8fb9d85a1044f50439986bb678ebe79045f1df9324a26fb5540d93ad",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -112,7 +112,7 @@
       "path": "database/geoip/hk.txt",
       "lines": 16057,
       "sha256_source": "92f0ab60e99433d6e1a4a98d2144b7c33906e68fd1886d8164488165a1d65882",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -129,7 +129,7 @@
       "path": "database/geoip/tw.txt",
       "lines": 5053,
       "sha256_source": "492cfd076aae6ad0845db02747f27f1762ffe0b7704765e89b2da46319d96401",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -146,7 +146,7 @@
       "path": "database/geoip/jp.txt",
       "lines": 18165,
       "sha256_source": "aef05167e6cfbc564ad9a99d90ff96058db5557f87c503e79f85e13080577681",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -163,7 +163,7 @@
       "path": "database/geoip/kr.txt",
       "lines": 6404,
       "sha256_source": "9064b4fac8e69f0961a18b7a11366d0bd2d540ec896897bbf93f830b34564e5b",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -180,7 +180,7 @@
       "path": "database/geoip/sg.txt",
       "lines": 17665,
       "sha256_source": "283b12ac38c000588f94be4c253876638bcc44147418d2d4f2f35cfd742048e8",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -197,7 +197,7 @@
       "path": "database/geoip/us.txt",
       "lines": 261294,
       "sha256_source": "7eeda42f48c40b7cb112ca0ef9fc902342e52ced5bb43369e5d696d0863d0bef",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -214,7 +214,7 @@
       "path": "database/geoip/de.txt",
       "lines": 74798,
       "sha256_source": "cf81b4e84d9adea5470fde9c6f0e71f2e993f14d793f6ce2a405b956b882aa8c",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -231,7 +231,7 @@
       "path": "database/geoip/gb.txt",
       "lines": 50853,
       "sha256_source": "e1c5e20354123fd6554348836887b54dc9be5381e104d348d7d4f6cf7f10d140",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -248,7 +248,7 @@
       "path": "database/geoip/au.txt",
       "lines": 18212,
       "sha256_source": "55444f85ad668e8871fc86e3ce588b8083cb95a3b7ed2457ea979ffad8dea1be",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -265,7 +265,7 @@
       "path": "database/geoip/my.txt",
       "lines": 4102,
       "sha256_source": "4bff417d5a52b072d12de9711997e11e60e157924fd1841bed0f46f3b981245c",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -282,7 +282,7 @@
       "path": "database/geoip/in.txt",
       "lines": 21934,
       "sha256_source": "a4ba1e0296971c224429a0725867a9cf12a8bcac3ef003906b22bd25f946de9a",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -299,7 +299,7 @@
       "path": "database/geoip/id.txt",
       "lines": 11271,
       "sha256_source": "cedd4aa33d301f12cf3ac8b8f84b6acfdab67e5b51f6f04da0b7cb13d2468c50",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -316,7 +316,7 @@
       "path": "database/geoip/vn.txt",
       "lines": 3939,
       "sha256_source": "745d146f424cfe6aacd2805b026295872763001f4e597b578941ef47dcdfa4cf",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -333,7 +333,7 @@
       "path": "database/geoip/th.txt",
       "lines": 3702,
       "sha256_source": "dd562e88a027f8ff4c48f1f31a5e5c7007be164ec96ccdbd2a2cf0947f8fb6a2",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -350,7 +350,7 @@
       "path": "database/geoip/private.txt",
       "lines": 28,
       "sha256_source": "dcde78bca5ce41e7505b5612b0fa2f0f71761abfdb3cdad641759c929ec12440",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -368,7 +368,7 @@
       "artifact": "generated/mmdb/Country.mmdb",
       "sha256": "4d6e48b9e08fc4e7c5caa7dcda5f12d56648e515dcfc9303954b27c28963dfd9",
       "bytes": 7642495,
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "geoip",
@@ -384,7 +384,7 @@
       "path": "database/geosite/direct.txt",
       "lines": 110125,
       "sha256_source": "757d84913732ee599f0905fb5d4ec7e7474ffe1a6e9dfd381b5f803201478a2b",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "v2ray-rules-dat",
@@ -401,7 +401,7 @@
       "path": "database/geosite/proxy.txt",
       "lines": 27449,
       "sha256_source": "83fc12a42782e947798a4bbe5e9af6d64ffa665d0338d1282417c54cd87abae1",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "v2ray-rules-dat",
@@ -418,7 +418,7 @@
       "path": "database/geosite/reject.txt",
       "lines": 208802,
       "sha256_source": "e057ec190511ba8309e043c0abcf7d9f90f1056c5942235073560e847117b117",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "v2ray-rules-dat",
@@ -435,7 +435,7 @@
       "path": "database/geosite/china.txt",
       "lines": 109409,
       "sha256_source": "883408ab6f3e2cbd251adc7d2650b035d69b5a662efb36795c8a3a188291b484",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "v2ray-rules-dat",
@@ -452,7 +452,7 @@
       "path": "database/geosite/apple-cn.txt",
       "lines": 165,
       "sha256_source": "9fbb3bc9b6c9d81c4b1887ce4c81f816a676618592c3dbd2a8c742e14fbba32b",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "v2ray-rules-dat",
@@ -469,7 +469,7 @@
       "path": "database/geosite/google-cn.txt",
       "lines": 112,
       "sha256_source": "35f95e0c5172cf4afac90aa542a2809ca8c84706173ef363b8ad870d27e9fa06",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": "Loyalsoldier",
         "repo": "v2ray-rules-dat",
@@ -486,7 +486,7 @@
       "path": "database/provider/cloudflare.txt",
       "lines": 15,
       "sha256_source": "f02c6d83bc01ab0ae8577160e036d700c7455359bce054df884e5d7d9e4e9e7b",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": null,
         "repo": null,
@@ -503,7 +503,7 @@
       "path": "database/provider/cloudflare6.txt",
       "lines": 7,
       "sha256_source": "9e9d39e3e83bad00c4decafd53c63fa62029f3d95db68de937d2be28234ca0a9",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": null,
         "repo": null,
@@ -520,7 +520,7 @@
       "path": "database/provider/aws.txt",
       "lines": 11752,
       "sha256_source": "b95326ad43e2b42e45677d2117965d28042d1aa05e52e2de76074f9706835534",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": null,
         "repo": null,
@@ -537,7 +537,7 @@
       "path": "database/provider/googlecloud.txt",
       "lines": 1209,
       "sha256_source": "269ff207bdc5b4078cd70cd20f0d0dd19dfb3a68b884ff5fb626c4acd4157c10",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": null,
         "repo": null,
@@ -554,7 +554,7 @@
       "path": "database/provider/goog.txt",
       "lines": 155,
       "sha256_source": "c52f246b7f1a057e0f4fe116b3fd5101171ba1f70c94e79ee6b6c3fa64d8e357",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": null,
         "repo": null,
@@ -571,7 +571,7 @@
       "path": "database/provider/oracle.txt",
       "lines": 1417,
       "sha256_source": "bdc10ca34197a36a44b3176b3c2542f86662fd5a0e55de021a91df00ba38001c",
-      "fetched_at": "2026-12-05T03:36:02.260254+00:00",
+      "fetched_at": "2026-12-05T05:22:23.574373+00:00",
       "source": {
         "owner": null,
         "repo": null,
