@@ -12,6 +12,12 @@ on:
         # Avoid top-of-hour scheduler contention while preserving 15-minute cadence.
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
+    inputs:
+      source_report_ref:
+        description: "Source repository commit containing reports/durable-bridge/latest.json (main or exact 40-character SHA)"
+        required: false
+        default: "main"
+        type: string
 
 concurrency:
   group: source-auto-handoff-main
@@ -45,6 +51,8 @@ jobs:
 
       - name: Materialize and verify current Source durable seal
         shell: bash
+        env:
+          SOURCE_AUTO_HANDOFF_REPORT_REF: ${{ inputs.source_report_ref || 'main' }}
         run: |
           set -euo pipefail
           python scripts/source_auto_handoff.py | tee /tmp/source-handoff.json

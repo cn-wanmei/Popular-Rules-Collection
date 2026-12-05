@@ -6,6 +6,8 @@ from scripts.source_auto_handoff import (
     LINEAGE_SERVICES,
     _validate_source_seal_report,
     _lifecycle_eligible,
+    _source_report_ref,
+    _source_report_url,
 )
 
 
@@ -52,6 +54,38 @@ def _report(schema: str = "popular_rules_source_durable_bridge_v3") -> dict:
             "incomplete": [],
         })
     return report
+
+
+
+def test_source_report_ref_defaults_to_main(monkeypatch) -> None:
+    monkeypatch.delenv("SOURCE_AUTO_HANDOFF_REPORT_REF", raising=False)
+    assert _source_report_ref() == "main"
+    assert _source_report_url() == (
+        "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Source/"
+        "main/reports/durable-bridge/latest.json"
+    )
+
+
+def test_source_report_ref_accepts_exact_commit_sha() -> None:
+    assert _source_report_ref(SOURCE_REF) == SOURCE_REF
+    assert _source_report_url(SOURCE_REF).endswith(
+        f"/{SOURCE_REF}/reports/durable-bridge/latest.json"
+    )
+
+
+@pytest.mark.parametrize("invalid_ref", ["develop", "refs/heads/main", "a" * 39, "g" * 40, "../main"])
+def test_source_report_ref_rejects_non_immutable_refs(invalid_ref: str) -> None:
+    with pytest.raises(RuntimeError, match="exact 40-character Source commit SHA"):
+        _source_report_ref(invalid_ref)
+
+
+def test_get_source_seal_uses_the_selected_report_commit(monkeypatch) -> None:
+    import scripts.source_auto_handoff as handoff
+
+    seen = {}
+    monkeypatch.setattr(handoff, "_get_json", lambda url: (seen.update(url=url), _report())[1])
+    assert handoff._get_source_seal(SOURCE_REF)["persistence_commit"] == SOURCE_REF
+    assert seen["url"] == _source_report_url(SOURCE_REF)
 
 
 def test_source_handoff_accepts_complete_durable_bridge_v2() -> None:
@@ -127,6 +161,10 @@ def test_handoff_workflow_propagates_python_pipeline_failures() -> None:
     } <= set(push.get("paths", []))
 
     assert triggers.get("schedule", []) == [{"cron": "7,22,37,52 * * * *"}]
+    dispatch = triggers.get("workflow_dispatch", {})
+    assert dispatch["inputs"]["source_report_ref"]["default"] == "main"
+    assert dispatch["inputs"]["source_report_ref"]["required"] is False
+    assert dispatch["inputs"]["source_report_ref"]["type"] == "string"
     concurrency = workflow["concurrency"]
     assert concurrency["group"] == "source-auto-handoff-main"
     assert concurrency["cancel-in-progress"] is False
