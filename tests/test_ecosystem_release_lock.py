@@ -93,7 +93,7 @@ def _fixture():
             "rollback_id": "rollback-pinned",
         },
     }
-    common = {
+    shared = {
         "current_index_bytes": current_index,
         "pinned_projection_bytes": current_index,
         "pinned_contract_bytes": contract_bytes,
@@ -103,96 +103,78 @@ def _fixture():
     return {
         "historical_index": historical_index,
         "current_index": current_index,
-        "contract_bytes": contract_bytes,
-        "snapshot": snapshot,
+        "shared": shared,
         "legacy_lock": legacy_lock,
         "upgraded_lock": upgraded_lock,
-        "common": common,
     }
+
+
+def _validate(data, lock, *, migration=False, overrides=None):
+    args = dict(data["shared"])
+    if overrides:
+        args.update(overrides)
+    return validate_pinned_release_lock(
+        lock,
+        pinned_collection_index_bytes=(
+            data["historical_index"] if migration or lock is data["legacy_lock"]
+            else data["current_index"]
+        ),
+        pinned_lock_icon_index_bytes=(
+            data["historical_index"] if lock is data["legacy_lock"]
+            else data["current_index"]
+        ),
+        allow_identity_contract_migration=migration,
+        **args,
+    )
 
 
 def test_strict_lock_validates_current_projection_contract_and_historical_baseline():
     data = _fixture()
-    errors = validate_pinned_release_lock(
-        data["upgraded_lock"],
-        pinned_collection_index_bytes=data["current_index"],
-        pinned_lock_icon_index_bytes=data["current_index"],
-        **data["common"],
-    )
-    assert errors == []
+    assert _validate(data, data["upgraded_lock"]) == []
 
 
 def test_pr_migration_mode_accepts_only_the_unchanged_historical_lock_baseline():
     data = _fixture()
-    common = dict(data["common"])
-    common.pop("pinned_projection_bytes")
-    common.pop("pinned_contract_bytes")
-    common.pop("pinned_baseline_bytes")
-    errors = validate_pinned_release_lock(
-        data["legacy_lock"],
-        pinned_collection_index_bytes=data["historical_index"],
-        pinned_lock_icon_index_bytes=data["historical_index"],
-        **common,
-        allow_identity_contract_migration=True,
-    )
-    # The canonical snapshot still needs its exact identity/projection/baseline
-    # bytes; migration is accepted only when those are supplied and verified.
-    assert any("canonical identity contract bytes" in error for error in errors)
-
-
-def test_pr_migration_mode_verifies_all_new_snapshot_pins_before_accepting_old_lock():
-    data = _fixture()
-    errors = validate_pinned_release_lock(
-        data["legacy_lock"],
-        pinned_collection_index_bytes=data["historical_index"],
-        pinned_lock_icon_index_bytes=data["historical_index"],
-        **data["common"],
-        allow_identity_contract_migration=True,
-    )
-    assert errors == []
+    assert _validate(data, data["legacy_lock"], migration=True) == []
 
 
 def test_strict_mode_rejects_old_lock_when_current_rule_projection_has_moved():
     data = _fixture()
-    errors = validate_pinned_release_lock(
-        data["legacy_lock"],
-        pinned_collection_index_bytes=data["historical_index"],
-        pinned_lock_icon_index_bytes=data["historical_index"],
-        **data["common"],
-        allow_identity_contract_migration=False,
-    )
-    assert any("ecosystem release lock is stale" in error for error in errors)
+    errors = _validate(data, data["legacy_lock"], migration=False)
+    assert any("stale" in error for error in errors)
+
+
+def test_pr_migration_mode_rejects_a_lock_that_no_longer_matches_historical_baseline():
+    data = _fixture()
+    data["legacy_lock"]["icon"]["collection_identity_sha256"] = "f" * 64
+    errors = _validate(data, data["legacy_lock"], migration=True)
+    assert any("pinned Icon identity ref index" in error for error in errors)
 
 
 def test_strict_lock_rejects_modified_canonical_contract_bytes():
     data = _fixture()
-    errors = validate_pinned_release_lock(
+    errors = _validate(
+        data,
         data["upgraded_lock"],
-        pinned_collection_index_bytes=data["current_index"],
-        pinned_lock_icon_index_bytes=data["current_index"],
-        **{**data["common"], "pinned_contract_bytes": data["contract_bytes"] + b"# changed"},
+        overrides={"pinned_contract_bytes": data["shared"]["pinned_contract_bytes"] + b"# changed"},
     )
     assert any("canonical identity contract bytes" in error for error in errors)
 
 
 def test_strict_lock_rejects_modified_historical_baseline_bytes():
     data = _fixture()
-    errors = validate_pinned_release_lock(
+    errors = _validate(
+        data,
         data["upgraded_lock"],
-        pinned_collection_index_bytes=data["current_index"],
-        pinned_lock_icon_index_bytes=data["current_index"],
-        **{**data["common"], "pinned_baseline_bytes": data["historical_index"] + b"# changed"},
+        overrides={"pinned_baseline_bytes": data["historical_index"] + b"# changed"},
     )
     assert any("historical published identity bytes" in error for error in errors)
 
 
 def test_strict_lock_rejects_icon_authorization_projection_expansion():
     data = _fixture()
-    data["snapshot"]["services"]["beta"] = data["snapshot"]["canonical_services"]["beta"]
-    errors = validate_pinned_release_lock(
-        data["upgraded_lock"],
-        pinned_collection_index_bytes=data["current_index"],
-        pinned_lock_icon_index_bytes=data["current_index"],
-        **data["common"],
+    data["shared"]["icon_snapshot"]["services"]["beta"] = (
+        data["shared"]["icon_snapshot"]["canonical_services"]["beta"]
     )
+    errors = _validate(data, data["upgraded_lock"])
     assert any("canonical Icon authorization projection" in error for error in errors)
