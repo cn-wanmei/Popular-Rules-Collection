@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "rule/_index.yaml"
+      - "config/service_identity/canonical_services.json"
 
 jobs:
   dispatch:
@@ -14,18 +15,40 @@ jobs:
     steps:
       - name: repository_dispatch → Popular-Rules-Icon
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ICON_DISPATCH_TOKEN: ${{ secrets.ICON_DISPATCH_TOKEN }}
+          COLLECTION_SHA: ${{ github.sha }}
         run: |
           set -euo pipefail
-          # default GITHUB_TOKEN cannot dispatch other repos; use if ICON_DISPATCH_TOKEN secret exists
-          TOKEN="${{ secrets.ICON_DISPATCH_TOKEN }}"
-          if [ -z "$TOKEN" ]; then
-            echo "::error::ICON_DISPATCH_TOKEN is required when rule/_index.yaml changes. Cross-repository Icon identity synchronization cannot be silently skipped."
+          if [ -z "${ICON_DISPATCH_TOKEN:-}" ]; then
+            echo "::error::ICON_DISPATCH_TOKEN is required when Collection identity inputs change."
             exit 1
           fi
-          curl -fsSL -X POST \
-            -H "Authorization: Bearer $TOKEN" \
-            -H "Accept: application/vnd.github+json" \
-            https://api.github.com/repos/cn-wanmei/Popular-Rules-Icon/dispatches \
-            -d '{"event_type":"collection-identity-changed","client_payload":{"collection_sha":"${{ github.sha }}"}}'
-          echo "dispatched collection-identity-changed"
+          INDEX_SHA="$(sha256sum rule/_index.yaml | awk '{print $1}')"
+          CONTRACT_SHA="$(sha256sum config/service_identity/canonical_services.json | awk '{print $1}')"
+          python - <<'PY'
+          import json, os, urllib.request
+          payload = {
+              "event_type": "collection-identity-changed",
+              "client_payload": {
+                  "collection_sha": os.environ["COLLECTION_SHA"],
+                  "index_sha256": os.environ["INDEX_SHA"],
+                  "contract_sha256": os.environ["CONTRACT_SHA"],
+              },
+          }
+          request = urllib.request.Request(
+              "https://api.github.com/repos/cn-wanmei/Popular-Rules-Icon/dispatches",
+              data=json.dumps(payload).encode("utf-8"),
+              method="POST",
+              headers={
+                  "Authorization": f"Bearer {os.environ['ICON_DISPATCH_TOKEN']}",
+                  "Accept": "application/vnd.github+json",
+                  "Content-Type": "application/json",
+                  "X-GitHub-Api-Version": "2022-11-28",
+                  "User-Agent": "Popular-Rules-Collection-identity-dispatch",
+              },
+          )
+          with urllib.request.urlopen(request, timeout=30) as response:
+              if response.status not in (200, 201, 202, 204):
+                  raise SystemExit(f"dispatch failed with HTTP {response.status}")
+          print("dispatched canonical identity + rule projection change")
+          PY
