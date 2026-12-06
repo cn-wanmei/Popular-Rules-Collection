@@ -25,6 +25,7 @@ jobs:
           fi
           INDEX_SHA="$(sha256sum rule/_index.yaml | awk '{print $1}')"
           CONTRACT_SHA="$(sha256sum config/service_identity/canonical_services.json | awk '{print $1}')"
+          export INDEX_SHA CONTRACT_SHA
           python - <<'PY'
           import json, os, urllib.request
           payload = {
