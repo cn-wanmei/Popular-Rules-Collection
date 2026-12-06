@@ -273,12 +273,15 @@ def validate_pinned_release_lock(
             errors.append("Icon snapshot must expose canonical_services and services maps")
             canonical = canonical if isinstance(canonical, dict) else {}
             authorized = authorized if isinstance(authorized, dict) else {}
-        expected_authorized = {
-            sid for sid, item in canonical.items()
+        expected_services = {
+            sid: item for sid, item in canonical.items()
             if isinstance(item, dict) and item.get("icon_registry_required") is True
         }
+        expected_authorized = set(expected_services)
         if expected_authorized != set(authorized):
             errors.append("Icon services map does not equal canonical Icon authorization projection")
+        elif authorized != expected_services:
+            errors.append("Icon services records differ from canonical Icon-authorized records")
         if icon_snapshot.get("canonical_service_count") != len(canonical):
             errors.append("canonical_service_count differs from canonical_services map")
         if icon_snapshot.get("icon_registry_service_count") != len(expected_authorized):
