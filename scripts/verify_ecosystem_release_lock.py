@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""Verify the immutable ecosystem release lock against its pinned identity inputs.
+"""Verify ecosystem lock: current rule projection + canonical identity + release baseline.
 
-The release lock describes the published Collection/ Icon identity baseline.
-It must be checked against the exact commits recorded in the lock, not against
-the current rule/_index.yaml projection, which is allowed to evolve independently.
+The lock's existing collection_identity_* fields remain the current rule-index
+projection pin for compatibility with the publishing pipeline. New canonical and
+historical-baseline fields are verified independently. A temporary PR-only
+migration mode accepts the existing pre-contract lock only when its immutable
+394-service production baseline is proven byte-for-byte.
 """
 from __future__ import annotations
 
+import argparse
 import base64
 import hashlib
 import json
@@ -19,16 +22,18 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCK = ROOT / "reports" / "ecosystem-release-lock.json"
-RAW_INDEX_URL = (
-    "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/"
-    "{ref}/rule/_index.yaml"
-)
+INDEX = ROOT / "rule" / "_index.yaml"
 ICON_SNAPSHOT_API_URL = (
     "https://api.github.com/repos/cn-wanmei/Popular-Rules-Icon/"
     "contents/config/collection_identity_snapshot.json"
 )
+RAW_URL = "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/"
 COMMIT_RE = re.compile(r"^[0-9a-f]{40}$")
 SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
+
+
+def sha256(raw: bytes) -> str:
+    return hashlib.sha256(raw).hexdigest()
 
 
 def fail(message: str) -> int:
@@ -36,43 +41,26 @@ def fail(message: str) -> int:
     return 1
 
 
-def read_pinned_collection_index(ref: str, max_attempts: int = 5) -> bytes:
-    """Read the rule index at an immutable commit SHA, retrying transient failures."""
+def fetch_exact_collection_file(ref: str, path: str, timeout: int = 60) -> bytes:
     if not COMMIT_RE.fullmatch(ref):
-        raise ValueError(f"invalid pinned Collection commit SHA: {ref!r}")
-
-    last_error: Exception | None = None
-    retryable_statuses = {408, 425, 429, 500, 502, 503, 504}
-    url = RAW_INDEX_URL.format(ref=ref)
-    for attempt in range(max_attempts):
-        req = urllib.request.Request(
-            url,
-            headers={
-                "User-Agent": "Popular-Rules-Collection-release-lock-verifier",
-                "Cache-Control": "no-cache",
-            },
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=60) as response:
-                return response.read()
-        except urllib.error.HTTPError as exc:
-            last_error = exc
-            if exc.code not in retryable_statuses:
-                raise
-        except (urllib.error.URLError, TimeoutError, OSError) as exc:
-            last_error = exc
-        if attempt + 1 < max_attempts:
-            time.sleep(min(2 ** attempt, 8))
-
-    if last_error is not None:
-        raise last_error
-    raise RuntimeError("pinned Collection index fetch failed without an error detail")
+        raise ValueError(f"invalid immutable Collection commit SHA: {ref!r}")
+    req = urllib.request.Request(
+        f"{RAW_URL}{ref}/{path}",
+        headers={
+            "User-Agent": "Popular-Rules-Collection-release-lock-verifier",
+            "Cache-Control": "no-cache",
+        },
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as response:
+        raw = response.read()
+    if not raw:
+        raise ValueError(f"pinned Collection file is empty: {ref}:{path}")
+    return raw
 
 
 def read_live_icon_snapshot(max_attempts: int = 5) -> dict[str, Any]:
-    """Read the live Icon identity snapshot, retrying transient GitHub failures."""
     last_error: Exception | None = None
-    retryable_statuses = {408, 425, 429, 500, 502, 503, 504}
+    retryable = {408, 425, 429, 500, 502, 503, 504}
     for attempt in range(max_attempts):
         url = f"{ICON_SNAPSHOT_API_URL}?ref=main&v={time.time_ns()}"
         req = urllib.request.Request(
@@ -105,7 +93,7 @@ def read_live_icon_snapshot(max_attempts: int = 5) -> dict[str, Any]:
             return snapshot
         except urllib.error.HTTPError as exc:
             last_error = exc
-            if exc.code not in retryable_statuses:
+            if exc.code not in retryable:
                 raise
         except (
             urllib.error.URLError,
@@ -118,138 +106,281 @@ def read_live_icon_snapshot(max_attempts: int = 5) -> dict[str, Any]:
             last_error = exc
         if attempt + 1 < max_attempts:
             time.sleep(min(2 ** attempt, 8))
-
     if last_error is not None:
         raise last_error
-    raise RuntimeError("Icon identity snapshot fetch failed without an error detail")
+    raise RuntimeError("Icon snapshot fetch failed without an error detail")
 
 
 def validate_pinned_release_lock(
     lock: dict[str, Any],
-    collection_index_at_lock_commit: bytes,
-    collection_index_at_icon_ref: bytes,
+    *,
+    current_index_bytes: bytes,
+    pinned_collection_index_bytes: bytes,
+    pinned_lock_icon_index_bytes: bytes,
     icon_snapshot: dict[str, Any],
+    pinned_projection_bytes: bytes | None = None,
+    pinned_contract_bytes: bytes | None = None,
+    pinned_baseline_bytes: bytes | None = None,
+    allow_identity_contract_migration: bool = False,
 ) -> list[str]:
-    """Validate lock/index/snapshot closure without consulting the moving live index."""
     errors: list[str] = []
     if lock.get("schema") != "popular_rules_ecosystem_release_lock_v1":
-        errors.append("bad ecosystem release lock schema")
-        return errors
+        return ["bad ecosystem release lock schema"]
 
     collection = lock.get("collection") if isinstance(lock.get("collection"), dict) else {}
     icon = lock.get("icon") if isinstance(lock.get("icon"), dict) else {}
-
     collection_commit = str(collection.get("commit") or "").strip().lower()
-    icon_ref = str(icon.get("collection_identity_ref") or "").strip().lower()
-    collection_sha = str(collection.get("index_sha256") or "").strip().lower()
-    icon_sha = str(icon.get("collection_identity_sha256") or "").strip().lower()
+    locked_index_sha = str(collection.get("index_sha256") or "").strip().lower()
+    lock_projection_ref = str(icon.get("collection_identity_ref") or "").strip().lower()
+    lock_projection_sha = str(icon.get("collection_identity_sha256") or "").strip().lower()
 
     if not COMMIT_RE.fullmatch(collection_commit):
-        errors.append("lock collection.commit must be an immutable 40-character SHA")
-    if not COMMIT_RE.fullmatch(icon_ref):
-        errors.append("lock icon.collection_identity_ref must be an immutable 40-character SHA")
-    if not SHA256_RE.fullmatch(collection_sha):
+        errors.append("lock collection.commit must be an immutable SHA40")
+    if not SHA256_RE.fullmatch(locked_index_sha):
         errors.append("lock collection.index_sha256 must be a SHA-256 digest")
-    if not SHA256_RE.fullmatch(icon_sha):
+    if not COMMIT_RE.fullmatch(lock_projection_ref):
+        errors.append("lock icon.collection_identity_ref must be an immutable SHA40")
+    if not SHA256_RE.fullmatch(lock_projection_sha):
         errors.append("lock icon.collection_identity_sha256 must be a SHA-256 digest")
+
+    if sha256(pinned_collection_index_bytes) != locked_index_sha:
+        errors.append("pinned Collection commit index does not match lock.collection.index_sha256")
+    if sha256(pinned_lock_icon_index_bytes) != lock_projection_sha:
+        errors.append("pinned Icon identity ref index does not match lock.icon.collection_identity_sha256")
     if icon.get("identity_matches_index") is not True:
         errors.append("lock icon.identity_matches_index is not true")
-    if collection_sha and icon_sha and collection_sha != icon_sha:
-        errors.append("Collection and Icon release-lock SHA-256 values disagree")
 
-    if SHA256_RE.fullmatch(collection_sha):
-        actual = hashlib.sha256(collection_index_at_lock_commit).hexdigest()
-        if actual != collection_sha:
+    live_index_sha = sha256(current_index_bytes)
+    lock_is_current = locked_index_sha == live_index_sha and lock_projection_sha == live_index_sha
+
+    source = icon_snapshot.get("source") if isinstance(icon_snapshot.get("source"), dict) else {}
+    is_contract_snapshot = source.get("path") == "config/service_identity/canonical_services.json"
+    is_legacy_snapshot = source.get("path") == "rule/_index.yaml"
+
+    if is_legacy_snapshot:
+        legacy_ref = str(source.get("ref") or "").strip().lower()
+        legacy_sha = str(source.get("file_sha256") or source.get("file_sha") or "").strip().lower()
+        if legacy_ref != lock_projection_ref or legacy_sha != lock_projection_sha:
+            errors.append("legacy Icon snapshot source does not match lock's current-projection fields")
+        if sha256(pinned_lock_icon_index_bytes) != legacy_sha:
+            errors.append("legacy Icon snapshot content does not match its immutable source ref")
+        if not lock_is_current and not allow_identity_contract_migration:
             errors.append(
-                f"pinned Collection commit index SHA-256 {actual} != lock {collection_sha}"
+                f"legacy lock/index is stale: lock={locked_index_sha}, current={live_index_sha}"
             )
-        actual_icon_ref = hashlib.sha256(collection_index_at_icon_ref).hexdigest()
-        if actual_icon_ref != collection_sha:
-            errors.append(
-                f"Icon identity ref index SHA-256 {actual_icon_ref} != lock {collection_sha}"
-            )
+        if allow_identity_contract_migration and not (legacy_ref == lock_projection_ref and legacy_sha == lock_projection_sha):
+            errors.append("legacy migration pin does not match the existing published lock")
 
-    published_baseline = icon_snapshot.get("published_identity_baseline")
-    if not isinstance(published_baseline, dict):
-        # Backward compatibility for the pre-contract snapshot, whose source
-        # was itself the released rule-index identity baseline.
-        legacy_source = icon_snapshot.get("source")
-        if (
-            isinstance(legacy_source, dict)
-            and legacy_source.get("path") == "rule/_index.yaml"
-        ):
-            published_baseline = legacy_source
-        else:
-            published_baseline = {}
+    elif is_contract_snapshot:
+        contract_ref = str(source.get("ref") or "").strip().lower()
+        contract_sha = str(source.get("file_sha256") or source.get("file_sha") or "").strip().lower()
+        if not COMMIT_RE.fullmatch(contract_ref):
+            errors.append("canonical identity contract source.ref must be an immutable SHA40")
+        if not SHA256_RE.fullmatch(contract_sha):
+            errors.append("canonical identity contract source.file_sha256 must be SHA-256")
+        if pinned_contract_bytes is None:
+            errors.append("canonical identity contract bytes were not verified")
+        elif sha256(pinned_contract_bytes) != contract_sha:
+            errors.append("pinned canonical identity contract bytes differ from Icon snapshot")
 
-    snapshot_ref = str(published_baseline.get("ref") or "").strip().lower()
-    snapshot_sha = str(
-        published_baseline.get("file_sha256")
-        or published_baseline.get("file_sha")
-        or ""
-    ).strip().lower()
-    if not snapshot_ref:
-        errors.append("live Icon snapshot has no published_identity_baseline.ref")
-    elif icon_ref and snapshot_ref != icon_ref:
-        errors.append(
-            f"live Icon published identity ref {snapshot_ref} != lock {icon_ref}"
+        projection = icon_snapshot.get("current_rule_projection")
+        if not isinstance(projection, dict):
+            errors.append("Icon snapshot is missing current_rule_projection")
+            projection = {}
+        projection_ref = str(projection.get("ref") or "").strip().lower()
+        projection_sha = str(projection.get("file_sha256") or projection.get("file_sha") or "").strip().lower()
+        if projection.get("path") != "rule/_index.yaml":
+            errors.append("current_rule_projection must pin rule/_index.yaml")
+        if not COMMIT_RE.fullmatch(projection_ref):
+            errors.append("current_rule_projection.ref must be an immutable SHA40")
+        if not SHA256_RE.fullmatch(projection_sha):
+            errors.append("current_rule_projection.file_sha256 must be a SHA-256 digest")
+        if projection_sha != live_index_sha:
+            errors.append("Icon current_rule_projection does not match the live Collection rule index")
+        if pinned_projection_bytes is None:
+            errors.append("current rule projection bytes were not verified")
+        elif sha256(pinned_projection_bytes) != projection_sha:
+            errors.append("pinned current_rule_projection bytes differ from snapshot")
+
+        baseline = icon_snapshot.get("published_identity_baseline")
+        if not isinstance(baseline, dict):
+            errors.append("Icon snapshot is missing published_identity_baseline")
+            baseline = {}
+        baseline_ref = str(baseline.get("ref") or "").strip().lower()
+        baseline_sha = str(baseline.get("file_sha256") or baseline.get("file_sha") or "").strip().lower()
+        if baseline.get("path") != "rule/_index.yaml":
+            errors.append("published_identity_baseline must pin rule/_index.yaml")
+        if not COMMIT_RE.fullmatch(baseline_ref):
+            errors.append("published_identity_baseline.ref must be an immutable SHA40")
+        if not SHA256_RE.fullmatch(baseline_sha):
+            errors.append("published_identity_baseline.file_sha256 must be a SHA-256 digest")
+        if pinned_baseline_bytes is None:
+            errors.append("published identity baseline bytes were not verified")
+        elif sha256(pinned_baseline_bytes) != baseline_sha:
+            errors.append("pinned historical published identity bytes differ from snapshot")
+
+        canonical = icon_snapshot.get("canonical_services")
+        authorized = icon_snapshot.get("services")
+        counts = (icon_snapshot.get("identity_contract") or {}).get("counts") or {}
+        if not isinstance(canonical, dict) or not isinstance(authorized, dict):
+            errors.append("Icon snapshot must expose canonical_services and services maps")
+            canonical = canonical if isinstance(canonical, dict) else {}
+            authorized = authorized if isinstance(authorized, dict) else {}
+        expected_authorized = {
+            sid for sid, item in canonical.items()
+            if isinstance(item, dict) and item.get("icon_registry_required") is True
+        }
+        if expected_authorized != set(authorized):
+            errors.append("Icon services map does not equal canonical Icon authorization projection")
+        if icon_snapshot.get("canonical_service_count") != len(canonical):
+            errors.append("canonical_service_count differs from canonical_services map")
+        if icon_snapshot.get("icon_registry_service_count") != len(expected_authorized):
+            errors.append("icon_registry_service_count differs from authorization projection")
+        if icon_snapshot.get("service_count") != len(authorized):
+            errors.append("service_count differs from Icon services projection")
+        if counts.get("canonical_services") != len(canonical):
+            errors.append("identity contract canonical count differs from canonical_services map")
+        if counts.get("icon_registry_required_services") != len(expected_authorized):
+            errors.append("identity contract Icon authorization count differs from services projection")
+
+        lock_contract_ref = str(icon.get("canonical_identity_ref") or "").strip().lower()
+        lock_contract_sha = str(icon.get("canonical_identity_sha256") or "").strip().lower()
+        lock_baseline_ref = str(icon.get("published_identity_baseline_ref") or "").strip().lower()
+        lock_baseline_sha = str(icon.get("published_identity_baseline_sha256") or "").strip().lower()
+        lock_counts_match = (
+            icon.get("canonical_service_count") == len(canonical)
+            and icon.get("icon_registry_service_count") == len(authorized)
         )
-    if not snapshot_sha:
-        errors.append("live Icon published identity baseline has no file_sha256/file_sha")
-    elif icon_sha and snapshot_sha != icon_sha:
-        errors.append(
-            f"live Icon published identity SHA-256 {snapshot_sha} != lock {icon_sha}"
+        lock_contract_match = (
+            lock_contract_ref == contract_ref
+            and lock_contract_sha == contract_sha
+        )
+        lock_baseline_match = (
+            lock_baseline_ref == baseline_ref
+            and lock_baseline_sha == baseline_sha
+        )
+        lock_projection_match = (
+            lock_projection_ref == projection_ref
+            and lock_projection_sha == projection_sha
         )
 
-    baseline_path = str(published_baseline.get("path") or "")
-    if baseline_path != "rule/_index.yaml":
+        old_lock_matches_baseline = (
+            lock_projection_ref == baseline_ref
+            and lock_projection_sha == baseline_sha
+            and locked_index_sha == baseline_sha
+            and icon.get("identity_matches_index") is True
+        )
+        fully_upgraded_lock = (
+            lock_is_current
+            and lock_projection_match
+            and lock_contract_match
+            and lock_baseline_match
+            and lock_counts_match
+        )
+        if not fully_upgraded_lock:
+            if allow_identity_contract_migration and old_lock_matches_baseline:
+                # Only the one-time PR validation may bridge from the old lock.
+                # Contract, projection, and historical baseline bytes are still
+                # verified above; main Publish and lock-refresh use strict mode.
+                pass
+            else:
+                errors.append(
+                    "ecosystem release lock is stale or missing current projection, "
+                    "canonical contract, or published-baseline pins"
+                )
+    else:
+        errors.append("Icon snapshot source path is neither canonical contract nor legacy rule index")
+
+    if is_contract_snapshot and not lock_is_current and not allow_identity_contract_migration:
         errors.append(
-            f"live Icon published identity baseline path must be rule/_index.yaml, got {baseline_path!r}"
+            f"lock current rule projection is stale: lock={locked_index_sha}, current={live_index_sha}"
+        )
+    if is_legacy_snapshot and not lock_is_current and not allow_identity_contract_migration:
+        errors.append(
+            f"lock current rule projection is stale: lock={locked_index_sha}, current={live_index_sha}"
         )
 
     return errors
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--allow-identity-contract-migration",
+        action="store_true",
+        help="PR-only bridge for the existing lock while the Icon canonical snapshot is rolled out",
+    )
+    args = parser.parse_args()
+
     if not LOCK.is_file():
         return fail("missing reports/ecosystem-release-lock.json")
-
+    if not INDEX.is_file():
+        return fail("missing rule/_index.yaml")
     try:
         lock = json.loads(LOCK.read_text(encoding="utf-8"))
+        if not isinstance(lock, dict):
+            raise ValueError("lock root is not an object")
     except Exception as exc:
         return fail(f"could not parse ecosystem-release-lock.json: {exc}")
 
-    collection = lock.get("collection") if isinstance(lock, dict) and isinstance(lock.get("collection"), dict) else {}
-    icon = lock.get("icon") if isinstance(lock, dict) and isinstance(lock.get("icon"), dict) else {}
-    collection_commit = str(collection.get("commit") or "").strip().lower()
-    icon_ref = str(icon.get("collection_identity_ref") or "").strip().lower()
-
+    collection = lock.get("collection") if isinstance(lock.get("collection"), dict) else {}
+    icon = lock.get("icon") if isinstance(lock.get("icon"), dict) else {}
     try:
-        collection_index = read_pinned_collection_index(collection_commit)
-        icon_index = read_pinned_collection_index(icon_ref)
         snapshot = read_live_icon_snapshot()
-    except Exception as exc:
-        return fail(f"could not read a pinned release-lock input: {exc}")
+        collection_index = fetch_exact_collection_file(
+            str(collection.get("commit") or ""),
+            "rule/_index.yaml",
+        )
+        icon_lock_index = fetch_exact_collection_file(
+            str(icon.get("collection_identity_ref") or ""),
+            "rule/_index.yaml",
+        )
+        projection_bytes = contract_bytes = baseline_bytes = None
+        source = snapshot.get("source") if isinstance(snapshot.get("source"), dict) else {}
+        if source.get("path") == "config/service_identity/canonical_services.json":
+            contract_bytes = fetch_exact_collection_file(
+                str(source.get("ref") or ""),
+                "config/service_identity/canonical_services.json",
+            )
+            projection = snapshot.get("current_rule_projection") or {}
+            projection_bytes = fetch_exact_collection_file(
+                str(projection.get("ref") or ""),
+                "rule/_index.yaml",
+            )
+            baseline = snapshot.get("published_identity_baseline") or {}
+            baseline_bytes = fetch_exact_collection_file(
+                str(baseline.get("ref") or ""),
+                "rule/_index.yaml",
+            )
 
-    errors = validate_pinned_release_lock(
-        lock,
-        collection_index_at_lock_commit=collection_index,
-        collection_index_at_icon_ref=icon_index,
-        icon_snapshot=snapshot,
-    )
+        errors = validate_pinned_release_lock(
+            lock,
+            current_index_bytes=INDEX.read_bytes(),
+            pinned_collection_index_bytes=collection_index,
+            pinned_lock_icon_index_bytes=icon_lock_index,
+            icon_snapshot=snapshot,
+            pinned_projection_bytes=projection_bytes,
+            pinned_contract_bytes=contract_bytes,
+            pinned_baseline_bytes=baseline_bytes,
+            allow_identity_contract_migration=args.allow_identity_contract_migration,
+        )
+    except Exception as exc:
+        return fail(f"could not read pinned ecosystem release-lock inputs: {exc}")
+
     if errors:
         for error in errors:
             print(f"FAIL: {error}")
         return 1
 
-    locked_sha = str(collection.get("index_sha256") or "")
-    baseline = snapshot.get("published_identity_baseline")
-    if not isinstance(baseline, dict):
-        baseline = snapshot.get("source") or {}
+    mode = (
+        "PR-only identity-contract migration compatibility"
+        if args.allow_identity_contract_migration
+        else "strict current projection + canonical identity + historical baseline"
+    )
     print(
-        "OK: ecosystem-release-lock verifies against immutable published identity pins "
-        f"(index_sha256={locked_sha}, collection_commit={collection_commit}, "
-        f"icon_identity_ref={baseline.get('ref')!r}); current rule-index projection is independent"
+        f"OK: ecosystem-release-lock verified ({mode}); "
+        f"live_index_sha256={sha256(INDEX.read_bytes())}; "
+        f"production={icon.get('release_id')!r}; rollback={icon.get('rollback_id')!r}"
     )
     return 0
 
