@@ -257,6 +257,12 @@ def validate_pinned_release_lock(
                 or baseline.get("git_blob_sha1") != expected_source.get("blob_sha1")
             ):
                 errors.append("Icon published identity baseline does not match Collection contract evidence")
+            expected_legacy_count = (contract_doc.get("counts") or {}).get("legacy_canonical_services")
+            if (
+                expected_legacy_count is not None
+                and baseline.get("service_count") != expected_legacy_count
+            ):
+                errors.append("Icon published identity baseline service_count differs from Collection contract")
             snapshot_contract = icon_snapshot.get("identity_contract") or {}
             if (
                 snapshot_contract.get("schema") != contract_doc.get("schema")
