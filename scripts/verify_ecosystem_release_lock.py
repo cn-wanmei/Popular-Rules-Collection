@@ -36,6 +36,10 @@ def sha256(raw: bytes) -> str:
     return hashlib.sha256(raw).hexdigest()
 
 
+def git_blob_sha1(raw: bytes) -> str:
+    return hashlib.sha1(f"blob {len(raw)}\\0".encode("ascii") + raw).hexdigest()
+
+
 def fail(message: str) -> int:
     print(f"FAIL: {message}")
     return 1
@@ -178,10 +182,22 @@ def validate_pinned_release_lock(
             errors.append("canonical identity contract source.ref must be an immutable SHA40")
         if not SHA256_RE.fullmatch(contract_sha):
             errors.append("canonical identity contract source.file_sha256 must be SHA-256")
+        contract_doc: dict[str, Any] | None = None
         if pinned_contract_bytes is None:
             errors.append("canonical identity contract bytes were not verified")
-        elif sha256(pinned_contract_bytes) != contract_sha:
-            errors.append("pinned canonical identity contract bytes differ from Icon snapshot")
+        else:
+            if sha256(pinned_contract_bytes) != contract_sha:
+                errors.append("pinned canonical identity contract bytes differ from Icon snapshot")
+            if git_blob_sha1(pinned_contract_bytes) != str(source.get("git_blob_sha1") or ""):
+                errors.append("canonical identity contract Git blob SHA-1 differs from Icon snapshot")
+            try:
+                parsed_contract = json.loads(pinned_contract_bytes.decode("utf-8"))
+                if isinstance(parsed_contract, dict):
+                    contract_doc = parsed_contract
+                else:
+                    errors.append("pinned canonical identity contract root is not an object")
+            except (UnicodeDecodeError, json.JSONDecodeError):
+                errors.append("pinned canonical identity contract is not valid UTF-8 JSON")
 
         projection = icon_snapshot.get("current_rule_projection")
         if not isinstance(projection, dict):
@@ -201,6 +217,8 @@ def validate_pinned_release_lock(
             errors.append("current rule projection bytes were not verified")
         elif sha256(pinned_projection_bytes) != projection_sha:
             errors.append("pinned current_rule_projection bytes differ from snapshot")
+        elif projection.get("git_blob_sha1") and git_blob_sha1(pinned_projection_bytes) != projection.get("git_blob_sha1"):
+            errors.append("pinned current_rule_projection Git blob SHA-1 differs from snapshot")
 
         baseline = icon_snapshot.get("published_identity_baseline")
         if not isinstance(baseline, dict):
@@ -218,6 +236,35 @@ def validate_pinned_release_lock(
             errors.append("published identity baseline bytes were not verified")
         elif sha256(pinned_baseline_bytes) != baseline_sha:
             errors.append("pinned historical published identity bytes differ from snapshot")
+        elif baseline.get("git_blob_sha1") and git_blob_sha1(pinned_baseline_bytes) != baseline.get("git_blob_sha1"):
+            errors.append("pinned historical published identity Git blob SHA-1 differs from snapshot")
+
+        if contract_doc is not None:
+            expected_maps = {
+                "canonical_services": contract_doc.get("services"),
+                "aliases": contract_doc.get("aliases"),
+                "aggregates": contract_doc.get("aggregates"),
+                "review_required": contract_doc.get("review_required"),
+                "build_report_service_views": contract_doc.get("build_report_service_views"),
+            }
+            for snapshot_key, expected_map in expected_maps.items():
+                if icon_snapshot.get(snapshot_key) != expected_map:
+                    errors.append(f"Icon snapshot {snapshot_key} differs from the pinned Collection contract")
+            expected_source = (contract_doc.get("sources") or {}).get("legacy_identity_baseline") or {}
+            if (
+                baseline.get("ref") != expected_source.get("ref")
+                or baseline.get("path") != expected_source.get("path")
+                or baseline.get("git_blob_sha1") != expected_source.get("blob_sha1")
+            ):
+                errors.append("Icon published identity baseline does not match Collection contract evidence")
+            snapshot_contract = icon_snapshot.get("identity_contract") or {}
+            if (
+                snapshot_contract.get("schema") != contract_doc.get("schema")
+                or snapshot_contract.get("version") != contract_doc.get("version")
+                or snapshot_contract.get("source_snapshot") != contract_doc.get("source_snapshot")
+                or snapshot_contract.get("counts") != contract_doc.get("counts")
+            ):
+                errors.append("Icon identity_contract metadata differs from the pinned Collection contract")
 
         canonical = icon_snapshot.get("canonical_services")
         authorized = icon_snapshot.get("services")
