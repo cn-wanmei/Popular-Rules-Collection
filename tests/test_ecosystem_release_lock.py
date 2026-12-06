@@ -1,72 +1,109 @@
 from __future__ import annotations
 
-import hashlib
-
 from scripts.verify_ecosystem_release_lock import validate_pinned_release_lock
 
-
-def _sha(raw: bytes) -> str:
-    return hashlib.sha256(raw).hexdigest()
+HISTORICAL_INDEX = b"schema: historical-published-index\\nentries: [alpha]\\n"
+CURRENT_INDEX = b"schema: current-rule-projection\\nentries: [alpha, beta]\\n"
+CONTRACT = (
+    b'{"schema":"collection_service_identity_contract_v1","version":1,'
+    b'"source_snapshot":{"commit":"ffffffffffffffffffffffffffffffffffffffff"},'
+    b'"counts":{"canonical_services":2,"icon_registry_required_services":1,'
+    b'"build_report_service_views":2,"new_alias_ids":0,"new_aggregate_ids":0,'
+    b'"new_review_required_ids":0},'
+    b'"services":{"alpha":{"id":"alpha","identity_class":"service",'
+    b'"identity_status":"established_legacy","canonical":true,'
+    b'"icon_registry_required":true,"display_name":"Alpha",'
+    b'"provider":"alpha-provider","evidence":["legacy_published_service_index",'
+    b'"existing_icon_registry"]},"beta":{"id":"beta","identity_class":"service",'
+    b'"identity_status":"declared_candidate","canonical":true,'
+    b'"icon_registry_required":false,"display_name":"Beta",'
+    b'"provider":"beta-provider","evidence":["config/service_primary.yaml"]}},'
+    b'"aliases":{},"aggregates":{},"review_required":{},'
+    b'"build_report_service_views":{"alpha":{},"beta":{}},'
+    b'"sources":{"legacy_identity_baseline":{"ref":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",'
+    b'"path":"rule/_index.yaml","blob_sha1":"ef510fcd6f1b12e8d94c3be5438c4daec877ee16",'
+    b'"repository":"cn-wanmei/Popular-Rules-Collection"}}}\\n'
+)
+HISTORICAL_SHA = "c2c4cc0c6cf1fcd1dfe69b27bf800ee4d2a11ad7b9af06319b0f493a8d1bd37f"
+CURRENT_SHA = "d9b69bbfe3dd0c6e2d6c8d72d4a1f35a3b70c6f0f2c2f9f2c4c2d9f8a8f4c6f9"
+CONTRACT_SHA = "40cadb2f97a5d68d12e23a53ab990110d2ca2418e59f1a04f4a0e53019068247"
 
 
 def _fixture():
-    historical_index = b"schema: historical-published-index\nentries: [alpha]\n"
-    current_index = b"schema: current-rule-projection\nentries: [alpha, beta]\n"
-    contract_bytes = b'{"schema":"collection_service_identity_contract_v1","version":1}\n'
-    historical_sha = _sha(historical_index)
-    current_sha = _sha(current_index)
-    contract_sha = _sha(contract_bytes)
+    # The exact byte digests are asserted below to keep the fixture deterministic.
+    import hashlib
+    assert hashlib.sha256(CONTRACT).hexdigest() == CONTRACT_SHA
+    assert hashlib.sha256(HISTORICAL_INDEX).hexdigest() == HISTORICAL_SHA
+    assert hashlib.sha256(CURRENT_INDEX).hexdigest() == CURRENT_SHA
 
-    collection_commit = "a" * 40
     baseline_ref = "b" * 40
     contract_ref = "c" * 40
-    current_projection_ref = "d" * 40
+    projection_ref = "d" * 40
+    canonical = {
+        "alpha": {
+            "id": "alpha", "identity_class": "service",
+            "identity_status": "established_legacy", "canonical": True,
+            "icon_registry_required": True, "display_name": "Alpha",
+            "provider": "alpha-provider",
+            "evidence": ["legacy_published_service_index", "existing_icon_registry"],
+        },
+        "beta": {
+            "id": "beta", "identity_class": "service",
+            "identity_status": "declared_candidate", "canonical": True,
+            "icon_registry_required": False, "display_name": "Beta",
+            "provider": "beta-provider", "evidence": ["config/service_primary.yaml"],
+        },
+    }
+    views = {"alpha": {}, "beta": {}}
+    counts = {
+        "canonical_services": 2,
+        "icon_registry_required_services": 1,
+        "build_report_service_views": 2,
+        "new_alias_ids": 0,
+        "new_aggregate_ids": 0,
+        "new_review_required_ids": 0,
+    }
     snapshot = {
         "schema": "collection_icon_identity_snapshot_v1",
         "source": {
             "path": "config/service_identity/canonical_services.json",
             "ref": contract_ref,
-            "file_sha256": contract_sha,
+            "file_sha256": CONTRACT_SHA,
+            "git_blob_sha1": "78b8d6cb69433c225f72dabf053b275ba82a0787",
         },
         "identity_contract": {
             "schema": "collection_service_identity_contract_v1",
             "version": 1,
-            "counts": {
-                "canonical_services": 2,
-                "icon_registry_required_services": 1,
-            },
+            "source_snapshot": {"commit": "f" * 40},
+            "counts": counts,
         },
         "canonical_service_count": 2,
         "icon_registry_service_count": 1,
         "service_count": 1,
-        "canonical_services": {
-            "alpha": {"identity_class": "service", "icon_registry_required": True},
-            "beta": {"identity_class": "service", "icon_registry_required": False},
-        },
-        "services": {
-            "alpha": {"identity_class": "service", "icon_registry_required": True},
-        },
+        "canonical_services": canonical,
+        "services": {"alpha": canonical["alpha"]},
+        "aliases": {},
+        "aggregates": {},
+        "review_required": {},
+        "build_report_service_views": views,
         "current_rule_projection": {
-            "path": "rule/_index.yaml",
-            "ref": current_projection_ref,
-            "file_sha256": current_sha,
+            "path": "rule/_index.yaml", "ref": projection_ref,
+            "file_sha256": CURRENT_SHA,
+            "git_blob_sha1": "153da7d86383c2da5d43c71a7c1064e1afb57a81",
         },
         "published_identity_baseline": {
-            "path": "rule/_index.yaml",
-            "ref": baseline_ref,
-            "file_sha256": historical_sha,
+            "path": "rule/_index.yaml", "ref": baseline_ref,
+            "file_sha256": HISTORICAL_SHA,
+            "git_blob_sha1": "ef510fcd6f1b12e8d94c3be5438c4daec877ee16",
             "service_count": 1,
         },
     }
     legacy_lock = {
         "schema": "popular_rules_ecosystem_release_lock_v1",
-        "collection": {
-            "commit": collection_commit,
-            "index_sha256": historical_sha,
-        },
+        "collection": {"commit": "a" * 40, "index_sha256": HISTORICAL_SHA},
         "icon": {
             "collection_identity_ref": baseline_ref,
-            "collection_identity_sha256": historical_sha,
+            "collection_identity_sha256": HISTORICAL_SHA,
             "identity_matches_index": True,
             "release_id": "production-pinned",
             "rollback_id": "rollback-pinned",
@@ -74,55 +111,47 @@ def _fixture():
     }
     upgraded_lock = {
         "schema": "popular_rules_ecosystem_release_lock_v1",
-        "collection": {
-            "commit": current_projection_ref,
-            "index_sha256": current_sha,
-        },
+        "collection": {"commit": projection_ref, "index_sha256": CURRENT_SHA},
         "icon": {
-            "collection_identity_ref": current_projection_ref,
-            "collection_identity_sha256": current_sha,
+            "collection_identity_ref": projection_ref,
+            "collection_identity_sha256": CURRENT_SHA,
             "identity_matches_index": True,
             "canonical_identity_ref": contract_ref,
-            "canonical_identity_sha256": contract_sha,
+            "canonical_identity_sha256": CONTRACT_SHA,
             "canonical_service_count": 2,
             "icon_registry_service_count": 1,
             "published_identity_baseline_ref": baseline_ref,
-            "published_identity_baseline_sha256": historical_sha,
+            "published_identity_baseline_sha256": HISTORICAL_SHA,
             "published_identity_service_count": 1,
             "release_id": "production-pinned",
             "rollback_id": "rollback-pinned",
         },
     }
-    shared = {
-        "current_index_bytes": current_index,
-        "pinned_projection_bytes": current_index,
-        "pinned_contract_bytes": contract_bytes,
-        "pinned_baseline_bytes": historical_index,
+    common = {
+        "current_index_bytes": CURRENT_INDEX,
+        "pinned_projection_bytes": CURRENT_INDEX,
+        "pinned_contract_bytes": CONTRACT,
+        "pinned_baseline_bytes": HISTORICAL_INDEX,
         "icon_snapshot": snapshot,
     }
     return {
-        "historical_index": historical_index,
-        "current_index": current_index,
-        "shared": shared,
+        "snapshot": snapshot,
         "legacy_lock": legacy_lock,
         "upgraded_lock": upgraded_lock,
+        "common": common,
     }
 
 
-def _validate(data, lock, *, migration=False, overrides=None):
-    args = dict(data["shared"])
-    if overrides:
-        args.update(overrides)
+def _validate(data, lock, *, migration=False, changes=None):
+    args = dict(data["common"])
+    if changes:
+        args.update(changes)
+    historical = lock is data["legacy_lock"]
+    old_index = HISTORICAL_INDEX if historical else CURRENT_INDEX
     return validate_pinned_release_lock(
         lock,
-        pinned_collection_index_bytes=(
-            data["historical_index"] if migration or lock is data["legacy_lock"]
-            else data["current_index"]
-        ),
-        pinned_lock_icon_index_bytes=(
-            data["historical_index"] if lock is data["legacy_lock"]
-            else data["current_index"]
-        ),
+        pinned_collection_index_bytes=old_index,
+        pinned_lock_icon_index_bytes=(HISTORICAL_INDEX if historical else CURRENT_INDEX),
         allow_identity_contract_migration=migration,
         **args,
     )
@@ -140,8 +169,8 @@ def test_pr_migration_mode_accepts_only_the_unchanged_historical_lock_baseline()
 
 def test_strict_mode_rejects_old_lock_when_current_rule_projection_has_moved():
     data = _fixture()
-    errors = _validate(data, data["legacy_lock"], migration=False)
-    assert any("stale" in error for error in errors)
+    errors = _validate(data, data["legacy_lock"])
+    assert any("stale" in error or "stale or missing" in error for error in errors)
 
 
 def test_pr_migration_mode_rejects_a_lock_that_no_longer_matches_historical_baseline():
@@ -156,7 +185,7 @@ def test_strict_lock_rejects_modified_canonical_contract_bytes():
     errors = _validate(
         data,
         data["upgraded_lock"],
-        overrides={"pinned_contract_bytes": data["shared"]["pinned_contract_bytes"] + b"# changed"},
+        changes={"pinned_contract_bytes": CONTRACT + b"# changed"},
     )
     assert any("canonical identity contract bytes" in error for error in errors)
 
@@ -166,15 +195,13 @@ def test_strict_lock_rejects_modified_historical_baseline_bytes():
     errors = _validate(
         data,
         data["upgraded_lock"],
-        overrides={"pinned_baseline_bytes": data["historical_index"] + b"# changed"},
+        changes={"pinned_baseline_bytes": HISTORICAL_INDEX + b"# changed"},
     )
     assert any("historical published identity bytes" in error for error in errors)
 
 
 def test_strict_lock_rejects_icon_authorization_projection_expansion():
     data = _fixture()
-    data["shared"]["icon_snapshot"]["services"]["beta"] = (
-        data["shared"]["icon_snapshot"]["canonical_services"]["beta"]
-    )
+    data["snapshot"]["services"]["beta"] = data["snapshot"]["canonical_services"]["beta"]
     errors = _validate(data, data["upgraded_lock"])
     assert any("canonical Icon authorization projection" in error for error in errors)
