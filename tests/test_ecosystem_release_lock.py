@@ -2,8 +2,8 @@ from __future__ import annotations
 
 from scripts.verify_ecosystem_release_lock import validate_pinned_release_lock
 
-HISTORICAL_INDEX = b"schema: historical-published-index\\nentries: [alpha]\\n"
-CURRENT_INDEX = b"schema: current-rule-projection\\nentries: [alpha, beta]\\n"
+HISTORICAL_INDEX = b"schema: historical-published-index\nentries: [alpha]\n"
+CURRENT_INDEX = b"schema: current-rule-projection\nentries: [alpha, beta]\n"
 CONTRACT = (
     b'{"schema":"collection_service_identity_contract_v1","version":1,'
     b'"source_snapshot":{"commit":"ffffffffffffffffffffffffffffffffffffffff"},'
@@ -22,10 +22,10 @@ CONTRACT = (
     b'"build_report_service_views":{"alpha":{},"beta":{}},'
     b'"sources":{"legacy_identity_baseline":{"ref":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",'
     b'"path":"rule/_index.yaml","blob_sha1":"ef510fcd6f1b12e8d94c3be5438c4daec877ee16",'
-    b'"repository":"cn-wanmei/Popular-Rules-Collection"}}}\\n'
+    b'"repository":"cn-wanmei/Popular-Rules-Collection"}}}\n'
 )
-HISTORICAL_SHA = "c2c4cc0c6cf1fcd1dfe69b27bf800ee4d2a11ad7b9af06319b0f493a8d1bd37f"
-CURRENT_SHA = "d9b69bbfe3dd0c6e2d6c8d72d4a1f35a3b70c6f0f2c2f9f2c4c2d9f8a8f4c6f9"
+HISTORICAL_SHA = "8647825f2c236eba7ae11450172642e7b2dcabbd93a64952de61c46acda49a36"
+CURRENT_SHA = "eab58129d38d814f534c98768ac6724190123626296ca710eb72cfdbe9a7dfdd"
 CONTRACT_SHA = "40cadb2f97a5d68d12e23a53ab990110d2ca2418e59f1a04f4a0e53019068247"
 
 
