@@ -189,6 +189,7 @@ def identity_matches(
     expected_contract_sha: str,
     expected_index_sha: str,
     contract: dict[str, Any],
+    expected_collection_sha: str | None = None,
 ) -> tuple[bool, str]:
     pinned_contract_sha, pinned_index_sha, pin_shapes_ok = snapshot_pins(snapshot)
     if not pin_shapes_ok:
@@ -203,6 +204,15 @@ def identity_matches(
             f"current rule projection SHA mismatch: pinned={pinned_index_sha or '<missing>'}, "
             f"expected={expected_index_sha}"
         )
+    if expected_collection_sha:
+        source = snapshot.get("source") if isinstance(snapshot.get("source"), dict) else {}
+        projection = snapshot.get("current_rule_projection") if isinstance(snapshot.get("current_rule_projection"), dict) else {}
+        if source.get("ref") != expected_collection_sha or projection.get("ref") != expected_collection_sha:
+            return False, (
+                "snapshot immutable refs do not target current Collection main commit: "
+                f"contract_ref={source.get('ref')!r}, projection_ref={projection.get('ref')!r}, "
+                f"expected={expected_collection_sha}"
+            )
     if not baseline_matches_contract(snapshot, contract):
         return False, "published identity baseline no longer matches Collection contract evidence"
 
@@ -334,6 +344,7 @@ def main() -> int:
         expected_contract_sha,
         expected_index_sha,
         contract,
+        expected_collection_sha=collection_sha if args.require_current_main_index else None,
     )
     if matches:
         print(f"Icon identity is current: {reason}.", flush=True)
@@ -370,6 +381,7 @@ def main() -> int:
                 expected_contract_sha,
                 expected_index_sha,
                 contract,
+                expected_collection_sha=collection_sha if args.require_current_main_index else None,
             )
             if matches:
                 source = snapshot.get("source") or {}
