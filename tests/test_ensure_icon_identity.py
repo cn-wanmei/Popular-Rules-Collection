@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import sys
 
 import pytest
@@ -8,18 +9,116 @@ import pytest
 from scripts import ensure_icon_identity as identity
 
 
-def snapshot_with_sha(value: str, ref: str = "deadbeef") -> dict:
-    return {"source": {"file_sha256": value, "ref": ref}}
+COLLECTION_SHA = "a" * 40
+BASELINE_REF = "b" * 40
 
 
-def invoke_main(monkeypatch, index_path, snapshot, *, token="", extra_args=None):
+def _sha256(raw: bytes) -> str:
+    return hashlib.sha256(raw).hexdigest()
+
+
+def _blob_sha1(raw: bytes) -> str:
+    header = f"blob {len(raw)}".encode("ascii") + bytes((0,))
+    return hashlib.sha1(header + raw).hexdigest()
+
+
+def build_inputs(tmp_path, *, index_raw: bytes | None = None):
+    index_raw = index_raw or b"entries:\n  - id: example\n    entity: service\n"
+    baseline_raw = b"historical published index\n"
+    contract = {
+        "schema": "collection_service_identity_contract_v1",
+        "version": 1,
+        "sources": {
+            "legacy_identity_baseline": {
+                "repository": "cn-wanmei/Popular-Rules-Collection",
+                "ref": BASELINE_REF,
+                "path": "rule/_index.yaml",
+                "blob_sha1": _blob_sha1(baseline_raw),
+            }
+        },
+        "counts": {
+            "canonical_services": 1,
+            "icon_registry_required_services": 1,
+        },
+    }
+    contract_raw = (json.dumps(contract, sort_keys=True) + "\n").encode("utf-8")
+    record = {
+        "id": "example",
+        "display_name": "Example",
+        "provider": "example-provider",
+        "identity_class": "service",
+        "identity_status": "established_legacy",
+        "canonical": True,
+        "icon_registry_required": True,
+        "evidence": ["legacy_published_service_index", "existing_icon_registry"],
+    }
+    contract_sha = _sha256(contract_raw)
+    index_sha = _sha256(index_raw)
+    snapshot = {
+        "schema": "collection_icon_identity_snapshot_v1",
+        "source": {
+            "repository": "cn-wanmei/Popular-Rules-Collection",
+            "ref": COLLECTION_SHA,
+            "path": "config/service_identity/canonical_services.json",
+            "file_sha256": contract_sha,
+            "file_sha": contract_sha,
+        },
+        "identity_contract": {
+            "schema": contract["schema"],
+            "version": contract["version"],
+            "counts": contract["counts"],
+        },
+        "canonical_service_count": 1,
+        "icon_registry_service_count": 1,
+        "service_count": 1,
+        "canonical_services": {"example": record},
+        "services": {"example": record},
+        "aliases": {},
+        "aggregates": {},
+        "review_required": {},
+        "build_report_service_views": {"example": {}},
+        "current_rule_projection": {
+            "repository": "cn-wanmei/Popular-Rules-Collection",
+            "ref": COLLECTION_SHA,
+            "path": "rule/_index.yaml",
+            "file_sha256": index_sha,
+            "file_sha": index_sha,
+        },
+        "published_identity_baseline": {
+            "repository": "cn-wanmei/Popular-Rules-Collection",
+            "ref": BASELINE_REF,
+            "path": "rule/_index.yaml",
+            "git_blob_sha1": _blob_sha1(baseline_raw),
+            "file_sha256": _sha256(baseline_raw),
+            "service_count": 1,
+        },
+    }
+
+    index_path = tmp_path / "_index.yaml"
+    index_path.write_bytes(index_raw)
+    contract_path = tmp_path / "canonical_services.json"
+    contract_path.write_bytes(contract_raw)
+    return index_path, contract_path, contract, contract_raw, snapshot, index_raw
+
+
+def invoke_main(
+    monkeypatch,
+    index_path,
+    contract_path,
+    snapshot,
+    *,
+    token="",
+    extra_args=None,
+):
     monkeypatch.setattr(identity, "fetch_snapshot", lambda: snapshot)
-    monkeypatch.setattr(identity, "current_git_sha", lambda: "a" * 40)
+    monkeypatch.setattr(identity, "current_git_sha", lambda: COLLECTION_SHA)
     monkeypatch.setenv("ICON_DISPATCH_TOKEN", token)
     args = [
         "ensure_icon_identity.py",
         "--index-path",
         str(index_path),
+        "--contract-path",
+        str(contract_path),
         "--timeout-seconds",
         "5",
         "--poll-interval-seconds",
@@ -30,47 +129,44 @@ def invoke_main(monkeypatch, index_path, snapshot, *, token="", extra_args=None)
     return identity.main()
 
 
-def test_matching_snapshot_does_not_require_dispatch_token(tmp_path, monkeypatch):
-    index_path = tmp_path / "_index.yaml"
-    raw = b"entries:\n  - id: example\n    entity: service\n"
-    index_path.write_bytes(raw)
-    expected = hashlib.sha256(raw).hexdigest()
+def test_matching_contract_and_projection_do_not_require_dispatch_token(tmp_path, monkeypatch):
+    index_path, contract_path, _, _, snapshot, _ = build_inputs(tmp_path)
 
-    result = invoke_main(
+    assert invoke_main(
         monkeypatch,
         index_path,
-        snapshot_with_sha(expected),
-    )
+        contract_path,
+        snapshot,
+    ) == 0
 
-    assert result == 0
 
-
-def test_stale_snapshot_without_token_fails_closed(tmp_path, monkeypatch):
-    index_path = tmp_path / "_index.yaml"
-    index_path.write_bytes(b"entries: []\n")
+def test_stale_projection_without_token_fails_closed(tmp_path, monkeypatch):
+    index_path, contract_path, _, _, snapshot, _ = build_inputs(tmp_path)
+    snapshot["current_rule_projection"]["file_sha256"] = "0" * 64
 
     with pytest.raises(SystemExit, match="ICON_DISPATCH_TOKEN is not configured"):
         invoke_main(
             monkeypatch,
             index_path,
-            snapshot_with_sha("0" * 64),
+            contract_path,
+            snapshot,
         )
 
 
-def test_dispatches_once_and_waits_for_exact_snapshot(tmp_path, monkeypatch):
-    index_path = tmp_path / "_index.yaml"
-    raw = b"entries:\n  - id: example\n    entity: service\n"
-    index_path.write_bytes(raw)
-    expected = hashlib.sha256(raw).hexdigest()
-    responses = iter([
-        snapshot_with_sha("0" * 64, "old-collection-sha"),
-        snapshot_with_sha(expected, "new-collection-sha"),
-    ])
+def test_dispatches_once_and_waits_for_both_exact_pins(tmp_path, monkeypatch):
+    index_path, contract_path, _, _, current_snapshot, index_raw = build_inputs(tmp_path)
+    expected_index_sha = _sha256(index_raw)
+    expected_contract_sha = _sha256(contract_path.read_bytes())
+    stale_snapshot = json.loads(json.dumps(current_snapshot))
+    stale_snapshot["current_rule_projection"]["file_sha256"] = "0" * 64
+    responses = iter([stale_snapshot, current_snapshot])
     calls = []
 
     monkeypatch.setattr(identity, "fetch_snapshot", lambda: next(responses))
-    monkeypatch.setattr(identity, "current_git_sha", lambda: "a" * 40)
-    monkeypatch.setattr(identity, "dispatch_identity_refresh", lambda *args: calls.append(args))
+    monkeypatch.setattr(identity, "current_git_sha", lambda: COLLECTION_SHA)
+    monkeypatch.setattr(
+        identity, "dispatch_identity_refresh", lambda *args: calls.append(args)
+    )
     monkeypatch.setattr(identity.time, "sleep", lambda _: None)
     monkeypatch.setenv("ICON_DISPATCH_TOKEN", "test-token")
     monkeypatch.setattr(
@@ -80,6 +176,8 @@ def test_dispatches_once_and_waits_for_exact_snapshot(tmp_path, monkeypatch):
             "ensure_icon_identity.py",
             "--index-path",
             str(index_path),
+            "--contract-path",
+            str(contract_path),
             "--source",
             "test",
             "--timeout-seconds",
@@ -91,39 +189,65 @@ def test_dispatches_once_and_waits_for_exact_snapshot(tmp_path, monkeypatch):
 
     assert identity.main() == 0
     assert len(calls) == 1
-    assert calls[0][0] == "test-token"
-    assert calls[0][1] == "test"
-    assert calls[0][2] == "a" * 40
-    assert calls[0][3] == expected
-
-
-def test_pinned_sha_supports_transition_alias():
-    assert identity.pinned_sha({"source": {"file_sha": "abc"}}) == "abc"
-    assert identity.pinned_sha({"source": {"file_sha256": "def", "file_sha": "abc"}}) == "def"
-    assert identity.pinned_sha({}) == ""
-
-
-def test_publish_preflight_refuses_build_index_older_than_main(tmp_path, monkeypatch):
-    index_path = tmp_path / "_index.yaml"
-    index_path.write_bytes(b"stale build index")
-    monkeypatch.setattr(identity, "fetch_current_collection_index", lambda: b"newer main index")
-    monkeypatch.setattr(identity, "fetch_snapshot", lambda: snapshot_with_sha("0" * 64))
-    monkeypatch.setattr(identity, "current_git_sha", lambda: "a" * 40)
-    monkeypatch.setenv("ICON_DISPATCH_TOKEN", "test-token")
-    monkeypatch.setattr(
-        sys,
-        "argv",
-        [
-            "ensure_icon_identity.py",
-            "--index-path",
-            str(index_path),
-            "--require-current-main-index",
-        ],
+    assert calls[0] == (
+        "test-token",
+        "test",
+        COLLECTION_SHA,
+        expected_contract_sha,
+        expected_index_sha,
     )
 
-    with pytest.raises(SystemExit, match="Build index is stale relative to current Collection main"):
-        identity.main()
 
+def test_pinned_accessors_support_file_sha_transition_alias():
+    assert identity.pinned_sha({"source": {"file_sha": "abc"}}) == "abc"
+    assert identity.pinned_sha(
+        {"source": {"file_sha256": "def", "file_sha": "abc"}}
+    ) == "def"
+    assert identity.pinned_sha({}) == ""
+    assert identity.pinned_ref({"source": {"ref": "a" * 40}}) == "a" * 40
+    assert identity.pinned_ref({}) == ""
+
+
+def test_publish_preflight_refuses_stale_build_index_or_contract(tmp_path, monkeypatch):
+    index_path, contract_path, _, contract_raw, _, _ = build_inputs(
+        tmp_path, index_raw=b"stale build index"
+    )
+    main_index = b"newer current main index"
+    monkeypatch.setattr(
+        identity,
+        "fetch_current_collection_inputs",
+        lambda: (COLLECTION_SHA, main_index, contract_raw),
+    )
+
+    with pytest.raises(SystemExit, match="build rule index is stale relative to current Collection main"):
+        invoke_main(
+            monkeypatch,
+            index_path,
+            contract_path,
+            {},
+            token="test-token",
+            extra_args=["--require-current-main-index"],
+        )
+
+
+def test_publish_preflight_refuses_stale_canonical_contract(tmp_path, monkeypatch):
+    index_path, contract_path, _, contract_raw, _, index_raw = build_inputs(tmp_path)
+    newer_contract = contract_raw + b" "
+    monkeypatch.setattr(
+        identity,
+        "fetch_current_collection_inputs",
+        lambda: (COLLECTION_SHA, index_raw, newer_contract),
+    )
+
+    with pytest.raises(SystemExit, match="build canonical identity contract is stale"):
+        invoke_main(
+            monkeypatch,
+            index_path,
+            contract_path,
+            {},
+            token="test-token",
+            extra_args=["--require-current-main-index"],
+        )
 
 
 def test_current_main_index_uses_git_sha_and_commit_pinned_raw_file(monkeypatch):
