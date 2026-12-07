@@ -39,7 +39,13 @@ jobs:
         run: python scripts/company_targets_parity_gate.py
 
       - name: Ecosystem release lock verify
-        run: python scripts/verify_ecosystem_release_lock.py
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            PYTHONPATH=. python scripts/verify_ecosystem_release_lock.py --allow-identity-contract-migration
+          else
+            PYTHONPATH=. python scripts/verify_ecosystem_release_lock.py
+          fi
 
       - name: Naming gate
         run: PYTHONPATH=. python -m src.engine.cli naming_gate

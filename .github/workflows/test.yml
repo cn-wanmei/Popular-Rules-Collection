@@ -33,6 +33,9 @@ jobs:
       - name: Architecture gate
         run: python scripts/architecture_gate.py
 
+      - name: Canonical service identity contract gate
+        run: python scripts/validate_service_identity_contract.py
+
       - name: Evidence consistency gate (report)
         run: |
           if [ -f generated/_promotion/latest.json ]; then

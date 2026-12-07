@@ -64,6 +64,53 @@
         "collection_identity_sha256": {},
         "identity_matches_index": {
           "type": "boolean"
+        },
+        "canonical_identity_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "canonical_identity_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "canonical_service_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "icon_registry_service_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "published_identity_baseline_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "published_identity_baseline_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "published_identity_service_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
         }
       }
     },
