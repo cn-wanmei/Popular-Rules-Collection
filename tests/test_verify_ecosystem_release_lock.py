@@ -91,7 +91,7 @@ def test_verify_passes_only_when_lock_index_and_live_icon_projection_match(
     )
 
     assert verifier.main() == 0
-    assert "OK: ecosystem-release-lock verifies" in capsys.readouterr().out
+    assert "OK: ecosystem-release-lock verified (strict current projection + canonical identity + historical baseline)" in capsys.readouterr().out
 
 
 def test_verify_fails_when_live_icon_projection_drifted_even_if_old_lock_claims_match(
