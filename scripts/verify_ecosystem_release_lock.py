@@ -315,10 +315,14 @@ def validate_pinned_release_lock(
         lock_baseline_match = (
             lock_baseline_ref == baseline_ref
             and lock_baseline_sha == baseline_sha
+            and icon.get("published_identity_service_count") == baseline.get("service_count")
         )
         lock_projection_match = (
             lock_projection_ref == projection_ref
             and lock_projection_sha == projection_sha
+        )
+        lock_source_refs_match = (
+            collection_commit == contract_ref == projection_ref
         )
 
         old_lock_matches_baseline = (
@@ -332,6 +336,7 @@ def validate_pinned_release_lock(
             and lock_projection_match
             and lock_contract_match
             and lock_baseline_match
+            and lock_source_refs_match
             and lock_counts_match
         )
         if not fully_upgraded_lock:
