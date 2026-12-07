@@ -243,11 +243,23 @@ def identity_matches(
         return False, "snapshot Icon authorization count differs from the Collection contract"
     if snapshot.get("service_count") != counts.get("icon_registry_required_services"):
         return False, "snapshot services projection count differs from Icon authorization"
-    if len(snapshot.get("canonical_services") or {}) != counts.get("canonical_services"):
-        return False, "snapshot canonical_services map differs from the Collection contract count"
-    if len(snapshot.get("services") or {}) != counts.get("icon_registry_required_services"):
-        return False, "snapshot services map differs from the Icon authorization count"
-    return True, "canonical contract and current rule projection both match"
+    expected_icon_services = {
+        service_id: item
+        for service_id, item in (contract.get("services") or {}).items()
+        if isinstance(item, dict) and item.get("icon_registry_required") is True
+    }
+    expected_maps = {
+        "canonical_services": contract.get("services") or {},
+        "services": expected_icon_services,
+        "aliases": contract.get("aliases") or {},
+        "aggregates": contract.get("aggregates") or {},
+        "review_required": contract.get("review_required") or {},
+        "build_report_service_views": contract.get("build_report_service_views") or {},
+    }
+    for name, expected in expected_maps.items():
+        if snapshot.get(name) != expected:
+            return False, f"snapshot {name} differs from the pinned Collection identity contract"
+    return True, "canonical contract, authorization projection and current rule projection both match"
 
 
 def dispatch_identity_refresh(
