@@ -205,3 +205,18 @@ def test_strict_lock_rejects_icon_authorization_projection_expansion():
     data["snapshot"]["services"]["beta"] = data["snapshot"]["canonical_services"]["beta"]
     errors = _validate(data, data["upgraded_lock"])
     assert any("canonical Icon authorization projection" in error for error in errors)
+
+
+
+def test_strict_lock_rejects_snapshot_pins_from_different_collection_commits():
+    data = _fixture()
+    data["snapshot"]["source"]["ref"] = "e" * 40
+    errors = _validate(data, data["upgraded_lock"])
+    assert any("stale or missing current projection" in error for error in errors)
+
+
+def test_strict_lock_rejects_wrong_historical_production_population_count():
+    data = _fixture()
+    data["upgraded_lock"]["icon"]["published_identity_service_count"] = 999
+    errors = _validate(data, data["upgraded_lock"])
+    assert any("stale or missing current projection" in error for error in errors)
