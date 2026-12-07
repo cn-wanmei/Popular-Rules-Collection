@@ -119,6 +119,10 @@ def validate(
             continue
         if item.get("identity_class") != "alias" or not item.get("canonical_service_id"):
             errors.append(f"{alias_id}: alias must identify a canonical target")
+        elif item.get("canonical_service_id") not in services:
+            errors.append(
+                f"{alias_id}: alias target {item.get('canonical_service_id')!r} is not a canonical service"
+            )
         if item.get("icon_registry_required") is not False:
             errors.append(f"{alias_id}: alias cannot require independent Icon record")
         if item.get("canonical") is not False:
@@ -148,8 +152,27 @@ def validate(
             errors.append(f"{review_id}: unreviewed view cannot require Icon record")
 
     counts = contract.get("counts") or {}
+    indexed_services = sum(
+        1 for value in services.values()
+        if isinstance(value, dict)
+        and (value.get("rule_projection") or {}).get("current_index_state") == "indexed_service"
+    )
+    legacy_indexed_services = sum(
+        1 for value in services.values()
+        if isinstance(value, dict)
+        and value.get("identity_status") == "established_legacy"
+        and (value.get("rule_projection") or {}).get("current_index_state") == "indexed_service"
+    )
     actual = {
         "build_report_service_views": len(views),
+        "current_index_direct_services": indexed_services,
+        "legacy_services_still_in_current_index": legacy_indexed_services,
+        "legacy_services_not_in_current_index": sum(
+            1 for value in services.values()
+            if isinstance(value, dict)
+            and value.get("identity_status") == "established_legacy"
+            and (value.get("rule_projection") or {}).get("current_index_state") == "not_in_current_index"
+        ),
         "legacy_canonical_services": sum(
             1 for value in services.values()
             if isinstance(value, dict)
