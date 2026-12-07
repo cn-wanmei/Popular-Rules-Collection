@@ -146,6 +146,26 @@ def current_git_sha() -> str:
         return os.environ.get("GITHUB_SHA", "unknown")
 
 
+def pinned_sha(snapshot: dict[str, Any]) -> str:
+    """Backward-compatible accessor for the canonical contract content digest."""
+    source = snapshot.get("source")
+    if not isinstance(source, dict):
+        return ""
+    return str(source.get("file_sha256") or source.get("file_sha") or "").strip().lower()
+
+
+def pinned_ref(snapshot: dict[str, Any]) -> str:
+    """Backward-compatible accessor for the canonical contract immutable ref."""
+    source = snapshot.get("source")
+    return str(source.get("ref") or "") if isinstance(source, dict) else ""
+
+
+def fetch_current_collection_index(timeout: int = 30) -> bytes:
+    """Backward-compatible index-only reader; strict paths use both identity inputs."""
+    collection_sha = resolve_collection_main_sha(timeout=min(timeout, 30))
+    return fetch_exact_collection_file(collection_sha, COLLECTION_INDEX_PATH, timeout)
+
+
 def snapshot_pins(snapshot: dict[str, Any]) -> tuple[str, str, bool]:
     source = snapshot.get("source") if isinstance(snapshot.get("source"), dict) else {}
     projection = (
