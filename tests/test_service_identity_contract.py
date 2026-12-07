@@ -41,3 +41,29 @@ def test_contract_does_not_promote_unreviewed_views_to_services():
         for error in errors
     )
     assert any("count mismatch for canonical_services" in error for error in errors)
+
+
+
+def test_contract_rejects_alias_to_noncanonical_target():
+    contract = json.loads(CONTRACT.read_text(encoding="utf-8"))
+    alias_id = next(iter(contract["aliases"]))
+    contract["aliases"][alias_id]["canonical_service_id"] = "missing-canonical-target"
+
+    errors = validate(contract)
+    assert any("is not a canonical service" in error for error in errors)
+
+
+def test_contract_counts_legacy_rule_projection_without_retiring_missing_services():
+    contract = json.loads(CONTRACT.read_text(encoding="utf-8"))
+    actual_indexed = sum(
+        1 for item in contract["services"].values()
+        if item["rule_projection"]["current_index_state"] == "indexed_service"
+    )
+    actual_legacy_not_indexed = sum(
+        1 for item in contract["services"].values()
+        if item["identity_status"] == "established_legacy"
+        and item["rule_projection"]["current_index_state"] == "not_in_current_index"
+    )
+    assert actual_indexed == contract["counts"]["current_index_direct_services"]
+    assert actual_legacy_not_indexed == contract["counts"]["legacy_services_not_in_current_index"]
+    assert len(contract["services"]) == contract["counts"]["canonical_services"]
