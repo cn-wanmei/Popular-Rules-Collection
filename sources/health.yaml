@@ -8,17 +8,17 @@ sources:
     empty_blocked: 0
     rules_declared: 8
   blackmatrix7:
-    last_attempt: '2026-12-06T03:12:52.425616+00:00'
-    last_success: '2026-12-06T03:12:52.425637+00:00'
+    last_attempt: '2026-12-07T03:18:49.070982+00:00'
+    last_success: '2026-12-07T03:18:49.070986+00:00'
     failure_count: 0
     files_ok: 0
     files_failed: 1
     empty_blocked: 0
     rules_declared: 154
-    files_not_modified: 0
-    files_skipped: 153
-    conditional_cache_hits: 0
-    scheduler_skips: 153
+    files_not_modified: 153
+    files_skipped: 0
+    conditional_cache_hits: 153
+    scheduler_skips: 0
     fetch_workers: 12
     cas_objects: 153
     status: degraded
@@ -47,69 +47,69 @@ sources:
     empty_blocked: 0
     rules_declared: 3
   metacubex:
-    last_attempt: '2026-12-06T03:12:52.454823+00:00'
-    files_ok: 0
+    last_attempt: '2026-12-07T03:19:03.462821+00:00'
+    files_ok: 10
     files_failed: 0
     empty_blocked: 0
     rules_declared: 76
-    last_success: '2026-12-06T03:12:52.454839+00:00'
+    last_success: '2026-12-07T03:19:03.462825+00:00'
     failure_count: 0
-    files_not_modified: 0
-    files_skipped: 76
-    conditional_cache_hits: 0
-    scheduler_skips: 76
+    files_not_modified: 66
+    files_skipped: 0
+    conditional_cache_hits: 66
+    scheduler_skips: 0
     fetch_workers: 12
     cas_objects: 76
     status: healthy
   v2fly:
-    last_attempt: '2026-12-06T03:12:52.472974+00:00'
+    last_attempt: '2026-12-07T03:19:14.174013+00:00'
     files_ok: 0
     files_failed: 0
     empty_blocked: 0
     rules_declared: 56
-    last_success: '2026-12-06T03:12:52.472992+00:00'
+    last_success: '2026-12-07T03:19:14.174018+00:00'
     failure_count: 0
-    files_not_modified: 0
-    files_skipped: 56
-    conditional_cache_hits: 0
-    scheduler_skips: 56
+    files_not_modified: 56
+    files_skipped: 0
+    conditional_cache_hits: 56
+    scheduler_skips: 0
     fetch_workers: 12
     cas_objects: 56
     status: healthy
   dler:
-    last_attempt: '2026-12-06T03:12:52.480497+00:00'
+    last_attempt: '2026-12-07T03:19:18.007316+00:00'
     files_ok: 0
     files_failed: 0
     empty_blocked: 0
     rules_declared: 20
-    last_success: '2026-12-06T03:12:52.480511+00:00'
+    last_success: '2026-12-07T03:19:18.007320+00:00'
     failure_count: 0
-    files_not_modified: 0
-    files_skipped: 20
-    conditional_cache_hits: 0
-    scheduler_skips: 20
+    files_not_modified: 20
+    files_skipped: 0
+    conditional_cache_hits: 20
+    scheduler_skips: 0
     fetch_workers: 12
     cas_objects: 20
     status: healthy
   lm-firefly:
-    last_attempt: '2026-12-06T03:12:52.481204+00:00'
+    last_attempt: '2026-12-07T03:19:18.195099+00:00'
     files_ok: 0
-    files_not_modified: 0
-    files_skipped: 1
+    files_not_modified: 1
+    files_skipped: 0
     files_failed: 0
     empty_blocked: 0
     rules_declared: 1
-    conditional_cache_hits: 0
-    scheduler_skips: 1
+    conditional_cache_hits: 1
+    scheduler_skips: 0
     fetch_workers: 1
     cas_objects: 1
-    last_success: '2026-12-06T03:12:52.481211+00:00'
+    last_success: '2026-12-07T03:19:18.195104+00:00'
     failure_count: 0
     status: healthy
     last_failure: '2026-11-10T04:11:38.698482+00:00'
     reason: all fetches failed
   popular-rules-source:
-    last_attempt: '2026-12-06T03:12:52.374330+00:00'
+    last_attempt: '2026-12-07T03:18:19.801907+00:00'
     files_ok: 28
     files_not_modified: 0
     files_skipped: 0
@@ -120,7 +120,7 @@ sources:
     scheduler_skips: 0
     fetch_workers: 12
     cas_objects: 28
-    last_success: '2026-12-06T03:12:52.374335+00:00'
+    last_success: '2026-12-07T03:18:19.801911+00:00'
     failure_count: 0
     status: healthy
-updated_at: '2026-12-06T03:12:52.490394+00:00'
+updated_at: '2026-12-07T03:19:18.205027+00:00'
