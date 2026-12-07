@@ -37,7 +37,7 @@ def _fixture():
     assert hashlib.sha256(CURRENT_INDEX).hexdigest() == CURRENT_SHA
 
     baseline_ref = "b" * 40
-    contract_ref = "c" * 40
+    contract_ref = "d" * 40
     projection_ref = "d" * 40
     canonical = {
         "alpha": {
