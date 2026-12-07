@@ -39,9 +39,17 @@ def build_inputs(tmp_path, *, index_raw: bytes | None = None):
         "counts": {
             "canonical_services": 1,
             "icon_registry_required_services": 1,
+            "build_report_service_views": 1,
+            "new_alias_ids": 0,
+            "new_aggregate_ids": 0,
+            "new_review_required_ids": 0,
         },
+        "services": {},
+        "aliases": {},
+        "aggregates": {},
+        "review_required": {},
+        "build_report_service_views": {},
     }
-    contract_raw = (json.dumps(contract, sort_keys=True) + "\n").encode("utf-8")
     record = {
         "id": "example",
         "display_name": "Example",
@@ -52,6 +60,9 @@ def build_inputs(tmp_path, *, index_raw: bytes | None = None):
         "icon_registry_required": True,
         "evidence": ["legacy_published_service_index", "existing_icon_registry"],
     }
+    contract["services"] = {"example": record}
+    contract["build_report_service_views"] = {"example": {}}
+    contract_raw = (json.dumps(contract, sort_keys=True) + "\n").encode("utf-8")
     contract_sha = _sha256(contract_raw)
     index_sha = _sha256(index_raw)
     snapshot = {
@@ -305,3 +316,53 @@ def test_current_main_index_rejects_invalid_git_sha(monkeypatch):
 
     with pytest.raises(RuntimeError, match="exactly one valid SHA40"):
         identity.fetch_current_collection_index()
+
+
+def test_same_population_with_mutated_identity_record_is_not_considered_current(tmp_path, monkeypatch):
+    index_path, contract_path, _, _, snapshot, _ = build_inputs(tmp_path)
+    snapshot["canonical_services"]["example"]["provider"] = "unapproved-provider"
+
+    with pytest.raises(SystemExit, match="ICON_DISPATCH_TOKEN is not configured"):
+        invoke_main(
+            monkeypatch,
+            index_path,
+            contract_path,
+            snapshot,
+        )
+
+
+def test_publish_preflight_accepts_matching_content_and_exact_main_refs(tmp_path, monkeypatch):
+    index_path, contract_path, contract, contract_raw, snapshot, index_raw = build_inputs(tmp_path)
+    monkeypatch.setattr(
+        identity,
+        "fetch_current_collection_inputs",
+        lambda: (COLLECTION_SHA, index_raw, contract_raw),
+    )
+
+    assert invoke_main(
+        monkeypatch,
+        index_path,
+        contract_path,
+        snapshot,
+        extra_args=["--require-current-main-index"],
+    ) == 0
+
+
+def test_publish_preflight_rejects_old_immutable_refs_even_when_file_hashes_match(tmp_path, monkeypatch):
+    index_path, contract_path, _, contract_raw, snapshot, index_raw = build_inputs(tmp_path)
+    snapshot["source"]["ref"] = "c" * 40
+    snapshot["current_rule_projection"]["ref"] = "c" * 40
+    monkeypatch.setattr(
+        identity,
+        "fetch_current_collection_inputs",
+        lambda: (COLLECTION_SHA, index_raw, contract_raw),
+    )
+
+    with pytest.raises(SystemExit, match="snapshot immutable refs do not target current Collection main commit"):
+        invoke_main(
+            monkeypatch,
+            index_path,
+            contract_path,
+            snapshot,
+            extra_args=["--require-current-main-index"],
+        )
