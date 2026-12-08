@@ -67,3 +67,36 @@ def test_contract_counts_legacy_rule_projection_without_retiring_missing_service
     assert actual_indexed == contract["counts"]["current_index_direct_services"]
     assert actual_legacy_not_indexed == contract["counts"]["legacy_services_not_in_current_index"]
     assert len(contract["services"]) == contract["counts"]["canonical_services"]
+
+
+def test_alias_targets_match_the_exact_pinned_configuration_sources():
+    contract = json.loads(CONTRACT.read_text(encoding="utf-8"))
+    assert validate(contract) == []
+
+    contract["aliases"]["googlemaps"]["canonical_service_id"] = "google-core"
+    errors = validate(contract)
+    assert any(
+        "googlemaps: canonical_service_id" in error
+        and "does not match config/service_model/aliases.yaml target" in error
+        for error in errors
+    )
+
+
+def test_alias_source_pin_must_match_the_checked_out_evidence_blob():
+    contract = json.loads(CONTRACT.read_text(encoding="utf-8"))
+    contract["sources"]["aliases"]["blob_sha1"] = "0" * 40
+
+    errors = validate(contract)
+    assert any("aliases: pinned evidence blob mismatch" in error for error in errors)
+
+
+def test_p0_alias_target_matches_collection_service_id():
+    contract = json.loads(CONTRACT.read_text(encoding="utf-8"))
+    contract["aliases"]["grok"]["canonical_service_id"] = "grok"
+
+    errors = validate(contract)
+    assert any(
+        "grok: canonical_service_id" in error
+        and "does not match config/p0_service_identity.yaml target" in error
+        for error in errors
+    )
