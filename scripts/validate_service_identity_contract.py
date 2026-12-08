@@ -246,6 +246,16 @@ def validate(
             errors.append(f"{alias_id}: alias cannot require independent Icon record")
         if item.get("canonical") is not False:
             errors.append(f"{alias_id}: alias cannot be canonical")
+        view = views.get(alias_id)
+        if not isinstance(view, dict):
+            errors.append(f"{alias_id}: alias Build Report view classification is missing")
+        else:
+            if view.get("identity_class") != "alias":
+                errors.append(f"{alias_id}: Build Report view identity_class differs from alias contract")
+            if view.get("identity_status") != item.get("identity_status"):
+                errors.append(f"{alias_id}: Build Report view identity_status differs from alias contract")
+            if view.get("canonical_service_id") != item.get("canonical_service_id"):
+                errors.append(f"{alias_id}: Build Report view canonical_service_id differs from alias contract")
 
     for aggregate_id, item in aggregates.items():
         if not isinstance(item, dict):
