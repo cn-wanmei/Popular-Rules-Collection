@@ -13993,7 +13993,7 @@
     "googlemaps": {
       "identity_class": "alias",
       "identity_status": "explicit_alias_mapping",
-      "canonical_service_id": "google-core",
+      "canonical_service_id": "google-maps",
       "display_name": "Google Maps",
       "provider": "google",
       "icon_registry_required": false,
