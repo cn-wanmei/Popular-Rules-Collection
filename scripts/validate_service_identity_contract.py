@@ -3,14 +3,21 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 from pathlib import Path
 from typing import Any
+
+import yaml
 
 CONTRACT = Path("config/service_identity/canonical_services.json")
 BUILD_REPORT = Path(
     "data/runs/20261205T053100061042Z-run/artifacts/build_report.json"
 )
+ALIASES_CONFIG = Path("config/service_model/aliases.yaml")
+P0_IDENTITY_CONFIG = Path("config/p0_service_identity.yaml")
+COMMIT_RE = __import__("re").compile(r"^[0-9a-f]{40}$")
+SHA1_RE = __import__("re").compile(r"^[0-9a-f]{40}$")
 LEGACY_EVIDENCE = {
     "legacy_published_service_index",
     "existing_icon_registry",
@@ -23,11 +30,122 @@ CANDIDATE_EVIDENCE = {
 }
 
 
+
+def git_blob_sha1(raw: bytes) -> str:
+    header = f"blob {len(raw)}".encode("ascii") + bytes((0,))
+    return hashlib.sha1(header + raw).hexdigest()
+
+
+def validate_alias_evidence(
+    contract: dict[str, Any],
+) -> list[str]:
+    """Verify alias targets against the exact, content-pinned configuration inputs."""
+    errors: list[str] = []
+    aliases = contract.get("aliases") or {}
+    sources = contract.get("sources") or {}
+    source_specs = (
+        (
+            "config/service_model/aliases.yaml",
+            "aliases",
+            ALIASES_CONFIG,
+            "aliases",
+            "canonical",
+        ),
+        (
+            "config/p0_service_identity.yaml",
+            "p0_identity_aliases",
+            P0_IDENTITY_CONFIG,
+            "services",
+            "collection_service_id",
+        ),
+    )
+
+    matched = {
+        source_path: {
+            alias_id: item
+            for alias_id, item in aliases.items()
+            if isinstance(item, dict)
+            and source_path in (item.get("evidence") or [])
+        }
+        for source_path, *_ in source_specs
+    }
+    for alias_id, item in aliases.items():
+        evidence = item.get("evidence") if isinstance(item, dict) else None
+        known = set(evidence) & set(matched) if isinstance(evidence, list) else set()
+        if not known:
+            errors.append(
+                f"{alias_id}: alias must cite an explicit aliases.yaml or p0 identity source"
+            )
+
+    for source_path, source_key, config_path, root_key, target_key in source_specs:
+        source_aliases = matched[source_path]
+        if not source_aliases:
+            continue
+        pin = sources.get(source_key)
+        if not isinstance(pin, dict):
+            errors.append(f"missing immutable source pin for {source_key}")
+            continue
+        if pin.get("repository") != "cn-wanmei/Popular-Rules-Collection":
+            errors.append(f"{source_key}: source repository is not Collection")
+        if pin.get("path") != source_path:
+            errors.append(f"{source_key}: source path does not match {source_path}")
+        if not COMMIT_RE.fullmatch(str(pin.get("ref") or "")):
+            errors.append(f"{source_key}: source ref must be an immutable SHA40")
+        expected_blob = str(pin.get("blob_sha1") or "").lower()
+        if not SHA1_RE.fullmatch(expected_blob):
+            errors.append(f"{source_key}: source blob_sha1 must be a Git blob SHA-1")
+        if not config_path.is_file():
+            errors.append(f"{source_key}: evidence file is missing: {config_path}")
+            continue
+        raw = config_path.read_bytes()
+        actual_blob = git_blob_sha1(raw)
+        if expected_blob != actual_blob:
+            errors.append(
+                f"{source_key}: pinned evidence blob mismatch: "
+                f"contract={expected_blob or '<missing>'}, actual={actual_blob}"
+            )
+            continue
+        try:
+            document = yaml.safe_load(raw.decode("utf-8")) or {}
+        except (UnicodeDecodeError, yaml.YAMLError) as exc:
+            errors.append(f"{source_key}: could not parse evidence YAML: {exc}")
+            continue
+        rows = document.get(root_key) or {}
+        if root_key == "services":
+            if not isinstance(rows, list):
+                errors.append(f"{source_key}: {root_key} must be a list")
+                continue
+            rows = {
+                str(row.get("id")): row
+                for row in rows
+                if isinstance(row, dict) and row.get("id") is not None
+            }
+        if not isinstance(rows, dict):
+            errors.append(f"{source_key}: {root_key} must be a mapping")
+            continue
+        for alias_id, item in source_aliases.items():
+            row = rows.get(alias_id)
+            if not isinstance(row, dict):
+                errors.append(
+                    f"{alias_id}: explicit alias is missing from pinned {source_path}"
+                )
+                continue
+            actual_target = row.get(target_key)
+            expected_target = item.get("canonical_service_id")
+            if actual_target != expected_target:
+                errors.append(
+                    f"{alias_id}: canonical_service_id {expected_target!r} "
+                    f"does not match {source_path} target {actual_target!r}"
+                )
+    return errors
+
+
 def validate(
     contract: dict[str, Any],
     build_report: dict[str, Any] | None = None,
 ) -> list[str]:
     errors: list[str] = []
+    errors.extend(validate_alias_evidence(contract))
 
     if contract.get("schema") != "collection_service_identity_contract_v1":
         errors.append("unexpected contract schema")
