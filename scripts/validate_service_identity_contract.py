@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 from typing import Any
 
@@ -16,8 +17,8 @@ BUILD_REPORT = Path(
 )
 ALIASES_CONFIG = Path("config/service_model/aliases.yaml")
 P0_IDENTITY_CONFIG = Path("config/p0_service_identity.yaml")
-COMMIT_RE = __import__("re").compile(r"^[0-9a-f]{40}$")
-SHA1_RE = __import__("re").compile(r"^[0-9a-f]{40}$")
+COMMIT_RE = re.compile(r"^[0-9a-f]{40}$")
+SHA1_RE = re.compile(r"^[0-9a-f]{40}$")
 LEGACY_EVIDENCE = {
     "legacy_published_service_index",
     "existing_icon_registry",
