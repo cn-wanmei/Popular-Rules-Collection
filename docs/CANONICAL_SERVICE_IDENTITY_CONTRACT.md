@@ -22,7 +22,7 @@
 | Legacy services absent from current index | 215 | Index-projection change only; not retirement |
 | New Build Report view IDs | 62 | IDs absent from the 394-item legacy set |
 | New declared service candidates | 16 | Explicit `service_type: service` in primary identity configuration |
-| Explicit aliases | 2 | `googlemaps → google-core`; `grok → xai-grok` |
+| Explicit aliases | 2 | `googlemaps → google-maps`; `grok → xai-grok` |
 | Domestic aggregate | 1 | `china`, not a service |
 | Identity review required | 43 | Present only in Build Report service views; no explicit service/alias/aggregate classification found |
 | Canonical services in contract | 410 | 394 established + 16 declared candidates |
