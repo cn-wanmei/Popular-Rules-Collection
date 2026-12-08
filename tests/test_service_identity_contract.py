@@ -100,3 +100,16 @@ def test_p0_alias_target_matches_collection_service_id():
         and "does not match config/p0_service_identity.yaml target" in error
         for error in errors
     )
+
+
+
+def test_alias_target_matches_the_partitioned_build_report_view():
+    contract = json.loads(CONTRACT.read_text(encoding="utf-8"))
+    assert validate(contract) == []
+
+    contract["build_report_service_views"]["googlemaps"]["canonical_service_id"] = "google-core"
+    errors = validate(contract)
+    assert any(
+        "googlemaps: Build Report view canonical_service_id differs from alias contract" in error
+        for error in errors
+    )
