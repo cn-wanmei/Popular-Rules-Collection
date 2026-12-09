@@ -111,11 +111,44 @@ def freshness_label(age: int | None, soft: int, hard: int) -> str:
     return "stale"
 
 
+def icon_identity_semantic_consistency(
+    live_identity_contract_sha256: str | None,
+    pinned_identity_contract_sha256: str | None,
+    live_rule_projection_sha256: str | None,
+    pinned_rule_projection_sha256: str | None,
+) -> tuple[str, list[str]]:
+    """Compare each Icon pin with the matching Collection source file.
+
+    The canonical identity contract and the current rule-index projection are
+    separate authorities with separate hashes. Never compare one file's digest
+    with the other file's digest.
+    """
+    reasons: list[str] = []
+    checks = (
+        (
+            "identity_contract_sha256",
+            live_identity_contract_sha256,
+            pinned_identity_contract_sha256,
+        ),
+        (
+            "rule_projection_sha256",
+            live_rule_projection_sha256,
+            pinned_rule_projection_sha256,
+        ),
+    )
+    for label, live_sha, pinned_sha in checks:
+        if not live_sha or not pinned_sha:
+            reasons.append(f"{label}_missing")
+        elif live_sha != pinned_sha:
+            reasons.append(f"{label}_mismatch")
+    return ("error" if reasons else "ok"), reasons
+
+
 def identity_freshness(
     readable: bool,
     semantic_consistency: str,
-    live_file_sha256: str | None,
-    pinned_file_sha256: str | None,
+    live_identity_contract_sha256: str | None,
+    pinned_identity_contract_sha256: str | None,
     verified_at: str | None,
     now: datetime,
     hard_sla_seconds: int = 604800,
@@ -132,9 +165,9 @@ def identity_freshness(
         return "stale", "identity_semantic_error", None
     if semantic_consistency == "warning":
         return "unknown", "identity_semantic_warning", None
-    if not live_file_sha256 or not pinned_file_sha256:
+    if not live_identity_contract_sha256 or not pinned_identity_contract_sha256:
         return "unknown", "identity_content_hash_missing", None
-    if live_file_sha256 != pinned_file_sha256:
+    if live_identity_contract_sha256 != pinned_identity_contract_sha256:
         return "stale", "identity_content_hash_mismatch", None
     verification_age = age_seconds(verified_at, now)
     if verification_age is None:
@@ -180,6 +213,7 @@ def main() -> int:
         "collection_publish_status": "https://api.github.com/repos/cn-wanmei/Popular-Rules-Collection/contents/PUBLISH_STATUS.md?ref=main",
         "collection_main_sha": "https://api.github.com/repos/cn-wanmei/Popular-Rules-Collection/commits/main",
         "collection_index": "https://api.github.com/repos/cn-wanmei/Popular-Rules-Collection/contents/rule/_index.yaml?ref=main",
+        "collection_identity_contract": "https://api.github.com/repos/cn-wanmei/Popular-Rules-Collection/contents/config/service_identity/canonical_services.json?ref=main",
         "source_durable_bridge": "https://api.github.com/repos/cn-wanmei/Popular-Rules-Source/contents/reports/durable-bridge/latest.json?ref=main",
         "icon_identity_snapshot": "https://api.github.com/repos/cn-wanmei/Popular-Rules-Icon/contents/config/collection_identity_snapshot.json?ref=main",
         "icon_release_pointers": "https://api.github.com/repos/cn-wanmei/Popular-Rules-Icon/contents/config/release-pointers.yaml?ref=main",
@@ -232,6 +266,27 @@ def main() -> int:
         "bytes": len(index_raw or b""),
     }
 
+    identity_contract_raw, identity_contract_err = fetch_bytes(
+        sources["collection_identity_contract"]
+    )
+    live_identity_contract_sha256 = (
+        hashlib.sha256(identity_contract_raw).hexdigest()
+        if identity_contract_raw
+        else None
+    )
+    report["signals"]["collection_identity_contract"] = {
+        "url": sources["collection_identity_contract"],
+        "readability": (
+            "ok"
+            if identity_contract_err is None and identity_contract_raw
+            else "error"
+        ),
+        "ok": identity_contract_err is None and bool(identity_contract_raw),
+        "error": identity_contract_err,
+        "file_sha256": live_identity_contract_sha256,
+        "bytes": len(identity_contract_raw or b""),
+    }
+
     data, err = fetch_json(sources["source_durable_bridge"])
     persisted = 0
     incomplete: list = []
@@ -276,24 +331,35 @@ def main() -> int:
     }
 
     data, err = fetch_json(sources["icon_identity_snapshot"])
-    svc_count = gen_at = src_ref = file_sha256 = None
+    svc_count = gen_at = src_ref = identity_contract_sha256 = None
+    projection_ref = projection_sha256 = None
     if isinstance(data, dict):
         svc_count = data.get("service_count")
         gen_at = data.get("generated_at")
         src = data.get("source")
         if isinstance(src, dict):
             src_ref = src.get("ref")
-            file_sha256 = src.get("file_sha256") or src.get("file_sha")
+            identity_contract_sha256 = src.get("file_sha256") or src.get("file_sha")
+        projection = data.get("current_rule_projection")
+        if isinstance(projection, dict):
+            projection_ref = projection.get("ref")
+            projection_sha256 = (
+                projection.get("file_sha256") or projection.get("file_sha")
+            )
 
-    icon_sem = "ok"
-    reasons = []
-    if not file_sha256:
-        icon_sem = "warning"
-        reasons.append("file_sha256_missing")
-    if live_file_sha256 and file_sha256 and file_sha256 != live_file_sha256:
-        icon_sem = "error"
-        reasons.append("file_sha256_mismatch")
-    head_lag = bool(collection_sha and src_ref and src_ref not in (collection_sha, "main"))
+    icon_sem, reasons = icon_identity_semantic_consistency(
+        live_identity_contract_sha256,
+        identity_contract_sha256,
+        live_file_sha256,
+        projection_sha256,
+    )
+    head_lag = bool(
+        collection_sha
+        and any(
+            ref and ref not in (collection_sha, "main")
+            for ref in (src_ref, projection_ref)
+        )
+    )
     if head_lag and icon_sem == "ok":
         reasons.append("collection_head_ahead_content_ok")
 
@@ -306,8 +372,8 @@ def main() -> int:
     icon_freshness, icon_freshness_reason, identity_verification_age = identity_freshness(
         err is None and isinstance(data, dict),
         icon_sem,
-        live_file_sha256,
-        file_sha256,
+        live_identity_contract_sha256,
+        identity_contract_sha256,
         verified_at_for_freshness,
         now,
     )
@@ -319,8 +385,11 @@ def main() -> int:
         "service_count": svc_count,
         "generated_at": gen_at,
         "source_ref": src_ref,
-        "file_sha256": file_sha256,
+        "file_sha256": identity_contract_sha256,
         "collection_main_sha": collection_sha,
+        "collection_identity_contract_file_sha256": live_identity_contract_sha256,
+        "current_rule_projection_ref": projection_ref,
+        "current_rule_projection_file_sha256": projection_sha256,
         "collection_index_file_sha256": live_file_sha256,
         "semantic_consistency": icon_sem,
         "semantic_reasons": reasons,
@@ -378,7 +447,13 @@ def main() -> int:
 
     readability_ok = all(
         report["signals"][k].get("readability") == "ok"
-        for k in ("collection_main", "collection_index", "source_durable_bridge", "icon_identity_snapshot")
+        for k in (
+            "collection_main",
+            "collection_index",
+            "collection_identity_contract",
+            "source_durable_bridge",
+            "icon_identity_snapshot",
+        )
     )
     sem_vals = [
         report["signals"]["source_durable_bridge"].get("semantic_consistency"),
@@ -394,6 +469,8 @@ def main() -> int:
     report["summary"] = {
         "collection_head": collection_sha,
         "collection_index_file_sha256": live_file_sha256,
+        "collection_identity_contract_file_sha256": live_identity_contract_sha256,
+        "icon_current_rule_projection_file_sha256": projection_sha256,
         "source_durable_persisted": persisted,
         "source_seal_completeness": seal_comp,
         "source_run_completeness": run_comp,
