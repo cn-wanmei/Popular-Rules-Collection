@@ -130,3 +130,75 @@ def test_failed_latest_workflow_timestamp_cannot_be_used_as_verification() -> No
         True, "ok", "same-digest", "same-digest", None, NOW)
     assert result == "unknown"
     assert reason == "identity_verification_timestamp_missing"
+
+
+
+def test_identity_contract_and_rule_projection_hashes_are_compared_separately() -> None:
+    # These digests are intentionally different because they identify two
+    # different Collection files. Each one matches its corresponding Icon pin.
+    result, reasons = status.icon_identity_semantic_consistency(
+        "canonical-contract-digest",
+        "canonical-contract-digest",
+        "rule-index-digest",
+        "rule-index-digest",
+    )
+    assert result == "ok"
+    assert reasons == []
+
+
+def test_identity_contract_hash_mismatch_is_error() -> None:
+    result, reasons = status.icon_identity_semantic_consistency(
+        "live-contract-digest",
+        "pinned-contract-digest",
+        "rule-index-digest",
+        "rule-index-digest",
+    )
+    assert result == "error"
+    assert reasons == ["identity_contract_sha256_mismatch"]
+
+
+def test_rule_projection_hash_mismatch_is_error() -> None:
+    result, reasons = status.icon_identity_semantic_consistency(
+        "contract-digest",
+        "contract-digest",
+        "live-index-digest",
+        "pinned-index-digest",
+    )
+    assert result == "error"
+    assert reasons == ["rule_projection_sha256_mismatch"]
+
+
+def test_missing_identity_contract_hash_fails_closed() -> None:
+    result, reasons = status.icon_identity_semantic_consistency(
+        "contract-digest",
+        None,
+        "index-digest",
+        "index-digest",
+    )
+    assert result == "error"
+    assert reasons == ["identity_contract_sha256_missing"]
+
+
+def test_missing_rule_projection_hash_fails_closed() -> None:
+    result, reasons = status.icon_identity_semantic_consistency(
+        "contract-digest",
+        "contract-digest",
+        "index-digest",
+        None,
+    )
+    assert result == "error"
+    assert reasons == ["rule_projection_sha256_missing"]
+
+
+def test_missing_both_icon_pins_fails_closed_with_both_reasons() -> None:
+    result, reasons = status.icon_identity_semantic_consistency(
+        "contract-digest",
+        None,
+        "index-digest",
+        None,
+    )
+    assert result == "error"
+    assert reasons == [
+        "identity_contract_sha256_missing",
+        "rule_projection_sha256_missing",
+    ]
