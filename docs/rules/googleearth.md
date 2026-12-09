@@ -16,14 +16,14 @@
 | Provider | `google` |
 | 规则浏览路径 | `rule/google/googleearth/googleearth.yaml` |
 | 规则数量（_index） | **16** |
-| SHA-256 | `9c963a14251a774edb117d49b05b072efdd936202d66a9b0ed0a4a2c54c52f6e` |
+| SHA-256 | `eb4bc93ef93f7f0578a1d6e9d7d02dd3a8512059b9f7bdb3a49e97400f90a3c9` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261203T214529898493Z-run` |
-| IR digest | `eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e` |
+| Run ID | `20261209T205036005938Z-run` |
+| IR digest | `d701d51c642f0d354eb3ad55cf23ce70efb6421937bf77995a3c1dd84984c6f7` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

@@ -16,14 +16,14 @@
 | Provider | `apple` |
 | 规则浏览路径 | `rule/apple/applenews/applenews.yaml` |
 | 规则数量（_index） | **2** |
-| SHA-256 | `9c9b29c736a175d255352d2f37d23bccc093464a23c36733136b3ff364c3dad9` |
+| SHA-256 | `499b732c62ee856d491f24743c58b2d35279b3e2122fc356b11112a2a1641fd9` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261203T214529898493Z-run` |
-| IR digest | `eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e` |
+| Run ID | `20261209T205036005938Z-run` |
+| IR digest | `d701d51c642f0d354eb3ad55cf23ce70efb6421937bf77995a3c1dd84984c6f7` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

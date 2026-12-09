@@ -13,15 +13,15 @@
 | 类型 | provider_aggregate |
 | Provider | `xiaomi` |
 | 规则浏览路径 | `rule/xiaomi/xiaomi/xiaomi.yaml` |
-| 规则数量（_index） | **162** |
-| SHA-256 | `2ed3b1b73ee90f34cf546861a1b17e8178af6c752a173929941c261395947243` |
+| 规则数量（_index） | **159** |
+| SHA-256 | `4e97371a96816bd05c58fead7ce9a615e6d15a1470fdb59439464d4fbf6321f9` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261203T214529898493Z-run` |
-| IR digest | `eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e` |
+| Run ID | `20261209T205036005938Z-run` |
+| IR digest | `d701d51c642f0d354eb3ad55cf23ce70efb6421937bf77995a3c1dd84984c6f7` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）
@@ -46,13 +46,13 @@
 
 | 客户端 | Manifest rule_count | Raw URL |
 |---|---:|---|
-| egern | 160 | `https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/main/generated/egern/xiaomi/xiaomi/xiaomi.yaml` |
-| loon | 160 | `https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/main/generated/loon/xiaomi/xiaomi/xiaomi.list` |
-| mihomo | 160 | `https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/main/generated/mihomo/xiaomi/xiaomi/xiaomi.yaml` |
-| quantumultx | 160 | `https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/main/generated/quantumultx/xiaomi/xiaomi/xiaomi.list` |
-| shadowrocket | 160 | `https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/main/generated/shadowrocket/xiaomi/xiaomi/xiaomi.list` |
+| egern | 157 | `https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/main/generated/egern/xiaomi/xiaomi/xiaomi.yaml` |
+| loon | 157 | `https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/main/generated/loon/xiaomi/xiaomi/xiaomi.list` |
+| mihomo | 157 | `https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/main/generated/mihomo/xiaomi/xiaomi/xiaomi.yaml` |
+| quantumultx | 157 | `https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/main/generated/quantumultx/xiaomi/xiaomi/xiaomi.list` |
+| shadowrocket | 157 | `https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/main/generated/shadowrocket/xiaomi/xiaomi/xiaomi.list` |
 | singbox | 0 | `https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/main/generated/singbox/xiaomi/xiaomi/xiaomi.json` |
-| surge | 160 | `https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/main/generated/surge/xiaomi/xiaomi/xiaomi.list` |
+| surge | 157 | `https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/main/generated/surge/xiaomi/xiaomi/xiaomi.list` |
 
 > **说明：** `singbox` 的 Manifest `rule_count=0` **不代表无规则**；sing-box 使用 JSON rule-set，统计口径与 classical list/yaml 不同。以文件存在与 `_index` 的 rule_count 为准。
 

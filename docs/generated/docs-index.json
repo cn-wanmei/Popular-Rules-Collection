@@ -1,9 +1,9 @@
 {
   "documentation_contract_version": "1.0",
-  "run_id": "20261203T214529898493Z-run",
-  "ir_digest": "eb8b1c9c86863d4a22df8543f4daccad5d3a52ebfaeba1a1ac0b1ca8f37f175e",
+  "run_id": "20261209T205036005938Z-run",
+  "ir_digest": "d701d51c642f0d354eb3ad55cf23ce70efb6421937bf77995a3c1dd84984c6f7",
   "icon_release_id": "icon-2026.10.06.full1",
-  "service_count": 651,
+  "service_count": 306,
   "services": [
     {
       "id": "12306",
@@ -47,42 +47,6 @@
       "provider": "1688",
       "entity": "provider_aggregate",
       "path": "1688/1688/1688.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "37games",
-      "display_name": "三七互娱",
-      "provider": "37games",
-      "entity": "service",
-      "path": "37games/37games/37games.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "37games_aggregate",
-      "display_name": "三七互娱",
-      "provider": "37games",
-      "entity": "provider_aggregate",
-      "path": "37games/37games_aggregate/37games_aggregate.yaml",
       "rule_count": 2,
       "clients": [
         "egern",
@@ -168,66 +132,12 @@
       "icon_available": true
     },
     {
-      "id": "adobe-firefly",
-      "display_name": "Adobe Firefly",
-      "provider": "adobe",
-      "entity": "service",
-      "path": "adobe/adobe-firefly/adobe-firefly.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "adobe-fonts",
-      "display_name": "Adobe Fonts",
-      "provider": "adobe",
-      "entity": "service",
-      "path": "adobe/adobe-fonts/adobe-fonts.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "adobe-stock",
-      "display_name": "Adobe Stock",
-      "provider": "adobe",
-      "entity": "service",
-      "path": "adobe/adobe-stock/adobe-stock.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "adobe",
       "display_name": "Adobe",
       "provider": "adobe",
       "entity": "provider_aggregate",
       "path": "adobe/adobe/adobe.yaml",
-      "rule_count": 143,
+      "rule_count": 140,
       "clients": [
         "egern",
         "loon",
@@ -317,7 +227,7 @@
       "provider": "alibaba",
       "entity": "provider_aggregate",
       "path": "alibaba/alibaba/alibaba.yaml",
-      "rule_count": 544,
+      "rule_count": 540,
       "clients": [
         "egern",
         "loon",
@@ -336,24 +246,6 @@
       "entity": "service",
       "path": "alibaba/alibabacloud/alibabacloud.yaml",
       "rule_count": 12,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "aliexpress",
-      "display_name": "AliExpress",
-      "provider": "alibaba",
-      "entity": "service",
-      "path": "alibaba/aliexpress/aliexpress.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -456,66 +348,12 @@
       "icon_available": true
     },
     {
-      "id": "fliggy",
-      "display_name": "Fliggy",
-      "provider": "alibaba",
-      "entity": "service",
-      "path": "alibaba/fliggy/fliggy.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "gaode",
       "display_name": "Gaode",
       "provider": "alibaba",
       "entity": "service",
       "path": "alibaba/gaode/gaode.yaml",
       "rule_count": 9,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "lazada",
-      "display_name": "Lazada",
-      "provider": "alibaba",
-      "entity": "service",
-      "path": "alibaba/lazada/lazada.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "taobao",
-      "display_name": "Taobao",
-      "provider": "alibaba",
-      "entity": "service",
-      "path": "alibaba/taobao/taobao.yaml",
-      "rule_count": 1,
       "clients": [
         "egern",
         "loon",
@@ -587,7 +425,7 @@
       "provider": "amazon",
       "entity": "provider_aggregate",
       "path": "amazon/amazon/amazon.yaml",
-      "rule_count": 307,
+      "rule_count": 305,
       "clients": [
         "egern",
         "loon",
@@ -600,66 +438,12 @@
       "icon_available": false
     },
     {
-      "id": "amazonmusic",
-      "display_name": "Amazon Music",
-      "provider": "amazon",
-      "entity": "service",
-      "path": "amazon/amazonmusic/amazonmusic.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "audible",
-      "display_name": "Audible",
-      "provider": "amazon",
-      "entity": "service",
-      "path": "amazon/audible/audible.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "aws",
       "display_name": "AWS",
       "provider": "amazon",
       "entity": "service",
       "path": "amazon/aws/aws.yaml",
       "rule_count": 78,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "goodreads",
-      "display_name": "Goodreads",
-      "provider": "amazon",
-      "entity": "service",
-      "path": "amazon/goodreads/goodreads.yaml",
-      "rule_count": 1,
       "clients": [
         "egern",
         "loon",
@@ -708,150 +492,6 @@
       "icon_available": true
     },
     {
-      "id": "amd",
-      "display_name": "AMD",
-      "provider": "amd",
-      "entity": "service",
-      "path": "amd/amd/amd.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "amd_aggregate",
-      "display_name": "AMD",
-      "provider": "amd",
-      "entity": "provider_aggregate",
-      "path": "amd/amd_aggregate/amd_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "anjuke",
-      "display_name": "安居客",
-      "provider": "anjuke",
-      "entity": "service",
-      "path": "anjuke/anjuke/anjuke.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "anjuke_aggregate",
-      "display_name": "安居客",
-      "provider": "anjuke",
-      "entity": "provider_aggregate",
-      "path": "anjuke/anjuke_aggregate/anjuke_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "anker",
-      "display_name": "安克创新",
-      "provider": "anker",
-      "entity": "service",
-      "path": "anker/anker/anker.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "anker_aggregate",
-      "display_name": "安克创新",
-      "provider": "anker",
-      "entity": "provider_aggregate",
-      "path": "anker/anker_aggregate/anker_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "anthropic-claude",
-      "display_name": "Claude",
-      "provider": "anthropic",
-      "entity": "service",
-      "path": "anthropic/anthropic-claude/anthropic-claude.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "anthropic-platform",
-      "display_name": "Anthropic Platform",
-      "provider": "anthropic",
-      "entity": "service",
-      "path": "anthropic/anthropic-platform/anthropic-platform.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "anthropic",
       "display_name": "Anthropic",
       "provider": "anthropic",
@@ -875,7 +515,7 @@
       "provider": "anthropic",
       "entity": "provider_aggregate",
       "path": "anthropic/anthropic_aggregate/anthropic_aggregate.yaml",
-      "rule_count": 26,
+      "rule_count": 25,
       "clients": [
         "egern",
         "loon",
@@ -911,25 +551,7 @@
       "provider": "apple",
       "entity": "provider_aggregate",
       "path": "apple/apple/apple.yaml",
-      "rule_count": 1922,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "applebooks",
-      "display_name": "Apple Books",
-      "provider": "apple",
-      "entity": "service",
-      "path": "apple/applebooks/applebooks.yaml",
-      "rule_count": 1,
+      "rule_count": 1921,
       "clients": [
         "egern",
         "loon",
@@ -1014,24 +636,6 @@
       "icon_available": true
     },
     {
-      "id": "applemaps",
-      "display_name": "Apple Maps",
-      "provider": "apple",
-      "entity": "service",
-      "path": "apple/applemaps/applemaps.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "applemedia",
       "display_name": "Apple Media",
       "provider": "apple",
@@ -1074,24 +678,6 @@
       "entity": "service",
       "path": "apple/applenews/applenews.yaml",
       "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "applepodcasts",
-      "display_name": "Apple Podcasts",
-      "provider": "apple",
-      "entity": "service",
-      "path": "apple/applepodcasts/applepodcasts.yaml",
-      "rule_count": 1,
       "clients": [
         "egern",
         "loon",
@@ -1194,137 +780,11 @@
       "icon_available": true
     },
     {
-      "id": "siri",
-      "display_name": "Siri",
-      "provider": "apple",
-      "entity": "service",
-      "path": "apple/siri/siri.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "testflight",
       "display_name": "TestFlight",
       "provider": "apple",
       "entity": "service",
       "path": "apple/testflight/testflight.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "arista",
-      "display_name": "Arista",
-      "provider": "arista",
-      "entity": "service",
-      "path": "arista/arista/arista.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "arista_aggregate",
-      "display_name": "Arista Networks",
-      "provider": "arista",
-      "entity": "provider_aggregate",
-      "path": "arista/arista_aggregate/arista_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "arm",
-      "display_name": "Arm",
-      "provider": "arm",
-      "entity": "service",
-      "path": "arm/arm/arm.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "arm_aggregate",
-      "display_name": "Arm",
-      "provider": "arm",
-      "entity": "provider_aggregate",
-      "path": "arm/arm_aggregate/arm_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "asml",
-      "display_name": "ASML",
-      "provider": "asml",
-      "entity": "service",
-      "path": "asml/asml/asml.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "asml_aggregate",
-      "display_name": "ASML",
-      "provider": "asml",
-      "entity": "provider_aggregate",
-      "path": "asml/asml_aggregate/asml_aggregate.yaml",
       "rule_count": 2,
       "clients": [
         "egern",
@@ -1392,114 +852,6 @@
       "icon_available": true
     },
     {
-      "id": "atour",
-      "display_name": "亚朵",
-      "provider": "atour",
-      "entity": "service",
-      "path": "atour/atour/atour.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "atour_aggregate",
-      "display_name": "亚朵",
-      "provider": "atour",
-      "entity": "provider_aggregate",
-      "path": "atour/atour_aggregate/atour_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "autodesk",
-      "display_name": "Autodesk",
-      "provider": "autodesk",
-      "entity": "service",
-      "path": "autodesk/autodesk/autodesk.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "autodesk_aggregate",
-      "display_name": "Autodesk",
-      "provider": "autodesk",
-      "entity": "provider_aggregate",
-      "path": "autodesk/autodesk_aggregate/autodesk_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "autohome",
-      "display_name": "汽车之家",
-      "provider": "autohome",
-      "entity": "service",
-      "path": "autohome/autohome/autohome.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "autohome_aggregate",
-      "display_name": "汽车之家",
-      "provider": "autohome",
-      "entity": "provider_aggregate",
-      "path": "autohome/autohome_aggregate/autohome_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "bahamut",
       "display_name": "Bahamut",
       "provider": "bahamut",
@@ -1536,66 +888,12 @@
       "icon_available": true
     },
     {
-      "id": "baichuan",
-      "display_name": "百川智能",
-      "provider": "baichuan",
-      "entity": "service",
-      "path": "baichuan/baichuan/baichuan.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "baichuan_aggregate",
-      "display_name": "百川智能",
-      "provider": "baichuan",
-      "entity": "provider_aggregate",
-      "path": "baichuan/baichuan_aggregate/baichuan_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "baidu-zhidao",
-      "display_name": "百度知道",
-      "provider": "baidu",
-      "entity": "service",
-      "path": "baidu/baidu-zhidao/baidu-zhidao.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "baidu",
       "display_name": "Baidu",
       "provider": "baidu",
       "entity": "provider_aggregate",
       "path": "baidu/baidu/baidu.yaml",
-      "rule_count": 288,
+      "rule_count": 283,
       "clients": [
         "egern",
         "loon",
@@ -1608,66 +906,12 @@
       "icon_available": false
     },
     {
-      "id": "baidumaps",
-      "display_name": "Baidu Maps",
-      "provider": "baidu",
-      "entity": "service",
-      "path": "baidu/baidumaps/baidumaps.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "baidunetdisk",
-      "display_name": "Baidu Netdisk",
-      "provider": "baidu",
-      "entity": "service",
-      "path": "baidu/baidunetdisk/baidunetdisk.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "baidutieba",
       "display_name": "Baidu Tieba",
       "provider": "baidu",
       "entity": "service",
       "path": "baidu/baidutieba/baidutieba.yaml",
       "rule_count": 32,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "baiduwenku",
-      "display_name": "百度文库",
-      "provider": "baidu",
-      "entity": "service",
-      "path": "baidu/baiduwenku/baiduwenku.yaml",
-      "rule_count": 1,
       "clients": [
         "egern",
         "loon",
@@ -1704,42 +948,6 @@
       "entity": "provider_aggregate",
       "path": "bbc/bbc_aggregate/bbc_aggregate.yaml",
       "rule_count": 34,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "beike",
-      "display_name": "贝壳",
-      "provider": "beike",
-      "entity": "service",
-      "path": "beike/beike/beike.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "beike_aggregate",
-      "display_name": "贝壳",
-      "provider": "beike",
-      "entity": "provider_aggregate",
-      "path": "beike/beike_aggregate/beike_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -1824,42 +1032,6 @@
       "icon_available": true
     },
     {
-      "id": "birentech",
-      "display_name": "壁仞科技",
-      "provider": "birentech",
-      "entity": "service",
-      "path": "birentech/birentech/birentech.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "birentech_aggregate",
-      "display_name": "壁仞科技",
-      "provider": "birentech",
-      "entity": "provider_aggregate",
-      "path": "birentech/birentech_aggregate/birentech_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "battlenet",
       "display_name": "Battle.net",
       "provider": "blizzard",
@@ -1894,42 +1066,6 @@
         "surge"
       ],
       "icon_available": false
-    },
-    {
-      "id": "block",
-      "display_name": "Block",
-      "provider": "block",
-      "entity": "service",
-      "path": "block/block/block.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "block_aggregate",
-      "display_name": "Block",
-      "provider": "block",
-      "entity": "provider_aggregate",
-      "path": "block/block_aggregate/block_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
     },
     {
       "id": "bluesky",
@@ -2076,138 +1212,12 @@
       "icon_available": true
     },
     {
-      "id": "boss",
-      "display_name": "BOSS直聘",
-      "provider": "boss",
-      "entity": "service",
-      "path": "boss/boss/boss.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "boss_aggregate",
-      "display_name": "BOSS直聘",
-      "provider": "boss",
-      "entity": "provider_aggregate",
-      "path": "boss/boss_aggregate/boss_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "broadcom",
-      "display_name": "Broadcom",
-      "provider": "broadcom",
-      "entity": "service",
-      "path": "broadcom/broadcom/broadcom.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "broadcom_aggregate",
-      "display_name": "Broadcom",
-      "provider": "broadcom",
-      "entity": "provider_aggregate",
-      "path": "broadcom/broadcom_aggregate/broadcom_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "byd",
-      "display_name": "BYD",
-      "provider": "byd",
-      "entity": "service",
-      "path": "byd/byd/byd.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "byd_aggregate",
-      "display_name": "BYD",
-      "provider": "byd",
-      "entity": "provider_aggregate",
-      "path": "byd/byd_aggregate/byd_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "bytedance",
       "display_name": "ByteDance",
       "provider": "bytedance",
       "entity": "provider_aggregate",
       "path": "bytedance/bytedance/bytedance.yaml",
-      "rule_count": 1105,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "capcut",
-      "display_name": "剪映/CapCut",
-      "provider": "bytedance",
-      "entity": "service",
-      "path": "bytedance/capcut/capcut.yaml",
-      "rule_count": 2,
+      "rule_count": 1099,
       "clients": [
         "egern",
         "loon",
@@ -2274,174 +1284,12 @@
       "icon_available": true
     },
     {
-      "id": "jianying",
-      "display_name": "Jianying",
-      "provider": "bytedance",
-      "entity": "service",
-      "path": "bytedance/jianying/jianying.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "lark",
-      "display_name": "Lark",
-      "provider": "bytedance",
-      "entity": "service",
-      "path": "bytedance/lark/lark.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "tiktok",
       "display_name": "TikTok",
       "provider": "bytedance",
       "entity": "service",
       "path": "bytedance/tiktok/tiktok.yaml",
       "rule_count": 29,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "toutiao",
-      "display_name": "Toutiao",
-      "provider": "bytedance",
-      "entity": "service",
-      "path": "bytedance/toutiao/toutiao.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "volcengine",
-      "display_name": "火山引擎",
-      "provider": "bytedance",
-      "entity": "service",
-      "path": "bytedance/volcengine/volcengine.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "xigua",
-      "display_name": "Xigua Video",
-      "provider": "bytedance",
-      "entity": "service",
-      "path": "bytedance/xigua/xigua.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "cadence",
-      "display_name": "Cadence",
-      "provider": "cadence",
-      "entity": "service",
-      "path": "cadence/cadence/cadence.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "cadence_aggregate",
-      "display_name": "Cadence",
-      "provider": "cadence",
-      "entity": "provider_aggregate",
-      "path": "cadence/cadence_aggregate/cadence_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "cambricon",
-      "display_name": "寒武纪",
-      "provider": "cambricon",
-      "entity": "service",
-      "path": "cambricon/cambricon/cambricon.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "cambricon_aggregate",
-      "display_name": "寒武纪",
-      "provider": "cambricon",
-      "entity": "provider_aggregate",
-      "path": "cambricon/cambricon_aggregate/cambricon_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -2490,48 +1338,12 @@
       "icon_available": true
     },
     {
-      "id": "caocao",
-      "display_name": "曹操出行",
-      "provider": "caocao",
-      "entity": "service",
-      "path": "caocao/caocao/caocao.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "caocao_aggregate",
-      "display_name": "曹操出行",
-      "provider": "caocao",
-      "entity": "provider_aggregate",
-      "path": "caocao/caocao_aggregate/caocao_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "developer",
       "display_name": "Developer Ecosystem",
       "provider": "",
       "entity": "category",
       "path": "category/developer/developer.yaml",
-      "rule_count": 286,
+      "rule_count": 281,
       "clients": [
         "egern",
         "loon",
@@ -2770,42 +1582,6 @@
       "icon_available": true
     },
     {
-      "id": "cisco",
-      "display_name": "Cisco",
-      "provider": "cisco",
-      "entity": "service",
-      "path": "cisco/cisco/cisco.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "cisco_aggregate",
-      "display_name": "Cisco",
-      "provider": "cisco",
-      "entity": "provider_aggregate",
-      "path": "cisco/cisco_aggregate/cisco_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "cloudflare",
       "display_name": "Cloudflare",
       "provider": "cloudflare",
@@ -2860,114 +1636,6 @@
       "icon_available": true
     },
     {
-      "id": "coinbase",
-      "display_name": "Coinbase",
-      "provider": "coinbase",
-      "entity": "service",
-      "path": "coinbase/coinbase/coinbase.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "coinbase_aggregate",
-      "display_name": "Coinbase",
-      "provider": "coinbase",
-      "entity": "provider_aggregate",
-      "path": "coinbase/coinbase_aggregate/coinbase_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "coupang",
-      "display_name": "Coupang",
-      "provider": "coupang",
-      "entity": "service",
-      "path": "coupang/coupang/coupang.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "coupang_aggregate",
-      "display_name": "Coupang",
-      "provider": "coupang",
-      "entity": "provider_aggregate",
-      "path": "coupang/coupang_aggregate/coupang_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "crowdstrike",
-      "display_name": "CrowdStrike",
-      "provider": "crowdstrike",
-      "entity": "service",
-      "path": "crowdstrike/crowdstrike/crowdstrike.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "crowdstrike_aggregate",
-      "display_name": "CrowdStrike",
-      "provider": "crowdstrike",
-      "entity": "provider_aggregate",
-      "path": "crowdstrike/crowdstrike_aggregate/crowdstrike_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "ctrip",
       "display_name": "Trip.com",
       "provider": "ctrip",
@@ -2992,42 +1660,6 @@
       "entity": "provider_aggregate",
       "path": "ctrip/ctrip_aggregate/ctrip_aggregate.yaml",
       "rule_count": 29,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "ctyun",
-      "display_name": "天翼云",
-      "provider": "ctyun",
-      "entity": "service",
-      "path": "ctyun/ctyun/ctyun.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "ctyun_aggregate",
-      "display_name": "天翼云",
-      "provider": "ctyun",
-      "entity": "provider_aggregate",
-      "path": "ctyun/ctyun_aggregate/ctyun_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -3076,150 +1708,6 @@
       "icon_available": true
     },
     {
-      "id": "dahua",
-      "display_name": "大华股份",
-      "provider": "dahua",
-      "entity": "service",
-      "path": "dahua/dahua/dahua.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "dahua_aggregate",
-      "display_name": "大华股份",
-      "provider": "dahua",
-      "entity": "provider_aggregate",
-      "path": "dahua/dahua_aggregate/dahua_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "dassault",
-      "display_name": "Dassault Systèmes",
-      "provider": "dassault",
-      "entity": "service",
-      "path": "dassault/dassault/dassault.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "dassault_aggregate",
-      "display_name": "Dassault Systèmes",
-      "provider": "dassault",
-      "entity": "provider_aggregate",
-      "path": "dassault/dassault_aggregate/dassault_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "databricks",
-      "display_name": "Databricks",
-      "provider": "databricks",
-      "entity": "service",
-      "path": "databricks/databricks/databricks.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "databricks_aggregate",
-      "display_name": "Databricks",
-      "provider": "databricks",
-      "entity": "provider_aggregate",
-      "path": "databricks/databricks_aggregate/databricks_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "datadog",
-      "display_name": "Datadog",
-      "provider": "datadog",
-      "entity": "service",
-      "path": "datadog/datadog/datadog.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "datadog_aggregate",
-      "display_name": "Datadog",
-      "provider": "datadog",
-      "entity": "provider_aggregate",
-      "path": "datadog/datadog_aggregate/datadog_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "deepseek",
       "display_name": "DeepSeek",
       "provider": "deepseek",
@@ -3243,42 +1731,6 @@
       "provider": "deepseek",
       "entity": "provider_aggregate",
       "path": "deepseek/deepseek_aggregate/deepseek_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "dell",
-      "display_name": "Dell",
-      "provider": "dell",
-      "entity": "service",
-      "path": "dell/dell/dell.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "dell_aggregate",
-      "display_name": "Dell",
-      "provider": "dell",
-      "entity": "provider_aggregate",
-      "path": "dell/dell_aggregate/dell_aggregate.yaml",
       "rule_count": 2,
       "clients": [
         "egern",
@@ -3490,42 +1942,6 @@
       "icon_available": true
     },
     {
-      "id": "dji",
-      "display_name": "大疆",
-      "provider": "dji",
-      "entity": "service",
-      "path": "dji/dji/dji.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "dji_aggregate",
-      "display_name": "大疆",
-      "provider": "dji",
-      "entity": "provider_aggregate",
-      "path": "dji/dji_aggregate/dji_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "docker",
       "display_name": "Docker",
       "provider": "docker",
@@ -3598,42 +2014,6 @@
       "icon_available": true
     },
     {
-      "id": "dreame",
-      "display_name": "追觅",
-      "provider": "dreame",
-      "entity": "service",
-      "path": "dreame/dreame/dreame.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "dreame_aggregate",
-      "display_name": "追觅",
-      "provider": "dreame",
-      "entity": "provider_aggregate",
-      "path": "dreame/dreame_aggregate/dreame_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "dropbox",
       "display_name": "Dropbox",
       "provider": "dropbox",
@@ -3693,42 +2073,6 @@
       "provider": "ea",
       "entity": "provider_aggregate",
       "path": "ea/ea_aggregate/ea_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "eastmoney",
-      "display_name": "东方财富",
-      "provider": "eastmoney",
-      "entity": "service",
-      "path": "eastmoney/eastmoney/eastmoney.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "eastmoney_aggregate",
-      "display_name": "东方财富",
-      "provider": "eastmoney",
-      "entity": "provider_aggregate",
-      "path": "eastmoney/eastmoney_aggregate/eastmoney_aggregate.yaml",
       "rule_count": 2,
       "clients": [
         "egern",
@@ -3886,114 +2230,6 @@
       "icon_available": true
     },
     {
-      "id": "epicgames",
-      "display_name": "Epic Games",
-      "provider": "epicgames",
-      "entity": "service",
-      "path": "epicgames/epicgames/epicgames.yaml",
-      "rule_count": 3,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "epicgames_aggregate",
-      "display_name": "Epic Games",
-      "provider": "epicgames",
-      "entity": "provider_aggregate",
-      "path": "epicgames/epicgames_aggregate/epicgames_aggregate.yaml",
-      "rule_count": 3,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "equinix",
-      "display_name": "Equinix",
-      "provider": "equinix",
-      "entity": "service",
-      "path": "equinix/equinix/equinix.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "equinix_aggregate",
-      "display_name": "Equinix",
-      "provider": "equinix",
-      "entity": "provider_aggregate",
-      "path": "equinix/equinix_aggregate/equinix_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "ericsson",
-      "display_name": "Ericsson",
-      "provider": "ericsson",
-      "entity": "service",
-      "path": "ericsson/ericsson/ericsson.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "ericsson_aggregate",
-      "display_name": "Ericsson",
-      "provider": "ericsson",
-      "entity": "provider_aggregate",
-      "path": "ericsson/ericsson_aggregate/ericsson_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "figma",
       "display_name": "Figma",
       "provider": "figma",
@@ -4018,78 +2254,6 @@
       "entity": "provider_aggregate",
       "path": "figma/figma_aggregate/figma_aggregate.yaml",
       "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "fortinet",
-      "display_name": "Fortinet",
-      "provider": "fortinet",
-      "entity": "service",
-      "path": "fortinet/fortinet/fortinet.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "fortinet_aggregate",
-      "display_name": "Fortinet",
-      "provider": "fortinet",
-      "entity": "provider_aggregate",
-      "path": "fortinet/fortinet_aggregate/fortinet_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "fujitsu",
-      "display_name": "Fujitsu",
-      "provider": "fujitsu",
-      "entity": "service",
-      "path": "fujitsu/fujitsu/fujitsu.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "fujitsu_aggregate",
-      "display_name": "Fujitsu",
-      "provider": "fujitsu",
-      "entity": "provider_aggregate",
-      "path": "fujitsu/fujitsu_aggregate/fujitsu_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -4174,42 +2338,6 @@
       "icon_available": true
     },
     {
-      "id": "globalfoundries",
-      "display_name": "GlobalFoundries",
-      "provider": "globalfoundries",
-      "entity": "service",
-      "path": "globalfoundries/globalfoundries/globalfoundries.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "globalfoundries_aggregate",
-      "display_name": "GlobalFoundries",
-      "provider": "globalfoundries",
-      "entity": "provider_aggregate",
-      "path": "globalfoundries/globalfoundries_aggregate/globalfoundries_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "firebase",
       "display_name": "Firebase",
       "provider": "google",
@@ -4246,240 +2374,6 @@
       "icon_available": true
     },
     {
-      "id": "gmail",
-      "display_name": "Gmail",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/gmail/gmail.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-calendar",
-      "display_name": "Google Calendar",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-calendar/google-calendar.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-chat",
-      "display_name": "Google Chat",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-chat/google-chat.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-contacts",
-      "display_name": "Google Contacts",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-contacts/google-contacts.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-docs",
-      "display_name": "Google Docs",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-docs/google-docs.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-earth",
-      "display_name": "Google Earth",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-earth/google-earth.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-forms",
-      "display_name": "Google Forms",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-forms/google-forms.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-groups",
-      "display_name": "Google Groups",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-groups/google-groups.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-maps",
-      "display_name": "Google Maps",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-maps/google-maps.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-meet",
-      "display_name": "Google Meet",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-meet/google-meet.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-news",
-      "display_name": "Google News",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-news/google-news.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-photos",
-      "display_name": "Google Photos",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-photos/google-photos.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-play",
-      "display_name": "Google Play",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-play/google-play.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "google-search",
       "display_name": "Google Search",
       "provider": "google",
@@ -4498,138 +2392,12 @@
       "icon_available": true
     },
     {
-      "id": "google-sheets",
-      "display_name": "Google Sheets",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-sheets/google-sheets.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-sites",
-      "display_name": "Google Sites",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-sites/google-sites.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-slides",
-      "display_name": "Google Slides",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-slides/google-slides.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-vids",
-      "display_name": "Google Vids",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-vids/google-vids.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-voice",
-      "display_name": "Google Voice",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-voice/google-voice.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "google-workspace-studio",
-      "display_name": "Google Workspace Studio",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/google-workspace-studio/google-workspace-studio.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "google",
       "display_name": "Google",
       "provider": "google",
       "entity": "provider_aggregate",
       "path": "google/google/google.yaml",
-      "rule_count": 1523,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "googlecloud",
-      "display_name": "Google Cloud",
-      "provider": "google",
-      "entity": "service",
-      "path": "google/googlecloud/googlecloud.yaml",
-      "rule_count": 5,
+      "rule_count": 1501,
       "clients": [
         "egern",
         "loon",
@@ -4768,42 +2536,6 @@
       "icon_available": true
     },
     {
-      "id": "grab",
-      "display_name": "Grab",
-      "provider": "grab",
-      "entity": "service",
-      "path": "grab/grab/grab.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "grab_aggregate",
-      "display_name": "Grab",
-      "provider": "grab",
-      "entity": "provider_aggregate",
-      "path": "grab/grab_aggregate/grab_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "groq",
       "display_name": "Groq",
       "provider": "groq",
@@ -4828,42 +2560,6 @@
       "entity": "provider_aggregate",
       "path": "groq/groq_aggregate/groq_aggregate.yaml",
       "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "haier",
-      "display_name": "海尔智家",
-      "provider": "haier",
-      "entity": "service",
-      "path": "haier/haier/haier.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "haier_aggregate",
-      "display_name": "海尔智家",
-      "provider": "haier",
-      "entity": "provider_aggregate",
-      "path": "haier/haier_aggregate/haier_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -4912,114 +2608,6 @@
       "icon_available": true
     },
     {
-      "id": "hellobike",
-      "display_name": "哈啰",
-      "provider": "hellobike",
-      "entity": "service",
-      "path": "hellobike/hellobike/hellobike.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "hellobike_aggregate",
-      "display_name": "哈啰",
-      "provider": "hellobike",
-      "entity": "provider_aggregate",
-      "path": "hellobike/hellobike_aggregate/hellobike_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "heytap",
-      "display_name": "HeyTap",
-      "provider": "heytap",
-      "entity": "service",
-      "path": "heytap/heytap/heytap.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "heytap_aggregate",
-      "display_name": "HeyTap",
-      "provider": "heytap",
-      "entity": "provider_aggregate",
-      "path": "heytap/heytap_aggregate/heytap_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "hikvision",
-      "display_name": "海康威视",
-      "provider": "hikvision",
-      "entity": "service",
-      "path": "hikvision/hikvision/hikvision.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "hikvision_aggregate",
-      "display_name": "海康威视",
-      "provider": "hikvision",
-      "entity": "provider_aggregate",
-      "path": "hikvision/hikvision_aggregate/hikvision_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "himalaya",
       "display_name": "Himalaya",
       "provider": "himalaya",
@@ -5056,78 +2644,6 @@
       "icon_available": true
     },
     {
-      "id": "hitachi",
-      "display_name": "Hitachi",
-      "provider": "hitachi",
-      "entity": "service",
-      "path": "hitachi/hitachi/hitachi.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "hitachi_aggregate",
-      "display_name": "Hitachi",
-      "provider": "hitachi",
-      "entity": "provider_aggregate",
-      "path": "hitachi/hitachi_aggregate/hitachi_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "honor",
-      "display_name": "Honor",
-      "provider": "honor",
-      "entity": "service",
-      "path": "honor/honor/honor.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "honor_aggregate",
-      "display_name": "Honor",
-      "provider": "honor",
-      "entity": "provider_aggregate",
-      "path": "honor/honor_aggregate/honor_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "hoyoverse",
       "display_name": "HoYoverse",
       "provider": "hoyoverse",
@@ -5146,84 +2662,12 @@
       "icon_available": false
     },
     {
-      "id": "hpe",
-      "display_name": "HPE",
-      "provider": "hpe",
-      "entity": "service",
-      "path": "hpe/hpe/hpe.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "hpe_aggregate",
-      "display_name": "HPE",
-      "provider": "hpe",
-      "entity": "provider_aggregate",
-      "path": "hpe/hpe_aggregate/hpe_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "huawei-appgallery",
-      "display_name": "华为应用市场",
-      "provider": "huawei",
-      "entity": "service",
-      "path": "huawei/huawei-appgallery/huawei-appgallery.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "huawei-cloud",
-      "display_name": "Huawei Cloud",
-      "provider": "huawei",
-      "entity": "service",
-      "path": "huawei/huawei-cloud/huawei-cloud.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "huawei",
       "display_name": "Huawei",
       "provider": "huawei",
       "entity": "provider_aggregate",
       "path": "huawei/huawei/huawei.yaml",
-      "rule_count": 404,
+      "rule_count": 402,
       "clients": [
         "egern",
         "loon",
@@ -5234,42 +2678,6 @@
         "surge"
       ],
       "icon_available": false
-    },
-    {
-      "id": "hubspot",
-      "display_name": "HubSpot",
-      "provider": "hubspot",
-      "entity": "service",
-      "path": "hubspot/hubspot/hubspot.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "hubspot_aggregate",
-      "display_name": "HubSpot",
-      "provider": "hubspot",
-      "entity": "provider_aggregate",
-      "path": "hubspot/hubspot_aggregate/hubspot_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
     },
     {
       "id": "huggingface",
@@ -5296,42 +2704,6 @@
       "entity": "provider_aggregate",
       "path": "huggingface/huggingface_aggregate/huggingface_aggregate.yaml",
       "rule_count": 3,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "huolala",
-      "display_name": "货拉拉",
-      "provider": "huolala",
-      "entity": "service",
-      "path": "huolala/huolala/huolala.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "huolala_aggregate",
-      "display_name": "货拉拉",
-      "provider": "huolala",
-      "entity": "provider_aggregate",
-      "path": "huolala/huolala_aggregate/huolala_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -5398,30 +2770,12 @@
       "icon_available": true
     },
     {
-      "id": "ibm",
-      "display_name": "IBM",
-      "provider": "ibm",
-      "entity": "service",
-      "path": "ibm/ibm/ibm.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "ibm_aggregate",
       "display_name": "IBM",
       "provider": "ibm",
       "entity": "provider_aggregate",
       "path": "ibm/ibm_aggregate/ibm_aggregate.yaml",
-      "rule_count": 10,
+      "rule_count": 8,
       "clients": [
         "egern",
         "loon",
@@ -5458,150 +2812,6 @@
       "entity": "provider_aggregate",
       "path": "icbc/icbc_aggregate/icbc_aggregate.yaml",
       "rule_count": 58,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "iflytek",
-      "display_name": "科大讯飞",
-      "provider": "iflytek",
-      "entity": "service",
-      "path": "iflytek/iflytek/iflytek.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "iflytek_aggregate",
-      "display_name": "科大讯飞",
-      "provider": "iflytek",
-      "entity": "provider_aggregate",
-      "path": "iflytek/iflytek_aggregate/iflytek_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "intel",
-      "display_name": "Intel",
-      "provider": "intel",
-      "entity": "service",
-      "path": "intel/intel/intel.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "intel_aggregate",
-      "display_name": "Intel",
-      "provider": "intel",
-      "entity": "provider_aggregate",
-      "path": "intel/intel_aggregate/intel_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "internlm",
-      "display_name": "书生InternLM",
-      "provider": "internlm",
-      "entity": "service",
-      "path": "internlm/internlm/internlm.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "internlm_aggregate",
-      "display_name": "书生InternLM",
-      "provider": "internlm",
-      "entity": "provider_aggregate",
-      "path": "internlm/internlm_aggregate/internlm_aggregate.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "intuit",
-      "display_name": "Intuit",
-      "provider": "intuit",
-      "entity": "service",
-      "path": "intuit/intuit/intuit.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "intuit_aggregate",
-      "display_name": "Intuit",
-      "provider": "intuit",
-      "entity": "provider_aggregate",
-      "path": "intuit/intuit_aggregate/intuit_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -5686,42 +2896,6 @@
       "icon_available": true
     },
     {
-      "id": "jd-cloud",
-      "display_name": "JD Cloud",
-      "provider": "jingdong",
-      "entity": "service",
-      "path": "jingdong/jd-cloud/jd-cloud.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "jdcloud",
-      "display_name": "京东云",
-      "provider": "jingdong",
-      "entity": "service",
-      "path": "jingdong/jdcloud/jdcloud.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "jingdong",
       "display_name": "JingDong",
       "provider": "jingdong",
@@ -5745,43 +2919,7 @@
       "provider": "jingdong",
       "entity": "provider_aggregate",
       "path": "jingdong/jingdong_aggregate/jingdong_aggregate.yaml",
-      "rule_count": 278,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "kakao",
-      "display_name": "Kakao",
-      "provider": "kakao",
-      "entity": "service",
-      "path": "kakao/kakao/kakao.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "kakao_aggregate",
-      "display_name": "Kakao",
-      "provider": "kakao",
-      "entity": "provider_aggregate",
-      "path": "kakao/kakao_aggregate/kakao_aggregate.yaml",
-      "rule_count": 2,
+      "rule_count": 277,
       "clients": [
         "egern",
         "loon",
@@ -5830,132 +2968,6 @@
       "icon_available": true
     },
     {
-      "id": "kingdee",
-      "display_name": "金蝶",
-      "provider": "kingdee",
-      "entity": "service",
-      "path": "kingdee/kingdee/kingdee.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "kingdee_aggregate",
-      "display_name": "金蝶",
-      "provider": "kingdee",
-      "entity": "provider_aggregate",
-      "path": "kingdee/kingdee_aggregate/kingdee_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "kingsoft_aggregate",
-      "display_name": "Kingsoft",
-      "provider": "kingsoft",
-      "entity": "provider_aggregate",
-      "path": "kingsoft/kingsoft_aggregate/kingsoft_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": false
-    },
-    {
-      "id": "wps",
-      "display_name": "WPS",
-      "provider": "kingsoft",
-      "entity": "service",
-      "path": "kingsoft/wps/wps.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "kla",
-      "display_name": "KLA",
-      "provider": "kla",
-      "entity": "service",
-      "path": "kla/kla/kla.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "kla_aggregate",
-      "display_name": "KLA",
-      "provider": "kla",
-      "entity": "provider_aggregate",
-      "path": "kla/kla_aggregate/kla_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "kuaishou-open",
-      "display_name": "快手开放平台",
-      "provider": "kuaishou",
-      "entity": "service",
-      "path": "kuaishou/kuaishou-open/kuaishou-open.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "kuaishou",
       "display_name": "Kuaishou",
       "provider": "kuaishou",
@@ -5979,7 +2991,7 @@
       "provider": "kuaishou",
       "entity": "provider_aggregate",
       "path": "kuaishou/kuaishou_aggregate/kuaishou_aggregate.yaml",
-      "rule_count": 2,
+      "rule_count": 1,
       "clients": [
         "egern",
         "loon",
@@ -6028,42 +3040,6 @@
       "icon_available": true
     },
     {
-      "id": "kunlunxin",
-      "display_name": "昆仑芯",
-      "provider": "kunlunxin",
-      "entity": "service",
-      "path": "kunlunxin/kunlunxin/kunlunxin.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "kunlunxin_aggregate",
-      "display_name": "昆仑芯",
-      "provider": "kunlunxin",
-      "entity": "provider_aggregate",
-      "path": "kunlunxin/kunlunxin_aggregate/kunlunxin_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "kuwo",
       "display_name": "Kuwo",
       "provider": "kuwo",
@@ -6088,78 +3064,6 @@
       "entity": "provider_aggregate",
       "path": "kuwo/kuwo_aggregate/kuwo_aggregate.yaml",
       "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "lamresearch",
-      "display_name": "Lam Research",
-      "provider": "lamresearch",
-      "entity": "service",
-      "path": "lamresearch/lamresearch/lamresearch.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "lamresearch_aggregate",
-      "display_name": "Lam Research",
-      "provider": "lamresearch",
-      "entity": "provider_aggregate",
-      "path": "lamresearch/lamresearch_aggregate/lamresearch_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "lenovo",
-      "display_name": "Lenovo",
-      "provider": "lenovo",
-      "entity": "service",
-      "path": "lenovo/lenovo/lenovo.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "lenovo_aggregate",
-      "display_name": "Lenovo",
-      "provider": "lenovo",
-      "entity": "provider_aggregate",
-      "path": "lenovo/lenovo_aggregate/lenovo_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -6208,42 +3112,6 @@
       "icon_available": true
     },
     {
-      "id": "lg",
-      "display_name": "LG",
-      "provider": "lg",
-      "entity": "service",
-      "path": "lg/lg/lg.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "lg_aggregate",
-      "display_name": "LG",
-      "provider": "lg",
-      "entity": "provider_aggregate",
-      "path": "lg/lg_aggregate/lg_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "line",
       "display_name": "LINE",
       "provider": "line",
@@ -6280,150 +3148,6 @@
       "icon_available": true
     },
     {
-      "id": "linecorp",
-      "display_name": "LINE",
-      "provider": "linecorp",
-      "entity": "service",
-      "path": "linecorp/linecorp/linecorp.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "linecorp_aggregate",
-      "display_name": "LINE",
-      "provider": "linecorp",
-      "entity": "provider_aggregate",
-      "path": "linecorp/linecorp_aggregate/linecorp_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "lufax",
-      "display_name": "陆金所",
-      "provider": "lufax",
-      "entity": "service",
-      "path": "lufax/lufax/lufax.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "lufax_aggregate",
-      "display_name": "陆金所",
-      "provider": "lufax",
-      "entity": "provider_aggregate",
-      "path": "lufax/lufax_aggregate/lufax_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "manbang",
-      "display_name": "满帮",
-      "provider": "manbang",
-      "entity": "service",
-      "path": "manbang/manbang/manbang.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "manbang_aggregate",
-      "display_name": "满帮",
-      "provider": "manbang",
-      "entity": "provider_aggregate",
-      "path": "manbang/manbang_aggregate/manbang_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "mediatek",
-      "display_name": "MediaTek",
-      "provider": "mediatek",
-      "entity": "service",
-      "path": "mediatek/mediatek/mediatek.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "mediatek_aggregate",
-      "display_name": "MediaTek",
-      "provider": "mediatek",
-      "entity": "provider_aggregate",
-      "path": "mediatek/mediatek_aggregate/mediatek_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "meituan",
       "display_name": "Meituan",
       "provider": "meituan",
@@ -6448,42 +3172,6 @@
       "entity": "provider_aggregate",
       "path": "meituan/meituan_aggregate/meituan_aggregate.yaml",
       "rule_count": 7,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "mercadolibre",
-      "display_name": "Mercado Libre",
-      "provider": "mercadolibre",
-      "entity": "service",
-      "path": "mercadolibre/mercadolibre/mercadolibre.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "mercadolibre_aggregate",
-      "display_name": "Mercado Libre",
-      "provider": "mercadolibre",
-      "entity": "provider_aggregate",
-      "path": "mercadolibre/mercadolibre_aggregate/mercadolibre_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -6604,78 +3292,6 @@
       "icon_available": true
     },
     {
-      "id": "mgtv",
-      "display_name": "芒果TV",
-      "provider": "mgtv",
-      "entity": "service",
-      "path": "mgtv/mgtv/mgtv.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "mgtv_aggregate",
-      "display_name": "芒果TV",
-      "provider": "mgtv",
-      "entity": "provider_aggregate",
-      "path": "mgtv/mgtv_aggregate/mgtv_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "micron",
-      "display_name": "Micron",
-      "provider": "micron",
-      "entity": "service",
-      "path": "micron/micron/micron.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "micron_aggregate",
-      "display_name": "Micron",
-      "provider": "micron",
-      "entity": "provider_aggregate",
-      "path": "micron/micron_aggregate/micron_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "azure",
       "display_name": "Microsoft Azure",
       "provider": "microsoft",
@@ -6771,7 +3387,7 @@
       "provider": "microsoft",
       "entity": "provider_aggregate",
       "path": "microsoft/microsoft/microsoft.yaml",
-      "rule_count": 1036,
+      "rule_count": 1022,
       "clients": [
         "egern",
         "loon",
@@ -6820,210 +3436,12 @@
       "icon_available": true
     },
     {
-      "id": "ms365-excel",
-      "display_name": "Excel",
-      "provider": "microsoft",
-      "entity": "service",
-      "path": "microsoft/ms365-excel/ms365-excel.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "ms365-loop",
-      "display_name": "Loop",
-      "provider": "microsoft",
-      "entity": "service",
-      "path": "microsoft/ms365-loop/ms365-loop.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "ms365-mesh",
-      "display_name": "Mesh",
-      "provider": "microsoft",
-      "entity": "service",
-      "path": "microsoft/ms365-mesh/ms365-mesh.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "ms365-onenote",
-      "display_name": "OneNote",
-      "provider": "microsoft",
-      "entity": "service",
-      "path": "microsoft/ms365-onenote/ms365-onenote.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "ms365-planner",
-      "display_name": "Planner",
-      "provider": "microsoft",
-      "entity": "service",
-      "path": "microsoft/ms365-planner/ms365-planner.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "ms365-powerpoint",
-      "display_name": "PowerPoint",
-      "provider": "microsoft",
-      "entity": "service",
-      "path": "microsoft/ms365-powerpoint/ms365-powerpoint.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "ms365-word",
-      "display_name": "Word",
-      "provider": "microsoft",
-      "entity": "service",
-      "path": "microsoft/ms365-word/ms365-word.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "office",
-      "display_name": "Microsoft Office",
-      "provider": "microsoft",
-      "entity": "service",
-      "path": "microsoft/office/office.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "onedrive",
       "display_name": "OneDrive",
       "provider": "microsoft",
       "entity": "service",
       "path": "microsoft/onedrive/onedrive.yaml",
       "rule_count": 13,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "outlook",
-      "display_name": "Microsoft Outlook",
-      "provider": "microsoft",
-      "entity": "service",
-      "path": "microsoft/outlook/outlook.yaml",
-      "rule_count": 4,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "powerbi",
-      "display_name": "Power BI",
-      "provider": "microsoft",
-      "entity": "service",
-      "path": "microsoft/powerbi/powerbi.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "sharepoint",
-      "display_name": "SharePoint",
-      "provider": "microsoft",
-      "entity": "service",
-      "path": "microsoft/sharepoint/sharepoint.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -7072,228 +3490,12 @@
       "icon_available": true
     },
     {
-      "id": "migu",
-      "display_name": "咪咕",
-      "provider": "migu",
-      "entity": "service",
-      "path": "migu/migu/migu.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "migu_aggregate",
-      "display_name": "咪咕",
-      "provider": "migu",
-      "entity": "provider_aggregate",
-      "path": "migu/migu_aggregate/migu_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "minimax",
-      "display_name": "MiniMax",
-      "provider": "minimax",
-      "entity": "service",
-      "path": "minimax/minimax/minimax.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "minimax_aggregate",
-      "display_name": "MiniMax",
-      "provider": "minimax",
-      "entity": "provider_aggregate",
-      "path": "minimax/minimax_aggregate/minimax_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "mongodb",
-      "display_name": "MongoDB",
-      "provider": "mongodb",
-      "entity": "service",
-      "path": "mongodb/mongodb/mongodb.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "mongodb_aggregate",
-      "display_name": "MongoDB",
-      "provider": "mongodb",
-      "entity": "provider_aggregate",
-      "path": "mongodb/mongodb_aggregate/mongodb_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "moonshot",
-      "display_name": "月之暗面",
-      "provider": "moonshot",
-      "entity": "service",
-      "path": "moonshot/moonshot/moonshot.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "moonshot_aggregate",
-      "display_name": "月之暗面",
-      "provider": "moonshot",
-      "entity": "provider_aggregate",
-      "path": "moonshot/moonshot_aggregate/moonshot_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "nec",
-      "display_name": "NEC",
-      "provider": "nec",
-      "entity": "service",
-      "path": "nec/nec/nec.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "nec_aggregate",
-      "display_name": "NEC",
-      "provider": "nec",
-      "entity": "provider_aggregate",
-      "path": "nec/nec_aggregate/nec_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "netapp",
-      "display_name": "NetApp",
-      "provider": "netapp",
-      "entity": "service",
-      "path": "netapp/netapp/netapp.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "netapp_aggregate",
-      "display_name": "NetApp",
-      "provider": "netapp",
-      "entity": "provider_aggregate",
-      "path": "netapp/netapp_aggregate/netapp_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "netease",
       "display_name": "NetEase",
       "provider": "netease",
       "entity": "provider_aggregate",
       "path": "netease/netease/netease.yaml",
-      "rule_count": 101,
+      "rule_count": 83,
       "clients": [
         "egern",
         "loon",
@@ -7306,48 +3508,12 @@
       "icon_available": false
     },
     {
-      "id": "neteasemail",
-      "display_name": "NetEase Mail",
-      "provider": "netease",
-      "entity": "service",
-      "path": "netease/neteasemail/neteasemail.yaml",
-      "rule_count": 3,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "neteasemusic",
       "display_name": "NetEase Cloud Music",
       "provider": "netease",
       "entity": "service",
       "path": "netease/neteasemusic/neteasemusic.yaml",
       "rule_count": 10,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "youdao",
-      "display_name": "Youdao",
-      "provider": "netease",
-      "entity": "service",
-      "path": "netease/youdao/youdao.yaml",
-      "rule_count": 15,
       "clients": [
         "egern",
         "loon",
@@ -7468,42 +3634,6 @@
       "icon_available": true
     },
     {
-      "id": "nokia",
-      "display_name": "Nokia",
-      "provider": "nokia",
-      "entity": "service",
-      "path": "nokia/nokia/nokia.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "nokia_aggregate",
-      "display_name": "Nokia",
-      "provider": "nokia",
-      "entity": "provider_aggregate",
-      "path": "nokia/nokia_aggregate/nokia_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "notion",
       "display_name": "Notion",
       "provider": "notion",
@@ -7528,78 +3658,6 @@
       "entity": "provider_aggregate",
       "path": "notion/notion_aggregate/notion_aggregate.yaml",
       "rule_count": 8,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "nvidia",
-      "display_name": "NVIDIA",
-      "provider": "nvidia",
-      "entity": "service",
-      "path": "nvidia/nvidia/nvidia.yaml",
-      "rule_count": 3,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "nvidia_aggregate",
-      "display_name": "NVIDIA",
-      "provider": "nvidia",
-      "entity": "provider_aggregate",
-      "path": "nvidia/nvidia_aggregate/nvidia_aggregate.yaml",
-      "rule_count": 3,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "okta",
-      "display_name": "Okta",
-      "provider": "okta",
-      "entity": "service",
-      "path": "okta/okta/okta.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "okta_aggregate",
-      "display_name": "Okta",
-      "provider": "okta",
-      "entity": "provider_aggregate",
-      "path": "okta/okta_aggregate/okta_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -7684,60 +3742,6 @@
       "icon_available": true
     },
     {
-      "id": "chatgpt",
-      "display_name": "ChatGPT",
-      "provider": "openai",
-      "entity": "service",
-      "path": "openai/chatgpt/chatgpt.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "openai-api",
-      "display_name": "OpenAI API",
-      "provider": "openai",
-      "entity": "service",
-      "path": "openai/openai-api/openai-api.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "openai-platform",
-      "display_name": "OpenAI Platform",
-      "provider": "openai",
-      "entity": "service",
-      "path": "openai/openai-platform/openai-platform.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "openai",
       "display_name": "OpenAI",
       "provider": "openai",
@@ -7761,7 +3765,7 @@
       "provider": "openai",
       "entity": "provider_aggregate",
       "path": "openai/openai_aggregate/openai_aggregate.yaml",
-      "rule_count": 33,
+      "rule_count": 31,
       "clients": [
         "egern",
         "loon",
@@ -7846,114 +3850,6 @@
       "icon_available": true
     },
     {
-      "id": "palantir",
-      "display_name": "Palantir",
-      "provider": "palantir",
-      "entity": "service",
-      "path": "palantir/palantir/palantir.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "palantir_aggregate",
-      "display_name": "Palantir",
-      "provider": "palantir",
-      "entity": "provider_aggregate",
-      "path": "palantir/palantir_aggregate/palantir_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "paloalto",
-      "display_name": "Palo Alto Networks",
-      "provider": "paloalto",
-      "entity": "service",
-      "path": "paloalto/paloalto/paloalto.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "paloalto_aggregate",
-      "display_name": "Palo Alto Networks",
-      "provider": "paloalto",
-      "entity": "provider_aggregate",
-      "path": "paloalto/paloalto_aggregate/paloalto_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "panasonic",
-      "display_name": "Panasonic",
-      "provider": "panasonic",
-      "entity": "service",
-      "path": "panasonic/panasonic/panasonic.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "panasonic_aggregate",
-      "display_name": "Panasonic",
-      "provider": "panasonic",
-      "entity": "provider_aggregate",
-      "path": "panasonic/panasonic_aggregate/panasonic_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "paypal",
       "display_name": "PayPal",
       "provider": "paypal",
@@ -7978,60 +3874,6 @@
       "entity": "provider_aggregate",
       "path": "paypal/paypal_aggregate/paypal_aggregate.yaml",
       "rule_count": 247,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "venmo",
-      "display_name": "Venmo",
-      "provider": "paypal",
-      "entity": "service",
-      "path": "paypal/venmo/venmo.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "perfectworld",
-      "display_name": "完美世界",
-      "provider": "perfectworld",
-      "entity": "service",
-      "path": "perfectworld/perfectworld/perfectworld.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "perfectworld_aggregate",
-      "display_name": "完美世界",
-      "provider": "perfectworld",
-      "entity": "provider_aggregate",
-      "path": "perfectworld/perfectworld_aggregate/perfectworld_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -8296,150 +4138,6 @@
       "icon_available": true
     },
     {
-      "id": "qihoo360",
-      "display_name": "360",
-      "provider": "qihoo360",
-      "entity": "service",
-      "path": "qihoo360/qihoo360/qihoo360.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "qihoo360_aggregate",
-      "display_name": "360",
-      "provider": "qihoo360",
-      "entity": "provider_aggregate",
-      "path": "qihoo360/qihoo360_aggregate/qihoo360_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "qualcomm",
-      "display_name": "Qualcomm",
-      "provider": "qualcomm",
-      "entity": "service",
-      "path": "qualcomm/qualcomm/qualcomm.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "qualcomm_aggregate",
-      "display_name": "Qualcomm",
-      "provider": "qualcomm",
-      "entity": "provider_aggregate",
-      "path": "qualcomm/qualcomm_aggregate/qualcomm_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "qunar",
-      "display_name": "去哪儿",
-      "provider": "qunar",
-      "entity": "service",
-      "path": "qunar/qunar/qunar.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "qunar_aggregate",
-      "display_name": "去哪儿",
-      "provider": "qunar",
-      "entity": "provider_aggregate",
-      "path": "qunar/qunar_aggregate/qunar_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "rakuten",
-      "display_name": "Rakuten",
-      "provider": "rakuten",
-      "entity": "service",
-      "path": "rakuten/rakuten/rakuten.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "rakuten_aggregate",
-      "display_name": "Rakuten",
-      "provider": "rakuten",
-      "entity": "provider_aggregate",
-      "path": "rakuten/rakuten_aggregate/rakuten_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "reddit",
       "display_name": "Reddit",
       "provider": "reddit",
@@ -8548,42 +4246,6 @@
       "icon_available": true
     },
     {
-      "id": "roborock",
-      "display_name": "石头科技",
-      "provider": "roborock",
-      "entity": "service",
-      "path": "roborock/roborock/roborock.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "roborock_aggregate",
-      "display_name": "石头科技",
-      "provider": "roborock",
-      "entity": "provider_aggregate",
-      "path": "roborock/roborock_aggregate/roborock_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "rockstar",
       "display_name": "Rockstar Games",
       "provider": "rockstar",
@@ -8638,30 +4300,12 @@
       "icon_available": true
     },
     {
-      "id": "salesforce",
-      "display_name": "Salesforce",
-      "provider": "salesforce",
-      "entity": "service",
-      "path": "salesforce/salesforce/salesforce.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "salesforce_aggregate",
       "display_name": "Salesforce",
       "provider": "salesforce",
       "entity": "provider_aggregate",
       "path": "salesforce/salesforce_aggregate/salesforce_aggregate.yaml",
-      "rule_count": 25,
+      "rule_count": 23,
       "clients": [
         "egern",
         "loon",
@@ -8680,366 +4324,6 @@
       "entity": "service",
       "path": "salesforce/slack/slack.yaml",
       "rule_count": 11,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "samsung",
-      "display_name": "Samsung",
-      "provider": "samsung",
-      "entity": "service",
-      "path": "samsung/samsung/samsung.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "samsung_aggregate",
-      "display_name": "Samsung",
-      "provider": "samsung",
-      "entity": "provider_aggregate",
-      "path": "samsung/samsung_aggregate/samsung_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "sangfor",
-      "display_name": "深信服",
-      "provider": "sangfor",
-      "entity": "service",
-      "path": "sangfor/sangfor/sangfor.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "sangfor_aggregate",
-      "display_name": "深信服",
-      "provider": "sangfor",
-      "entity": "provider_aggregate",
-      "path": "sangfor/sangfor_aggregate/sangfor_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "sap",
-      "display_name": "SAP",
-      "provider": "sap",
-      "entity": "service",
-      "path": "sap/sap/sap.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "sap_aggregate",
-      "display_name": "SAP",
-      "provider": "sap",
-      "entity": "provider_aggregate",
-      "path": "sap/sap_aggregate/sap_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "schneider",
-      "display_name": "Schneider Electric",
-      "provider": "schneider",
-      "entity": "service",
-      "path": "schneider/schneider/schneider.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "schneider_aggregate",
-      "display_name": "Schneider Electric",
-      "provider": "schneider",
-      "entity": "provider_aggregate",
-      "path": "schneider/schneider_aggregate/schneider_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "sensetime",
-      "display_name": "商汤科技",
-      "provider": "sensetime",
-      "entity": "service",
-      "path": "sensetime/sensetime/sensetime.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "sensetime_aggregate",
-      "display_name": "商汤科技",
-      "provider": "sensetime",
-      "entity": "provider_aggregate",
-      "path": "sensetime/sensetime_aggregate/sensetime_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "servicenow",
-      "display_name": "ServiceNow",
-      "provider": "servicenow",
-      "entity": "service",
-      "path": "servicenow/servicenow/servicenow.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "servicenow_aggregate",
-      "display_name": "ServiceNow",
-      "provider": "servicenow",
-      "entity": "provider_aggregate",
-      "path": "servicenow/servicenow_aggregate/servicenow_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "sfexpress",
-      "display_name": "顺丰",
-      "provider": "sfexpress",
-      "entity": "service",
-      "path": "sfexpress/sfexpress/sfexpress.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "sfexpress_aggregate",
-      "display_name": "顺丰",
-      "provider": "sfexpress",
-      "entity": "provider_aggregate",
-      "path": "sfexpress/sfexpress_aggregate/sfexpress_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "shiji",
-      "display_name": "世纪华通",
-      "provider": "shiji",
-      "entity": "service",
-      "path": "shiji/shiji/shiji.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "shiji_aggregate",
-      "display_name": "世纪华通",
-      "provider": "shiji",
-      "entity": "provider_aggregate",
-      "path": "shiji/shiji_aggregate/shiji_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "shimo",
-      "display_name": "石墨文档",
-      "provider": "shimo",
-      "entity": "service",
-      "path": "shimo/shimo/shimo.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "shimo_aggregate",
-      "display_name": "石墨文档",
-      "provider": "shimo",
-      "entity": "provider_aggregate",
-      "path": "shimo/shimo_aggregate/shimo_aggregate.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "shopee",
-      "display_name": "Shopee",
-      "provider": "shopee",
-      "entity": "service",
-      "path": "shopee/shopee/shopee.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "shopee_aggregate",
-      "display_name": "Shopee",
-      "provider": "shopee",
-      "entity": "provider_aggregate",
-      "path": "shopee/shopee_aggregate/shopee_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -9088,42 +4372,6 @@
       "icon_available": true
     },
     {
-      "id": "siemens",
-      "display_name": "Siemens",
-      "provider": "siemens",
-      "entity": "service",
-      "path": "siemens/siemens/siemens.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "siemens_aggregate",
-      "display_name": "Siemens",
-      "provider": "siemens",
-      "entity": "provider_aggregate",
-      "path": "siemens/siemens_aggregate/siemens_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "signal",
       "display_name": "Signal",
       "provider": "signal",
@@ -9148,42 +4396,6 @@
       "entity": "provider_aggregate",
       "path": "signal/signal_aggregate/signal_aggregate.yaml",
       "rule_count": 8,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "skhynix",
-      "display_name": "SK hynix",
-      "provider": "skhynix",
-      "entity": "service",
-      "path": "skhynix/skhynix/skhynix.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "skhynix_aggregate",
-      "display_name": "SK hynix",
-      "provider": "skhynix",
-      "entity": "provider_aggregate",
-      "path": "skhynix/skhynix_aggregate/skhynix_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -9232,42 +4444,6 @@
       "icon_available": true
     },
     {
-      "id": "snowflake",
-      "display_name": "Snowflake",
-      "provider": "snowflake",
-      "entity": "service",
-      "path": "snowflake/snowflake/snowflake.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "snowflake_aggregate",
-      "display_name": "Snowflake",
-      "provider": "snowflake",
-      "entity": "provider_aggregate",
-      "path": "snowflake/snowflake_aggregate/snowflake_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "sohu",
       "display_name": "Sohu",
       "provider": "sohu",
@@ -9292,42 +4468,6 @@
       "entity": "provider_aggregate",
       "path": "sohu/sohu_aggregate/sohu_aggregate.yaml",
       "rule_count": 53,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "sony",
-      "display_name": "Sony",
-      "provider": "sony",
-      "entity": "service",
-      "path": "sony/sony/sony.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "sony_aggregate",
-      "display_name": "Sony",
-      "provider": "sony",
-      "entity": "provider_aggregate",
-      "path": "sony/sony_aggregate/sony_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -9376,48 +4516,12 @@
       "icon_available": true
     },
     {
-      "id": "spacex",
-      "display_name": "SpaceX",
-      "provider": "spacex",
-      "entity": "service",
-      "path": "spacex/spacex/spacex.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "spacex_aggregate",
-      "display_name": "SpaceX",
-      "provider": "spacex",
-      "entity": "provider_aggregate",
-      "path": "spacex/spacex_aggregate/spacex_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "ai",
       "display_name": "AI",
       "provider": "special",
       "entity": "service",
       "path": "special/ai/ai.yaml",
-      "rule_count": 223,
+      "rule_count": 227,
       "clients": [
         "egern",
         "loon",
@@ -9489,7 +4593,7 @@
       "provider": "special",
       "entity": "provider_aggregate",
       "path": "special/special/special.yaml",
-      "rule_count": 7623,
+      "rule_count": 7627,
       "clients": [
         "egern",
         "loon",
@@ -9556,42 +4660,6 @@
       "icon_available": true
     },
     {
-      "id": "starlink",
-      "display_name": "Starlink",
-      "provider": "starlink",
-      "entity": "service",
-      "path": "starlink/starlink/starlink.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "starlink_aggregate",
-      "display_name": "Starlink",
-      "provider": "starlink",
-      "entity": "provider_aggregate",
-      "path": "starlink/starlink_aggregate/starlink_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "steam",
       "display_name": "Steam",
       "provider": "steam",
@@ -9628,24 +4696,6 @@
       "icon_available": true
     },
     {
-      "id": "stripe-dashboard",
-      "display_name": "Stripe Dashboard",
-      "provider": "stripe",
-      "entity": "service",
-      "path": "stripe/stripe-dashboard/stripe-dashboard.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "stripe",
       "display_name": "Stripe",
       "provider": "stripe",
@@ -9669,151 +4719,7 @@
       "provider": "stripe",
       "entity": "provider_aggregate",
       "path": "stripe/stripe_aggregate/stripe_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "supermicro",
-      "display_name": "Supermicro",
-      "provider": "supermicro",
-      "entity": "service",
-      "path": "supermicro/supermicro/supermicro.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "supermicro_aggregate",
-      "display_name": "Supermicro",
-      "provider": "supermicro",
-      "entity": "provider_aggregate",
-      "path": "supermicro/supermicro_aggregate/supermicro_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "synopsys",
-      "display_name": "Synopsys",
-      "provider": "synopsys",
-      "entity": "service",
-      "path": "synopsys/synopsys/synopsys.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "synopsys_aggregate",
-      "display_name": "Synopsys",
-      "provider": "synopsys",
-      "entity": "provider_aggregate",
-      "path": "synopsys/synopsys_aggregate/synopsys_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "t3go",
-      "display_name": "T3出行",
-      "provider": "t3go",
-      "entity": "service",
-      "path": "t3go/t3go/t3go.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "t3go_aggregate",
-      "display_name": "T3出行",
-      "provider": "t3go",
-      "entity": "provider_aggregate",
-      "path": "t3go/t3go_aggregate/t3go_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "take2",
-      "display_name": "Take-Two",
-      "provider": "take2",
-      "entity": "service",
-      "path": "take2/take2/take2.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "take2_aggregate",
-      "display_name": "Take-Two",
-      "provider": "take2",
-      "entity": "provider_aggregate",
-      "path": "take2/take2_aggregate/take2_aggregate.yaml",
-      "rule_count": 2,
+      "rule_count": 1,
       "clients": [
         "egern",
         "loon",
@@ -9862,132 +4768,6 @@
       "icon_available": true
     },
     {
-      "id": "temu",
-      "display_name": "Temu",
-      "provider": "temu",
-      "entity": "service",
-      "path": "temu/temu/temu.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "temu_aggregate",
-      "display_name": "Temu",
-      "provider": "temu",
-      "entity": "provider_aggregate",
-      "path": "temu/temu_aggregate/temu_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "honorofkings_cn",
-      "display_name": "王者荣耀（国服）",
-      "provider": "tencent",
-      "entity": "service",
-      "path": "tencent/honorofkings_cn/honorofkings_cn.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "honorofkings_global",
-      "display_name": "Honor of Kings Global",
-      "provider": "tencent",
-      "entity": "service",
-      "path": "tencent/honorofkings_global/honorofkings_global.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "qq",
-      "display_name": "QQ",
-      "provider": "tencent",
-      "entity": "service",
-      "path": "tencent/qq/qq.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "qqbrowser",
-      "display_name": "QQ Browser",
-      "provider": "tencent",
-      "entity": "service",
-      "path": "tencent/qqbrowser/qqbrowser.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "qqdoc",
-      "display_name": "腾讯文档",
-      "provider": "tencent",
-      "entity": "service",
-      "path": "tencent/qqdoc/qqdoc.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "qqmail",
       "display_name": "QQ Mail",
       "provider": "tencent",
@@ -10024,30 +4804,12 @@
       "icon_available": true
     },
     {
-      "id": "quanmin-k-ge",
-      "display_name": "全民K歌",
-      "provider": "tencent",
-      "entity": "service",
-      "path": "tencent/quanmin-k-ge/quanmin-k-ge.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "tencent",
       "display_name": "Tencent",
       "provider": "tencent",
       "entity": "provider_aggregate",
       "path": "tencent/tencent/tencent.yaml",
-      "rule_count": 761,
+      "rule_count": 747,
       "clients": [
         "egern",
         "loon",
@@ -10066,42 +4828,6 @@
       "entity": "service",
       "path": "tencent/tencentcloud/tencentcloud.yaml",
       "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "tencentdocs",
-      "display_name": "Tencent Docs",
-      "provider": "tencent",
-      "entity": "service",
-      "path": "tencent/tencentdocs/tencentdocs.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "tencentmeeting",
-      "display_name": "Tencent Meeting",
-      "provider": "tencent",
-      "entity": "service",
-      "path": "tencent/tencentmeeting/tencentmeeting.yaml",
-      "rule_count": 3,
       "clients": [
         "egern",
         "loon",
@@ -10150,119 +4876,11 @@
       "icon_available": true
     },
     {
-      "id": "wecom",
-      "display_name": "WeCom",
-      "provider": "tencent",
-      "entity": "service",
-      "path": "tencent/wecom/wecom.yaml",
-      "rule_count": 3,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "wegame",
-      "display_name": "WeGame",
-      "provider": "tencent",
-      "entity": "service",
-      "path": "tencent/wegame/wegame.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "wetv",
       "display_name": "WeTV",
       "provider": "tencent",
       "entity": "service",
       "path": "tencent/wetv/wetv.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "tesla",
-      "display_name": "Tesla",
-      "provider": "tesla",
-      "entity": "service",
-      "path": "tesla/tesla/tesla.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "tesla_aggregate",
-      "display_name": "Tesla",
-      "provider": "tesla",
-      "entity": "provider_aggregate",
-      "path": "tesla/tesla_aggregate/tesla_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "ti",
-      "display_name": "Texas Instruments",
-      "provider": "ti",
-      "entity": "service",
-      "path": "ti/ti/ti.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "ti_aggregate",
-      "display_name": "Texas Instruments",
-      "provider": "ti",
-      "entity": "provider_aggregate",
-      "path": "ti/ti_aggregate/ti_aggregate.yaml",
       "rule_count": 2,
       "clients": [
         "egern",
@@ -10335,186 +4953,6 @@
       "provider": "tongcheng",
       "entity": "provider_aggregate",
       "path": "tongcheng/tongcheng_aggregate/tongcheng_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "tonghuashun",
-      "display_name": "同花顺",
-      "provider": "tonghuashun",
-      "entity": "service",
-      "path": "tonghuashun/tonghuashun/tonghuashun.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "tonghuashun_aggregate",
-      "display_name": "同花顺",
-      "provider": "tonghuashun",
-      "entity": "provider_aggregate",
-      "path": "tonghuashun/tonghuashun_aggregate/tonghuashun_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "transsion",
-      "display_name": "传音",
-      "provider": "transsion",
-      "entity": "service",
-      "path": "transsion/transsion/transsion.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "transsion_aggregate",
-      "display_name": "传音",
-      "provider": "transsion",
-      "entity": "provider_aggregate",
-      "path": "transsion/transsion_aggregate/transsion_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "tsmc",
-      "display_name": "TSMC",
-      "provider": "tsmc",
-      "entity": "service",
-      "path": "tsmc/tsmc/tsmc.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "tsmc_aggregate",
-      "display_name": "TSMC",
-      "provider": "tsmc",
-      "entity": "provider_aggregate",
-      "path": "tsmc/tsmc_aggregate/tsmc_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "tuya",
-      "display_name": "涂鸦智能",
-      "provider": "tuya",
-      "entity": "service",
-      "path": "tuya/tuya/tuya.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "tuya_aggregate",
-      "display_name": "涂鸦智能",
-      "provider": "tuya",
-      "entity": "provider_aggregate",
-      "path": "tuya/tuya_aggregate/tuya_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "twilio",
-      "display_name": "Twilio",
-      "provider": "twilio",
-      "entity": "service",
-      "path": "twilio/twilio/twilio.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "twilio_aggregate",
-      "display_name": "Twilio",
-      "provider": "twilio",
-      "entity": "provider_aggregate",
-      "path": "twilio/twilio_aggregate/twilio_aggregate.yaml",
       "rule_count": 2,
       "clients": [
         "egern",
@@ -10636,42 +5074,6 @@
       "icon_available": true
     },
     {
-      "id": "umc",
-      "display_name": "UMC",
-      "provider": "umc",
-      "entity": "service",
-      "path": "umc/umc/umc.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "umc_aggregate",
-      "display_name": "UMC",
-      "provider": "umc",
-      "entity": "provider_aggregate",
-      "path": "umc/umc_aggregate/umc_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "unionpay",
       "display_name": "UnionPay",
       "provider": "unionpay",
@@ -10708,42 +5110,6 @@
       "icon_available": true
     },
     {
-      "id": "unity",
-      "display_name": "Unity",
-      "provider": "unity",
-      "entity": "service",
-      "path": "unity/unity/unity.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "unity_aggregate",
-      "display_name": "Unity",
-      "provider": "unity",
-      "entity": "provider_aggregate",
-      "path": "unity/unity_aggregate/unity_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "vercel",
       "display_name": "Vercel",
       "provider": "vercel",
@@ -10768,42 +5134,6 @@
       "entity": "provider_aggregate",
       "path": "vercel/vercel_aggregate/vercel_aggregate.yaml",
       "rule_count": 27,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "vipshop",
-      "display_name": "唯品会",
-      "provider": "vipshop",
-      "entity": "service",
-      "path": "vipshop/vipshop/vipshop.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "vipshop_aggregate",
-      "display_name": "唯品会",
-      "provider": "vipshop",
-      "entity": "provider_aggregate",
-      "path": "vipshop/vipshop_aggregate/vipshop_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -10876,78 +5206,6 @@
       "entity": "provider_aggregate",
       "path": "walmart/walmart_aggregate/walmart_aggregate.yaml",
       "rule_count": 10,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "wangsu",
-      "display_name": "网宿科技",
-      "provider": "wangsu",
-      "entity": "service",
-      "path": "wangsu/wangsu/wangsu.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "wangsu_aggregate",
-      "display_name": "网宿科技",
-      "provider": "wangsu",
-      "entity": "provider_aggregate",
-      "path": "wangsu/wangsu_aggregate/wangsu_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "wanmei",
-      "display_name": "完美世界",
-      "provider": "wanmei",
-      "entity": "service",
-      "path": "wanmei/wanmei/wanmei.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "wanmei_aggregate",
-      "display_name": "完美世界",
-      "provider": "wanmei",
-      "entity": "provider_aggregate",
-      "path": "wanmei/wanmei_aggregate/wanmei_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
@@ -11068,132 +5326,6 @@
       "icon_available": true
     },
     {
-      "id": "workday",
-      "display_name": "Workday",
-      "provider": "workday",
-      "entity": "service",
-      "path": "workday/workday/workday.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "workday_aggregate",
-      "display_name": "Workday",
-      "provider": "workday",
-      "entity": "provider_aggregate",
-      "path": "workday/workday_aggregate/workday_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "woyun",
-      "display_name": "联通云",
-      "provider": "woyun",
-      "entity": "service",
-      "path": "woyun/woyun/woyun.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "woyun_aggregate",
-      "display_name": "联通云",
-      "provider": "woyun",
-      "entity": "provider_aggregate",
-      "path": "woyun/woyun_aggregate/woyun_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "wuba",
-      "display_name": "58同城",
-      "provider": "wuba",
-      "entity": "service",
-      "path": "wuba/wuba/wuba.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "wuba_aggregate",
-      "display_name": "58同城",
-      "provider": "wuba",
-      "entity": "provider_aggregate",
-      "path": "wuba/wuba_aggregate/wuba_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "xai-grok",
-      "display_name": "Grok",
-      "provider": "xai",
-      "entity": "service",
-      "path": "xai/xai-grok/xai-grok.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "xai",
       "display_name": "xAI",
       "provider": "xai",
@@ -11210,42 +5342,6 @@
         "surge"
       ],
       "icon_available": false
-    },
-    {
-      "id": "xgimi",
-      "display_name": "极米",
-      "provider": "xgimi",
-      "entity": "service",
-      "path": "xgimi/xgimi/xgimi.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "xgimi_aggregate",
-      "display_name": "极米",
-      "provider": "xgimi",
-      "entity": "provider_aggregate",
-      "path": "xgimi/xgimi_aggregate/xgimi_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
     },
     {
       "id": "xiaohongshu",
@@ -11284,66 +5380,12 @@
       "icon_available": true
     },
     {
-      "id": "getapps",
-      "display_name": "GetApps",
-      "provider": "xiaomi",
-      "entity": "service",
-      "path": "xiaomi/getapps/getapps.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "mi-cloud",
-      "display_name": "Mi Cloud",
-      "provider": "xiaomi",
-      "entity": "service",
-      "path": "xiaomi/mi-cloud/mi-cloud.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "mihome",
-      "display_name": "米家",
-      "provider": "xiaomi",
-      "entity": "service",
-      "path": "xiaomi/mihome/mihome.yaml",
-      "rule_count": 1,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "xiaomi",
       "display_name": "Xiaomi",
       "provider": "xiaomi",
       "entity": "provider_aggregate",
       "path": "xiaomi/xiaomi/xiaomi.yaml",
-      "rule_count": 162,
+      "rule_count": 159,
       "clients": [
         "egern",
         "loon",
@@ -11392,150 +5434,6 @@
       "icon_available": true
     },
     {
-      "id": "xunlei",
-      "display_name": "迅雷",
-      "provider": "xunlei",
-      "entity": "service",
-      "path": "xunlei/xunlei/xunlei.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "xunlei_aggregate",
-      "display_name": "迅雷",
-      "provider": "xunlei",
-      "entity": "provider_aggregate",
-      "path": "xunlei/xunlei_aggregate/xunlei_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "yi",
-      "display_name": "零一万物",
-      "provider": "yi",
-      "entity": "service",
-      "path": "yi/yi/yi.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "yi_aggregate",
-      "display_name": "零一万物",
-      "provider": "yi",
-      "entity": "provider_aggregate",
-      "path": "yi/yi_aggregate/yi_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "yonyou",
-      "display_name": "用友",
-      "provider": "yonyou",
-      "entity": "service",
-      "path": "yonyou/yonyou/yonyou.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "yonyou_aggregate",
-      "display_name": "用友",
-      "provider": "yonyou",
-      "entity": "provider_aggregate",
-      "path": "yonyou/yonyou_aggregate/yonyou_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "zhaopin",
-      "display_name": "智联招聘",
-      "provider": "zhaopin",
-      "entity": "service",
-      "path": "zhaopin/zhaopin/zhaopin.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "zhaopin_aggregate",
-      "display_name": "智联招聘",
-      "provider": "zhaopin",
-      "entity": "provider_aggregate",
-      "path": "zhaopin/zhaopin_aggregate/zhaopin_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "zhihu",
       "display_name": "Zhihu",
       "provider": "zhihu",
@@ -11572,78 +5470,6 @@
       "icon_available": true
     },
     {
-      "id": "zhipin",
-      "display_name": "BOSS直聘",
-      "provider": "zhipin",
-      "entity": "service",
-      "path": "zhipin/zhipin/zhipin.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "zhipin_aggregate",
-      "display_name": "BOSS直聘",
-      "provider": "zhipin",
-      "entity": "provider_aggregate",
-      "path": "zhipin/zhipin_aggregate/zhipin_aggregate.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "zhipu",
-      "display_name": "智谱AI",
-      "provider": "zhipu",
-      "entity": "service",
-      "path": "zhipu/zhipu/zhipu.yaml",
-      "rule_count": 3,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "zhipu_aggregate",
-      "display_name": "智谱AI",
-      "provider": "zhipu",
-      "entity": "provider_aggregate",
-      "path": "zhipu/zhipu_aggregate/zhipu_aggregate.yaml",
-      "rule_count": 3,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
       "id": "zoom",
       "display_name": "Zoom",
       "provider": "zoom",
@@ -11668,42 +5494,6 @@
       "entity": "provider_aggregate",
       "path": "zoom/zoom_aggregate/zoom_aggregate.yaml",
       "rule_count": 3,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "zte",
-      "display_name": "ZTE",
-      "provider": "zte",
-      "entity": "service",
-      "path": "zte/zte/zte.yaml",
-      "rule_count": 2,
-      "clients": [
-        "egern",
-        "loon",
-        "mihomo",
-        "quantumultx",
-        "shadowrocket",
-        "singbox",
-        "surge"
-      ],
-      "icon_available": true
-    },
-    {
-      "id": "zte_aggregate",
-      "display_name": "ZTE",
-      "provider": "zte",
-      "entity": "provider_aggregate",
-      "path": "zte/zte_aggregate/zte_aggregate.yaml",
-      "rule_count": 2,
       "clients": [
         "egern",
         "loon",
