@@ -1,8 +1,12 @@
 name: Generated Status
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/status.yml"
   workflow_run:
-    workflows: ["Collect Upstream", "Build Client Rules", "Publish Release Candidate"]
+    workflows: ["Collect Upstream", "Build Client Rules", "Publish Release Candidate", "Documentation Layer"]
     types: [completed]
   workflow_dispatch:
 
