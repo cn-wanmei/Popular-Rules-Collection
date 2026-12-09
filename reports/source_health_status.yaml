@@ -1,5 +1,5 @@
 schema: source_health_status_v1
-generated_at: '2026-12-09T21:04:32.074040Z'
+generated_at: '2026-12-09T21:48:36.939815Z'
 policy: config/health_policy.yaml
 lifecycle_registry: sources/lifecycle.yaml
 sources:
@@ -15,20 +15,20 @@ sources:
   blackmatrix7:
     lifecycle: active
     status: healthy
-    reason: last success 14h ago
+    reason: last success 15h ago
     last_success: '2026-12-09T06:39:51.032203+00:00'
     last_attempt: '2026-12-09T06:39:51.032182+00:00'
     failure_count: 0
-    age_hours: 14
+    age_hours: 15
     rules_declared: 154
   dler:
     lifecycle: active
     status: healthy
-    reason: last success 14h ago
+    reason: last success 15h ago
     last_success: '2026-12-09T06:39:51.095014+00:00'
     last_attempt: '2026-12-09T06:39:51.095002+00:00'
     failure_count: 0
-    age_hours: 14
+    age_hours: 15
     rules_declared: 20
   hagezi:
     lifecycle: retired
@@ -42,11 +42,11 @@ sources:
   lm-firefly:
     lifecycle: active
     status: healthy
-    reason: last success 14h ago
+    reason: last success 15h ago
     last_success: '2026-12-09T06:39:51.095874+00:00'
     last_attempt: '2026-12-09T06:39:51.095864+00:00'
     failure_count: 0
-    age_hours: 14
+    age_hours: 15
     rules_declared: 1
   loyalsoldier:
     lifecycle: retired
@@ -60,20 +60,20 @@ sources:
   metacubex:
     lifecycle: active
     status: healthy
-    reason: last success 14h ago
+    reason: last success 15h ago
     last_success: '2026-12-09T06:39:51.065741+00:00'
     last_attempt: '2026-12-09T06:39:51.065724+00:00'
     failure_count: 0
-    age_hours: 14
+    age_hours: 15
     rules_declared: 76
   popular-rules-source:
     lifecycle: active
     status: healthy
-    reason: last success 14h ago
+    reason: last success 15h ago
     last_success: '2026-12-09T06:39:50.972366+00:00'
     last_attempt: '2026-12-09T06:39:50.972361+00:00'
     failure_count: 0
-    age_hours: 14
+    age_hours: 15
     rules_declared: 28
   sukkaw:
     lifecycle: retired
@@ -87,9 +87,9 @@ sources:
   v2fly:
     lifecycle: active
     status: healthy
-    reason: last success 14h ago
+    reason: last success 15h ago
     last_success: '2026-12-09T06:39:51.086451+00:00'
     last_attempt: '2026-12-09T06:39:51.086433+00:00'
     failure_count: 0
-    age_hours: 14
+    age_hours: 15
     rules_declared: 56
