@@ -70,9 +70,14 @@ def main() -> int:
         "huawei-obs-api", "mi-account",
     )
     primary_services = y("config/service_primary.yaml").get("services") or {}
-    extra_services = y("config/service_primary_extra.yaml").get("services") or {}
+    extra_config = y("config/service_primary_extra.yaml")
+    extra_services = extra_config.get("services") or {}
+    extra_aggregate_overrides = extra_config.get("aggregate_overrides") or {}
     declared_identity = dict(primary_services)
     declared_identity.update(extra_services)
+    # Extra child-service identities are represented by aggregate_overrides,
+    # not only by the top-level services mapping.
+    declared_identity.update(extra_aggregate_overrides)
     missing_identity = [
         sid for sid in p1p2_identity_services
         if not isinstance(declared_identity.get(sid), dict)
