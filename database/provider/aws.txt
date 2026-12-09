@@ -1,6 +1,6 @@
 {
-"syncToken": "1796765825",
-"createDate": "2026-12-08-21-37-05",
+"syncToken": "1796788025",
+"createDate": "2026-12-09-03-47-05",
 "prefixes": [
 "ip_prefix": "3.4.12.4/32",
 "region": "eu-west-1",
@@ -320,6 +320,7 @@
 "ip_prefix": "18.200.0.0/16",
 "ip_prefix": "35.34.105.0/24",
 "ip_prefix": "40.163.7.0/24",
+"network_border_group": "us-east-1-chi-2"
 "ip_prefix": "52.93.19.0/24",
 "ip_prefix": "52.93.52.167/32",
 "ip_prefix": "52.93.91.102/32",
@@ -2308,7 +2309,6 @@
 "ip_prefix": "150.222.53.96/27",
 "ip_prefix": "192.108.239.0/24",
 "ip_prefix": "198.41.98.0/24",
-"network_border_group": "us-east-1-chi-2"
 "ip_prefix": "216.244.38.0/23",
 "ip_prefix": "3.2.54.0/24",
 "ip_prefix": "3.2.60.0/24",
@@ -3939,6 +3939,7 @@
 "ip_prefix": "69.107.7.96/29",
 "ip_prefix": "76.223.170.0/28",
 "ip_prefix": "150.222.102.0/24",
+"ip_prefix": "1.178.86.0/24",
 "ip_prefix": "1.178.172.0/23",
 "ip_prefix": "3.2.106.0/24",
 "ip_prefix": "3.4.12.2/32",
@@ -11043,6 +11044,7 @@
 "ipv6_prefix": "2600:f0f0:5526::/48",
 "ipv6_prefix": "2600:f0f0:c121::/48",
 "ipv6_prefix": "2600:f0f3:f010:d00::/56",
+"ipv6_prefix": "2600:f0fb:c00d::/48",
 "ipv6_prefix": "2606:f40:2200::/40",
 "ipv6_prefix": "2606:7b40:1000:72a0::/60",
 "ipv6_prefix": "2620:107:4000:900b::/64",
