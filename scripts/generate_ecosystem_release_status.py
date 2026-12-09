@@ -477,7 +477,7 @@ def main() -> int:
         "handoff_state": handoff_state,
         "icon_snapshot_services": svc_count,
         "icon_snapshot_ref": src_ref,
-        "icon_snapshot_file_sha256": file_sha256,
+        "icon_snapshot_file_sha256": identity_contract_sha256,
         "icon_vs_collection": icon_sem,
         "icon_production_frozen": frozen,
         "icon_freeze_freshness": freeze_label,
