@@ -13,6 +13,12 @@ jobs:
     permissions:
       contents: read
     steps:
+      - name: Checkout exact Collection identity commit
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+
       - name: repository_dispatch → Popular-Rules-Icon
         env:
           ICON_DISPATCH_TOKEN: ${{ secrets.ICON_DISPATCH_TOKEN }}
