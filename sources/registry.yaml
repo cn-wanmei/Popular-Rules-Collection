@@ -729,6 +729,11 @@ sources:
     service: mi-cloud
     local: PRS_mi-cloud.domains.txt
     enabled: true
+  - path: generated/source/mi-account/domains.txt
+    name: mi-account
+    service: mi-account
+    local: PRS_mi-account.domains.txt
+    enabled: false
   - path: generated/source/openai-api/domains.txt
     name: openai-api
     service: openai-api
