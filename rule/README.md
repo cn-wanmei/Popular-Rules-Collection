@@ -2,8 +2,8 @@
 
 > Generated from the same Semantic IR Run as generated/. This tree is for human browsing, searching and selecting rules; it is never a V3 runtime input.
 
-- Run ID: `20261205T053100061042Z-run`
-- IR digest: `481c11612cb667fbf87d83cb6e8a7fb3a41328734dae33ea53b614eaa7fd1d39`
+- Run ID: `20261209T205036005938Z-run`
+- IR digest: `d701d51c642f0d354eb3ad55cf23ce70efb6421937bf77995a3c1dd84984c6f7`
 - Rule files: **306**
 - Layout: `directory_layout_v2`
 

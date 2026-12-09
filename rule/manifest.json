@@ -3,9 +3,9 @@
   "version": 1,
   "schema_version": 2,
   "status": "ready",
-  "run_id": "20261205T053100061042Z-run",
+  "run_id": "20261209T205036005938Z-run",
   "ir_schema": "semantic_ir_v2",
-  "ir_digest": "481c11612cb667fbf87d83cb6e8a7fb3a41328734dae33ea53b614eaa7fd1d39",
+  "ir_digest": "d701d51c642f0d354eb3ad55cf23ce70efb6421937bf77995a3c1dd84984c6f7",
   "layout_schema": "directory_layout_v2",
   "validation": {
     "duplicate_paths": 0,
@@ -14,7 +14,7 @@
     "layout_schema": "directory_layout_v2"
   },
   "rule_file_count": 306,
-  "rule_count": 144190,
+  "rule_count": 144198,
   "entities": {
     "provider_aggregates": 124,
     "services": 179,

@@ -4,16 +4,16 @@ entity: provider_aggregate
 id: special
 display_name: Special / Generic
 generated_from:
-  run_id: 20261205T053100061042Z-run
+  run_id: 20261209T205036005938Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: 481c11612cb667fbf87d83cb6e8a7fb3a41328734dae33ea53b614eaa7fd1d39
+  ir_digest: d701d51c642f0d354eb3ad55cf23ce70efb6421937bf77995a3c1dd84984c6f7
 stats:
-  total: 7623
+  total: 7627
   by_type:
     DOMAIN: 540
     DOMAIN_KEYWORD: 4
     DOMAIN_REGEX: 137
-    DOMAIN_SUFFIX: 6900
+    DOMAIN_SUFFIX: 6904
     IP_CIDR: 26
     IP_CIDR6: 16
 rules:
@@ -14912,6 +14912,12 @@ rules:
 - id: a49c69602ade324f7a9bdba6780a9e76826b6bcc98a9935f2b83aea88663049e
   type: DOMAIN_SUFFIX
   value: o1158394.ingest.us.sentry.io
+- id: 6d3ae97b895cdbf629bfbd60cc7a4b5d32e961ec348adc1d40b20d193d05979c
+  type: DOMAIN_SUFFIX
+  value: o207216.ingest.sentry.io
+- id: 9054161a10577556e5f398b84d2844519e59fb4be374bc34013e89c292d0b79b
+  type: DOMAIN_SUFFIX
+  value: o207216.ingest.us.sentry.io
 - id: a0241564d92c61ee2a553588747f5891bf47b196deedc1a1404829ef92e02774
   type: DOMAIN_SUFFIX
   value: o33249.ingest.sentry.io
@@ -15158,6 +15164,9 @@ rules:
 - id: c74db6480c4c2cd45516df5853a166b50cf3313fcc13920a27437477785e6a23
   type: DOMAIN_SUFFIX
   value: openaicomproductionae4b.blob.core.windows.net
+- id: 166d9e1927c64403ea372ef1efeae4452be1bbbb1336d36ed37bbd1df4e4f2b7
+  type: DOMAIN_SUFFIX
+  value: openaimerge.com
 - id: 588636b51cffb545bb0850b68063c30add96c2944eeb48cca0317e14c694ba1a
   type: DOMAIN_SUFFIX
   value: openart.ai
@@ -17624,6 +17633,9 @@ rules:
 - id: b3bd4d30c37d8e45a7a675835c7410f68b6aa42f056df65ebc222ebf5badff44
   type: DOMAIN_SUFFIX
   value: search.xxx
+- id: 1f99fd5e9531f62937d451dac67ebd27cb56110f320a968793be7a7a41841cd6
+  type: DOMAIN_SUFFIX
+  value: searchgpt.com
 - id: 7ab7a784a85a3fd936fa57bfc5cf1cacd4ccd01a0b0be80bc0b269d14c89969d
   type: DOMAIN_SUFFIX
   value: secret-flirt-hub.com
