@@ -157,7 +157,7 @@ services:
   weibo: {primary_category: china, display_name: Weibo, categories: [china], service_type: service, parent: china}
   whatsapp: {primary_category: social, display_name: WhatsApp, categories: [social], service_type: service}
   xiaohongshu: {primary_category: china, display_name: Xiaohongshu, categories: [china], service_type: service, parent: china}
-  xiaomi: {primary_category: other, display_name: Xiaomi, categories: [other, china], service_type: aggregate, children: [micloud]}
+  xiaomi: {primary_category: other, display_name: Xiaomi, categories: [other, china], service_type: aggregate, children: [micloud, mi-account]}
   youku: {primary_category: alibaba, display_name: Youku, categories: [alibaba, china, streaming], service_type: service, parent: alibaba}
   youtube: {primary_category: google, display_name: YouTube, categories: [google, streaming], service_type: service, parent: google}
   zhihu: {primary_category: china, display_name: Zhihu, categories: [china], service_type: service, parent: china}
@@ -231,6 +231,7 @@ aggregate_overrides:
   anthropicplatform: {primary_category: ai, display_name: "Claude Platform", categories: [ai, developer], service_type: service, parent: anthropic}
   xaigrok: {primary_category: xai, display_name: Grok, categories: [xai, ai], service_type: service, parent: xai}
   micloud: {primary_category: other, display_name: "Mi Cloud", categories: [other, china], service_type: service, parent: xiaomi}
+  mi-account: {primary_category: china, display_name: "Mi Account", categories: [china], service_type: service, parent: xiaomi}
   paypalcore: {primary_category: finance, display_name: PayPal, categories: [finance], service_type: service, parent: paypal}
   venmo: {primary_category: finance, display_name: Venmo, categories: [finance], service_type: service, parent: paypal}
   xoom: {primary_category: finance, display_name: Xoom, categories: [finance], service_type: service, parent: paypal}
