@@ -61,6 +61,40 @@ def main() -> int:
     missing_priority_services = sorted(sid for sid in expected_priority if sid not in model_services_text)
     if missing_priority_services:
         failures.append(f"priority wave service model missing: {missing_priority_services}")
+
+    # P1/P2 service identity closure: primary identity, Service Model and
+    # aggregate membership must agree before a Source binding can be considered.
+    p1p2_identity_services = (
+        "huawei-iam-api", "huawei-ecs-api", "huawei-evs-api",
+        "huawei-vpc-api", "huawei-ims-api", "huawei-dns-api",
+        "huawei-obs-api", "mi-account",
+    )
+    primary_services = y("config/service_primary.yaml").get("services") or {}
+    extra_services = y("config/service_primary_extra.yaml").get("services") or {}
+    declared_identity = dict(primary_services)
+    declared_identity.update(extra_services)
+    missing_identity = [
+        sid for sid in p1p2_identity_services
+        if not isinstance(declared_identity.get(sid), dict)
+        or declared_identity[sid].get("service_type") != "service"
+    ]
+    if missing_identity:
+        failures.append(f"P1/P2 primary service identity missing or non-service: {missing_identity}")
+
+    model_service_map = services_model.get("services") or {}
+    missing_identity_model = [sid for sid in p1p2_identity_services if sid not in model_service_map]
+    if missing_identity_model:
+        failures.append(f"P1/P2 service model missing: {missing_identity_model}")
+
+    service_memberships = y("config/service_model/memberships.yaml").get("aggregates") or {}
+    expected_huawei_members = set(p1p2_identity_services[:7])
+    actual_huawei_members = set((service_memberships.get("huawei") or {}).get("members") or [])
+    missing_huawei_members = sorted(expected_huawei_members - actual_huawei_members)
+    if missing_huawei_members:
+        failures.append(f"Huawei aggregate membership missing: {missing_huawei_members}")
+    actual_xiaomi_members = set((service_memberships.get("xiaomi") or {}).get("members") or [])
+    if "mi-account" not in actual_xiaomi_members:
+        failures.append("Xiaomi aggregate membership missing: mi-account")
     for sid in p0c:
         if sid not in verified_domains:
             failures.append(f"missing P0-C domain policy: {sid}")
