@@ -354,3 +354,125 @@ def test_provenance_gate_direct_script_entrypoint_imports_shared_policy() -> Non
     )
     assert result.returncode == 0, result.stderr
     assert "registry" in result.stdout.lower()
+
+
+def _legacy_lkg_test_binding(source_ref: str, body: bytes) -> dict:
+    import hashlib
+
+    return {
+        "status": "active",
+        "source_id": "popular-rules-source",
+        "source_ref": source_ref,
+        "verified_input_commit": "b" * 40,
+        "artifact_path": "generated/source/qqmail/domains.txt",
+        "release_path": "releases/qqmail/snap-qqmail-legacy/release.json",
+        "snapshot_id": "snap-qqmail-legacy",
+        "content_digest": "c" * 64,
+        "evidence_digest": "d" * 64,
+        "policy_digest": "e" * 64,
+        "generator_digest": "f" * 64,
+        "release_digest": "0" * 64,
+        "release_identity_version": "2",
+        "expected_sha256": hashlib.sha256(body).hexdigest(),
+    }
+
+
+def _legacy_lkg_test_release() -> dict:
+    return {
+        "service_id": "qqmail",
+        "snapshot_id": "snap-qqmail-legacy",
+        "content_digest": "c" * 64,
+        "evidence_digest": "d" * 64,
+        "policy_digest": "e" * 64,
+        "generator_digest": "f" * 64,
+        "release_digest": "0" * 64,
+        "release_identity_version": "2",
+    }
+
+
+def test_legacy_lkg_without_exact_ref_lifecycle_record_fails_closed(monkeypatch):
+    import json
+    import scripts.source_provenance_gate as gate
+
+    source_ref = "f" * 40
+    body = b"example.org\\n"
+    lifecycle_raw = json.dumps({
+        "schema": "popular_rules_source_lifecycle_v1",
+        "services": {},
+    }, sort_keys=True).encode("utf-8")
+    gate.get_source_lifecycle.cache_clear()
+    monkeypatch.setattr(gate, "get_json", lambda *args, **kwargs: _legacy_lkg_test_release())
+    monkeypatch.setattr(
+        gate,
+        "get_text",
+        lambda url, *args, **kwargs: (
+            lifecycle_raw if url.endswith("config/source_canary_state.yaml") else body
+        ),
+    )
+
+    result = gate.verify_binding(
+        "qqmail", _legacy_lkg_test_binding(source_ref, body)
+    )
+
+    assert result["status"] == "FAIL"
+    assert any(
+        "lifecycle service record missing at immutable source_ref" in error
+        for error in result["errors"]
+    )
+
+
+def test_legacy_lkg_when_exact_ref_lifecycle_cannot_be_read_fails_closed(monkeypatch):
+    import scripts.source_provenance_gate as gate
+
+    source_ref = "g" * 40
+    body = b"example.org\\n"
+    gate.get_source_lifecycle.cache_clear()
+
+    def fake_get_text(url, *args, **kwargs):
+        if url.endswith("config/source_canary_state.yaml"):
+            raise OSError("simulated exact-ref Source lifecycle read failure")
+        return body
+
+    monkeypatch.setattr(gate, "get_json", lambda *args, **kwargs: _legacy_lkg_test_release())
+    monkeypatch.setattr(gate, "get_text", fake_get_text)
+
+    result = gate.verify_binding(
+        "qqmail", _legacy_lkg_test_binding(source_ref, body)
+    )
+
+    assert result["status"] == "FAIL"
+    assert any(
+        "legacy LKG lifecycle SSOT fetch/parse failed" in error
+        and "simulated exact-ref Source lifecycle read failure" in error
+        for error in result["errors"]
+    )
+
+
+def test_legacy_lkg_without_attestation_rejects_verified_state(monkeypatch):
+    import json
+    import scripts.source_provenance_gate as gate
+
+    source_ref = "h" * 40
+    body = b"example.org\\n"
+    lifecycle_raw = json.dumps({
+        "schema": "popular_rules_source_lifecycle_v1",
+        "services": {"qqmail": {"state": "verified", "enabled": True}},
+    }, sort_keys=True).encode("utf-8")
+    gate.get_source_lifecycle.cache_clear()
+    monkeypatch.setattr(gate, "get_json", lambda *args, **kwargs: _legacy_lkg_test_release())
+    monkeypatch.setattr(
+        gate,
+        "get_text",
+        lambda url, *args, **kwargs: (
+            lifecycle_raw if url.endswith("config/source_canary_state.yaml") else body
+        ),
+    )
+
+    result = gate.verify_binding(
+        "qqmail", _legacy_lkg_test_binding(source_ref, body)
+    )
+
+    assert result["status"] == "FAIL"
+    assert result["binding_disposition"] == "INELIGIBLE"
+    assert result["runtime_eligible"] is False
+    assert "legacy_lkg_state_is_review_or_canary" in result["failed_checks"]
