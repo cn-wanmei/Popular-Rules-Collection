@@ -424,7 +424,7 @@ def test_legacy_lkg_without_exact_ref_lifecycle_record_fails_closed(monkeypatch)
 def test_legacy_lkg_when_exact_ref_lifecycle_cannot_be_read_fails_closed(monkeypatch):
     import scripts.source_provenance_gate as gate
 
-    source_ref = "g" * 40
+    source_ref = "7" * 40
     body = b"example.org\\n"
     gate.get_source_lifecycle.cache_clear()
 
@@ -452,7 +452,7 @@ def test_legacy_lkg_without_attestation_rejects_verified_state(monkeypatch):
     import json
     import scripts.source_provenance_gate as gate
 
-    source_ref = "h" * 40
+    source_ref = "8" * 40
     body = b"example.org\\n"
     lifecycle_raw = json.dumps({
         "schema": "popular_rules_source_lifecycle_v1",
