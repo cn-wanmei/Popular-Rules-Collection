@@ -7,6 +7,7 @@ import hashlib
 import json
 import re
 import sys
+from functools import lru_cache
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -81,6 +82,21 @@ def get_json(url: str, timeout: int = 45) -> dict:
     return value
 
 
+@lru_cache(maxsize=16)
+def get_source_lifecycle(source_ref: str) -> tuple[dict, dict, str]:
+    """Load lifecycle SSOT from an exact immutable Source commit and cache by ref."""
+    if not SHA40.fullmatch(str(source_ref)):
+        raise ValueError("lifecycle source_ref must be a 40-character commit SHA")
+    lifecycle_raw = get_text(f"{SOURCE_ROOT}/{source_ref}/config/source_canary_state.yaml")
+    lifecycle_doc = yaml.safe_load(lifecycle_raw.decode("utf-8")) or {}
+    if not isinstance(lifecycle_doc, dict) or lifecycle_doc.get("schema") != "popular_rules_source_lifecycle_v1":
+        raise ValueError("Source lifecycle SSOT missing or unsupported at immutable source_ref")
+    services = lifecycle_doc.get("services")
+    if not isinstance(services, dict):
+        raise ValueError("Source lifecycle services must be a mapping at immutable source_ref")
+    return lifecycle_doc, services, hashlib.sha256(lifecycle_raw).hexdigest()
+
+
 def verify_binding(service_id: str, binding: dict) -> dict:
     errors: list[str] = []
     source_ref = str(binding.get("source_ref") or "")
@@ -129,6 +145,11 @@ def verify_binding(service_id: str, binding: dict) -> dict:
 
     checks: dict[str, bool] = {}
     lifecycle_attestation = "LEGACY_LKG_UNATTESTED"
+    lifecycle_state = ""
+    lifecycle_digest = ""
+    exact_lkg_hold = False
+    legacy_lkg_hold = False
+    runtime_eligible = False
     lifecycle_fields = ("lifecycle_ref", "lifecycle_state", "lifecycle_config_sha256")
     if any(binding.get(field) for field in lifecycle_fields):
         if not all(binding.get(field) for field in lifecycle_fields):
@@ -137,16 +158,15 @@ def verify_binding(service_id: str, binding: dict) -> dict:
         if lifecycle_ref != source_ref:
             return {"service_id": service_id, "status": "FAIL", "errors": ["lifecycle_ref must equal immutable source_ref"]}
         try:
-            lifecycle_raw = get_text(f"{SOURCE_ROOT}/{source_ref}/config/source_canary_state.yaml")
-            lifecycle_digest = hashlib.sha256(lifecycle_raw).hexdigest()
-            lifecycle_doc = yaml.safe_load(lifecycle_raw.decode("utf-8")) or {}
-            lifecycle_record = (lifecycle_doc.get("services") or {}).get(service_id) or {}
+            lifecycle_doc, lifecycle_services, lifecycle_digest = get_source_lifecycle(source_ref)
+            lifecycle_record = lifecycle_services.get(service_id)
         except Exception as exc:
             return {"service_id": service_id, "status": "FAIL", "errors": [f"lifecycle SSOT fetch/parse failed: {type(exc).__name__}: {exc}"]}
+        if not isinstance(lifecycle_record, dict):
+            return {"service_id": service_id, "status": "FAIL", "errors": ["lifecycle service record missing at immutable source_ref"]}
         lifecycle_state = str(lifecycle_record.get("state") or "")
         lifecycle_ok = (
-            lifecycle_doc.get("schema") == "popular_rules_source_lifecycle_v1"
-            and lifecycle_record.get("enabled") is True
+            lifecycle_record.get("enabled") is True
             and lifecycle_state in {"production", "verified"}
             and lifecycle_state == str(binding.get("lifecycle_state"))
             and lifecycle_digest == str(binding.get("lifecycle_config_sha256"))
@@ -166,10 +186,28 @@ def verify_binding(service_id: str, binding: dict) -> dict:
                 checks["phase2_eligibility"] = False
             lifecycle_attestation = "ATTESTED"
     else:
-        # Historical bindings without lifecycle attestation remain readable as LKG.
-        # Automatic handoff independently requires a qualified CANDIDATE release.
-        checks["lifecycle_eligibility"] = True
-        checks["release_handoff_eligibility"] = True
+        # Unattested historical rows may be audited only as held LKG. Resolve the
+        # lifecycle record at the row's exact immutable Source ref; never infer
+        # eligibility from a missing attestation or from the moving Source main.
+        try:
+            lifecycle_doc, lifecycle_services, lifecycle_digest = get_source_lifecycle(source_ref)
+            lifecycle_record = lifecycle_services.get(service_id)
+        except Exception as exc:
+            return {"service_id": service_id, "status": "FAIL", "errors": [f"legacy LKG lifecycle SSOT fetch/parse failed: {type(exc).__name__}: {exc}"]}
+        if not isinstance(lifecycle_record, dict):
+            return {"service_id": service_id, "status": "FAIL", "errors": ["legacy LKG lifecycle service record missing at immutable source_ref"]}
+        lifecycle_state = str(lifecycle_record.get("state") or "")
+        legacy_lkg_hold = (
+            lifecycle_record.get("enabled") is True
+            and lifecycle_state in {"review", "canary"}
+        )
+        checks["legacy_lkg_exact_ref_record"] = True
+        checks["legacy_lkg_enabled"] = lifecycle_record.get("enabled") is True
+        checks["legacy_lkg_state_is_review_or_canary"] = legacy_lkg_hold
+        lifecycle_attestation = (
+            f"LEGACY_LKG_HELD_{lifecycle_state.upper()}"
+            if legacy_lkg_hold else "LEGACY_LKG_UNQUALIFIED"
+        )
     checks["release_service"] = release.get("service_id") == service_id
     checks["release_snapshot"] = str(release.get("snapshot_id")) == str(binding["snapshot_id"])
     checks["release_content"] = str(release.get("content_digest")) == str(binding["content_digest"])
@@ -178,13 +216,32 @@ def verify_binding(service_id: str, binding: dict) -> dict:
     checks["artifact_sha256"] = hashlib.sha256(body).hexdigest() == str(binding["expected_sha256"])
 
     failed = [key for key, passed in checks.items() if not passed]
+    runtime_eligible = (
+        not legacy_lkg_hold
+        and not exact_lkg_hold
+        and lifecycle_attestation == "ATTESTED"
+        and all(checks.get(key) is True for key in (
+            "lifecycle_eligibility", "release_handoff_eligibility", "phase2_eligibility"
+        ))
+        and not failed
+    )
+    binding_disposition = (
+        "LKG_HELD" if legacy_lkg_hold or exact_lkg_hold
+        else "RUNTIME_ELIGIBLE" if runtime_eligible
+        else "INELIGIBLE"
+    )
     return {
         "service_id": service_id,
         "status": "PASS" if not failed else "FAIL",
         "source_ref": source_ref,
         "verified_input_commit": verified_input,
         "snapshot_id": binding["snapshot_id"],
+        "lifecycle_ref": source_ref,
+        "lifecycle_state": lifecycle_state,
+        "lifecycle_config_sha256": lifecycle_digest,
         "lifecycle_attestation": lifecycle_attestation,
+        "binding_disposition": binding_disposition,
+        "runtime_eligible": runtime_eligible,
         "checks": checks,
         "failed_checks": failed,
     }

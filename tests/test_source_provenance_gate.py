@@ -37,9 +37,18 @@ def test_provenance_gate_accepts_complete_v2_binding(monkeypatch):
     }
     body = b"example.org\n"
 
+    import json
     import scripts.source_provenance_gate as gate
+    lifecycle_raw = json.dumps({
+        "schema": "popular_rules_source_lifecycle_v1",
+        "services": {"qqmail": {"state": "review", "enabled": True}},
+    }, sort_keys=True).encode("utf-8")
+    gate.get_source_lifecycle.cache_clear()
     monkeypatch.setattr(gate, "get_json", lambda *args, **kwargs: release)
-    monkeypatch.setattr(gate, "get_text", lambda *args, **kwargs: body)
+    monkeypatch.setattr(
+        gate, "get_text",
+        lambda url, *args, **kwargs: lifecycle_raw if url.endswith("config/source_canary_state.yaml") else body,
+    )
     binding["expected_sha256"] = __import__("hashlib").sha256(body).hexdigest()
 
     result = verify_binding("qqmail", binding)
@@ -65,7 +74,13 @@ def test_provenance_gate_rejects_release_identity_drift(monkeypatch):
         "expected_sha256": "1" * 64,
     }
 
+    import json
     import scripts.source_provenance_gate as gate
+    lifecycle_raw = json.dumps({
+        "schema": "popular_rules_source_lifecycle_v1",
+        "services": {"qqmail": {"state": "review", "enabled": True}},
+    }, sort_keys=True).encode("utf-8")
+    gate.get_source_lifecycle.cache_clear()
     monkeypatch.setattr(gate, "get_json", lambda *args, **kwargs: {
         "service_id": "qqmail",
         "snapshot_id": "snap-qqmail-test",
@@ -76,7 +91,10 @@ def test_provenance_gate_rejects_release_identity_drift(monkeypatch):
         "release_digest": "9" * 64,
         "release_identity_version": "2",
     })
-    monkeypatch.setattr(gate, "get_text", lambda *args, **kwargs: b"example.org\n")
+    monkeypatch.setattr(
+        gate, "get_text",
+        lambda url, *args, **kwargs: lifecycle_raw if url.endswith("config/source_canary_state.yaml") else b"example.org\n",
+    )
 
     result = verify_binding("qqmail", binding)
     assert result["status"] == "FAIL"
@@ -89,6 +107,7 @@ def test_provenance_gate_verifies_exact_lifecycle_attestation(monkeypatch):
     import json
     import scripts.source_provenance_gate as gate
 
+    gate.get_source_lifecycle.cache_clear()
     source_ref = "a" * 40
     body = b"example.org\\n"
     lifecycle = {
@@ -150,6 +169,7 @@ def test_provenance_gate_rejects_review_lifecycle_attestation(monkeypatch):
     import json
     import scripts.source_provenance_gate as gate
 
+    gate.get_source_lifecycle.cache_clear()
     source_ref = "a" * 40
     body = b"example.org\\n"
     lifecycle = {
@@ -194,6 +214,94 @@ def test_provenance_gate_rejects_review_lifecycle_attestation(monkeypatch):
     assert result["status"] == "FAIL"
     assert "lifecycle_eligibility" in result["failed_checks"]
 
+
+
+
+def test_legacy_lkg_review_and_canary_are_held_not_runtime_eligible(monkeypatch):
+    import hashlib
+    import json
+    import scripts.source_provenance_gate as gate
+
+    body = b"example.org\\n"
+    release = {
+        "service_id": "qqmail", "snapshot_id": "snap-qqmail-legacy",
+        "content_digest": "c" * 64, "evidence_digest": "d" * 64,
+        "policy_digest": "e" * 64, "generator_digest": "f" * 64,
+        "release_digest": "0" * 64, "release_identity_version": "2",
+    }
+    for state, source_ref in (("review", "c" * 40), ("canary", "d" * 40)):
+        lifecycle_raw = json.dumps({
+            "schema": "popular_rules_source_lifecycle_v1",
+            "services": {"qqmail": {"state": state, "enabled": True}},
+        }, sort_keys=True).encode("utf-8")
+        gate.get_source_lifecycle.cache_clear()
+        binding = {
+            "status": "active", "source_id": "popular-rules-source",
+            "source_ref": source_ref, "verified_input_commit": "b" * 40,
+            "artifact_path": "generated/source/qqmail/domains.txt",
+            "release_path": "releases/qqmail/snap-qqmail-legacy/release.json",
+            "snapshot_id": "snap-qqmail-legacy", "content_digest": "c" * 64,
+            "evidence_digest": "d" * 64, "policy_digest": "e" * 64,
+            "generator_digest": "f" * 64, "release_digest": "0" * 64,
+            "release_identity_version": "2",
+            "expected_sha256": hashlib.sha256(body).hexdigest(),
+        }
+        monkeypatch.setattr(gate, "get_json", lambda *args, **kwargs: release)
+        monkeypatch.setattr(
+            gate, "get_text",
+            lambda url, *args, **kwargs: lifecycle_raw if url.endswith("config/source_canary_state.yaml") else body,
+        )
+
+        result = gate.verify_binding("qqmail", binding)
+        assert result["status"] == "PASS"
+        assert result["binding_disposition"] == "LKG_HELD"
+        assert result["runtime_eligible"] is False
+        assert result["lifecycle_attestation"] == f"LEGACY_LKG_HELD_{state.upper()}"
+        assert result["lifecycle_ref"] == source_ref
+        assert result["lifecycle_state"] == state
+        assert all(result["checks"].values())
+
+
+def test_legacy_lkg_without_attestation_rejects_production_state(monkeypatch):
+    import hashlib
+    import json
+    import scripts.source_provenance_gate as gate
+
+    source_ref = "e" * 40
+    body = b"example.org\\n"
+    lifecycle_raw = json.dumps({
+        "schema": "popular_rules_source_lifecycle_v1",
+        "services": {"qqmail": {"state": "production", "enabled": True}},
+    }, sort_keys=True).encode("utf-8")
+    release = {
+        "service_id": "qqmail", "snapshot_id": "snap-qqmail-legacy",
+        "content_digest": "c" * 64, "evidence_digest": "d" * 64,
+        "policy_digest": "e" * 64, "generator_digest": "f" * 64,
+        "release_digest": "0" * 64, "release_identity_version": "2",
+    }
+    binding = {
+        "status": "active", "source_id": "popular-rules-source",
+        "source_ref": source_ref, "verified_input_commit": "b" * 40,
+        "artifact_path": "generated/source/qqmail/domains.txt",
+        "release_path": "releases/qqmail/snap-qqmail-legacy/release.json",
+        "snapshot_id": "snap-qqmail-legacy", "content_digest": "c" * 64,
+        "evidence_digest": "d" * 64, "policy_digest": "e" * 64,
+        "generator_digest": "f" * 64, "release_digest": "0" * 64,
+        "release_identity_version": "2",
+        "expected_sha256": hashlib.sha256(body).hexdigest(),
+    }
+    gate.get_source_lifecycle.cache_clear()
+    monkeypatch.setattr(gate, "get_json", lambda *args, **kwargs: release)
+    monkeypatch.setattr(
+        gate, "get_text",
+        lambda url, *args, **kwargs: lifecycle_raw if url.endswith("config/source_canary_state.yaml") else body,
+    )
+
+    result = gate.verify_binding("qqmail", binding)
+    assert result["status"] == "FAIL"
+    assert result["binding_disposition"] == "INELIGIBLE"
+    assert result["runtime_eligible"] is False
+    assert "legacy_lkg_state_is_review_or_canary" in result["failed_checks"]
 
 
 def test_phase2_lkg_exceptions_are_exact_and_service_scoped():
