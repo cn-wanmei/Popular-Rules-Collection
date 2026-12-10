@@ -8,21 +8,21 @@
     "singbox",
     "surge"
   ],
-  "collection_date": "2026-12-09",
+  "collection_date": "2026-12-10",
   "file_count": 2292,
   "files": [
     {
-      "file": "_promotion/20261209T205036005938Z-run.json",
+      "file": "_promotion/20261210T003605242690Z-run.json",
       "kind": "promotion_metadata",
       "scope": "_promotion",
-      "sha256": "781b73fba8e99a7004ef2d72477b1abc185107bd18638b248b37a3a7cb073f75",
+      "sha256": "bc548bf1d3fdbe9b28877d6201591dadd7e06701bd72d943e36b4041a959c367",
       "size": 253284
     },
     {
       "file": "_promotion/latest.json",
       "kind": "promotion_metadata",
       "scope": "_promotion",
-      "sha256": "781b73fba8e99a7004ef2d72477b1abc185107bd18638b248b37a3a7cb073f75",
+      "sha256": "bc548bf1d3fdbe9b28877d6201591dadd7e06701bd72d943e36b4041a959c367",
       "size": 253284
     },
     {
@@ -2046,7 +2046,7 @@
       "kind": "client_rules",
       "rule_count": 227,
       "scope": "egern",
-      "sha256": "a3f875e8946156832157406834848234c7a9972b216404d71e245d5e8229433c",
+      "sha256": "ac69af6befb3abe188aee9242728479b2a808e235278b365481cf87452210bcc",
       "size": 5410
     },
     {
@@ -2070,7 +2070,7 @@
       "kind": "client_rules",
       "rule_count": 12668,
       "scope": "egern",
-      "sha256": "56427c25631b7ecbc61b91cdbef3a511a46c2cfad3944ec042f3cedcfd8a287c",
+      "sha256": "d2fd59756fa1ca4acbb1bac455488b8a70fc2fd3711034668b84af2d08082680",
       "size": 261464
     },
     {
@@ -2486,320 +2486,320 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "892d6b6dc2eebae22c4d5318c71e6ad1978a7773faeb7ab71f732064c85406f6",
-      "size": 317555
+      "sha256": "432be69bddc77a04aaa6fe9c0021af266c8ab5fbb25e3c22203e911f384267da",
+      "size": 315384
     },
     {
       "file": "geoip/au_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 18212,
+      "rule_count": 18100,
       "scope": "geoip",
-      "sha256": "6018ef69dd9257271b46a20361157a610dd6a0ff51366c94a0c7e512c03147ec",
-      "size": 469658
+      "sha256": "c6995a4445cdfdbfe4e10a4206f0154e30f748d6c212f0aabb404341722cc9de",
+      "size": 466504
     },
     {
       "file": "geoip/au_singbox_cidrs.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "892d6b6dc2eebae22c4d5318c71e6ad1978a7773faeb7ab71f732064c85406f6",
-      "size": 317555
+      "sha256": "432be69bddc77a04aaa6fe9c0021af266c8ab5fbb25e3c22203e911f384267da",
+      "size": 315384
     },
     {
       "file": "geoip/au_surge.list",
       "kind": "network_dataset",
-      "rule_count": 18212,
+      "rule_count": 18100,
       "scope": "geoip",
-      "sha256": "6018ef69dd9257271b46a20361157a610dd6a0ff51366c94a0c7e512c03147ec",
-      "size": 469658
+      "sha256": "c6995a4445cdfdbfe4e10a4206f0154e30f748d6c212f0aabb404341722cc9de",
+      "size": 466504
     },
     {
       "file": "geoip/cn.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "6a9cda3d119a3ba89ab77963b948a38c9f631585ec1f04cf9d55666e344fe2be",
-      "size": 86724
+      "sha256": "a2d4a65e5eeee556236411d00b194656992276b80db282df650663e5efbdfaee",
+      "size": 87140
     },
     {
       "file": "geoip/cn_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 5402,
+      "rule_count": 5424,
       "scope": "geoip",
-      "sha256": "227af0a1ec72b76f4acdd80290ec2df408741b4202cd59a1d41c56e422026b88",
-      "size": 131209
+      "sha256": "373118c7a931e655a0f5c96fcc28ea81c71c20de6d03c1bbc714eeef58698228",
+      "size": 131819
     },
     {
       "file": "geoip/cn_singbox_cidrs.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "6a9cda3d119a3ba89ab77963b948a38c9f631585ec1f04cf9d55666e344fe2be",
-      "size": 86724
+      "sha256": "a2d4a65e5eeee556236411d00b194656992276b80db282df650663e5efbdfaee",
+      "size": 87140
     },
     {
       "file": "geoip/cn_surge.list",
       "kind": "network_dataset",
-      "rule_count": 5402,
+      "rule_count": 5424,
       "scope": "geoip",
-      "sha256": "227af0a1ec72b76f4acdd80290ec2df408741b4202cd59a1d41c56e422026b88",
-      "size": 131209
+      "sha256": "373118c7a931e655a0f5c96fcc28ea81c71c20de6d03c1bbc714eeef58698228",
+      "size": 131819
     },
     {
       "file": "geoip/de.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "b89392f8725e08d0e4475935b36bc405db247acbcee032d1c4177af9a8568809",
-      "size": 1447560
+      "sha256": "276271fc31fcfd91cd9a405d63f1d11974288daefb42c05fae757b3c635ad2e1",
+      "size": 1445097
     },
     {
       "file": "geoip/de_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 74798,
+      "rule_count": 74684,
       "scope": "geoip",
-      "sha256": "a03ae1aed071c0fa2b8981a72554dd9a6fd87e7ffeb677908be25d136713fee1",
-      "size": 2089918
+      "sha256": "d0cb4205624922c5cfd9139a2da17c6d88a754d5bd6de1a6e68eab6f6e0f8804",
+      "size": 2086403
     },
     {
       "file": "geoip/de_singbox_cidrs.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "b89392f8725e08d0e4475935b36bc405db247acbcee032d1c4177af9a8568809",
-      "size": 1447560
+      "sha256": "276271fc31fcfd91cd9a405d63f1d11974288daefb42c05fae757b3c635ad2e1",
+      "size": 1445097
     },
     {
       "file": "geoip/de_surge.list",
       "kind": "network_dataset",
-      "rule_count": 74798,
+      "rule_count": 74684,
       "scope": "geoip",
-      "sha256": "a03ae1aed071c0fa2b8981a72554dd9a6fd87e7ffeb677908be25d136713fee1",
-      "size": 2089918
+      "sha256": "d0cb4205624922c5cfd9139a2da17c6d88a754d5bd6de1a6e68eab6f6e0f8804",
+      "size": 2086403
     },
     {
       "file": "geoip/gb.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "618d4f51fcee405199d3c67a1c6d00973f85119da65363ee8c0d04f86efeafaa",
-      "size": 888815
+      "sha256": "7d03c436e05e2cd406e1dcf300179f811a6e3230bd9426678f88dd3eae60f3de",
+      "size": 882655
     },
     {
       "file": "geoip/gb_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 50853,
+      "rule_count": 50607,
       "scope": "geoip",
-      "sha256": "4ce51c32edba4f9b6ca746f68b273ecdb06cc3a8480430804b84b8a77bbdee74",
-      "size": 1310195
+      "sha256": "0551a6a0cbbb7d41744dfdd1d8fd6f7f282fdff728f341e6e679f007b985262f",
+      "size": 1301821
     },
     {
       "file": "geoip/gb_singbox_cidrs.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "618d4f51fcee405199d3c67a1c6d00973f85119da65363ee8c0d04f86efeafaa",
-      "size": 888815
+      "sha256": "7d03c436e05e2cd406e1dcf300179f811a6e3230bd9426678f88dd3eae60f3de",
+      "size": 882655
     },
     {
       "file": "geoip/gb_surge.list",
       "kind": "network_dataset",
-      "rule_count": 50853,
+      "rule_count": 50607,
       "scope": "geoip",
-      "sha256": "4ce51c32edba4f9b6ca746f68b273ecdb06cc3a8480430804b84b8a77bbdee74",
-      "size": 1310195
+      "sha256": "0551a6a0cbbb7d41744dfdd1d8fd6f7f282fdff728f341e6e679f007b985262f",
+      "size": 1301821
     },
     {
       "file": "geoip/hk.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "6509a929d2393366ce10f5ad49f64271322b7aad0a319cc2d8350d2dd9bad02a",
-      "size": 275658
+      "sha256": "9699587ce76741346098013aa5d3dd52eb26740d74213fe44219b76bd26641c1",
+      "size": 277146
     },
     {
       "file": "geoip/hk_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 16057,
+      "rule_count": 16145,
       "scope": "geoip",
-      "sha256": "53e5b6aae6d4bd3431ca146509cc5e4d7435d422b63430c69dd78790227877f6",
-      "size": 408852
+      "sha256": "475af90aecd1d25cb91c3c84c0873c378c76b50e5a3419a5c78da1367857b9b2",
+      "size": 411052
     },
     {
       "file": "geoip/hk_singbox_cidrs.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "6509a929d2393366ce10f5ad49f64271322b7aad0a319cc2d8350d2dd9bad02a",
-      "size": 275658
+      "sha256": "9699587ce76741346098013aa5d3dd52eb26740d74213fe44219b76bd26641c1",
+      "size": 277146
     },
     {
       "file": "geoip/hk_surge.list",
       "kind": "network_dataset",
-      "rule_count": 16057,
+      "rule_count": 16145,
       "scope": "geoip",
-      "sha256": "53e5b6aae6d4bd3431ca146509cc5e4d7435d422b63430c69dd78790227877f6",
-      "size": 408852
+      "sha256": "475af90aecd1d25cb91c3c84c0873c378c76b50e5a3419a5c78da1367857b9b2",
+      "size": 411052
     },
     {
       "file": "geoip/id.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "462f6df9859df16ab3277d61a1848da3609548ade1b2bc4264bd49d021456e14",
-      "size": 193739
+      "sha256": "1ce8e9791ee1df625d4ee3baf98f978ee8bf668acac625ef39eb8c5da52b3837",
+      "size": 194094
     },
     {
       "file": "geoip/id_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 11271,
+      "rule_count": 11290,
       "scope": "geoip",
-      "sha256": "17f62a67d7677baa5fa98d17060f3a4ef947b3604a3b85a5631ef4d9cbff2c34",
-      "size": 288293
+      "sha256": "74c9e4eafbac6d9183992421a042b39897582ba56dc9f7e1b1d28fc97515f67c",
+      "size": 288808
     },
     {
       "file": "geoip/id_singbox_cidrs.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "462f6df9859df16ab3277d61a1848da3609548ade1b2bc4264bd49d021456e14",
-      "size": 193739
+      "sha256": "1ce8e9791ee1df625d4ee3baf98f978ee8bf668acac625ef39eb8c5da52b3837",
+      "size": 194094
     },
     {
       "file": "geoip/id_surge.list",
       "kind": "network_dataset",
-      "rule_count": 11271,
+      "rule_count": 11290,
       "scope": "geoip",
-      "sha256": "17f62a67d7677baa5fa98d17060f3a4ef947b3604a3b85a5631ef4d9cbff2c34",
-      "size": 288293
+      "sha256": "74c9e4eafbac6d9183992421a042b39897582ba56dc9f7e1b1d28fc97515f67c",
+      "size": 288808
     },
     {
       "file": "geoip/in.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "54e43239ca43fd7dff6c5f69a874cf729bbd9e8e5913acb9ccc15dc23509b791",
-      "size": 386871
+      "sha256": "66067e6a4a16c146f5c48d89dc4c00aaf9b5d88862dc64d655060f2ae052118a",
+      "size": 386525
     },
     {
       "file": "geoip/in_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 21934,
+      "rule_count": 21905,
       "scope": "geoip",
-      "sha256": "e3552dacc3d2db9f2baf77874005ba1ce34e990179b564ac03235c6501dd04f7",
-      "size": 570328
+      "sha256": "3d09a5d716c25891fb321e482b2c0d3c160ed3d51388a90580d8fd52ff6ac476",
+      "size": 569787
     },
     {
       "file": "geoip/in_singbox_cidrs.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "54e43239ca43fd7dff6c5f69a874cf729bbd9e8e5913acb9ccc15dc23509b791",
-      "size": 386871
+      "sha256": "66067e6a4a16c146f5c48d89dc4c00aaf9b5d88862dc64d655060f2ae052118a",
+      "size": 386525
     },
     {
       "file": "geoip/in_surge.list",
       "kind": "network_dataset",
-      "rule_count": 21934,
+      "rule_count": 21905,
       "scope": "geoip",
-      "sha256": "e3552dacc3d2db9f2baf77874005ba1ce34e990179b564ac03235c6501dd04f7",
-      "size": 570328
+      "sha256": "3d09a5d716c25891fb321e482b2c0d3c160ed3d51388a90580d8fd52ff6ac476",
+      "size": 569787
     },
     {
       "file": "geoip/jp.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "2aa08450ee1948c3dd00749353b2195ec613effe6916220a66090513e952df0b",
-      "size": 317037
+      "sha256": "b7ff3281879f348e82666c9bb9be6b107f6cc0adcb4bce05bdb474a67d50face",
+      "size": 318170
     },
     {
       "file": "geoip/jp_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 18165,
+      "rule_count": 18227,
       "scope": "geoip",
-      "sha256": "cf51432a72b4d62815f46b097a773adefbc5b21716223c95302e3d5b750c3d25",
-      "size": 467898
+      "sha256": "dcc33740096958f85bdf1d296b0ec384caaffda1001ee01edad0c2d43692db32",
+      "size": 469557
     },
     {
       "file": "geoip/jp_singbox_cidrs.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "2aa08450ee1948c3dd00749353b2195ec613effe6916220a66090513e952df0b",
-      "size": 317037
+      "sha256": "b7ff3281879f348e82666c9bb9be6b107f6cc0adcb4bce05bdb474a67d50face",
+      "size": 318170
     },
     {
       "file": "geoip/jp_surge.list",
       "kind": "network_dataset",
-      "rule_count": 18165,
+      "rule_count": 18227,
       "scope": "geoip",
-      "sha256": "cf51432a72b4d62815f46b097a773adefbc5b21716223c95302e3d5b750c3d25",
-      "size": 467898
+      "sha256": "dcc33740096958f85bdf1d296b0ec384caaffda1001ee01edad0c2d43692db32",
+      "size": 469557
     },
     {
       "file": "geoip/kr.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "f6b0d715f18de32067fe14651c207e35ebcd7c144b873d93273f493bc4e21341",
-      "size": 114459
+      "sha256": "00154842823c5a78d4f5a6e7deea8982a8e16a97e2dbe9ae3a3412b8a52ebed4",
+      "size": 99485
     },
     {
       "file": "geoip/kr_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 6404,
+      "rule_count": 5743,
       "scope": "geoip",
-      "sha256": "b20daec5b77ef75d031102d8c3452be0b8ca2933d75d831d29d98c67e0678b99",
-      "size": 167965
+      "sha256": "571c3f64b149e901bfabd9cb93262f022db9539d1b79248f65c73062ae2119fd",
+      "size": 147051
     },
     {
       "file": "geoip/kr_singbox_cidrs.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "f6b0d715f18de32067fe14651c207e35ebcd7c144b873d93273f493bc4e21341",
-      "size": 114459
+      "sha256": "00154842823c5a78d4f5a6e7deea8982a8e16a97e2dbe9ae3a3412b8a52ebed4",
+      "size": 99485
     },
     {
       "file": "geoip/kr_surge.list",
       "kind": "network_dataset",
-      "rule_count": 6404,
+      "rule_count": 5743,
       "scope": "geoip",
-      "sha256": "b20daec5b77ef75d031102d8c3452be0b8ca2933d75d831d29d98c67e0678b99",
-      "size": 167965
+      "sha256": "571c3f64b149e901bfabd9cb93262f022db9539d1b79248f65c73062ae2119fd",
+      "size": 147051
     },
     {
       "file": "geoip/my.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "d4b935dff30da7b11ccf003deed75ebb09caae76a79565d97cfbe52369d8b68c",
-      "size": 71783
+      "sha256": "7ed3ce6e357ff958154d9308a7f806d84551c4c19048d66ec1e5017549d313b5",
+      "size": 72196
     },
     {
       "file": "geoip/my_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 4102,
+      "rule_count": 4130,
       "scope": "geoip",
-      "sha256": "af01ed5e00ffaf5020eca53b9fc34014a4820bd158a5ebdba64460f36002a263",
-      "size": 105981
+      "sha256": "5803fb169981071e07edc3cf60e8f20522ca221073a531cf9a01c2fc4134c337",
+      "size": 106611
     },
     {
       "file": "geoip/my_singbox_cidrs.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "d4b935dff30da7b11ccf003deed75ebb09caae76a79565d97cfbe52369d8b68c",
-      "size": 71783
+      "sha256": "7ed3ce6e357ff958154d9308a7f806d84551c4c19048d66ec1e5017549d313b5",
+      "size": 72196
     },
     {
       "file": "geoip/my_surge.list",
       "kind": "network_dataset",
-      "rule_count": 4102,
+      "rule_count": 4130,
       "scope": "geoip",
-      "sha256": "af01ed5e00ffaf5020eca53b9fc34014a4820bd158a5ebdba64460f36002a263",
-      "size": 105981
+      "sha256": "5803fb169981071e07edc3cf60e8f20522ca221073a531cf9a01c2fc4134c337",
+      "size": 106611
     },
     {
       "file": "geoip/private.txt",
@@ -2838,160 +2838,160 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "fdd31d52858e6460b61f170867eaca51e4e60c328c8457238ea6b4b156193bf4",
-      "size": 328622
+      "sha256": "34095991938a2cf5b8d896837d2fc826bf596151d1325385cdcede8850d75a35",
+      "size": 263568
     },
     {
       "file": "geoip/sg_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 17665,
+      "rule_count": 14985,
       "scope": "geoip",
-      "sha256": "60b9c25e0f95faf15c61b610532e47c911affe0c5a5cabbb03fba86e7238d624",
-      "size": 477701
+      "sha256": "9864e3fc4e7427378c39a6e83242ae1b3b68de27610694251dd5ffd9366b32eb",
+      "size": 388531
     },
     {
       "file": "geoip/sg_singbox_cidrs.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "fdd31d52858e6460b61f170867eaca51e4e60c328c8457238ea6b4b156193bf4",
-      "size": 328622
+      "sha256": "34095991938a2cf5b8d896837d2fc826bf596151d1325385cdcede8850d75a35",
+      "size": 263568
     },
     {
       "file": "geoip/sg_surge.list",
       "kind": "network_dataset",
-      "rule_count": 17665,
+      "rule_count": 14985,
       "scope": "geoip",
-      "sha256": "60b9c25e0f95faf15c61b610532e47c911affe0c5a5cabbb03fba86e7238d624",
-      "size": 477701
+      "sha256": "9864e3fc4e7427378c39a6e83242ae1b3b68de27610694251dd5ffd9366b32eb",
+      "size": 388531
     },
     {
       "file": "geoip/th.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "10cbe1f9e40b89c97288e914dcbbd56ef0c1893642abfd1d723446e7dca308d2",
-      "size": 67042
+      "sha256": "543e4f40d4e26c1e5a4a9f80dbc2217af6b3f4dec09cf7f302b099a71e9fe406",
+      "size": 67250
     },
     {
       "file": "geoip/th_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 3702,
+      "rule_count": 3714,
       "scope": "geoip",
-      "sha256": "4255f736f53df3489bab255e85ab38e69b0a42fbf460a176575654d762624333",
-      "size": 98239
+      "sha256": "bfe1870d5183a2a3627a599d824b1618f129ffce795166378b9fb7bc2028971b",
+      "size": 98543
     },
     {
       "file": "geoip/th_singbox_cidrs.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "10cbe1f9e40b89c97288e914dcbbd56ef0c1893642abfd1d723446e7dca308d2",
-      "size": 67042
+      "sha256": "543e4f40d4e26c1e5a4a9f80dbc2217af6b3f4dec09cf7f302b099a71e9fe406",
+      "size": 67250
     },
     {
       "file": "geoip/th_surge.list",
       "kind": "network_dataset",
-      "rule_count": 3702,
+      "rule_count": 3714,
       "scope": "geoip",
-      "sha256": "4255f736f53df3489bab255e85ab38e69b0a42fbf460a176575654d762624333",
-      "size": 98239
+      "sha256": "bfe1870d5183a2a3627a599d824b1618f129ffce795166378b9fb7bc2028971b",
+      "size": 98543
     },
     {
       "file": "geoip/tw.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "12a46793484ef4b5c2b74fb2706e121a2fd839188c4d1cabb581a1ac672747db",
-      "size": 92051
+      "sha256": "2155d288405ad77be9caa2e45205f24f983cf656c210ada82f5ecea422b0a7ce",
+      "size": 92043
     },
     {
       "file": "geoip/tw_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 5053,
+      "rule_count": 5052,
       "scope": "geoip",
-      "sha256": "7d5ac002082bb72c77413fb4beed5ae8517abf0c34c55530f4443346604f8471",
-      "size": 134963
+      "sha256": "5ad6899831d93fda6d7b975fcac54753902f7392b342098868a59571d13a1d51",
+      "size": 134942
     },
     {
       "file": "geoip/tw_singbox_cidrs.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "12a46793484ef4b5c2b74fb2706e121a2fd839188c4d1cabb581a1ac672747db",
-      "size": 92051
+      "sha256": "2155d288405ad77be9caa2e45205f24f983cf656c210ada82f5ecea422b0a7ce",
+      "size": 92043
     },
     {
       "file": "geoip/tw_surge.list",
       "kind": "network_dataset",
-      "rule_count": 5053,
+      "rule_count": 5052,
       "scope": "geoip",
-      "sha256": "7d5ac002082bb72c77413fb4beed5ae8517abf0c34c55530f4443346604f8471",
-      "size": 134963
+      "sha256": "5ad6899831d93fda6d7b975fcac54753902f7392b342098868a59571d13a1d51",
+      "size": 134942
     },
     {
       "file": "geoip/us.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "fafb3a0a9dd66e1d4cec653c287a1478e0a1a829c77fbc3dc0d5465c8961204e",
-      "size": 4841879
+      "sha256": "f41fb19b2118caa3595786a635d2047f58bb09994c1b56a33c3b74594bacc135",
+      "size": 4584271
     },
     {
       "file": "geoip/us_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 261294,
+      "rule_count": 250137,
       "scope": "geoip",
-      "sha256": "0932c31b315e1993b18889ef8215c46a74c242530c161b9e2155e6b1f154a53b",
-      "size": 7061548
+      "sha256": "6871851c944278375e47245c7fb1ef1d14cab8b0582fa79a236cc13d1bc9e568",
+      "size": 6703889
     },
     {
       "file": "geoip/us_singbox_cidrs.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "fafb3a0a9dd66e1d4cec653c287a1478e0a1a829c77fbc3dc0d5465c8961204e",
-      "size": 4841879
+      "sha256": "f41fb19b2118caa3595786a635d2047f58bb09994c1b56a33c3b74594bacc135",
+      "size": 4584271
     },
     {
       "file": "geoip/us_surge.list",
       "kind": "network_dataset",
-      "rule_count": 261294,
+      "rule_count": 250137,
       "scope": "geoip",
-      "sha256": "0932c31b315e1993b18889ef8215c46a74c242530c161b9e2155e6b1f154a53b",
-      "size": 7061548
+      "sha256": "6871851c944278375e47245c7fb1ef1d14cab8b0582fa79a236cc13d1bc9e568",
+      "size": 6703889
     },
     {
       "file": "geoip/vn.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "6ca480635d5f82644164b408e87493bb22fae07f681d81e310551c8a5810f563",
-      "size": 68328
+      "sha256": "7ab08c7228d834c3c2c43c06094308bda1a21d7380b1a6a8f787340556bfc304",
+      "size": 68471
     },
     {
       "file": "geoip/vn_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 3939,
+      "rule_count": 3947,
       "scope": "geoip",
-      "sha256": "11dc956528ce10321f93fa9ab9d1528f234f5cc36b7b92414d56f58e4499cac7",
-      "size": 101475
+      "sha256": "8ab950f39435841ce10ba1f5d48ff69fd6d146fa52009dbc2f8b6f8af9193cd9",
+      "size": 101682
     },
     {
       "file": "geoip/vn_singbox_cidrs.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geoip",
-      "sha256": "6ca480635d5f82644164b408e87493bb22fae07f681d81e310551c8a5810f563",
-      "size": 68328
+      "sha256": "7ab08c7228d834c3c2c43c06094308bda1a21d7380b1a6a8f787340556bfc304",
+      "size": 68471
     },
     {
       "file": "geoip/vn_surge.list",
       "kind": "network_dataset",
-      "rule_count": 3939,
+      "rule_count": 3947,
       "scope": "geoip",
-      "sha256": "11dc956528ce10321f93fa9ab9d1528f234f5cc36b7b92414d56f58e4499cac7",
-      "size": 101475
+      "sha256": "8ab950f39435841ce10ba1f5d48ff69fd6d146fa52009dbc2f8b6f8af9193cd9",
+      "size": 101682
     },
     {
       "file": "geosite/apple-cn.txt",
@@ -3062,32 +3062,32 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geosite",
-      "sha256": "a0edd6dfbef0afb6a57d92d8252d581078e8e2b7c85a6155e02774a322b00427",
-      "size": 409521
+      "sha256": "067d500d1a447f4eab36fdf11bb2192cf53b5c40ff3e6343f079741cb488641e",
+      "size": 409457
     },
     {
       "file": "geosite/proxy_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 27455,
+      "rule_count": 27454,
       "scope": "geosite",
-      "sha256": "c210707ce47e8bced66c564a11a5216b56595f2b3950533c8aea0b8c80d45d02",
-      "size": 793889
+      "sha256": "f54e5e2490244b94cd874b8b29e8139d9c7fae0afb3a82ea76e5728a7a9ef6ad",
+      "size": 793811
     },
     {
       "file": "geosite/reject.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geosite",
-      "sha256": "4820e0c26608d9c17b54bf7a1ff3b737132ba682fa28fa294a8ce1df9d1ddd2f",
-      "size": 4438817
+      "sha256": "b3fee669ab1bcef5c63d232dcb2ffaeb9cbc8ec1f9fce6c76ed966f0c4726653",
+      "size": 4446323
     },
     {
       "file": "geosite/reject_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 211341,
+      "rule_count": 211725,
       "scope": "geosite",
-      "sha256": "6e85b6ae09f1d1c52c07b4cca747d4119cb0e6851ec735a7f6382ae2fc04d766",
-      "size": 7397591
+      "sha256": "8323928c1f8c18bc75f7a95f99c8a2aa35ad4ebd4a9734d6972587b7fe820997",
+      "size": 7410473
     },
     {
       "file": "ip/adblock.txt",
@@ -3166,8 +3166,8 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "ip",
-      "sha256": "70f63f63e98794d72f1394fec41db2df12cd4367241866a51022d8573cdb184d",
-      "size": 62239
+      "sha256": "23d2d5f72cfdf17b5fd4ae6ec8a335c918d0f0424e930d49b7cb7867dfdbed0d",
+      "size": 62254
     },
     {
       "file": "ip/cloudflare.txt",
@@ -5406,7 +5406,7 @@
       "kind": "client_rules",
       "rule_count": 227,
       "scope": "loon",
-      "sha256": "d18871bc922b8230d5f1012b3ca8f8fb946746d184e087badaa23307ab8f8b9f",
+      "sha256": "a97abb3112e2c7d438276a797bbbf29075290ce682bef30c5ae2055bf563ac90",
       "size": 7207
     },
     {
@@ -5430,7 +5430,7 @@
       "kind": "client_rules",
       "rule_count": 12531,
       "scope": "loon",
-      "sha256": "d1fd04e61cd4bc0a366e19ff025fd0f7aea8d4b705744691f5c6955cb98bf18e",
+      "sha256": "84cd4b33842abc2d8139a83b12e6bf29eb34a1bd3fa899105d6944b70f80d256",
       "size": 356717
     },
     {
@@ -7854,7 +7854,7 @@
       "kind": "client_rules",
       "rule_count": 227,
       "scope": "mihomo",
-      "sha256": "381111b54b01fc42b6d8be6cd0eff269719b2271ce7281d4008a5d09a27c203b",
+      "sha256": "682b3227406448125642d52b618bc92dfae367e609681d2f379112d2a403d526",
       "size": 8124
     },
     {
@@ -7878,7 +7878,7 @@
       "kind": "client_rules",
       "rule_count": 12668,
       "scope": "mihomo",
-      "sha256": "6e6d5910279b9475b3535a5122c7017e261bb4da769a156213777838df63c0c2",
+      "sha256": "d0857af7c7f1225cf92799aaf198d46e3a703a326086281bdd3a92b269285b6a",
       "size": 413004
     },
     {
@@ -8294,16 +8294,16 @@
       "kind": "network_dataset",
       "rule_count": 6,
       "scope": "mmdb",
-      "sha256": "424f1743841ba846eb8ad48062dfe1f9da1bd7663145933ba0b6622c5ae29e8b",
-      "size": 9095373
+      "sha256": "e8cede591d160c88646a255db7f25da9088bbc9fcf8a3301425e375da07f462b",
+      "size": 9076527
     },
     {
       "file": "mmdb/Country.mmdb",
       "kind": "network_dataset",
-      "rule_count": 4,
+      "rule_count": 3,
       "scope": "mmdb",
-      "sha256": "4d6e48b9e08fc4e7c5caa7dcda5f12d56648e515dcfc9303954b27c28963dfd9",
-      "size": 7642495
+      "sha256": "507da9bf6396e9f88458bf8cd1d87bfba9bc34c10e50095ed82e46f493bb095a",
+      "size": 7583569
     },
     {
       "file": "mmdb/geoip-lite.dat",
@@ -8326,7 +8326,7 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "mmdb",
-      "sha256": "2c32b3a1d6005b315807a16eef9a12dae148a472658d9954e675edd216ca2002",
+      "sha256": "4ab2867e09489701a07be9c6626bf6035c8bd36d7638c07f27ffadcee39d5c96",
       "size": 4372649
     },
     {
@@ -8462,16 +8462,16 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "provider",
-      "sha256": "3927cb0c0bdc8c13437e516acd4158aa29186ea313bc3ee9b1e13bbfea5426b3",
-      "size": 397521
+      "sha256": "c3e4cd8c5bf548774a57c9023794c321b5ebb329b7b7102cd31cfd9ad8857958",
+      "size": 397650
     },
     {
       "file": "provider/aws_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 11561,
+      "rule_count": 11565,
       "scope": "provider",
-      "sha256": "f58f198dc478cebde46ddd37e3cf9063073016d8f27389d1ac9e4a9ba6d6fc0c",
-      "size": 494175
+      "sha256": "6467b9d9782aef9521a5cde8a9a3e20fc2d267753a53dfd3e9113b0a81a74ea5",
+      "size": 494340
     },
     {
       "file": "provider/cloudflare.txt",
@@ -8510,7 +8510,7 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "provider",
-      "sha256": "bf71968f08e45633bc78a1f7b6a1e4c9365d87c0bfd99d097187eadc301cc167",
+      "sha256": "8b25dd1b2711aae205a5663fad2653aaa9f306cb36dabba2bfef2084737b969c",
       "size": 4691
     },
     {
@@ -8526,7 +8526,7 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "provider",
-      "sha256": "5a211e6e4f2db6b08a67298119c340042eede9a759dddf496b9f5794663d6099",
+      "sha256": "40aaeef5db9d0d2e31ac006acf1070cc0232df2c9c51c087e1b003dc09ce5caf",
       "size": 38937
     },
     {
@@ -10566,7 +10566,7 @@
       "kind": "client_rules",
       "rule_count": 227,
       "scope": "quantumultx",
-      "sha256": "b76fbd1a68b7929b3bd0b3764c8b89328615945fdc68b5a56116b4ccaafc50c2",
+      "sha256": "be70b3e671d479dc626d091cd5d4d14c1a585397e42571e16d631cf0de02e74a",
       "size": 8569
     },
     {
@@ -10590,7 +10590,7 @@
       "kind": "client_rules",
       "rule_count": 12531,
       "scope": "quantumultx",
-      "sha256": "077b5d21e9ecac7d67723149cf3896ad4c4fa24155165a6b17f821d0f4ec4482",
+      "sha256": "eea13d02a4ada707f4d7030dc76722915aa4a9640b1ecd46ade7a768e35de9e9",
       "size": 431903
     },
     {
@@ -13014,7 +13014,7 @@
       "kind": "client_rules",
       "rule_count": 227,
       "scope": "shadowrocket",
-      "sha256": "d18871bc922b8230d5f1012b3ca8f8fb946746d184e087badaa23307ab8f8b9f",
+      "sha256": "a97abb3112e2c7d438276a797bbbf29075290ce682bef30c5ae2055bf563ac90",
       "size": 7207
     },
     {
@@ -13038,7 +13038,7 @@
       "kind": "client_rules",
       "rule_count": 12531,
       "scope": "shadowrocket",
-      "sha256": "d1fd04e61cd4bc0a366e19ff025fd0f7aea8d4b705744691f5c6955cb98bf18e",
+      "sha256": "84cd4b33842abc2d8139a83b12e6bf29eb34a1bd3fa899105d6944b70f80d256",
       "size": 356717
     },
     {
@@ -15462,7 +15462,7 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "b70596c65f56fec49b545432fd0154725312ae0dfb45c42ce2ae5879e1a9272b",
+      "sha256": "29ceab97ca78f705d9b4ca67ecf61ed4de06bf3f069761cbe47d14c3c42472d8",
       "size": 6607
     },
     {
@@ -15486,7 +15486,7 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "93364c1d8811a2eb2c4c7f5f7987d30d0e4f47770712512578b8abf71a9b5f01",
+      "sha256": "05ca95ffa2065d6cbc0c95749df1cccd45f750d883b9c1f4232c1424593c2727",
       "size": 324908
     },
     {
@@ -17910,7 +17910,7 @@
       "kind": "client_rules",
       "rule_count": 227,
       "scope": "surge",
-      "sha256": "d18871bc922b8230d5f1012b3ca8f8fb946746d184e087badaa23307ab8f8b9f",
+      "sha256": "a97abb3112e2c7d438276a797bbbf29075290ce682bef30c5ae2055bf563ac90",
       "size": 7207
     },
     {
@@ -17934,7 +17934,7 @@
       "kind": "client_rules",
       "rule_count": 12531,
       "scope": "surge",
-      "sha256": "d1fd04e61cd4bc0a366e19ff025fd0f7aea8d4b705744691f5c6955cb98bf18e",
+      "sha256": "84cd4b33842abc2d8139a83b12e6bf29eb34a1bd3fa899105d6944b70f80d256",
       "size": 356717
     },
     {
@@ -18346,7 +18346,7 @@
       "size": 71
     }
   ],
-  "generated_at": "2026-12-09T20:56:59.629659+00:00",
+  "generated_at": "2026-12-10T00:43:34.436729+00:00",
   "generated_root": "/home/runner/work/Popular-Rules-Collection/Popular-Rules-Collection/release-candidate/generated",
   "layout_schema": "directory_layout_v2",
   "network_dataset_directories": [
