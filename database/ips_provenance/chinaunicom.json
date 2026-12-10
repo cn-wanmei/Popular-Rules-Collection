@@ -1,8 +1,8 @@
 {
   "maps_to": "chinaunicom",
-  "updated_at": "2026-12-10T00:26:31.320778+00:00",
+  "updated_at": "2026-12-10T10:22:33.985185+00:00",
   "cidr_count": 3935,
-  "existing_lines_before": 3934,
+  "existing_lines_before": 3935,
   "incoming_lines": 1827,
   "contributions": [
     {
@@ -16,7 +16,7 @@
         "branch": "ip-lists"
       },
       "lines_in": 1827,
-      "fetched_at": "2026-12-10T00:26:31.320778+00:00",
+      "fetched_at": "2026-12-10T10:22:33.985185+00:00",
       "notes": ""
     }
   ],
