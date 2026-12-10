@@ -3,9 +3,9 @@
   "kind": "geoip",
   "scope": "geoip",
   "path": "database/geoip/kr.txt",
-  "lines": 6404,
-  "sha256_source": "9064b4fac8e69f0961a18b7a11366d0bd2d540ec896897bbf93f830b34564e5b",
-  "fetched_at": "2026-12-09T06:38:40.962924+00:00",
+  "lines": 5743,
+  "sha256_source": "f3f42a63f0a3328d131a94047110c73317e9af2037a4a06cc857af16573c004b",
+  "fetched_at": "2026-12-10T00:26:31.303739+00:00",
   "source": {
     "owner": "Loyalsoldier",
     "repo": "geoip",
