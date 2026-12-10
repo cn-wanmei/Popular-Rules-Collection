@@ -16,14 +16,14 @@
 | Provider | `kakaotalk` |
 | 规则浏览路径 | `rule/kakaotalk/kakaotalk_aggregate/kakaotalk_aggregate.yaml` |
 | 规则数量（_index） | **15** |
-| SHA-256 | `c79f5e913c9dbf487119041b5107d746ee74043a053ad9e196f7f74a1ef70d98` |
+| SHA-256 | `0bd9bb1e310601b49afff43e86f316cfbe30f35747f72704f48aea2d20edc2c7` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261210T003605242690Z-run` |
-| IR digest | `69871ca2daa7e7244c6fd9d27646be0aed6a0be6cc483f0ee513c8587564cd4e` |
+| Run ID | `20261210T103247900870Z-run` |
+| IR digest | `26e32e171ae9dd631aac577d9eaca14e860838b33559d4e233e66f3b730cb047` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

@@ -16,14 +16,14 @@
 | Provider | `airbnb` |
 | 规则浏览路径 | `rule/airbnb/airbnb_aggregate/airbnb_aggregate.yaml` |
 | 规则数量（_index） | **83** |
-| SHA-256 | `77af7cd53a9346efe51ed55436498dd7cfaf1d83cd070dae662dd89695689d09` |
+| SHA-256 | `811453d86765d54f4c7bd90bd9a07abcb82a12f004815558bbc18ee81dd1e42a` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261210T003605242690Z-run` |
-| IR digest | `69871ca2daa7e7244c6fd9d27646be0aed6a0be6cc483f0ee513c8587564cd4e` |
+| Run ID | `20261210T103247900870Z-run` |
+| IR digest | `26e32e171ae9dd631aac577d9eaca14e860838b33559d4e233e66f3b730cb047` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

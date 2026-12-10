@@ -16,14 +16,14 @@
 | Provider | `tidal` |
 | 规则浏览路径 | `rule/tidal/tidal/tidal.yaml` |
 | 规则数量（_index） | **3** |
-| SHA-256 | `d4e552536e58dcd8df08f6816943d58c58dd271e3735a475fb34ab52a6d7fbec` |
+| SHA-256 | `888ab463edb3d57d472a6054f5db6187b3c36a77e68819d613ceefa4b146f96a` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261210T003605242690Z-run` |
-| IR digest | `69871ca2daa7e7244c6fd9d27646be0aed6a0be6cc483f0ee513c8587564cd4e` |
+| Run ID | `20261210T103247900870Z-run` |
+| IR digest | `26e32e171ae9dd631aac577d9eaca14e860838b33559d4e233e66f3b730cb047` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）
