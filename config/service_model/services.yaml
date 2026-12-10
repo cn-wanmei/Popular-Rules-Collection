@@ -146,7 +146,15 @@ services:
   applebooks: {id: applebooks, provider: apple, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P0-C}
   applemaps: {id: applemaps, provider: apple, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P0-C}
   huawei-cloud: {id: huawei-cloud, provider: huawei, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P1}
+  huawei-iam-api: {id: huawei-iam-api, provider: huawei, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P1}
+  huawei-ecs-api: {id: huawei-ecs-api, provider: huawei, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P1}
+  huawei-evs-api: {id: huawei-evs-api, provider: huawei, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P1}
+  huawei-vpc-api: {id: huawei-vpc-api, provider: huawei, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P1}
+  huawei-ims-api: {id: huawei-ims-api, provider: huawei, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P1}
+  huawei-dns-api: {id: huawei-dns-api, provider: huawei, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P1}
+  huawei-obs-api: {id: huawei-obs-api, provider: huawei, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P1}
   mi-cloud: {id: mi-cloud, provider: xiaomi, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P1}
+  mi-account: {id: mi-account, provider: xiaomi, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P1}
   jd-cloud: {id: jd-cloud, provider: jingdong, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P1}
   kugou: {id: kugou, provider: tencent_music, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P1}
   kuwo: {id: kuwo, provider: tencent_music, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P1}

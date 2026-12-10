@@ -1058,6 +1058,7 @@ services:
     service_type: aggregate
     children:
     - micloud
+    - mi-account
   tencent_music:
     primary_category: china
     display_name: Tencent Music Entertainment

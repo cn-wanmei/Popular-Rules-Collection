@@ -19,7 +19,7 @@ aggregates:
   xai: {id: xai, kind: aggregate, provider: xai, scope: ecosystem, members: [grok, xai-grok], exclude: []}
   stripe: {id: stripe, kind: aggregate, provider: stripe, scope: ecosystem, members: [stripe-dashboard], exclude: []}
   paypal: {id: paypal, kind: aggregate, provider: paypal, scope: ecosystem, members: [paypal-core, venmo, xoom], exclude: []}
-  huawei: {id: huawei, kind: aggregate, provider: huawei, scope: ecosystem, members: [huawei-core, huawei-shared, huawei-cloud, huawei-appgallery], exclude: []}
-  xiaomi: {id: xiaomi, kind: aggregate, provider: xiaomi, scope: ecosystem, members: [mi-cloud], exclude: []}
+  huawei: {id: huawei, kind: aggregate, provider: huawei, scope: ecosystem, members: [huawei-core, huawei-shared, huawei-cloud, huawei-appgallery, huawei-iam-api, huawei-ecs-api, huawei-evs-api, huawei-vpc-api, huawei-ims-api, huawei-dns-api, huawei-obs-api], exclude: []}
+  xiaomi: {id: xiaomi, kind: aggregate, provider: xiaomi, scope: ecosystem, members: [mi-cloud, mi-account], exclude: []}
   jingdong: {id: jingdong, kind: aggregate, provider: jingdong, scope: ecosystem, members: [jd-cloud], exclude: []}
   kuaishou: {id: kuaishou, kind: aggregate, provider: kuaishou, scope: ecosystem, members: [kuaishou, kuaishou-open], exclude: []}
