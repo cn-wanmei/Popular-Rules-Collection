@@ -16,14 +16,14 @@
 | Provider | `meta` |
 | 规则浏览路径 | `rule/meta/facebook/facebook.yaml` |
 | 规则数量（_index） | **576** |
-| SHA-256 | `a52f24df88f1b61b136b5bba2423e4a0968dc8de0b5a5d80f10824f52da250e8` |
+| SHA-256 | `5a4e23f2bf1c4bc54b788db0a3b0832202753ec2ce9308bd2cf1a5e90944188d` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261209T205036005938Z-run` |
-| IR digest | `d701d51c642f0d354eb3ad55cf23ce70efb6421937bf77995a3c1dd84984c6f7` |
+| Run ID | `20261210T003605242690Z-run` |
+| IR digest | `69871ca2daa7e7244c6fd9d27646be0aed6a0be6cc483f0ee513c8587564cd4e` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

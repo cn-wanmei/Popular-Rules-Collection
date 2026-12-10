@@ -16,14 +16,14 @@
 | Provider | `zhihu` |
 | 规则浏览路径 | `rule/zhihu/zhihu/zhihu.yaml` |
 | 规则数量（_index） | **7** |
-| SHA-256 | `15e19e4dae99523cd6a9a2233224118e803d22b420d32c3d5d6f6e181e553708` |
+| SHA-256 | `09b27d300296806d0f1f25e8ef16aec30605f1c46612c05eefd90de08eb0fa02` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261209T205036005938Z-run` |
-| IR digest | `d701d51c642f0d354eb3ad55cf23ce70efb6421937bf77995a3c1dd84984c6f7` |
+| Run ID | `20261210T003605242690Z-run` |
+| IR digest | `69871ca2daa7e7244c6fd9d27646be0aed6a0be6cc483f0ee513c8587564cd4e` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

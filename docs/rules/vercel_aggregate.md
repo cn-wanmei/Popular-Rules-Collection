@@ -16,14 +16,14 @@
 | Provider | `vercel` |
 | 规则浏览路径 | `rule/vercel/vercel_aggregate/vercel_aggregate.yaml` |
 | 规则数量（_index） | **27** |
-| SHA-256 | `6abd9e9e1ca7cd1e2dfdc8ea52f08655f3c2b620e724566da00cb486ba5fd867` |
+| SHA-256 | `80e2299372da15c0d643f5856b06faa117904666cbd0f0125af4be1c7a52fece` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261209T205036005938Z-run` |
-| IR digest | `d701d51c642f0d354eb3ad55cf23ce70efb6421937bf77995a3c1dd84984c6f7` |
+| Run ID | `20261210T003605242690Z-run` |
+| IR digest | `69871ca2daa7e7244c6fd9d27646be0aed6a0be6cc483f0ee513c8587564cd4e` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

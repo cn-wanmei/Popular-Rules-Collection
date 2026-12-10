@@ -16,14 +16,14 @@
 | Provider | `bbc` |
 | 规则浏览路径 | `rule/bbc/bbc/bbc.yaml` |
 | 规则数量（_index） | **34** |
-| SHA-256 | `3f4ae1246876633aa6818ecb6ffbd74230ee65f7cabc32d2d5d121c26dd31486` |
+| SHA-256 | `0ae22e1dbada77b218bc631991c6afcec16c593a95b90ac9f5647a5f5148878b` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261209T205036005938Z-run` |
-| IR digest | `d701d51c642f0d354eb3ad55cf23ce70efb6421937bf77995a3c1dd84984c6f7` |
+| Run ID | `20261210T003605242690Z-run` |
+| IR digest | `69871ca2daa7e7244c6fd9d27646be0aed6a0be6cc483f0ee513c8587564cd4e` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）
