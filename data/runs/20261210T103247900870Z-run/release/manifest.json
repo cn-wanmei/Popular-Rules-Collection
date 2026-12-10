@@ -1,0 +1,26 @@
+{
+  "schema": "release_manifest_v3",
+  "release_id": "20261210T103247900870Z-run",
+  "run_id": "20261210T103247900870Z-run",
+  "snapshot_id": "snap-20261210T103247902331Z",
+  "release_state": "RC_READY",
+  "generated_at": "2026-12-10T10:35:01.813837+00:00",
+  "canonical_digest": "d58edca437ced71b1e098b618546b8391beb71cf214917a4e013d1364d0776c6",
+  "ir_digest": "239563632ee91a2eab6665c5045d95635b21554eeea71fb0818873a02f534208",
+  "golden_digest": "ce45a7f7bdca439c7cf3abf7fe54d3ee32542f7662cb83d3bb84bc00c3f8a37a",
+  "diff_digest": "253b74f3cf1ddb413f345a8139f390da8f9fbb8ac1433e1f698e98c83cb2a9d7",
+  "quality_digest": "81d2a62a426faacd231ac2790227157e6de13417e25e5b40f3d156fac9d06474",
+  "metrics_digest": "4ae269c43fadf69158e53d593bf032709b65ce0d792bd69fc13e99c6d5e98e6a",
+  "baseline_evidence_digest": "1d7f9364e40fc5a675d3392ad3aaceab5b0b2c10af28cc1df5d4eaeda71919ca",
+  "rule_digest": "721413fb5309a9e66bfba9ea863e370523297119c6e7a908a116edff5fc34e28",
+  "client_digests": {
+    "egern": "cd039606723fc9f7506c79163ba844cc652f960e09de9cb3ea8beda765310d40",
+    "loon": "3ff4b6323eca8f41183f2ccca71ea2e7094bef2056cda25c4b92f50076e7ccc7",
+    "mihomo": "0cd8067b99d31388a2858ccd515992604e1ea486d7fc902f7e73c3903d2ccdf6",
+    "quantumultx": "72338e60fab03393935b768c45a8f34fcda728ab16c9fc75879ceb30cff92d75",
+    "shadowrocket": "3ff4b6323eca8f41183f2ccca71ea2e7094bef2056cda25c4b92f50076e7ccc7",
+    "singbox": "4a6add8b197ac91e64310392bfb4f18fb0f6fc15cb7ffc603f893e43043c4bc5",
+    "surge": "3ff4b6323eca8f41183f2ccca71ea2e7094bef2056cda25c4b92f50076e7ccc7"
+  },
+  "v2_runtime_dependency": 0
+}

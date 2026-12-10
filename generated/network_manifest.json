@@ -383,13 +383,13 @@
       "source": "database/provider/cloudflare6.txt"
     },
     {
-      "bytes": 397650,
+      "bytes": 397693,
       "file": "provider/aws.txt",
       "id": "provider-aws",
       "kind": "provider",
-      "lines": 11770,
+      "lines": 11771,
       "scope": "provider",
-      "sha256": "c3e4cd8c5bf548774a57c9023794c321b5ebb329b7b7102cd31cfd9ad8857958",
+      "sha256": "b7f1dc404a694bc18d8e55181200319a98e6a0804e247fd175a43d0811758b9f",
       "source": "database/provider/aws.txt"
     },
     {
@@ -399,7 +399,7 @@
       "kind": "provider",
       "lines": 1219,
       "scope": "provider",
-      "sha256": "40aaeef5db9d0d2e31ac006acf1070cc0232df2c9c51c087e1b003dc09ce5caf",
+      "sha256": "ba4680fedc7a685ed135b14f8c26e61ffd9b1399d9d503e2aec6ce068341d129",
       "source": "database/provider/googlecloud.txt"
     },
     {
@@ -409,7 +409,7 @@
       "kind": "provider",
       "lines": 155,
       "scope": "provider",
-      "sha256": "8b25dd1b2711aae205a5663fad2653aaa9f306cb36dabba2bfef2084737b969c",
+      "sha256": "f281d21ff00901c328a7d91ed1b59085d3564b4a8530784600ed2a5390e1542a",
       "source": "database/provider/goog.txt"
     },
     {
@@ -803,7 +803,7 @@
       "source": "database/ips/zhihu.txt"
     }
   ],
-  "generated_at": "2026-12-10T00:43:34.397023+00:00",
+  "generated_at": "2026-12-10T10:40:58.534151+00:00",
   "missing_optional": [],
   "runtime_contract": "network_dataset_distribution_v2",
   "schema": "network_publication_v2",
@@ -815,5 +815,5 @@
     "provider_cidrs_are_not_service_ownership": true,
     "service_rules": "generated/<client>/..."
   },
-  "source_commit": "24c3f33abe0790034a2337d068f7f6eb7804d8a1"
+  "source_commit": "637871eeaef6b430a9284d5b4e8bdaa5be878681"
 }
