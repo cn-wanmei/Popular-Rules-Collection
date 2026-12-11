@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any
 
 from src.engine import __version__
-from src.engine.canonical.store import load_memberships, load_rules
+from src.engine.canonical.store import load_membership_ownership, load_memberships, load_rules
 from src.engine.decision.engine import decide_batch
 from src.engine.hierarchy.resolver import load_hierarchy
 from src.engine.ir.contract import CONTRACT_VERSION, ir_digest, validate_ir
@@ -22,6 +22,7 @@ def build_ir(canonical_dir: Path, hierarchy_dir: Path, out_dir: Path) -> dict[st
 
     source_rules = list(load_rules(canonical_dir).values())
     memberships = load_memberships(canonical_dir)
+    membership_ownership = load_membership_ownership(canonical_dir)
     rules, semantic_intent = apply_semantic_intent(source_rules, memberships)
     hier = load_hierarchy(hierarchy_dir)
     decisions = decide_batch(rules, memberships)
@@ -61,6 +62,10 @@ def build_ir(canonical_dir: Path, hierarchy_dir: Path, out_dir: Path) -> dict[st
             "aggregates": aggregate_views,
         },
         "memberships": service_rules,
+        # Optional additive extension: ownership evidence belongs to the
+        # service↔rule membership edge, not only to the globally de-duplicated
+        # Rule record. Existing consumers of memberships keep the same shape.
+        "membership_ownership": membership_ownership,
         "rules": [
             {
                 "id": r["id"],
@@ -81,6 +86,11 @@ def build_ir(canonical_dir: Path, hierarchy_dir: Path, out_dir: Path) -> dict[st
             "aggregates": len(entities["aggregates"]),
             "decisions": len(decisions),
             "semantic_intent_applied": semantic_intent["applied_count"],
+            "membership_ownership_records": sum(
+                len(records)
+                for rule_map in membership_ownership.values()
+                for records in rule_map.values()
+            ),
         },
     }
     validate_ir(ir)
