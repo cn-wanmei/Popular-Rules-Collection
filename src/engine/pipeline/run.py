@@ -112,7 +112,7 @@ def run_pipeline(sources_root: Path, data_root: Path, *, run_id: str | None = No
         ownership_path = run_dir / "ingest" / "service-ownership-policy.json"
         ownership_path.parent.mkdir(parents=True, exist_ok=True)
         ownership_path.write_text(
-            json.dumps(ownership_report, indent=2, ensure_ascii=False) + "\\n",
+            json.dumps(ownership_report, indent=2, ensure_ascii=False) + "\n",
             encoding="utf-8",
         )
         return {
