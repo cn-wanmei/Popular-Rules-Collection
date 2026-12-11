@@ -59,18 +59,19 @@ verified_priority_wave:
   stripe-dashboard: {exact: [dashboard.stripe.com], source: "https://dashboard.stripe.com/"}
   venmo: {exact: [venmo.com], source: "https://venmo.com/"}
 
-# Ownership policy: broad multi-tenant namespaces are not exclusive service
-# membership. The immutable upstream snapshots are retained; filtering applies
-# only to suffix rules in the named service's canonical membership.
+# Shared infrastructure is retained in routing membership, but is not
+# accepted as an exclusive first-party service identity during P0 overlap audit.
+# Matching is exact at the namespace root: more-specific AWS suffixes remain owned.
 service_ownership:
   aws:
-    excluded_shared_suffixes:
+    shared_suffixes:
       - suffix: amazonaws.com
         classification: generic-cloud
         reason: >-
-          amazonaws.com is a multi-tenant AWS resource namespace. Customer
-          buckets and service-specific tenant hosts are not AWS first-party
-          service identity and must remain owned by their evidenced service.
+          The root amazonaws.com suffix covers multi-tenant AWS customer
+          resources. Preserve it for routing coverage, but do not use the root
+          namespace as proof that a tenant hostname belongs to an AWS
+          first-party product. Exact child-service suffixes remain eligible.
         evidence:
           run_id: 20261211T132812351071Z-run
           aws_snapshot: backup/2026-12-11/sources/metacubex/geosite_aws.list
@@ -88,7 +89,7 @@ service_ownership:
         classification: shared-high-confidence
         reason: >-
           The namespace contains tenant-assigned accelerator hostnames; the
-          observed Netlify hosts are not AWS product endpoints.
+          observed Netlify hosts are not AWS first-party product endpoints.
         evidence:
           run_id: 20261211T132812351071Z-run
           aws_snapshot: backup/2026-12-11/sources/metacubex/geosite_aws.list
@@ -102,7 +103,8 @@ service_ownership:
         classification: cdn-shared
         reason: >-
           CloudFront is a shared CDN namespace. A tenant hostname is not AWS
-          first-party service identity and must remain with its evidenced app.
+          first-party service identity and must remain attributable to its
+          evidenced application service.
         evidence:
           run_id: 20261211T132812351071Z-run
           aws_snapshot: backup/2026-12-11/sources/metacubex/geosite_aws.list
