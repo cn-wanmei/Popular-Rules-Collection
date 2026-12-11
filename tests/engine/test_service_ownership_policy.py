@@ -105,3 +105,132 @@ def test_v3_source_ingest_preserves_shared_suffix_rules_and_audits_them(tmp_path
     shared_record = next(row for row in aws_records if row["value"] == "amazonaws.com")
     assert shared_record["provenance"]["ownership"]["exclusive"] is False
     assert result["stats"]["shared_namespace_rule_count"] == 3
+
+
+
+def test_canonical_membership_ownership_survives_global_rule_deduplication(tmp_path: Path):
+    ownership = {
+        "scope": "shared_infrastructure",
+        "exclusive": False,
+        "namespace": "amazonaws.com",
+        "classification": "generic-cloud",
+        "reason": "multi-tenant customer namespace",
+        "evidence": {"run_id": "synthetic-membership-test"},
+    }
+    records = [
+        {
+            "service": "amazon",
+            "type": "domain_suffix",
+            "value": "amazonaws.com",
+            "provenance": {"source": "amazon-product-source"},
+        },
+        {
+            "service": "aws",
+            "type": "domain_suffix",
+            "value": "amazonaws.com",
+            "provenance": {"ownership": ownership},
+        },
+    ]
+    out_dir = tmp_path / "canonical"
+    build_canonical({"records": records, "snapshot_id": "membership-test"}, out_dir)
+
+    rid, rule = next(iter(load_rules(out_dir).items()))
+    assert rule["provenance"] == {"source": "amazon-product-source"}
+
+    from src.engine.canonical.store import load_membership_ownership
+
+    ownership_by_membership = load_membership_ownership(out_dir)
+    assert "amazon" not in ownership_by_membership
+    assert ownership_by_membership["aws"][rid] == [ownership]
+
+
+def test_semantic_ir_preserves_membership_ownership_without_changing_membership_shape(
+    tmp_path: Path, monkeypatch,
+):
+    import json
+
+    from src.engine.ir import builder as ir_builder
+
+    ownership = {
+        "scope": "shared_infrastructure",
+        "exclusive": False,
+        "namespace": "cloudfront.net",
+        "classification": "cdn-shared",
+        "reason": "shared CDN tenant namespace",
+        "evidence": {"run_id": "synthetic-ir-membership-test"},
+    }
+    canonical_dir = tmp_path / "canonical"
+    build_canonical(
+        {
+            "snapshot_id": "ir-membership-test",
+            "records": [
+                {
+                    "service": "amazon",
+                    "type": "domain_suffix",
+                    "value": "cloudfront.net",
+                    "provenance": {"source": "amazon-product-source"},
+                },
+                {
+                    "service": "aws",
+                    "type": "domain_suffix",
+                    "value": "cloudfront.net",
+                    "provenance": {"ownership": ownership},
+                },
+            ],
+        },
+        canonical_dir,
+    )
+
+    monkeypatch.setattr(
+        ir_builder,
+        "load_hierarchy",
+        lambda _path: {
+            "services": {"amazon": {}, "aws": {}},
+            "groups": {},
+            "aggregates": {},
+            "categories": {},
+        },
+    )
+    monkeypatch.setattr(
+        ir_builder,
+        "apply_semantic_intent",
+        lambda rules, memberships: (rules, {"applied_count": 0}),
+    )
+
+    ir_dir = tmp_path / "ir"
+    manifest = ir_builder.build_ir(canonical_dir, tmp_path / "hierarchy", ir_dir)
+    ir = json.loads((ir_dir / "ir.json").read_text(encoding="utf-8"))
+
+    rule_id = next(iter(ir["memberships"]["aws"]))
+    assert ir["memberships"]["amazon"] == [rule_id]
+    assert ir["memberships"]["aws"] == [rule_id]
+    assert ir["membership_ownership"]["aws"][rule_id] == [ownership]
+    assert "amazon" not in ir["membership_ownership"]
+    assert ir["stats"]["membership_ownership_records"] == 1
+    assert manifest["stats"]["membership_ownership_records"] == 1
+
+
+def test_semantic_ir_contract_rejects_ownership_for_non_member_rule():
+    import pytest
+
+    from src.engine.ir.contract import IRContractError, validate_ir
+
+    invalid = {
+        "schema": "semantic_ir_v2",
+        "generated_at": "2026-12-12T00:00:00Z",
+        "engine_version": "test",
+        "v2_runtime_dependency": 0,
+        "entities": {"services": ["aws"], "groups": [], "aggregates": []},
+        "views": {},
+        "memberships": {"aws": ["rule-a"]},
+        "membership_ownership": {"aws": {"rule-not-a-member": [{"exclusive": False}]}},
+        "rules": [{
+            "id": "rule-a", "type": "domain_suffix", "value": "example.com",
+            "identity_key": "domain_suffix|example.com", "classification": {},
+            "provenance": {},
+        }],
+        "decisions": [],
+        "stats": {},
+    }
+    with pytest.raises(IRContractError, match="non-member rule"):
+        validate_ir(invalid)
