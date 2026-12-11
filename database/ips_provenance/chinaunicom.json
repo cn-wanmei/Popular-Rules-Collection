@@ -1,9 +1,9 @@
 {
   "maps_to": "chinaunicom",
-  "updated_at": "2026-12-10T10:22:33.985185+00:00",
-  "cidr_count": 3935,
+  "updated_at": "2026-12-11T11:34:43.003886+00:00",
+  "cidr_count": 3938,
   "existing_lines_before": 3935,
-  "incoming_lines": 1827,
+  "incoming_lines": 1838,
   "contributions": [
     {
       "source_id": "china-operator-unicom",
@@ -15,8 +15,8 @@
         "repo": "china-operator-ip",
         "branch": "ip-lists"
       },
-      "lines_in": 1827,
-      "fetched_at": "2026-12-10T10:22:33.985185+00:00",
+      "lines_in": 1838,
+      "fetched_at": "2026-12-11T11:34:43.003886+00:00",
       "notes": ""
     }
   ],
