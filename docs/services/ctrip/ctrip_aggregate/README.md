@@ -16,14 +16,14 @@
 | Provider | `ctrip` |
 | 规则浏览路径 | `rule/ctrip/ctrip_aggregate/ctrip_aggregate.yaml` |
 | 规则数量（_index） | **29** |
-| SHA-256 | `c2b2fc4d60261073807d37d1983d338d847aea31cc32faee0a66ac9dd9eb81dd` |
+| SHA-256 | `18d17623f7d3f0a45425aae5b7fc32099c64448913de53a5fcab13499391bb0f` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261211T114527376954Z-run` |
-| IR digest | `5f938ca0b5d3d98ae84f9e8f0588432bb5d4e1c635d21789e1bcd673f638002f` |
+| Run ID | `20261211T132812351071Z-run` |
+| IR digest | `c20672f82546562bf2570b9bb116afa31f0db5ce5a57c704fbf1837186c2d6dc` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

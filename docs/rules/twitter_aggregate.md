@@ -16,14 +16,14 @@
 | Provider | `twitter` |
 | 规则浏览路径 | `rule/twitter/twitter_aggregate/twitter_aggregate.yaml` |
 | 规则数量（_index） | **34** |
-| SHA-256 | `09b434986e1dacaa996e62b05f9bc97e2758f1ed1ebac939386b0d16e2af987c` |
+| SHA-256 | `f1fd0bc4a096084aa2e3e1b740c10701c6ae8eb60938a2a04f297bcb3e21f61b` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261211T114527376954Z-run` |
-| IR digest | `5f938ca0b5d3d98ae84f9e8f0588432bb5d4e1c635d21789e1bcd673f638002f` |
+| Run ID | `20261211T132812351071Z-run` |
+| IR digest | `c20672f82546562bf2570b9bb116afa31f0db5ce5a57c704fbf1837186c2d6dc` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

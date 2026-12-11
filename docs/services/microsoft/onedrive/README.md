@@ -16,14 +16,14 @@
 | Provider | `microsoft` |
 | 规则浏览路径 | `rule/microsoft/onedrive/onedrive.yaml` |
 | 规则数量（_index） | **13** |
-| SHA-256 | `dff71624d63aa6c14497157e22c7d01bc5045c923171ee1ec93f674322cfbf72` |
+| SHA-256 | `7bfe59ee9525e575b14338fd09d667c5cc38c2d6b4330ee7ae0831a8d1d1ce2a` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261211T114527376954Z-run` |
-| IR digest | `5f938ca0b5d3d98ae84f9e8f0588432bb5d4e1c635d21789e1bcd673f638002f` |
+| Run ID | `20261211T132812351071Z-run` |
+| IR digest | `c20672f82546562bf2570b9bb116afa31f0db5ce5a57c704fbf1837186c2d6dc` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

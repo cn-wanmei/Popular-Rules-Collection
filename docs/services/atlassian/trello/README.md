@@ -16,14 +16,14 @@
 | Provider | `atlassian` |
 | 规则浏览路径 | `rule/atlassian/trello/trello.yaml` |
 | 规则数量（_index） | **2** |
-| SHA-256 | `1420db548b9798d128f69b9f482563189391ae35ccea3551d72e9287eaace6e9` |
+| SHA-256 | `77fda6f8c4699da933e4c8d7c673d73b9a9df9e0a62f09df1c4b84e22cf63c0e` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261211T114527376954Z-run` |
-| IR digest | `5f938ca0b5d3d98ae84f9e8f0588432bb5d4e1c635d21789e1bcd673f638002f` |
+| Run ID | `20261211T132812351071Z-run` |
+| IR digest | `c20672f82546562bf2570b9bb116afa31f0db5ce5a57c704fbf1837186c2d6dc` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）
