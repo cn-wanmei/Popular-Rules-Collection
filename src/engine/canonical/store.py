@@ -35,7 +35,7 @@ def build_canonical(
 
     seen: set[str] = set()
     rules: list[Rule] = []
-    memberships: list[dict[str, str]] = []
+    memberships: list[dict[str, Any]] = []
     errors: list[dict[str, Any]] = list(ingest_result.get("errors") or [])
 
     for rec in ingest_result.get("records") or []:
@@ -65,11 +65,20 @@ def build_canonical(
                 )
                 rules.append(rule)
             if sid:
-                memberships.append({
+                membership = {
                     "rule_id": rid,
                     "entity": str(sid),
                     "relation": "member",
-                })
+                }
+                provenance = rec.get("provenance") or {}
+                ownership = provenance.get("ownership") if isinstance(provenance, dict) else None
+                if isinstance(ownership, dict) and ownership:
+                    # Ownership is membership-scoped: a shared global rule can
+                    # belong to multiple services with different ownership claims.
+                    # Keep it on the edge so global rule de-duplication cannot
+                    # discard the service-specific evidence.
+                    membership["ownership"] = ownership
+                memberships.append(membership)
         except Exception as e:
             errors.append({
                 "stage": "canonical",
@@ -140,3 +149,39 @@ def load_memberships(out_dir: Path) -> dict[str, list[str]]:
             m = json.loads(line)
             out.setdefault(m["entity"], []).append(m["rule_id"])
     return out
+
+
+def load_membership_ownership(out_dir: Path) -> dict[str, dict[str, list[dict[str, Any]]]]:
+    """Return service → rule ID → ownership evidence records.
+
+    Older Canonical snapshots without membership-level ownership metadata are
+    compatible and return an empty mapping. Duplicate identical records are
+    collapsed deterministically, while distinct evidence records are retained.
+    """
+    path = Path(out_dir) / "memberships.jsonl"
+    collected: dict[str, dict[str, list[dict[str, Any]]]] = {}
+    if not path.exists():
+        return collected
+
+    with path.open(encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line:
+                continue
+            row = json.loads(line)
+            ownership = row.get("ownership")
+            entity = str(row.get("entity") or "")
+            rule_id = str(row.get("rule_id") or "")
+            if not entity or not rule_id or not isinstance(ownership, dict) or not ownership:
+                continue
+            records = collected.setdefault(entity, {}).setdefault(rule_id, [])
+            if ownership not in records:
+                records.append(ownership)
+
+    return {
+        entity: {
+            rule_id: records
+            for rule_id, records in sorted(rule_map.items())
+        }
+        for entity, rule_map in sorted(collected.items())
+    }

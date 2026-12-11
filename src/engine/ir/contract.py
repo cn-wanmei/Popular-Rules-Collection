@@ -50,6 +50,25 @@ def validate_ir(ir: dict[str, Any], *, allow_legacy_aliases: bool = True) -> Non
             raise IRContractError(f"entities.{name} must be a string list")
     if not allow_legacy_aliases and ("entity" in ir or "view" in ir):
         raise IRContractError("legacy IR aliases are forbidden")
+    # Membership ownership is an additive Semantic IR extension. It must only
+    # annotate memberships that exist in the unchanged service → rule-ID map.
+    if "membership_ownership" in ir:
+        membership_ownership = ir["membership_ownership"]
+        if not isinstance(membership_ownership, dict):
+            raise IRContractError("membership_ownership must be an object")
+        memberships = ir["memberships"]
+        for entity, rule_map in membership_ownership.items():
+            if entity not in memberships or not isinstance(rule_map, dict):
+                raise IRContractError(f"invalid membership_ownership entity: {entity!r}")
+            for rule_id, records in rule_map.items():
+                if rule_id not in memberships[entity]:
+                    raise IRContractError(
+                        f"membership ownership references a non-member rule: {entity}:{rule_id}"
+                    )
+                if not isinstance(records, list) or not all(isinstance(row, dict) for row in records):
+                    raise IRContractError(
+                        f"membership ownership records must be object arrays: {entity}:{rule_id}"
+                    )
     for index, rule in enumerate(ir["rules"]):
         if not isinstance(rule, dict):
             raise IRContractError(f"rules[{index}] must be an object")

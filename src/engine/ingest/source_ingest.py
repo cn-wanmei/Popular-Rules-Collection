@@ -10,6 +10,7 @@ import yaml
 
 from src.engine.cas.store import read_bytes
 from src.engine.ingest.rule_parser import iter_rule_records
+from src.engine.service_semantics.ownership import apply_service_domain_policy
 
 LARGE_SERVICES = {"adblock", "proxy", "china", "gfw"}
 
@@ -130,5 +131,21 @@ def ingest_snapshot(snapshot_dir: Path, *, skip_large: bool = False) -> dict[str
     structured_count = _ingest_structured_services(sources_root, records, errors, skip_large=skip_large)
     collected_count = _ingest_collected_snapshot(snapshot_dir, records, errors, skip_large=skip_large)
     if not records: raise IngestError("Snapshot contains no recognizable rule records")
-    return {"snapshot_id": manifest.get("snapshot_id") or snapshot_dir.name, "ingested_at": datetime.now(timezone.utc).isoformat(), "manifest": manifest, "records": records, "errors": errors,
-        "stats": {"records": len(records), "errors": len(errors), "structured_service_records": structured_count, "collected_raw_records": collected_count}}
+    records, ownership_policy = apply_service_domain_policy(records)
+    if not records:
+        raise IngestError("Service ownership policy excluded all recognized rule records")
+    return {
+        "snapshot_id": manifest.get("snapshot_id") or snapshot_dir.name,
+        "ingested_at": datetime.now(timezone.utc).isoformat(),
+        "manifest": manifest,
+        "records": records,
+        "errors": errors,
+        "service_ownership_policy": ownership_policy,
+        "stats": {
+            "records": len(records),
+            "errors": len(errors),
+            "structured_service_records": structured_count,
+            "collected_raw_records": collected_count,
+            "shared_namespace_rule_count": ownership_policy["shared_namespace_rule_count"],
+        },
+    }
