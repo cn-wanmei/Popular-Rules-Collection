@@ -119,7 +119,7 @@ def run_pipeline(sources_root: Path, data_root: Path, *, run_id: str | None = No
             "status": "ok",
             "records": result["stats"]["records"],
             "errors": result["stats"]["errors"],
-            "service_ownership_excluded_records": ownership_report.get("excluded_count", 0),
+            "shared_namespace_rule_count": ownership_report.get("shared_namespace_rule_count", 0),
             "service_ownership_report": ownership_path.relative_to(run_dir).as_posix(),
         }
 
