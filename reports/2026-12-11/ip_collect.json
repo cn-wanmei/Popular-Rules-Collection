@@ -5,7 +5,7 @@
   "targets": {
     "china": {
       "maps_to": "china",
-      "updated_at": "2026-12-11T21:31:44.688544+00:00",
+      "updated_at": "2026-12-11T23:47:05.336416+00:00",
       "cidr_count": 10070,
       "existing_lines_before": 10070,
       "incoming_lines": 9571,
@@ -21,7 +21,7 @@
             "branch": "release"
           },
           "lines_in": 5431,
-          "fetched_at": "2026-12-11T21:31:44.688544+00:00",
+          "fetched_at": "2026-12-11T23:47:05.336416+00:00",
           "notes": "Country CN prefixes only. Never attribute to a product service."
         },
         {
@@ -35,7 +35,7 @@
             "branch": "ip-lists"
           },
           "lines_in": 4140,
-          "fetched_at": "2026-12-11T21:31:44.688544+00:00",
+          "fetched_at": "2026-12-11T23:47:05.336416+00:00",
           "notes": "Alternate CN aggregate; merged + containment-deduped into china."
         }
       ],
@@ -43,7 +43,7 @@
     },
     "chinaunicom": {
       "maps_to": "chinaunicom",
-      "updated_at": "2026-12-11T21:31:44.688544+00:00",
+      "updated_at": "2026-12-11T23:47:05.336416+00:00",
       "cidr_count": 3938,
       "existing_lines_before": 3938,
       "incoming_lines": 1836,
@@ -59,7 +59,7 @@
             "branch": "ip-lists"
           },
           "lines_in": 1836,
-          "fetched_at": "2026-12-11T21:31:44.688544+00:00",
+          "fetched_at": "2026-12-11T23:47:05.336416+00:00",
           "notes": ""
         }
       ],
