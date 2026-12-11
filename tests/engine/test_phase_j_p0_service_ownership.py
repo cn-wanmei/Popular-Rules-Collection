@@ -30,6 +30,31 @@ def test_p0_audit_separates_shared_roots_from_aws_exclusive_membership():
     }
 
 
+def test_p0_aws_exclusive_rules_do_not_capture_any_shared_tenant_probe():
+    aws_source = (
+        "+.amazonaws.com\n"
+        "+.awsglobalaccelerator.com\n"
+        "+.cloudfront.net\n"
+        "+.sts.amazonaws.com\n"
+        "+.ec2.amazonaws.com\n"
+        "+.aws.amazon.com\n"
+    )
+    aws_rules, audit = canonical_service_rules("aws", aws_source, POLICY)
+    assert audit["ownership_excluded_rule_count"] == 3
+
+    tenant_probes = [
+        "acd89244c803f7181.awsglobalaccelerator.com",
+        "afa7f374f51cc8991.awsglobalaccelerator.com",
+        "d33wubrfki0l68.cloudfront.net",
+        "affinity-beta.s3.amazonaws.com",
+        "affinity-lessons.s3.amazonaws.com",
+        "impala-media-production.s3.amazonaws.com",
+        "d1unuk07s6td74.cloudfront.net",
+    ]
+    for host in tenant_probes:
+        assert not any(rule_matches(rule, host) for rule in aws_rules), host
+
+
 def test_p0_tenant_probes_remain_in_their_own_exclusive_service_memberships():
     tenant_sources = {
         "netlify": "d33wubrfki0l68.cloudfront.net\n",
