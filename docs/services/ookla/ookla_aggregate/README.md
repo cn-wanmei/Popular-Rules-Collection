@@ -14,14 +14,14 @@
 | Provider | `ookla` |
 | 规则浏览路径 | `rule/ookla/ookla_aggregate/ookla_aggregate.yaml` |
 | 规则数量（_index） | **8** |
-| SHA-256 | `d2a3dd93ca3ded59029e8ba153b2f504ad888edfb03a3cfa36fa402b4c99f726` |
+| SHA-256 | `ed80c0079682f09df7f9fc720ad1bbb49c355a17efb2408442a6bd5c48a9047c` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261210T103247900870Z-run` |
-| IR digest | `26e32e171ae9dd631aac577d9eaca14e860838b33559d4e233e66f3b730cb047` |
+| Run ID | `20261211T114527376954Z-run` |
+| IR digest | `5f938ca0b5d3d98ae84f9e8f0588432bb5d4e1c635d21789e1bcd673f638002f` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

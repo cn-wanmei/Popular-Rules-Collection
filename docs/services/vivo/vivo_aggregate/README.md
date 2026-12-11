@@ -16,14 +16,14 @@
 | Provider | `vivo` |
 | 规则浏览路径 | `rule/vivo/vivo_aggregate/vivo_aggregate.yaml` |
 | 规则数量（_index） | **14** |
-| SHA-256 | `b72fe79f258c41f3d62343cfe581ae5c8cba0e1a7584f02e574ae4945cc10150` |
+| SHA-256 | `c657ec23a269058117a52e54684a23ea241b0ece32bbdd9aec284bfda91e5e2d` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261210T103247900870Z-run` |
-| IR digest | `26e32e171ae9dd631aac577d9eaca14e860838b33559d4e233e66f3b730cb047` |
+| Run ID | `20261211T114527376954Z-run` |
+| IR digest | `5f938ca0b5d3d98ae84f9e8f0588432bb5d4e1c635d21789e1bcd673f638002f` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

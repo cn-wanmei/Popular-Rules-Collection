@@ -16,14 +16,14 @@
 | Provider | `apple` |
 | 规则浏览路径 | `rule/apple/icloud/icloud.yaml` |
 | 规则数量（_index） | **58** |
-| SHA-256 | `50934a73ee26b4f6179a3cfb675c14c35fab1139c2ce889f8f0e58fe34b3d04a` |
+| SHA-256 | `c5994febdf0c064aeb2e24e48d2a8590ee82446a5b78daf0e07cf2e8f4906e9c` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261210T103247900870Z-run` |
-| IR digest | `26e32e171ae9dd631aac577d9eaca14e860838b33559d4e233e66f3b730cb047` |
+| Run ID | `20261211T114527376954Z-run` |
+| IR digest | `5f938ca0b5d3d98ae84f9e8f0588432bb5d4e1c635d21789e1bcd673f638002f` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）
