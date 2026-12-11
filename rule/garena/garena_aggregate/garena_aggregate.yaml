@@ -4,9 +4,9 @@ entity: provider_aggregate
 id: garena_aggregate
 display_name: Garena
 generated_from:
-  run_id: 20261211T114527376954Z-run
+  run_id: 20261211T132812351071Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: 5f938ca0b5d3d98ae84f9e8f0588432bb5d4e1c635d21789e1bcd673f638002f
+  ir_digest: c20672f82546562bf2570b9bb116afa31f0db5ce5a57c704fbf1837186c2d6dc
 stats:
   total: 15
   by_type:

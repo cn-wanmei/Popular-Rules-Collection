@@ -1,0 +1,69 @@
+schema: human_rule_distribution_v1
+version: 1
+entity: provider_aggregate
+id: cloudflare
+display_name: Cloudflare
+generated_from:
+  run_id: 20261211T132812351071Z-run
+  ir_schema: semantic_ir_v2
+  ir_digest: c20672f82546562bf2570b9bb116afa31f0db5ce5a57c704fbf1837186c2d6dc
+stats:
+  total: 18
+  by_type:
+    DOMAIN_SUFFIX: 18
+rules:
+- id: e5e38f29e7dde7cf005193803287717b44d5f831e1bbe2de35e9e4c5466902b2
+  type: DOMAIN_SUFFIX
+  value: api.cloudflare.com
+- id: ff6e4b21c3bdf8606002a154ecf8d9ea42e3270676d20b1a9023aa1ad1b5d3e6
+  type: DOMAIN_SUFFIX
+  value: blocked.teams.cloudflare.com
+- id: c2dd2d3ffed6bc4f8a2d042daedede22331357a5faa0d731688ce250c96c0b81
+  type: DOMAIN_SUFFIX
+  value: cloudflare-gateway.com
+- id: b70526cc75fb87245ccc042679034c04817a570d328a23ff1a599738f786a862
+  type: DOMAIN_SUFFIX
+  value: cloudflareaccess.com
+- id: c0f4f9e0db5b3db6f910a72fc4c7ad77b348d90b7c46772d2fcaf333c7388890
+  type: DOMAIN_SUFFIX
+  value: cloudflareclient.com
+- id: 35b0a5e7dd66e1b76654a88f17cdeb114360681d66cd4ec029f5dac47320e041
+  type: DOMAIN_SUFFIX
+  value: cloudflarecp.com
+- id: 7614be7ed5e2ed1c926b21eba9c3a3b8b34bada4a428d03ba95965d4aecdf394
+  type: DOMAIN_SUFFIX
+  value: cloudflareok.com
+- id: 9dcd7f80200c890d1a3f60bc9e46e28c451bae9eb337ce0dd7db9654255e314e
+  type: DOMAIN_SUFFIX
+  value: cloudflareportal.com
+- id: 12c94ff2e33e028a333baa7c25735dffe6a1acdd82a53cda24d341c5db1f7789
+  type: DOMAIN_SUFFIX
+  value: cloudflarestatus.com
+- id: 981659d7b75e7f1b9e8e7059dbc1cdc328a7ecc215429a180ff73653317d277a
+  type: DOMAIN_SUFFIX
+  value: dash.cloudflare.com
+- id: 0e5b7ee057fd8d8c036e195cb423019be00ce997017eba98150ce71d6f37aa27
+  type: DOMAIN_SUFFIX
+  value: dash.teams.cloudflare.com
+- id: 8566bdbf225acbccb66072acd203a3ef36e48c4141120b117b3033dc7b9297aa
+  type: DOMAIN_SUFFIX
+  value: developers.cloudflare.com
+- id: 8539d6a2599d7f09ca6c6037ec8118a9b9a20ed6dc7003145dc06eaf366a38c2
+  type: DOMAIN_SUFFIX
+  value: help.one.cloudflare.com
+- id: 3a6ebb1ec71e79c47f39462b37fb035c3fd944dea165f4f0be76d4087b922e17
+  type: DOMAIN_SUFFIX
+  value: help.teams.cloudflare.com
+- id: eea9ff37114de108557f656fe357c236430d55fee25c4be43f48d028ed4acce5
+  type: DOMAIN_SUFFIX
+  value: nel.cloudflare.com
+- id: b89a77e50706dd9fd5d2788c704bad97fb77179499eef46934f63d65e0074fc4
+  type: DOMAIN_SUFFIX
+  value: one.dash.cloudflare.com
+- id: 91a469587d9b629b86c6f59289b20faf7b54bbced1cf5cfd0ac876e4d96f6404
+  type: DOMAIN_SUFFIX
+  value: speed.cloudflare.com
+- id: 84f1c6eafe38213d4e61201ab83b86df531bad2f6e27b4853373e9fe045fb7e7
+  type: DOMAIN_SUFFIX
+  value: www.cloudflarestatus.com
+provider: cloudflare

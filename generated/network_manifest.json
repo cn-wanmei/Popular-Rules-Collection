@@ -30,12 +30,12 @@
       "source": "backup/2026-12-11/datasets/mmdb-asn.bin"
     },
     {
-      "bytes": 211927,
+      "bytes": 212453,
       "file": "mmdb/geoip-lite.dat",
       "id": "dat-geoip-lite",
       "kind": "binary",
       "scope": "mmdb",
-      "sha256": "0b3e6165a886876714fd05881f3daa79093c46215f49214122dc046c4460080d",
+      "sha256": "6cc5b584ae37866261592260a80effcb2b8da8f37d1d863152f02cf10bdd3ebd",
       "source": "backup/2026-12-11/datasets/dat-geoip-lite.bin"
     },
     {
@@ -48,12 +48,12 @@
       "source": "backup/2026-12-11/datasets/dat-geoip.bin"
     },
     {
-      "bytes": 4373454,
+      "bytes": 4373502,
       "file": "mmdb/geosite.dat",
       "id": "dat-geosite",
       "kind": "binary",
       "scope": "mmdb",
-      "sha256": "95ff63fe192d2254a53bf7791af55cce7bece1008c4a3b236bbea4c4fed11275",
+      "sha256": "b4a0b15a3f66de28a7f8f6c7bc58e2009c2497b324e6ab853483613b286ce2b8",
       "source": "backup/2026-12-11/datasets/dat-geosite.bin"
     },
     {
@@ -803,7 +803,7 @@
       "source": "database/ips/zhihu.txt"
     }
   ],
-  "generated_at": "2026-12-11T11:52:30.464610+00:00",
+  "generated_at": "2026-12-11T13:36:14.070071+00:00",
   "missing_optional": [],
   "runtime_contract": "network_dataset_distribution_v2",
   "schema": "network_publication_v2",
@@ -815,5 +815,5 @@
     "provider_cidrs_are_not_service_ownership": true,
     "service_rules": "generated/<client>/..."
   },
-  "source_commit": "c3a86f9560b15b734a5cffd81526e56a61655555"
+  "source_commit": "410b2a3650216066d78c6a1d84dc4d09145ebcbb"
 }
