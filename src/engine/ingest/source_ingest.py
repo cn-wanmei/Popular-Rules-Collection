@@ -146,6 +146,6 @@ def ingest_snapshot(snapshot_dir: Path, *, skip_large: bool = False) -> dict[str
             "errors": len(errors),
             "structured_service_records": structured_count,
             "collected_raw_records": collected_count,
-            "service_ownership_excluded_records": ownership_policy["excluded_count"],
+            "shared_namespace_rule_count": ownership_policy["shared_namespace_rule_count"],
         },
     }
