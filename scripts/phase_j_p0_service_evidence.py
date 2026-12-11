@@ -200,7 +200,7 @@ def canonical_service_rules(
     """Canonicalize one source after applying the shared service ownership policy."""
     raw_rules = parse_rules(source_text)
     scoped = [{"service": service_id, **rule} for rule in raw_rules]
-    retained, audit = apply_service_domain_policy(scoped, policy_path=policy_path)
+    retained, audit = apply_service_domain_policy(scoped, policy_path=policy_path, ownership_only=True)
     return canonicalize(retained), audit
 
 
@@ -399,8 +399,8 @@ def main() -> int:
                 "sha256": sha256_bytes(source.read_bytes()) if source else None,
                 "raw_rule_count": ownership_audit["input_count"],
                 "rule_count": len(parsed),
-                "ownership_excluded_rule_count": ownership_audit["excluded_count"],
-                "ownership_excluded_rules": ownership_audit["excluded"],
+                "ownership_excluded_rule_count": ownership_audit["ownership_excluded_rule_count"],
+                "shared_namespace_rule_count": ownership_audit["shared_namespace_rule_count"],\n                "shared_namespace_rules": ownership_audit["shared_namespace_rules"],
                 "ownership_policy_path": ownership_audit["policy_path"],
                 "ownership_policy_sha256": ownership_audit["policy_sha256"],
                 "hints": hints,
@@ -445,10 +445,10 @@ def main() -> int:
 
     production = [sid for sid, row in rows.items() if row["status"] == "production"]
     blocked = [sid for sid in ids if sid not in production]
-    ownership_exclusions = {
-        sid: rows[sid]["source"]["ownership_excluded_rules"]
+    ownership_shared_rules = {
+        sid: rows[sid]["source"]["shared_namespace_rules"]
         for sid in ids
-        if rows[sid]["source"]["ownership_excluded_rules"]
+        if rows[sid]["source"]["shared_namespace_rules"]
     }
     ownership_policy_sha256 = next(
         (rows[sid]["source"]["ownership_policy_sha256"] for sid in ids),
@@ -470,8 +470,8 @@ def main() -> int:
             "schema": "service_domain_policy_v1",
             "path": "config/service_domain_policy.yaml",
             "sha256": ownership_policy_sha256,
-            "excluded_rule_count": sum(len(items) for items in ownership_exclusions.values()),
-            "exclusions_by_service": ownership_exclusions,
+            "shared_namespace_rule_count": sum(len(items) for items in ownership_shared_rules.values()),
+            "shared_namespace_rules_by_service": ownership_shared_rules,
         },
         "services": {
             sid: {
