@@ -1,0 +1,42 @@
+from pathlib import Path
+
+from src.engine.audit.matcher import rule_matches
+from scripts.phase_j_p0_service_evidence import canonical_service_rules
+
+ROOT = Path(__file__).resolve().parents[1]
+POLICY = ROOT / "config" / "service_domain_policy.yaml"
+
+
+def test_p0_evidence_uses_the_same_aws_shared_namespace_policy():
+    source = (
+        "+.amazonaws.com\n"
+        "+.awsglobalaccelerator.com\n"
+        "+.cloudfront.net\n"
+        "+.aws.amazon.com\n"
+    )
+    rules, audit = canonical_service_rules("aws", source, POLICY)
+
+    assert audit["input_count"] == 4
+    assert audit["excluded_count"] == 3
+    assert {rule["value"] for rule in rules} == {"aws.amazon.com"}
+    assert audit["policy_path"] == "config/service_domain_policy.yaml"
+
+
+def test_p0_tenant_probes_remain_in_their_own_service_memberships():
+    tenant_sources = {
+        "netlify": "d33wubrfki0l68.cloudfront.net\n",
+        "canva": "affinity-beta.s3.amazonaws.com\n",
+        "snapchat": "impala-media-production.s3.amazonaws.com\n",
+        "roblox": "d1unuk07s6td74.cloudfront.net\n",
+    }
+    probes = {
+        "netlify": "d33wubrfki0l68.cloudfront.net",
+        "canva": "affinity-beta.s3.amazonaws.com",
+        "snapchat": "impala-media-production.s3.amazonaws.com",
+        "roblox": "d1unuk07s6td74.cloudfront.net",
+    }
+
+    for service, source in tenant_sources.items():
+        rules, audit = canonical_service_rules(service, source, POLICY)
+        assert audit["excluded_count"] == 0
+        assert any(rule_matches(rule, probes[service]) for rule in rules)
