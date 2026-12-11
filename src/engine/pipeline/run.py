@@ -103,8 +103,25 @@ def run_pipeline(sources_root: Path, data_root: Path, *, run_id: str | None = No
         return {"status": "ok", "snapshot_id": manifest["snapshot_id"], "file_count": manifest.get("file_count", 0), "reused": False}
 
     def handler_ingest() -> dict[str, Any]:
-        result = ingest_snapshot(data_root / "snapshots" / context["snapshot"]["snapshot_id"], skip_large=skip_large); context["ingest"] = result
-        return {"status": "ok", "records": result["stats"]["records"], "errors": result["stats"]["errors"]}
+        result = ingest_snapshot(
+            data_root / "snapshots" / context["snapshot"]["snapshot_id"],
+            skip_large=skip_large,
+        )
+        context["ingest"] = result
+        ownership_report = result.get("service_ownership_policy") or {}
+        ownership_path = run_dir / "ingest" / "service-ownership-policy.json"
+        ownership_path.parent.mkdir(parents=True, exist_ok=True)
+        ownership_path.write_text(
+            json.dumps(ownership_report, indent=2, ensure_ascii=False) + "\\n",
+            encoding="utf-8",
+        )
+        return {
+            "status": "ok",
+            "records": result["stats"]["records"],
+            "errors": result["stats"]["errors"],
+            "service_ownership_excluded_records": ownership_report.get("excluded_count", 0),
+            "service_ownership_report": ownership_path.relative_to(run_dir).as_posix(),
+        }
 
     def handler_source_gate() -> dict[str, Any]:
         report = run_source_semantic_gate(context["ingest"], run_dir / "source_gate")
