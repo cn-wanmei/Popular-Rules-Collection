@@ -1,5 +1,5 @@
 version: 3
-last_updated: '2026-10-03'
+last_updated: '2026-12-11'
 sources:
 - id: popular-rules-source
   name: Popular-Rules-Source (official domain generation)
@@ -1684,8 +1684,6 @@ sources:
     service: kuaishou-open
     local: PRS_kuaishou-open.domains.txt
     enabled: true
-  # Registration placeholder only: remain disabled until exact Source Handoff
-  # and Collection runtime eligibility are separately reviewed.
   - path: generated/source/bitbucket/domains.txt
     name: bitbucket
     service: bitbucket
