@@ -4,9 +4,9 @@ entity: service
 id: applefirmware
 display_name: Apple Firmware
 generated_from:
-  run_id: 20261210T103247900870Z-run
+  run_id: 20261211T114527376954Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: 26e32e171ae9dd631aac577d9eaca14e860838b33559d4e233e66f3b730cb047
+  ir_digest: 5f938ca0b5d3d98ae84f9e8f0588432bb5d4e1c635d21789e1bcd673f638002f
 stats:
   total: 175
   by_type:
