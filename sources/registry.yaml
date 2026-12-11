@@ -1684,6 +1684,13 @@ sources:
     service: kuaishou-open
     local: PRS_kuaishou-open.domains.txt
     enabled: true
+  # Registration placeholder only: remain disabled until exact Source Handoff
+  # and Collection runtime eligibility are separately reviewed.
+  - path: generated/source/bitbucket/domains.txt
+    name: bitbucket
+    service: bitbucket
+    local: PRS_bitbucket.domains.txt
+    enabled: false
 - id: blackmatrix7
   name: BlackMatrix7 ios_rule_script
   url: https://github.com/blackmatrix7/ios_rule_script
