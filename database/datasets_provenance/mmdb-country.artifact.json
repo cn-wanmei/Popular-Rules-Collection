@@ -2,11 +2,11 @@
   "id": "mmdb-country",
   "kind": "binary",
   "scope": "artifact",
-  "backup": "backup/2026-12-11/datasets/mmdb-country.bin",
+  "backup": "backup/2026-12-12/datasets/mmdb-country.bin",
   "artifact": "generated/mmdb/Country.mmdb",
   "sha256": "c03dce77031b24ae3fe1aa1c2206cedf8cbbbd0b563002f6e83f71d72a8584aa",
   "bytes": 7653832,
-  "fetched_at": "2026-12-11T23:47:05.351177+00:00",
+  "fetched_at": "2026-12-12T11:53:16.462188+00:00",
   "source": {
     "owner": "Loyalsoldier",
     "repo": "geoip",
