@@ -16,14 +16,14 @@
 | Provider | `openai` |
 | 规则浏览路径 | `rule/openai/openai_aggregate/openai_aggregate.yaml` |
 | 规则数量（_index） | **31** |
-| SHA-256 | `e89786a005236d69c4a638717e4f23796623ae5f32bd8ddf5f3cd25b7f829737` |
+| SHA-256 | `8f7343d97cf013f09835e733804088628dd7b0c88ed1dce067706ff9666fba62` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261211T132812351071Z-run` |
-| IR digest | `c20672f82546562bf2570b9bb116afa31f0db5ce5a57c704fbf1837186c2d6dc` |
+| Run ID | `20261211T235623605314Z-run` |
+| IR digest | `626c15e44148063294b711c427e706088fe3eaa6b88483671eb379d32a61eca4` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

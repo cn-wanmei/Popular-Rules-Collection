@@ -16,14 +16,14 @@
 | Provider | `pptv` |
 | 规则浏览路径 | `rule/pptv/pptv/pptv.yaml` |
 | 规则数量（_index） | **19** |
-| SHA-256 | `634d9290cd6ee6964c4edc935bcf332ff44dfd3f2f9d3934d4dda91522e12129` |
+| SHA-256 | `25f8b981082ec79592d161b0b8ca2706d206db3e91ea30e9c0c2b980c88faade` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261211T132812351071Z-run` |
-| IR digest | `c20672f82546562bf2570b9bb116afa31f0db5ce5a57c704fbf1837186c2d6dc` |
+| Run ID | `20261211T235623605314Z-run` |
+| IR digest | `626c15e44148063294b711c427e706088fe3eaa6b88483671eb379d32a61eca4` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

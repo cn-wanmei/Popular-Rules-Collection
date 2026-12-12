@@ -16,14 +16,14 @@
 | Provider | `dropbox` |
 | 规则浏览路径 | `rule/dropbox/dropbox/dropbox.yaml` |
 | 规则数量（_index） | **17** |
-| SHA-256 | `03359f24c9e83ee200e2438801572eef1e251c03f337f8495ba94e577c9ec795` |
+| SHA-256 | `fb97dd58336eb5c588e449c632d7aeb383c97130c987f2fa9f4b9e6c1d25206b` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261211T132812351071Z-run` |
-| IR digest | `c20672f82546562bf2570b9bb116afa31f0db5ce5a57c704fbf1837186c2d6dc` |
+| Run ID | `20261211T235623605314Z-run` |
+| IR digest | `626c15e44148063294b711c427e706088fe3eaa6b88483671eb379d32a61eca4` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

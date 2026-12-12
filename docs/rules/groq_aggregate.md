@@ -16,14 +16,14 @@
 | Provider | `groq` |
 | 规则浏览路径 | `rule/groq/groq_aggregate/groq_aggregate.yaml` |
 | 规则数量（_index） | **1** |
-| SHA-256 | `cb4a8df3396ffafa1dc01c0cf343ea51d7d4d9ac38d0f971ad6cd3660f46e231` |
+| SHA-256 | `6a576bc52b94c490d66aaedf67b7ba4e9c792df26f83f1ffc0a09d1659be1516` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261211T132812351071Z-run` |
-| IR digest | `c20672f82546562bf2570b9bb116afa31f0db5ce5a57c704fbf1837186c2d6dc` |
+| Run ID | `20261211T235623605314Z-run` |
+| IR digest | `626c15e44148063294b711c427e706088fe3eaa6b88483671eb379d32a61eca4` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）
