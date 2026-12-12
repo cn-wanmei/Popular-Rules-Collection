@@ -1,0 +1,172 @@
+{
+  "schema": "service_ownership_policy_application_v2",
+  "policy_path": "config/service_domain_policy.yaml",
+  "policy_sha256": "102a5fa25b071a53b40ed3680c7c05ce816eff20387ac3d0668c358c65faf6e3",
+  "ownership_only": false,
+  "input_count": 257571,
+  "retained_count": 257571,
+  "shared_namespace_rule_count": 6,
+  "ownership_excluded_rule_count": 0,
+  "shared_namespace_rules": [
+    {
+      "service": "aws",
+      "type": "domain_suffix",
+      "value": "amazonaws.com",
+      "scope": "shared_infrastructure",
+      "exclusive": false,
+      "namespace": "amazonaws.com",
+      "classification": "generic-cloud",
+      "reason": "The root amazonaws.com suffix covers multi-tenant AWS customer resources. Preserve it for routing coverage, but do not use the root namespace as proof that a tenant hostname belongs to an AWS first-party product. Exact child-service suffixes remain eligible.",
+      "evidence": {
+        "run_id": "20261211T132812351071Z-run",
+        "aws_snapshot": "backup/2026-12-11/sources/metacubex/geosite_aws.list",
+        "tenant_snapshots": {
+          "canva": {
+            "path": "backup/2026-12-11/sources/metacubex/geosite_canva.list",
+            "hosts": [
+              "affinity-beta.s3.amazonaws.com",
+              "affinity-lessons.s3.amazonaws.com"
+            ]
+          },
+          "snapchat": {
+            "path": "backup/2026-12-11/sources/metacubex/geosite_snap.list",
+            "hosts": [
+              "impala-media-production.s3.amazonaws.com"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "service": "aws",
+      "type": "domain_suffix",
+      "value": "awsglobalaccelerator.com",
+      "scope": "shared_infrastructure",
+      "exclusive": false,
+      "namespace": "awsglobalaccelerator.com",
+      "classification": "shared-high-confidence",
+      "reason": "The namespace contains tenant-assigned accelerator hostnames; the observed Netlify hosts are not AWS first-party product endpoints.",
+      "evidence": {
+        "run_id": "20261211T132812351071Z-run",
+        "aws_snapshot": "backup/2026-12-11/sources/metacubex/geosite_aws.list",
+        "tenant_snapshots": {
+          "netlify": {
+            "path": "backup/2026-12-11/sources/metacubex/geosite_netlify.list",
+            "hosts": [
+              "acd89244c803f7181.awsglobalaccelerator.com",
+              "afa7f374f51cc8991.awsglobalaccelerator.com"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "service": "aws",
+      "type": "domain_suffix",
+      "value": "cloudfront.net",
+      "scope": "shared_infrastructure",
+      "exclusive": false,
+      "namespace": "cloudfront.net",
+      "classification": "cdn-shared",
+      "reason": "CloudFront is a shared CDN namespace. A tenant hostname is not AWS first-party service identity and must remain attributable to its evidenced application service.",
+      "evidence": {
+        "run_id": "20261211T132812351071Z-run",
+        "aws_snapshot": "backup/2026-12-11/sources/metacubex/geosite_aws.list",
+        "tenant_snapshots": {
+          "netlify": {
+            "path": "backup/2026-12-11/sources/metacubex/geosite_netlify.list",
+            "hosts": [
+              "d33wubrfki0l68.cloudfront.net"
+            ]
+          },
+          "roblox": {
+            "path": "backup/2026-12-11/sources/metacubex/geosite_roblox.list",
+            "hosts": [
+              "d1unuk07s6td74.cloudfront.net"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "service": "aws",
+      "type": "domain_suffix",
+      "value": "amazonaws.com",
+      "scope": "shared_infrastructure",
+      "exclusive": false,
+      "namespace": "amazonaws.com",
+      "classification": "generic-cloud",
+      "reason": "The root amazonaws.com suffix covers multi-tenant AWS customer resources. Preserve it for routing coverage, but do not use the root namespace as proof that a tenant hostname belongs to an AWS first-party product. Exact child-service suffixes remain eligible.",
+      "evidence": {
+        "run_id": "20261211T132812351071Z-run",
+        "aws_snapshot": "backup/2026-12-11/sources/metacubex/geosite_aws.list",
+        "tenant_snapshots": {
+          "canva": {
+            "path": "backup/2026-12-11/sources/metacubex/geosite_canva.list",
+            "hosts": [
+              "affinity-beta.s3.amazonaws.com",
+              "affinity-lessons.s3.amazonaws.com"
+            ]
+          },
+          "snapchat": {
+            "path": "backup/2026-12-11/sources/metacubex/geosite_snap.list",
+            "hosts": [
+              "impala-media-production.s3.amazonaws.com"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "service": "aws",
+      "type": "domain_suffix",
+      "value": "awsglobalaccelerator.com",
+      "scope": "shared_infrastructure",
+      "exclusive": false,
+      "namespace": "awsglobalaccelerator.com",
+      "classification": "shared-high-confidence",
+      "reason": "The namespace contains tenant-assigned accelerator hostnames; the observed Netlify hosts are not AWS first-party product endpoints.",
+      "evidence": {
+        "run_id": "20261211T132812351071Z-run",
+        "aws_snapshot": "backup/2026-12-11/sources/metacubex/geosite_aws.list",
+        "tenant_snapshots": {
+          "netlify": {
+            "path": "backup/2026-12-11/sources/metacubex/geosite_netlify.list",
+            "hosts": [
+              "acd89244c803f7181.awsglobalaccelerator.com",
+              "afa7f374f51cc8991.awsglobalaccelerator.com"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "service": "aws",
+      "type": "domain_suffix",
+      "value": "cloudfront.net",
+      "scope": "shared_infrastructure",
+      "exclusive": false,
+      "namespace": "cloudfront.net",
+      "classification": "cdn-shared",
+      "reason": "CloudFront is a shared CDN namespace. A tenant hostname is not AWS first-party service identity and must remain attributable to its evidenced application service.",
+      "evidence": {
+        "run_id": "20261211T132812351071Z-run",
+        "aws_snapshot": "backup/2026-12-11/sources/metacubex/geosite_aws.list",
+        "tenant_snapshots": {
+          "netlify": {
+            "path": "backup/2026-12-11/sources/metacubex/geosite_netlify.list",
+            "hosts": [
+              "d33wubrfki0l68.cloudfront.net"
+            ]
+          },
+          "roblox": {
+            "path": "backup/2026-12-11/sources/metacubex/geosite_roblox.list",
+            "hosts": [
+              "d1unuk07s6td74.cloudfront.net"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
