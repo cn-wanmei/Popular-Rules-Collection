@@ -1,6 +1,6 @@
 # Ecosystem Release Status (Read Model)
 
-> **FRESH OBSERVATION** — observed_at `2026-12-12T00:04:52Z`  
+> **FRESH OBSERVATION** — observed_at `2026-12-12T00:58:08Z`  
 
 > Not SSOT. See `docs/STATE_MODEL.md`.
 
@@ -11,7 +11,7 @@
 |-------|-------|
 | observation_status | **FRESH OBSERVATION** |
 | handoff_state | `COMPLETE` |
-| collection_head | `4f3fb8a6bf8404bf94bd5ec410c15b719f162f16` |
+| collection_head | `d3dbfb4decf7c14a7beabb13b8b4463e7eaf05f0` |
 | source run / seal | `COMPLETE` / `COMPLETE` |
 | icon semantic | `ok` |
 | icon freeze | frozen=False freshness=`fresh` |
@@ -22,5 +22,5 @@
 
 | Signal | freshness | age_seconds |
 |--------|-----------|-------------|
-| source_durable_bridge | fresh | 10767 |
-| icon_identity_snapshot | fresh | 830 |
+| source_durable_bridge | fresh | 13963 |
+| icon_identity_snapshot | fresh | 425 |
