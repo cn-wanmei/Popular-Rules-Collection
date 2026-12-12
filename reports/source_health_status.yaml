@@ -1,5 +1,5 @@
 schema: source_health_status_v1
-generated_at: '2026-12-11T23:55:31.486518Z'
+generated_at: '2026-12-12T12:03:19.918105Z'
 policy: config/health_policy.yaml
 lifecycle_registry: sources/lifecycle.yaml
 sources:
@@ -16,8 +16,8 @@ sources:
     lifecycle: active
     status: healthy
     reason: last success 0h ago
-    last_success: '2026-12-11T23:48:22.571097+00:00'
-    last_attempt: '2026-12-11T23:48:22.571085+00:00'
+    last_success: '2026-12-12T11:55:14.688581+00:00'
+    last_attempt: '2026-12-12T11:55:14.688576+00:00'
     failure_count: 0
     age_hours: 0
     rules_declared: 154
@@ -25,8 +25,8 @@ sources:
     lifecycle: active
     status: healthy
     reason: last success 0h ago
-    last_success: '2026-12-11T23:48:22.679506+00:00'
-    last_attempt: '2026-12-11T23:48:22.679497+00:00'
+    last_success: '2026-12-12T11:55:51.188062+00:00'
+    last_attempt: '2026-12-12T11:55:51.188057+00:00'
     failure_count: 0
     age_hours: 0
     rules_declared: 20
@@ -43,8 +43,8 @@ sources:
     lifecycle: active
     status: healthy
     reason: last success 0h ago
-    last_success: '2026-12-11T23:48:22.680638+00:00'
-    last_attempt: '2026-12-11T23:48:22.680630+00:00'
+    last_success: '2026-12-12T11:55:51.471620+00:00'
+    last_attempt: '2026-12-12T11:55:51.471615+00:00'
     failure_count: 0
     age_hours: 0
     rules_declared: 1
@@ -61,8 +61,8 @@ sources:
     lifecycle: active
     status: healthy
     reason: last success 0h ago
-    last_success: '2026-12-11T23:48:22.631835+00:00'
-    last_attempt: '2026-12-11T23:48:22.631813+00:00'
+    last_success: '2026-12-12T11:55:32.958768+00:00'
+    last_attempt: '2026-12-12T11:55:32.958764+00:00'
     failure_count: 0
     age_hours: 0
     rules_declared: 76
@@ -70,8 +70,8 @@ sources:
     lifecycle: active
     status: healthy
     reason: last success 0h ago
-    last_success: '2026-12-11T23:48:22.468874+00:00'
-    last_attempt: '2026-12-11T23:48:22.468867+00:00'
+    last_success: '2026-12-12T11:54:37.521015+00:00'
+    last_attempt: '2026-12-12T11:54:37.521010+00:00'
     failure_count: 0
     age_hours: 0
     rules_declared: 28
@@ -88,8 +88,8 @@ sources:
     lifecycle: active
     status: healthy
     reason: last success 0h ago
-    last_success: '2026-12-11T23:48:22.666074+00:00'
-    last_attempt: '2026-12-11T23:48:22.666056+00:00'
+    last_success: '2026-12-12T11:55:46.436913+00:00'
+    last_attempt: '2026-12-12T11:55:46.436908+00:00'
     failure_count: 0
     age_hours: 0
     rules_declared: 56
