@@ -16,14 +16,14 @@
 | Provider | `hbo` |
 | 规则浏览路径 | `rule/hbo/hbo/hbo.yaml` |
 | 规则数量（_index） | **48** |
-| SHA-256 | `2b68f491a0ea74c0353f435779cd0952dd35ec49f18fb582f8aca24f03e359c0` |
+| SHA-256 | `5c60b0b0e74e4cc37432ca1a8acfeaa3b5982ad35221d7f7bce5e392c020006c` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261211T235623605314Z-run` |
-| IR digest | `626c15e44148063294b711c427e706088fe3eaa6b88483671eb379d32a61eca4` |
+| Run ID | `20261212T120229016132Z-run` |
+| IR digest | `3033edf877e87b89bed1a5d44474bb8a5657841e5fabdc89100b58575735079e` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

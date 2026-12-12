@@ -16,14 +16,14 @@
 | Provider | `gitlab` |
 | 规则浏览路径 | `rule/gitlab/gitlab/gitlab.yaml` |
 | 规则数量（_index） | **6** |
-| SHA-256 | `43640552584b4562c3bb5d417cfc9c9e1f0016da0fbde18e7c4b3e7608b3e2ad` |
+| SHA-256 | `012d05590b9b9d830022d5a72f3bdd853766d8d5ee39e9bd67928d58abe73e0e` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261211T235623605314Z-run` |
-| IR digest | `626c15e44148063294b711c427e706088fe3eaa6b88483671eb379d32a61eca4` |
+| Run ID | `20261212T120229016132Z-run` |
+| IR digest | `3033edf877e87b89bed1a5d44474bb8a5657841e5fabdc89100b58575735079e` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

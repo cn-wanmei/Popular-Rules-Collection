@@ -16,14 +16,14 @@
 | Provider | `google` |
 | 规则浏览路径 | `rule/google/gemini/gemini.yaml` |
 | 规则数量（_index） | **9** |
-| SHA-256 | `a26cb358cd950cfe196874e7fa3ed39b639050822f6065e578ffa940b3211274` |
+| SHA-256 | `d7f0bd9bfdb2f9ad26b9428e5f4554b30b81f3585e7265a7f23d55f4ca47d231` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261211T235623605314Z-run` |
-| IR digest | `626c15e44148063294b711c427e706088fe3eaa6b88483671eb379d32a61eca4` |
+| Run ID | `20261212T120229016132Z-run` |
+| IR digest | `3033edf877e87b89bed1a5d44474bb8a5657841e5fabdc89100b58575735079e` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

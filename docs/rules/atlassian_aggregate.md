@@ -16,14 +16,14 @@
 | Provider | `atlassian` |
 | 规则浏览路径 | `rule/atlassian/atlassian_aggregate/atlassian_aggregate.yaml` |
 | 规则数量（_index） | **4** |
-| SHA-256 | `b4115c68f6ef4f6c42e21f20b21cbaf62fa1729eabc9c6341b8860d03d6b2a43` |
+| SHA-256 | `354c3768dc3d5e180d8a2066621da9426a9c26e30016796b218b968612e105a9` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261211T235623605314Z-run` |
-| IR digest | `626c15e44148063294b711c427e706088fe3eaa6b88483671eb379d32a61eca4` |
+| Run ID | `20261212T120229016132Z-run` |
+| IR digest | `3033edf877e87b89bed1a5d44474bb8a5657841e5fabdc89100b58575735079e` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）
