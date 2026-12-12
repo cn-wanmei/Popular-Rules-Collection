@@ -4,9 +4,9 @@ entity: provider_aggregate
 id: ebay_aggregate
 display_name: eBay
 generated_from:
-  run_id: 20261211T132812351071Z-run
+  run_id: 20261211T235623605314Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: c20672f82546562bf2570b9bb116afa31f0db5ce5a57c704fbf1837186c2d6dc
+  ir_digest: 626c15e44148063294b711c427e706088fe3eaa6b88483671eb379d32a61eca4
 stats:
   total: 370
   by_type:

@@ -1,4 +1,4 @@
-"createDate": "2026-12-11-04-37-05",
+"createDate": "2026-12-11-17-37-05",
 "ip_prefix": "1.178.1.0/24",
 "ip_prefix": "1.178.10.0/24",
 "ip_prefix": "1.178.100.0/24",
@@ -2708,6 +2708,7 @@
 "ip_prefix": "16.27.108.0/22",
 "ip_prefix": "16.27.196.0/23",
 "ip_prefix": "16.27.198.0/23",
+"ip_prefix": "16.27.202.0/23",
 "ip_prefix": "16.27.92.0/25",
 "ip_prefix": "16.28.0.0/16",
 "ip_prefix": "16.29.0.0/16",
@@ -11782,7 +11783,7 @@
 "service": "ROUTE53_RESOLVER",
 "service": "S3",
 "service": "WORKSPACES_GATEWAYS",
-"syncToken": "1796963825",
+"syncToken": "1797010625",
 ]
 ],
 {
