@@ -1,17 +1,17 @@
 {
   "schema": "popular_rules_ecosystem_release_lock_v1",
-  "generated_at": "2026-12-11T13:48:23.070915+00:00",
+  "generated_at": "2026-12-12T00:16:20.394460+00:00",
   "collection": {
-    "commit": "709de0c7fd675cb4aa9d89c8566d1cfb5df4dc40",
-    "index_sha256": "06902ba9ac3460bdc6fa26ccf5c45f343755248ab451748c7582f9fc24cba3dc",
-    "run_id": "20261211T132812351071Z-run"
+    "commit": "a6b3612b5df7990a17bfac03b3e4237f717eef62",
+    "index_sha256": "77282337fb8042f9776d0f5f28a481f3291c4108fd5dd7bcbd03fca2ee3692a2",
+    "run_id": "20261211T235623605314Z-run"
   },
   "source": {
     "repository": "cn-wanmei/Popular-Rules-Source",
-    "persistence_commit": "0ee53118432c0f234f143b9206ac92c7f524789b",
+    "persistence_commit": "8635e06c46e4358132ef6db53728299308278a96",
     "run_completeness": "COMPLETE",
     "seal_completeness": "COMPLETE",
-    "persisted_count": 293
+    "persisted_count": 304
   },
   "icon": {
     "repository": "cn-wanmei/Popular-Rules-Icon",
@@ -19,10 +19,10 @@
     "release_id": "icon-2026.10.06.full1",
     "rollback_id": "icon-2026.09.30.clean1",
     "frozen": false,
-    "collection_identity_ref": "709de0c7fd675cb4aa9d89c8566d1cfb5df4dc40",
-    "collection_identity_sha256": "06902ba9ac3460bdc6fa26ccf5c45f343755248ab451748c7582f9fc24cba3dc",
+    "collection_identity_ref": "a6b3612b5df7990a17bfac03b3e4237f717eef62",
+    "collection_identity_sha256": "77282337fb8042f9776d0f5f28a481f3291c4108fd5dd7bcbd03fca2ee3692a2",
     "identity_matches_index": true,
-    "canonical_identity_ref": "709de0c7fd675cb4aa9d89c8566d1cfb5df4dc40",
+    "canonical_identity_ref": "a6b3612b5df7990a17bfac03b3e4237f717eef62",
     "canonical_identity_sha256": "525deb54839cace2ab010356c713ab82803865bb2a6e73e027f08f38dc0fe1c3",
     "canonical_service_count": 410,
     "icon_registry_service_count": 394,
