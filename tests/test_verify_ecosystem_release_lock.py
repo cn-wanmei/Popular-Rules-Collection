@@ -143,7 +143,23 @@ def test_verify_fails_closed_when_live_icon_snapshot_is_unavailable(
     assert "could not read pinned ecosystem release-lock inputs" in capsys.readouterr().out
 
 
-def test_read_live_icon_snapshot_retries_transient_api_503(monkeypatch):
+def test_read_live_icon_snapshot_uses_public_raw_file_not_github_api(monkeypatch):
+    expected = {"source": {"file_sha256": "a" * 64, "ref": COLLECTION_SHA}}
+
+    def capture(request, timeout=60):
+        assert request.full_url.startswith(
+            "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Icon/main/"
+            "config/collection_identity_snapshot.json?v="
+        )
+        assert request.get_header("Cache-control") == "no-cache"
+        return FakeResponse(json.dumps(expected).encode("utf-8"))
+
+    monkeypatch.setattr(verifier.urllib.request, "urlopen", capture)
+
+    assert verifier.read_live_icon_snapshot() == expected
+
+
+def test_read_live_icon_snapshot_retries_transient_remote_503(monkeypatch):
     expected = {"source": {"file_sha256": "a" * 64, "ref": COLLECTION_SHA}}
     attempts = {"count": 0}
 
@@ -166,7 +182,7 @@ def test_read_live_icon_snapshot_retries_transient_api_503(monkeypatch):
     assert attempts["count"] == 2
 
 
-def test_read_live_icon_snapshot_does_not_retry_permanent_api_404(monkeypatch):
+def test_read_live_icon_snapshot_does_not_retry_permanent_remote_404(monkeypatch):
     attempts = {"count": 0}
 
     def missing(*args, **kwargs):
