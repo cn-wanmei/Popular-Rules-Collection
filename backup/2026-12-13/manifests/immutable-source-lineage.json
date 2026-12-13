@@ -269,13 +269,13 @@
     "1688": {
       "actual_sha256": "967830ff02fd030cac91ea074a159d5380885dc5ab731dba5080bc99ef3da8cc",
       "collection_manifest_status": "ok",
-      "content_digest": "9b59827fc82415eded98bc10ec20b30ab5ede34ba066666c3b038bb0b09aa6b3",
+      "content_digest": "25896ea0fcea38d7943748bc2fd27b9b1eb430a9aceb4cc55c6ed517827f0164",
       "expected_sha256": "967830ff02fd030cac91ea074a159d5380885dc5ab731dba5080bc99ef3da8cc",
       "lineage_mode": "current",
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_1688.domains.txt",
-      "release_path": "releases/1688/snap-1688-222302f3a20ecb7c08c72ed0/release.json",
-      "snapshot_id": "snap-1688-222302f3a20ecb7c08c72ed0",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "release_path": "releases/1688/snap-1688-b9486331fcfc511e402c9d03/release.json",
+      "snapshot_id": "snap-1688-b9486331fcfc511e402c9d03",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "37games": {
@@ -477,7 +477,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_applenews.domains.txt",
       "release_path": "releases/applenews/snap-applenews-5b92e365d4fca996fc468b19/release.json",
       "snapshot_id": "snap-applenews-5b92e365d4fca996fc468b19",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "applepodcasts": {
@@ -619,7 +619,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_baidu.domains.txt",
       "release_path": "releases/baidu/snap-baidu-584ae9eeb87fa1dabd00d11f/release.json",
       "snapshot_id": "snap-baidu-584ae9eeb87fa1dabd00d11f",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "baidu-zhidao": {
@@ -661,7 +661,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_baidutieba.domains.txt",
       "release_path": "releases/baidutieba/snap-baidutieba-9badf818529f1807c7959832/release.json",
       "snapshot_id": "snap-baidutieba-9badf818529f1807c7959832",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "baiduwenku": {
@@ -693,7 +693,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_bing.domains.txt",
       "release_path": "releases/bing/snap-bing-3f36698777489885ba7fdbfd/release.json",
       "snapshot_id": "snap-bing-3f36698777489885ba7fdbfd",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "birentech": {
@@ -759,13 +759,13 @@
     "cainiao": {
       "actual_sha256": "49d81715b12d8915f089f4d09710c6ca41cad95f84414daf068990ea7fb4897d",
       "collection_manifest_status": "ok",
-      "content_digest": "a229ef177b43628969b2cfb273a9b3f5794c40e3cfc9f4c9d9135fc10de15734",
+      "content_digest": "0ad0be485aa92ffb4f49bac655925400329dfececb19bfcb07ed0d64e5aa5965",
       "expected_sha256": "49d81715b12d8915f089f4d09710c6ca41cad95f84414daf068990ea7fb4897d",
       "lineage_mode": "current",
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_cainiao.domains.txt",
-      "release_path": "releases/cainiao/snap-cainiao-a8a898392298ebaa644a783e/release.json",
-      "snapshot_id": "snap-cainiao-a8a898392298ebaa644a783e",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "release_path": "releases/cainiao/snap-cainiao-8b7226e2d751c8b907110bd4/release.json",
+      "snapshot_id": "snap-cainiao-8b7226e2d751c8b907110bd4",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "cambricon": {
@@ -837,7 +837,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_cloudflare.domains.txt",
       "release_path": "releases/cloudflare/snap-cloudflare-fdf5a805526919b73e8f3901/release.json",
       "snapshot_id": "snap-cloudflare-fdf5a805526919b73e8f3901",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "coinbase": {
@@ -859,7 +859,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_copilot.domains.txt",
       "release_path": "releases/copilot/snap-copilot-9f6da111d1453ad19fc927d2/release.json",
       "snapshot_id": "snap-copilot-9f6da111d1453ad19fc927d2",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "coupang": {
@@ -961,7 +961,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_dingding.domains.txt",
       "release_path": "releases/dingding/snap-dingding-09ae1ecd000f1688f61e99a0/release.json",
       "snapshot_id": "snap-dingding-09ae1ecd000f1688f61e99a0",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "discord": {
@@ -973,7 +973,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_discord.domains.txt",
       "release_path": "releases/discord/snap-discord-e5a47c19f5c45c25c613f6f6/release.json",
       "snapshot_id": "snap-discord-e5a47c19f5c45c25c613f6f6",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "dji": {
@@ -1005,7 +1005,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_douyin.domains.txt",
       "release_path": "releases/douyin/snap-douyin-3780b3c2b6ee1a9abdccf245/release.json",
       "snapshot_id": "snap-douyin-3780b3c2b6ee1a9abdccf245",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "dreame": {
@@ -1087,7 +1087,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_feishu.domains.txt",
       "release_path": "releases/feishu/snap-feishu-dd8e2cd8a4ac32fa8b355226/release.json",
       "snapshot_id": "snap-feishu-dd8e2cd8a4ac32fa8b355226",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "findmy": {
@@ -1099,7 +1099,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_findmy.domains.txt",
       "release_path": "releases/findmy/snap-findmy-5dbfa7a125855e4ee11e3daf/release.json",
       "snapshot_id": "snap-findmy-5dbfa7a125855e4ee11e3daf",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "firebase": {
@@ -1151,7 +1151,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_gemini.domains.txt",
       "release_path": "releases/gemini/snap-gemini-9e01a42e8140aafccd75f9ea/release.json",
       "snapshot_id": "snap-gemini-9e01a42e8140aafccd75f9ea",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "getapps": {
@@ -1403,7 +1403,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_googledrive.domains.txt",
       "release_path": "releases/googledrive/snap-googledrive-a3f033b61b8bc0b99e39f7ca/release.json",
       "snapshot_id": "snap-googledrive-a3f033b61b8bc0b99e39f7ca",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "googlefcm": {
@@ -2055,7 +2055,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_neteasemusic.domains.txt",
       "release_path": "releases/neteasemusic/snap-neteasemusic-34efc854219f96a2aa121d84/release.json",
       "snapshot_id": "snap-neteasemusic-34efc854219f96a2aa121d84",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "netflix": {
@@ -2067,7 +2067,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_netflix.domains.txt",
       "release_path": "releases/netflix/snap-netflix-267e5983ab57eeda50034b48/release.json",
       "snapshot_id": "snap-netflix-267e5983ab57eeda50034b48",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "nintendo": {
@@ -2129,7 +2129,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_onedrive.domains.txt",
       "release_path": "releases/onedrive/snap-onedrive-241ab9a1831b3f0a3affb85a/release.json",
       "snapshot_id": "snap-onedrive-241ab9a1831b3f0a3affb85a",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "openai": {
@@ -2291,7 +2291,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_qqmail.domains.txt",
       "release_path": "releases/qqmail/snap-qqmail-013babbee1bf9cf46a1741a1/release.json",
       "snapshot_id": "snap-qqmail-013babbee1bf9cf46a1741a1",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "qqmusic": {
@@ -2303,7 +2303,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_qqmusic.domains.txt",
       "release_path": "releases/qqmusic/snap-qqmusic-421df9f4465ad7fb35ed9c06/release.json",
       "snapshot_id": "snap-qqmusic-421df9f4465ad7fb35ed9c06",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "qualcomm": {
@@ -2635,7 +2635,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_teams.domains.txt",
       "release_path": "releases/teams/snap-teams-b7790f52024c56ece9273ef3/release.json",
       "snapshot_id": "snap-teams-b7790f52024c56ece9273ef3",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "telegram": {
@@ -2647,7 +2647,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_telegram.domains.txt",
       "release_path": "releases/telegram/snap-telegram-ae2063026508ed946661df66/release.json",
       "snapshot_id": "snap-telegram-ae2063026508ed946661df66",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "temu": {
@@ -2661,15 +2661,15 @@
       "status": "held_lkg_not_consumed"
     },
     "tencentcloud": {
-      "actual_sha256": "3aee7d20287e15c9e109c97d04571758bc4b66fd74ace8d84967827e36260991",
+      "actual_sha256": "c472078e4b55fa9399cae258447d7ef159a1e98dd2fc94fea86ec58df1bca355",
       "collection_manifest_status": "ok",
-      "content_digest": "073c3031c90820457209336550d39bbd4976b9f91c1486be5b0795a2c302057f",
-      "expected_sha256": "3aee7d20287e15c9e109c97d04571758bc4b66fd74ace8d84967827e36260991",
+      "content_digest": "e750871b9a3ad90cd748f6943c01380bcf2e7c549fd62c790978f577bcf8dd7f",
+      "expected_sha256": "c472078e4b55fa9399cae258447d7ef159a1e98dd2fc94fea86ec58df1bca355",
       "lineage_mode": "current",
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_tencentcloud.domains.txt",
-      "release_path": "releases/tencentcloud/snap-tencentcloud-e55bc8c508e839813ae20cd0/release.json",
-      "snapshot_id": "snap-tencentcloud-e55bc8c508e839813ae20cd0",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "release_path": "releases/tencentcloud/snap-tencentcloud-8a89c7b764807829ae410d34/release.json",
+      "snapshot_id": "snap-tencentcloud-8a89c7b764807829ae410d34",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "tencentdocs": {
@@ -2721,7 +2721,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_testflight.domains.txt",
       "release_path": "releases/testflight/snap-testflight-922accff387fa39f172c3c41/release.json",
       "snapshot_id": "snap-testflight-922accff387fa39f172c3c41",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "ti": {
@@ -2743,19 +2743,19 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_tiktok.domains.txt",
       "release_path": "releases/tiktok/snap-tiktok-d7c408670d9f72fda616937c/release.json",
       "snapshot_id": "snap-tiktok-d7c408670d9f72fda616937c",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "tmall": {
       "actual_sha256": "4f2521212149543f1f267cb4b7d9bb89a544f168b33bd12ecd3207aaaedd412d",
       "collection_manifest_status": "ok",
-      "content_digest": "89e2ce020e9bb3a7538b80836127c59290470c896aa2a42438011eecce6dbc98",
+      "content_digest": "d10a86dcd30e94c1ef6c5b3b85677d90617f3f7c42f71c3439c6a071169b19e2",
       "expected_sha256": "4f2521212149543f1f267cb4b7d9bb89a544f168b33bd12ecd3207aaaedd412d",
       "lineage_mode": "current",
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_tmall.domains.txt",
-      "release_path": "releases/tmall/snap-tmall-17de7049e2f7bf67cb88c785/release.json",
-      "snapshot_id": "snap-tmall-17de7049e2f7bf67cb88c785",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "release_path": "releases/tmall/snap-tmall-a4c95a28262b271da5756fb4/release.json",
+      "snapshot_id": "snap-tmall-a4c95a28262b271da5756fb4",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "tongcheng": {
@@ -2907,7 +2907,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_wechat.domains.txt",
       "release_path": "releases/wechat/snap-wechat-84a8d3ac3ff682614f4d7470/release.json",
       "snapshot_id": "snap-wechat-84a8d3ac3ff682614f4d7470",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "wecom": {
@@ -3099,7 +3099,7 @@
       "local": "backup/2026-12-13/sources/popular-rules-source/PRS_youtubemusic.domains.txt",
       "release_path": "releases/youtubemusic/snap-youtubemusic-0e39136672e2e05e52470bd5/release.json",
       "snapshot_id": "snap-youtubemusic-0e39136672e2e05e52470bd5",
-      "source_ref": "8635e06c46e4358132ef6db53728299308278a96",
+      "source_ref": "e0213a98f5d2cf051d6a0340989d98a073b53e1c",
       "status": "verified"
     },
     "zhaopin": {
