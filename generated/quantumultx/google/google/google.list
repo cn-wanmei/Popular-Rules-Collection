@@ -209,6 +209,7 @@ host-suffix, jstor.org, proxy
 host-suffix, google.com.na, proxy
 ip-cidr, 74.125.0.0/16, proxy
 host-suffix, blogspot.com.mt, proxy
+host-suffix, webchannel-alkalimakersuite-pa.clients.google.com, proxy
 host-suffix, oxfordmusiconline.com, proxy
 host-suffix, youtube.ee, proxy
 host-suffix, scholar.google.com.ar, proxy
@@ -388,6 +389,7 @@ host-suffix, b-ok.global, proxy
 host-suffix, verilylifesciences.com, proxy
 host-suffix, analytictech.com, proxy
 host-suffix, bumptop.org, proxy
+host-suffix, alkalicore-pa.clients.google.com, proxy
 host-suffix, www.recaptcha-cn.net, proxy
 host-suffix, youtube.com.ni, proxy
 host-suffix, blogspot.pe, proxy
@@ -492,6 +494,7 @@ host-suffix, blogspot.co.uk, proxy
 host-suffix, go-lang.net, proxy
 host-suffix, scholar.google.co.kr, proxy
 host-suffix, youtube.lt, proxy
+host-suffix, aicode.clients.google.com, proxy
 host-suffix, redirector.c.youtubeeducation.com, proxy
 host-suffix, blogspot.com.es, proxy
 host-suffix, googlr.com, proxy
@@ -646,6 +649,7 @@ host-suffix, brocaproject.com, proxy
 host-suffix, google.vg, proxy
 host-suffix, kaggleusercontent.com, proxy
 host-suffix, lawdata.com.tw, proxy
+host-suffix, antigravity.static.usercontent.goog, proxy
 host-suffix, google.com.pg, proxy
 host-suffix, googlebot.com, proxy
 host-suffix, youtube.com.sa, proxy
@@ -717,6 +721,7 @@ host-suffix, scholar.google.co.ve, proxy
 host-suffix, gsuite.com, proxy
 host-suffix, mtalk4.google.com, proxy
 host-suffix, mathworks.nl, proxy
+host-suffix, aicode.clients6.google.com, proxy
 host-suffix, peerj.com, proxy
 host, googleanalytics.com, proxy
 host-suffix, hwgo.com, proxy
@@ -1491,5 +1496,6 @@ host-suffix, gstaticcnapps.cn, proxy
 host-suffix, opensourceinsight.dev, proxy
 host-suffix, youtube.com.kw, proxy
 host, clickserver.googleads.com, proxy
+host-suffix, alkalimakersuite-pa.clients.google.com, proxy
 host-suffix, adsense.com, proxy
 host-suffix, fuchsia.dev, proxy

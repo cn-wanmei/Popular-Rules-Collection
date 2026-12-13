@@ -239,6 +239,7 @@ payload:
   - DOMAIN-SUFFIX,github.community
   - DOMAIN-SUFFIX,phantomjs.org
   - DOMAIN-SUFFIX,w.org
+  - DOMAIN-SUFFIX,fsdn.com
   - DOMAIN-SUFFIX,npmjs.com
   - DOMAIN-SUFFIX,vscode-sync.trafficmanager.net
   - DOMAIN-SUFFIX,stackoverflow.email
@@ -474,6 +475,7 @@ payload:
   - DOMAIN-SUFFIX,stackoverflowjobs.com
   - DOMAIN-SUFFIX,msys2.org
   - DOMAIN-SUFFIX,productionresultssa7.blob.core.windows.net
+  - DOMAIN-SUFFIX,sourceforge.net
   - DOMAIN-SUFFIX,intellinuxgraphics.com
   - DOMAIN-SUFFIX,myjetbrains.com
   - DOMAIN-SUFFIX,msropendata.com
@@ -499,6 +501,7 @@ payload:
   - DOMAIN-SUFFIX,termux.dev
   - DOMAIN-SUFFIX,raspbian.org
   - DOMAIN-SUFFIX,firebaseinstallations.googleapis.com
+  - DOMAIN-SUFFIX,sourceforge.com
   - DOMAIN-SUFFIX,getsafety.com
   - DOMAIN-SUFFIX,wpmailsmtp.com
   - DOMAIN-SUFFIX,renderingtoolkit.org
@@ -667,6 +670,7 @@ payload:
   - DOMAIN-SUFFIX,visualstudio.com
   - DOMAIN-SUFFIX,perl.org
   - DOMAIN-SUFFIX,stackage.org
+  - DOMAIN-SUFFIX,sf.net
   - DOMAIN-SUFFIX,dotdeb.org
   - DOMAIN-SUFFIX,firebaselogging-pa.googleapis.com
   - DOMAIN-SUFFIX,nginx.org

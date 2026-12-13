@@ -120,6 +120,7 @@ payload:
   - DOMAIN-SUFFIX,tlivepush.com
   - DOMAIN-SUFFIX,sogoucdndl.com
   - DOMAIN-SUFFIX,tourismuser.cn
+  - DOMAIN-SUFFIX,buy.cloud.tencent.com
   - DOMAIN-SUFFIX,zhuoyuegame.com
   - DOMAIN-SUFFIX,tcdnos.net
   - DOMAIN-SUFFIX,ap-seoul.tencentcos.com.cn
@@ -499,6 +500,7 @@ payload:
   - DOMAIN-SUFFIX,adpm.app.qq.com
   - DOMAIN-SUFFIX,apd-pcdnvodstat.teg.tencent-cloud.net
   - DOMAIN-SUFFIX,adnet.qq.com
+  - DOMAIN-SUFFIX,market.cloud.tencent.com
   - DOMAIN-SUFFIX,trace.qq.com
   - DOMAIN-SUFFIX,rmonitor.qq.com
   - DOMAIN-SUFFIX,qdmm.com

@@ -238,6 +238,7 @@ host-suffix, sentry.io, proxy
 host-suffix, github.community, proxy
 host-suffix, phantomjs.org, proxy
 host-suffix, w.org, proxy
+host-suffix, fsdn.com, proxy
 host-suffix, npmjs.com, proxy
 host-suffix, vscode-sync.trafficmanager.net, proxy
 host-suffix, stackoverflow.email, proxy
@@ -473,6 +474,7 @@ host-suffix, productionresultssa8.blob.core.windows.net, proxy
 host-suffix, stackoverflowjobs.com, proxy
 host-suffix, msys2.org, proxy
 host-suffix, productionresultssa7.blob.core.windows.net, proxy
+host-suffix, sourceforge.net, proxy
 host-suffix, intellinuxgraphics.com, proxy
 host-suffix, myjetbrains.com, proxy
 host-suffix, msropendata.com, proxy
@@ -498,6 +500,7 @@ host-suffix, filezilla-project.org, proxy
 host-suffix, termux.dev, proxy
 host-suffix, raspbian.org, proxy
 host-suffix, firebaseinstallations.googleapis.com, proxy
+host-suffix, sourceforge.com, proxy
 host-suffix, getsafety.com, proxy
 host-suffix, wpmailsmtp.com, proxy
 host-suffix, renderingtoolkit.org, proxy
@@ -666,6 +669,7 @@ host-suffix, lxqt-project.org, proxy
 host-suffix, visualstudio.com, proxy
 host-suffix, perl.org, proxy
 host-suffix, stackage.org, proxy
+host-suffix, sf.net, proxy
 host-suffix, dotdeb.org, proxy
 host-suffix, firebaselogging-pa.googleapis.com, proxy
 host-suffix, nginx.org, proxy

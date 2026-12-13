@@ -4,15 +4,15 @@ entity: provider_aggregate
 id: google
 display_name: Google
 generated_from:
-  run_id: 20261212T120229016132Z-run
+  run_id: 20261213T194214421272Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: 3033edf877e87b89bed1a5d44474bb8a5657841e5fabdc89100b58575735079e
+  ir_digest: d063fbfffa07bf29c5ff9f764361850e2696c70f5798eb7567e3c114535e1fbf
 stats:
-  total: 1501
+  total: 1507
   by_type:
     DOMAIN: 108
     DOMAIN_KEYWORD: 6
-    DOMAIN_SUFFIX: 1376
+    DOMAIN_SUFFIX: 1382
     IP_CIDR: 4
     IP_CIDR6: 1
     PROCESS_NAME: 6
@@ -479,12 +479,24 @@ rules:
 - id: cb3c38e0f500a5b240d9ab5969e1a4413c66b6eb69d6f50498c1e73e363eb191
   type: DOMAIN_SUFFIX
   value: aiaa.org
+- id: 5267e31c01d7345712ffb2a1e37d0074c1f76143ebeaaa8b9518d9f9e3639985
+  type: DOMAIN_SUFFIX
+  value: aicode.clients.google.com
+- id: 7e492ae6b1f347aa7d2cf79f2ebcf54d3bbda279a6ea6dda9cb47afac67f361e
+  type: DOMAIN_SUFFIX
+  value: aicode.clients6.google.com
 - id: 3abd3eff15a298e42f1ba6778a8a0d83b64354b8b611112aeb124f6025b3bee3
   type: DOMAIN_SUFFIX
   value: aip.org
+- id: 40a6da82005b021e6d38d563507a47f3a1c805be0a0ac38edae3c27ccef92190
+  type: DOMAIN_SUFFIX
+  value: alkalicore-pa.clients.google.com
 - id: 29a7f71ed7368834b40c8f0e52b30e67d9d76ece4da9bdcee6f01755bec40e2b
   type: DOMAIN_SUFFIX
   value: alkalicore-pa.clients6.google.com
+- id: ff98088015da60ca4d56c8b872cc83797e8b233ff6cc2c8a68cb316e7de15de1
+  type: DOMAIN_SUFFIX
+  value: alkalimakersuite-pa.clients.google.com
 - id: 3b93f7c03bd63f7fa7259787c099c8bcc9d691fcf2d2d1b2229ab5a5f9ebd568
   type: DOMAIN_SUFFIX
   value: alkalimakersuite-pa.clients6.google.com
@@ -575,6 +587,9 @@ rules:
 - id: fe6360fdbd1c82c4eb59f27be307be29b54c5cd38754e49f06aeb33d1da1e86f
   type: DOMAIN_SUFFIX
   value: antigravity.googleapis.com
+- id: 719a6b774e6a3acbbd633a009f80757bda56e381174e378f932f2e261c7fed1c
+  type: DOMAIN_SUFFIX
+  value: antigravity.static.usercontent.goog
 - id: bdf7574df4083f6294fd1b507754a340d411d1941692b7d998ff48bfa956a306
   type: DOMAIN_SUFFIX
   value: apa.org
@@ -3806,6 +3821,9 @@ rules:
 - id: 44c9aff20168f3c2e6085dd98417bd1d7d7f3283434eb536ad2324ef5bff1168
   type: DOMAIN_SUFFIX
   value: webappfieldguide.com
+- id: 24788eebca08f5ae7fbe5d0b845eb95de45b3e16e01cad351f8f392ed12bdc29
+  type: DOMAIN_SUFFIX
+  value: webchannel-alkalimakersuite-pa.clients.google.com
 - id: e3e7a507614ff3c5deccd94e6402caba4d77333ea56300586c7ee8ef2289f1f3
   type: DOMAIN_SUFFIX
   value: webchannel-alkalimakersuite-pa.clients6.google.com

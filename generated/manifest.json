@@ -8,21 +8,21 @@
     "singbox",
     "surge"
   ],
-  "collection_date": "2026-12-12",
+  "collection_date": "2026-12-13",
   "file_count": 2292,
   "files": [
     {
-      "file": "_promotion/20261212T120229016132Z-run.json",
+      "file": "_promotion/20261213T194214421272Z-run.json",
       "kind": "promotion_metadata",
       "scope": "_promotion",
-      "sha256": "c3834db0f26d800c51162a502e41c40f906382b4a9aad911311f983b82208ee3",
+      "sha256": "594f6a56a97d199a007879a4dcbad90b366b8731c0748c3a039de222e40ec8df",
       "size": 253284
     },
     {
       "file": "_promotion/latest.json",
       "kind": "promotion_metadata",
       "scope": "_promotion",
-      "sha256": "c3834db0f26d800c51162a502e41c40f906382b4a9aad911311f983b82208ee3",
+      "sha256": "594f6a56a97d199a007879a4dcbad90b366b8731c0748c3a039de222e40ec8df",
       "size": 253284
     },
     {
@@ -454,7 +454,7 @@
       "kind": "client_rules",
       "rule_count": 219,
       "scope": "egern",
-      "sha256": "7b3ecdd0fe199791e183778143630f78469abe1d980ffeca29123c70a32621df",
+      "sha256": "ad716d4103982bc4eba38a6b01d9ad94dc64c0ba7414ea87989659b42d72ce26",
       "size": 5410
     },
     {
@@ -620,18 +620,18 @@
     {
       "file": "egern/categories/developer/developer.yaml",
       "kind": "client_rules",
-      "rule_count": 720,
+      "rule_count": 724,
       "scope": "egern",
-      "sha256": "9cbcd99564eb509ae30039b094c073b67ed902210742e796140d8de38ceea715",
-      "size": 16596
+      "sha256": "5576398b0ef1f43e35d8878f530014e21a4638037ad859aef8a1b50973821221",
+      "size": 16668
     },
     {
       "file": "egern/categories/other/other.yaml",
       "kind": "client_rules",
-      "rule_count": 127351,
+      "rule_count": 127364,
       "scope": "egern",
-      "sha256": "a58afadaaad5b97802c8778af1443a59c2f56f27eb22febb4f33f36bbe0d860f",
-      "size": 2437050
+      "sha256": "86b5b983ebb6efaba2f6420c854f2710af0ed1a801e5effac89ffd12eac9b3a9",
+      "size": 2437443
     },
     {
       "file": "egern/ccb/ccb/ccb.yaml",
@@ -1092,10 +1092,10 @@
     {
       "file": "egern/google/google/google.yaml",
       "kind": "client_rules",
-      "rule_count": 1495,
+      "rule_count": 1501,
       "scope": "egern",
-      "sha256": "474bed1e766da4a5e8f4aafae35db00ff44e74c30ac590159dcce72c875841df",
-      "size": 32555
+      "sha256": "b74abfb7ab8f122f7cac73ec1309e18b6c6f9b1c41bbf84a1d006dc1e1583260",
+      "size": 32802
     },
     {
       "file": "egern/google/google-search/google-search.yaml",
@@ -2044,10 +2044,10 @@
     {
       "file": "egern/special/ai/ai.yaml",
       "kind": "client_rules",
-      "rule_count": 229,
+      "rule_count": 237,
       "scope": "egern",
-      "sha256": "8388aa5d065056a944750b34b84511880b5008a76ca8860495db06cc08559619",
-      "size": 5440
+      "sha256": "52f05ee78eadf95fecb6e0edadc9c70848acaedaa8c691b59c65e4497fe2529a",
+      "size": 5731
     },
     {
       "file": "egern/special/aisuite/aisuite.yaml",
@@ -2070,16 +2070,16 @@
       "kind": "client_rules",
       "rule_count": 12668,
       "scope": "egern",
-      "sha256": "770fe4d78b793424ec909197408b77c1cc9634940dfe8034bce362da4a556baa",
+      "sha256": "4dfc01df43cda8ea169eb2b6d48880bc3a6a6d4a43a3a7556ac7250dd7632095",
       "size": 261464
     },
     {
       "file": "egern/special/special/special.yaml",
       "kind": "client_rules",
-      "rule_count": 7629,
+      "rule_count": 7636,
       "scope": "egern",
-      "sha256": "bfcd0aeb031cf41644294309a9dbf2d747b16819060eac46ba537bd015005441",
-      "size": 161819
+      "sha256": "0e9c61d66129dec9ef391dd643b261c7af7213271b8dd1e473e8baf09700a85f",
+      "size": 162081
     },
     {
       "file": "egern/special/stun/stun.yaml",
@@ -2172,18 +2172,18 @@
     {
       "file": "egern/tencent/tencent/tencent.yaml",
       "kind": "client_rules",
-      "rule_count": 747,
+      "rule_count": 749,
       "scope": "egern",
-      "sha256": "f750f0807b159203dd1d2db05eece4740103d93db9a92dd92f8fa12376867964",
-      "size": 15773
+      "sha256": "d257413974cf660f5767031b873bac4eef3447e86f43ef98e358f29f2505ba36",
+      "size": 15832
     },
     {
       "file": "egern/tencent/tencentcloud/tencentcloud.yaml",
       "kind": "client_rules",
-      "rule_count": 2,
+      "rule_count": 6,
       "scope": "egern",
-      "sha256": "abd46942e6f45432eb063c391ef63fb66b28c1308f3f6df4ed333c41c3615e62",
-      "size": 67
+      "sha256": "645c8d47521d13b7cb96fb789c32fb54e714a6674490a9a533a7625e5fcf790e",
+      "size": 185
     },
     {
       "file": "egern/tencent/tencentvideo/tencentvideo.yaml",
@@ -3014,32 +3014,32 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geosite",
-      "sha256": "6dc220874dab70c9a6fb8f56880b2de5c3f9be81ae64c75bed0fcbaf0e3d5bad",
-      "size": 1359554
+      "sha256": "9c40ce68489a6ad9b23088006695f125f1d8de3b2af8e3e23537b9771f95f346",
+      "size": 1359055
     },
     {
       "file": "geosite/china_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 107908,
+      "rule_count": 107870,
       "scope": "geosite",
-      "sha256": "231123310ec217bd70b3d011677f2ed58b988aa24c39b5e32ebb5f488b9e2cf4",
-      "size": 2870266
+      "sha256": "427f18992d710901b06f0ad427300ad7f51a025f457472b321f0f91308612636",
+      "size": 2869235
     },
     {
       "file": "geosite/direct.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geosite",
-      "sha256": "69619a9a37118ede501a89371519430b9c57212f5ee5922dbc2b6f6783c269f0",
-      "size": 1371403
+      "sha256": "cd05161e375466623b1e4b7e1a6066141c7f0a8146d39a5925265aa8d37f6614",
+      "size": 1370932
     },
     {
       "file": "geosite/direct_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 108644,
+      "rule_count": 108608,
       "scope": "geosite",
-      "sha256": "031d9b637d9f50f7a30dfbaf28bafb99d69332f4df1b43fdd1e4890dcab53f82",
-      "size": 2892417
+      "sha256": "1734820f99676c66eaca5128e060d3b381dca596ade251cd4b0f1560c39d5c30",
+      "size": 2891442
     },
     {
       "file": "geosite/google-cn.txt",
@@ -3062,32 +3062,32 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geosite",
-      "sha256": "67dab8717ee61f73c5fc6ed021e16ca463b41620dc298935ad5bd21afad68603",
-      "size": 409468
+      "sha256": "eebe8bfc08a07aba23bc0508c49d8624a2328e30b04c5c9d64c4768b14d09125",
+      "size": 409688
     },
     {
       "file": "geosite/proxy_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 27455,
+      "rule_count": 27462,
       "scope": "geosite",
-      "sha256": "f12d5ee45b7fa7e7f2419af379aef78dce164e1d6588c6daaca00cf9298f9288",
-      "size": 793836
+      "sha256": "a940e7e1c3ba463774304747062fd5785390edacf70550a95fbfc69cd2133526",
+      "size": 794154
     },
     {
       "file": "geosite/reject.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geosite",
-      "sha256": "62a9f5320fe8f3d1da2a17468762c403081b9ee6743351effc6578850b559838",
-      "size": 4461166
+      "sha256": "c1d0a271c07e3b40fdafb291b1108aa897bd6469846af5a836932aba95a8b2a3",
+      "size": 4467141
     },
     {
       "file": "geosite/reject_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 212490,
+      "rule_count": 212797,
       "scope": "geosite",
-      "sha256": "9ad04ae468fcd85b7a40870a4410218dc2fdea3cb125c4f2e0b265e1b8e94802",
-      "size": 7436026
+      "sha256": "dc22640afda54f96515c8fb1dcb6830f4be45c62165882d6fb4c8682aad04c29",
+      "size": 7446299
     },
     {
       "file": "ip/adblock.txt",
@@ -3814,7 +3814,7 @@
       "kind": "client_rules",
       "rule_count": 219,
       "scope": "loon",
-      "sha256": "fcf73d5289df6d0a85378889d748944d7621b3f676a9b88da6bca8e218cfe7f5",
+      "sha256": "077110aa024d3b88e92fa5d439c3d4965accefac07d8057c3f89ff020e4a3205",
       "size": 6692
     },
     {
@@ -3980,18 +3980,18 @@
     {
       "file": "loon/categories/developer/developer.list",
       "kind": "client_rules",
-      "rule_count": 720,
+      "rule_count": 724,
       "scope": "loon",
-      "sha256": "cc3be5852921f7ddfd45cd33e12a55eb7df2fc98c5dc1dd7d5a7e19fd79a7476",
-      "size": 22319
+      "sha256": "c7d19275802de9abea592320c6f54e665fa49cb3e28ba3fc69f81adc5022869f",
+      "size": 22423
     },
     {
       "file": "loon/categories/other/other.list",
       "kind": "client_rules",
-      "rule_count": 127213,
+      "rule_count": 127226,
       "scope": "loon",
-      "sha256": "05c7f41844117ae441f789bb4e1e60c59ebc4dc4af5f76eae1bd14db764427c9",
-      "size": 3440826
+      "sha256": "cc4e60bb853845dd0800d752e07924dc1b4701434fee96873e547600c2101f86",
+      "size": 3441323
     },
     {
       "file": "loon/ccb/ccb/ccb.list",
@@ -4452,10 +4452,10 @@
     {
       "file": "loon/google/google/google.list",
       "kind": "client_rules",
-      "rule_count": 1495,
+      "rule_count": 1501,
       "scope": "loon",
-      "sha256": "3b32cc4d8fb330653dd6cb53cff0098cb2885db84019e329d7b7a4c427560245",
-      "size": 43671
+      "sha256": "09ad99a0dfc93bf90029cc40368ca07a8fff7403e7ee4f3ba132a2de58848539",
+      "size": 43966
     },
     {
       "file": "loon/google/google-search/google-search.list",
@@ -5404,10 +5404,10 @@
     {
       "file": "loon/special/ai/ai.list",
       "kind": "client_rules",
-      "rule_count": 229,
+      "rule_count": 237,
       "scope": "loon",
-      "sha256": "36490fc0455aa39f2e0e0d4fa9aae0bda560e73dcaed05f7e9f08305de840852",
-      "size": 7253
+      "sha256": "87c1e023614d6aa1f85b6fcd9173cef34ab4df16613e50c74e89303fb117eabe",
+      "size": 7608
     },
     {
       "file": "loon/special/aisuite/aisuite.list",
@@ -5430,16 +5430,16 @@
       "kind": "client_rules",
       "rule_count": 12531,
       "scope": "loon",
-      "sha256": "8e636353c276d1903f9821d82ba8230513621a94f69f6aaea66b979289cd7565",
+      "sha256": "380fd668e46236575157c742c3493d09d32cb6b9bdcbe97ad334ed5c81ecb9bd",
       "size": 356717
     },
     {
       "file": "loon/special/special/special.list",
       "kind": "client_rules",
-      "rule_count": 7492,
+      "rule_count": 7499,
       "scope": "loon",
-      "sha256": "9e117e821250b87d455d2faad36006e2c42fb682c1fa100aa96a5e94617074b7",
-      "size": 212728
+      "sha256": "51e3ba7e69181c4471386990d9817152ec4c835991cbfdb20442352f8dd9c265",
+      "size": 213046
     },
     {
       "file": "loon/special/stun/stun.list",
@@ -5532,18 +5532,18 @@
     {
       "file": "loon/tencent/tencent/tencent.list",
       "kind": "client_rules",
-      "rule_count": 747,
+      "rule_count": 749,
       "scope": "loon",
-      "sha256": "4abd29c58d61f434483ed965343a7f836598614d7ee2ff89717c8f9bd76d396c",
-      "size": 21578
+      "sha256": "5f5c3328e9ab0d7adf3d78379beb8b616be04918c46673c3e7dabf915022e9d7",
+      "size": 21653
     },
     {
       "file": "loon/tencent/tencentcloud/tencentcloud.list",
       "kind": "client_rules",
-      "rule_count": 2,
+      "rule_count": 6,
       "scope": "loon",
-      "sha256": "652b856b41bba383ce72fc268bb8537ea8b8afb15e5f87ca1169bc240c3ee650",
-      "size": 64
+      "sha256": "1110012efec797d19339da28a2d6ccbd6638d49e5a04f1698918ac6e75b1735c",
+      "size": 214
     },
     {
       "file": "loon/tencent/tencentvideo/tencentvideo.list",
@@ -6262,7 +6262,7 @@
       "kind": "client_rules",
       "rule_count": 219,
       "scope": "mihomo",
-      "sha256": "54fb7e7817d1d352447db2f2df538295130d3baf307f88e104d030132deecd75",
+      "sha256": "c31712daf49fc258915600fb6aafcca6b22ddff65a4e8bcbf00f26db2d117533",
       "size": 7577
     },
     {
@@ -6428,18 +6428,18 @@
     {
       "file": "mihomo/categories/developer/developer.yaml",
       "kind": "client_rules",
-      "rule_count": 720,
+      "rule_count": 724,
       "scope": "mihomo",
-      "sha256": "e73bacc7c75b812a44650d12d6f6506325f84498c43b59b0b414e4f9ab1ebf83",
-      "size": 25208
+      "sha256": "f255790062c369195b4118b4ac158e6eda23b8bdcf7735738e1179c3ec642c04",
+      "size": 25328
     },
     {
       "file": "mihomo/categories/other/other.yaml",
       "kind": "client_rules",
-      "rule_count": 127351,
+      "rule_count": 127364,
       "scope": "mihomo",
-      "sha256": "7c0d0ed1951cf06bde7970b343765d002c64b30d247fb3f481f6cc21200e9dd6",
-      "size": 3955903
+      "sha256": "8d561a7c32d7b5db7b8fc6a5f47588464e180195cfc0395a71eaaffb39a73ef1",
+      "size": 3956452
     },
     {
       "file": "mihomo/ccb/ccb/ccb.yaml",
@@ -6900,10 +6900,10 @@
     {
       "file": "mihomo/google/google/google.yaml",
       "kind": "client_rules",
-      "rule_count": 1495,
+      "rule_count": 1501,
       "scope": "mihomo",
-      "sha256": "28a8bbc4ca0714b9058a17f7fba5a60ea2c9ae7a36f0b8d450b65972cd423b06",
-      "size": 49660
+      "sha256": "e1114faf8576b64278930bfb15635c330087c33c79763e85861dad5c19e7187d",
+      "size": 49979
     },
     {
       "file": "mihomo/google/google-search/google-search.yaml",
@@ -7852,10 +7852,10 @@
     {
       "file": "mihomo/special/ai/ai.yaml",
       "kind": "client_rules",
-      "rule_count": 229,
+      "rule_count": 237,
       "scope": "mihomo",
-      "sha256": "de60cbbb4119bea0464ea6c0c3da95f5d04c2c8b04c056a076ea8f73fe100b87",
-      "size": 8178
+      "sha256": "5982e31d5a643c245b55a9f818ae453fbfad23ca0fa446349c027832aaa483a3",
+      "size": 8565
     },
     {
       "file": "mihomo/special/aisuite/aisuite.yaml",
@@ -7878,16 +7878,16 @@
       "kind": "client_rules",
       "rule_count": 12668,
       "scope": "mihomo",
-      "sha256": "8e016357a03a4ba82d6bb5f7e7a99b273040f02e3601763644f4e8208d63a898",
+      "sha256": "065c0a2673dce93bd04c180af2b8a4e272787b19d097fd9244777cb77ed072be",
       "size": 413004
     },
     {
       "file": "mihomo/special/special/special.yaml",
       "kind": "client_rules",
-      "rule_count": 7629,
+      "rule_count": 7636,
       "scope": "mihomo",
-      "sha256": "d557ddc559e6d9857c7ccda3d43208a99ad083ff815ff7d1c1ef0ab4b84c91e0",
-      "size": 248859
+      "sha256": "f59af5f3d10d24d7e7f79b9591a419758654e6f5eebec9bc26e4e9be39db056f",
+      "size": 249205
     },
     {
       "file": "mihomo/special/stun/stun.yaml",
@@ -7980,18 +7980,18 @@
     {
       "file": "mihomo/tencent/tencent/tencent.yaml",
       "kind": "client_rules",
-      "rule_count": 747,
+      "rule_count": 749,
       "scope": "mihomo",
-      "sha256": "9d1e4b1431cfcf0b66029c557d325c2f253e3c2db83eb050ec201698a24f2871",
-      "size": 24575
+      "sha256": "fa5278edabed153988d41f33227e6e5411c39c6775f810c16a013de25e9c4edb",
+      "size": 24658
     },
     {
       "file": "mihomo/tencent/tencentcloud/tencentcloud.yaml",
       "kind": "client_rules",
-      "rule_count": 2,
+      "rule_count": 6,
       "scope": "mihomo",
-      "sha256": "db3c5f64143edbe2b90cdb523f625433be06d0a15940fa0ce1ac803bf760f1d7",
-      "size": 81
+      "sha256": "bcb575604a5390271a9a860f379e97b196be39e0b2f56616df83634f805b0939",
+      "size": 247
     },
     {
       "file": "mihomo/tencent/tencentvideo/tencentvideo.yaml",
@@ -8318,16 +8318,16 @@
       "kind": "network_dataset",
       "rule_count": 2,
       "scope": "mmdb",
-      "sha256": "ac3e7bb90566c300e97c7f24028636391726958ee0d566410d7db27310517f68",
-      "size": 16427050
+      "sha256": "51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013",
+      "size": 16644992
     },
     {
       "file": "mmdb/geosite.dat",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "mmdb",
-      "sha256": "b4a0b15a3f66de28a7f8f6c7bc58e2009c2497b324e6ab853483613b286ce2b8",
-      "size": 4373502
+      "sha256": "9bb2fa2c1755f6c8d05577a2dd36890f0f6054f70ac0a092c4c880ac376f701e",
+      "size": 4375652
     },
     {
       "file": "network/dns.txt",
@@ -8462,7 +8462,7 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "provider",
-      "sha256": "0b1e50c02ff14b0cb282ffa69ec1caea446f4cf63ca4c0a9626b7bcf8be6aded",
+      "sha256": "7d6d8a49bee781b1bff47729201a69228c4b2d33230929d2bbd6a9dea0610590",
       "size": 398362
     },
     {
@@ -8510,7 +8510,7 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "provider",
-      "sha256": "8cd128dea127d6034ccfaaca56ea042cfe4f566b31d89f9b4e1a527f737c663f",
+      "sha256": "0ae6d1930946b544577bff03e292f7c75aa3f47bca3f563134364ee0cd45b49c",
       "size": 4691
     },
     {
@@ -8526,7 +8526,7 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "provider",
-      "sha256": "22b411f802c9bf1db93cae93dee7050365e3b8dc44aecb49320742ca4a3f3da9",
+      "sha256": "8a2ceb4d1284ba508a5bf01dfb8d01f7cc4d54a08e6b2b5f4ed46c465fb5a8d3",
       "size": 38937
     },
     {
@@ -8974,7 +8974,7 @@
       "kind": "client_rules",
       "rule_count": 219,
       "scope": "quantumultx",
-      "sha256": "747245adfa4adfee709e230183e07522ace52d5c445b8c2f9470c1027e9e284f",
+      "sha256": "869993e05061d6a8c202629309293faf49b36c476a2cae402e329f431bb561fe",
       "size": 8022
     },
     {
@@ -9140,18 +9140,18 @@
     {
       "file": "quantumultx/categories/developer/developer.list",
       "kind": "client_rules",
-      "rule_count": 720,
+      "rule_count": 724,
       "scope": "quantumultx",
-      "sha256": "d2fe6462f8994976b19c9d1d6af7f6a969679979be3bd25a9e2c9d4520637038",
-      "size": 26639
+      "sha256": "42f269fb39e30a03e862d890260a17cf978789e2562691f82ebb5fc584cbf1e8",
+      "size": 26767
     },
     {
       "file": "quantumultx/categories/other/other.list",
       "kind": "client_rules",
-      "rule_count": 127213,
+      "rule_count": 127226,
       "scope": "quantumultx",
-      "sha256": "1222814bab1a91771f495e2daabd7e1ebe9c1bb8221500eba1d85eedaf743a02",
-      "size": 4204748
+      "sha256": "5b323e951a1436668ab9c41df7d9e7d84e3e02ef8b470c2b878086bf546355b1",
+      "size": 4205323
     },
     {
       "file": "quantumultx/ccb/ccb/ccb.list",
@@ -9612,10 +9612,10 @@
     {
       "file": "quantumultx/google/google/google.list",
       "kind": "client_rules",
-      "rule_count": 1495,
+      "rule_count": 1501,
       "scope": "quantumultx",
-      "sha256": "16ea8d36cae45011c6adc1f8478e05a3c0fd139d2de06b75744fd37441d862f3",
-      "size": 52651
+      "sha256": "3b1e9cd5418ba979ea89824da89894588e4ef25d122d95196a00f8565524c604",
+      "size": 52982
     },
     {
       "file": "quantumultx/google/google-search/google-search.list",
@@ -10564,10 +10564,10 @@
     {
       "file": "quantumultx/special/ai/ai.list",
       "kind": "client_rules",
-      "rule_count": 229,
+      "rule_count": 237,
       "scope": "quantumultx",
-      "sha256": "73cdc6d7b46b98d0e1c12197a974206bc8cc7c93e4b7f3fe52ff019b1a995a2b",
-      "size": 8627
+      "sha256": "0cedf0fa0533e20386eea9ebed0c55bb2fa987117e95e0adcb437f947e738473",
+      "size": 9030
     },
     {
       "file": "quantumultx/special/aisuite/aisuite.list",
@@ -10590,16 +10590,16 @@
       "kind": "client_rules",
       "rule_count": 12531,
       "scope": "quantumultx",
-      "sha256": "8beeccb2f826980cc2eb547e96d5f50f65ec97027f01f1ef86aa79bf69beae66",
+      "sha256": "5ee96b1d02464709913d9fb7d7f349ec9001d396d7f6b4412b680aba1bcc5139",
       "size": 431903
     },
     {
       "file": "quantumultx/special/special/special.list",
       "kind": "client_rules",
-      "rule_count": 7492,
+      "rule_count": 7499,
       "scope": "quantumultx",
-      "sha256": "80c5869cb565e691efef137fdc3bbd650802908dc3ea479a3691b39b8be2f9db",
-      "size": 257764
+      "sha256": "7be76ce98b9327dbff221ecc9fb60942751d74b99857532839175fa4010cdaf7",
+      "size": 258124
     },
     {
       "file": "quantumultx/special/stun/stun.list",
@@ -10692,18 +10692,18 @@
     {
       "file": "quantumultx/tencent/tencent/tencent.list",
       "kind": "client_rules",
-      "rule_count": 747,
+      "rule_count": 749,
       "scope": "quantumultx",
-      "sha256": "83269edec6eb5c1a8fa40428dea114acba7201998665cc7d1a73a6eca167fac4",
-      "size": 26100
+      "sha256": "5fa209a5a045847e80912e8d17f31948bcb59b0ec9ad935237645fbffbbbe387",
+      "size": 26187
     },
     {
       "file": "quantumultx/tencent/tencentcloud/tencentcloud.list",
       "kind": "client_rules",
-      "rule_count": 2,
+      "rule_count": 6,
       "scope": "quantumultx",
-      "sha256": "cf15b2b94c73ec51fc4aed5fd0fd409087a8d26856ba67f904b56655ddebc113",
-      "size": 76
+      "sha256": "f37acb63427a616f1f7c9abd75da7e6ba1239da162d62b36884321d65cebac04",
+      "size": 250
     },
     {
       "file": "quantumultx/tencent/tencentvideo/tencentvideo.list",
@@ -11422,7 +11422,7 @@
       "kind": "client_rules",
       "rule_count": 219,
       "scope": "shadowrocket",
-      "sha256": "fcf73d5289df6d0a85378889d748944d7621b3f676a9b88da6bca8e218cfe7f5",
+      "sha256": "077110aa024d3b88e92fa5d439c3d4965accefac07d8057c3f89ff020e4a3205",
       "size": 6692
     },
     {
@@ -11588,18 +11588,18 @@
     {
       "file": "shadowrocket/categories/developer/developer.list",
       "kind": "client_rules",
-      "rule_count": 720,
+      "rule_count": 724,
       "scope": "shadowrocket",
-      "sha256": "cc3be5852921f7ddfd45cd33e12a55eb7df2fc98c5dc1dd7d5a7e19fd79a7476",
-      "size": 22319
+      "sha256": "c7d19275802de9abea592320c6f54e665fa49cb3e28ba3fc69f81adc5022869f",
+      "size": 22423
     },
     {
       "file": "shadowrocket/categories/other/other.list",
       "kind": "client_rules",
-      "rule_count": 127213,
+      "rule_count": 127226,
       "scope": "shadowrocket",
-      "sha256": "05c7f41844117ae441f789bb4e1e60c59ebc4dc4af5f76eae1bd14db764427c9",
-      "size": 3440826
+      "sha256": "cc4e60bb853845dd0800d752e07924dc1b4701434fee96873e547600c2101f86",
+      "size": 3441323
     },
     {
       "file": "shadowrocket/ccb/ccb/ccb.list",
@@ -12060,10 +12060,10 @@
     {
       "file": "shadowrocket/google/google/google.list",
       "kind": "client_rules",
-      "rule_count": 1495,
+      "rule_count": 1501,
       "scope": "shadowrocket",
-      "sha256": "3b32cc4d8fb330653dd6cb53cff0098cb2885db84019e329d7b7a4c427560245",
-      "size": 43671
+      "sha256": "09ad99a0dfc93bf90029cc40368ca07a8fff7403e7ee4f3ba132a2de58848539",
+      "size": 43966
     },
     {
       "file": "shadowrocket/google/google-search/google-search.list",
@@ -13012,10 +13012,10 @@
     {
       "file": "shadowrocket/special/ai/ai.list",
       "kind": "client_rules",
-      "rule_count": 229,
+      "rule_count": 237,
       "scope": "shadowrocket",
-      "sha256": "36490fc0455aa39f2e0e0d4fa9aae0bda560e73dcaed05f7e9f08305de840852",
-      "size": 7253
+      "sha256": "87c1e023614d6aa1f85b6fcd9173cef34ab4df16613e50c74e89303fb117eabe",
+      "size": 7608
     },
     {
       "file": "shadowrocket/special/aisuite/aisuite.list",
@@ -13038,16 +13038,16 @@
       "kind": "client_rules",
       "rule_count": 12531,
       "scope": "shadowrocket",
-      "sha256": "8e636353c276d1903f9821d82ba8230513621a94f69f6aaea66b979289cd7565",
+      "sha256": "380fd668e46236575157c742c3493d09d32cb6b9bdcbe97ad334ed5c81ecb9bd",
       "size": 356717
     },
     {
       "file": "shadowrocket/special/special/special.list",
       "kind": "client_rules",
-      "rule_count": 7492,
+      "rule_count": 7499,
       "scope": "shadowrocket",
-      "sha256": "9e117e821250b87d455d2faad36006e2c42fb682c1fa100aa96a5e94617074b7",
-      "size": 212728
+      "sha256": "51e3ba7e69181c4471386990d9817152ec4c835991cbfdb20442352f8dd9c265",
+      "size": 213046
     },
     {
       "file": "shadowrocket/special/stun/stun.list",
@@ -13140,18 +13140,18 @@
     {
       "file": "shadowrocket/tencent/tencent/tencent.list",
       "kind": "client_rules",
-      "rule_count": 747,
+      "rule_count": 749,
       "scope": "shadowrocket",
-      "sha256": "4abd29c58d61f434483ed965343a7f836598614d7ee2ff89717c8f9bd76d396c",
-      "size": 21578
+      "sha256": "5f5c3328e9ab0d7adf3d78379beb8b616be04918c46673c3e7dabf915022e9d7",
+      "size": 21653
     },
     {
       "file": "shadowrocket/tencent/tencentcloud/tencentcloud.list",
       "kind": "client_rules",
-      "rule_count": 2,
+      "rule_count": 6,
       "scope": "shadowrocket",
-      "sha256": "652b856b41bba383ce72fc268bb8537ea8b8afb15e5f87ca1169bc240c3ee650",
-      "size": 64
+      "sha256": "1110012efec797d19339da28a2d6ccbd6638d49e5a04f1698918ac6e75b1735c",
+      "size": 214
     },
     {
       "file": "shadowrocket/tencent/tencentvideo/tencentvideo.list",
@@ -13870,7 +13870,7 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "d47b462f643a0b7d76670686f067e202492953a143c2a2e90aa47845764d7297",
+      "sha256": "543fd9008a9a6a0798808ab37dd406aab3364beb7112dbbd1f044df1aef0b80e",
       "size": 6595
     },
     {
@@ -14038,16 +14038,16 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "1651ee95c14462925307125841bbadc94dcc0ac1deda9056434c72af1c2f3a13",
-      "size": 20272
+      "sha256": "cef3d7accc1473dc82b3a628f345ca45edf54bd46001d0b1844ea466270621a4",
+      "size": 20364
     },
     {
       "file": "singbox/categories/other/other.json",
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "8ecbe3d2964cc052876a00241611800e797ac3ea515605df17c185602d98590f",
-      "size": 3073909
+      "sha256": "40757eb5c7558d34f9481ae10f018f88004284d35995fdd382a4773d32af0f31",
+      "size": 3074367
     },
     {
       "file": "singbox/ccb/ccb/ccb.json",
@@ -14510,8 +14510,8 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "becde0357e4b234dfb2acdc213e9bbebca732868c3aa31cd741b03142f8f5249",
-      "size": 40120
+      "sha256": "5bb48ab57742bde9a45ef85a9d52805516e920a5777eb9a845c762ef249d6205",
+      "size": 40397
     },
     {
       "file": "singbox/google/google-search/google-search.json",
@@ -15462,8 +15462,8 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "d1a2118bc21e1632eac3b8d169a4a42240597daf32599775756beaa6952b0c41",
-      "size": 6647
+      "sha256": "c54554f68e87be86586f7a4828b7c6b4429978dae1998b11447927baf746226b",
+      "size": 6978
     },
     {
       "file": "singbox/special/aisuite/aisuite.json",
@@ -15486,7 +15486,7 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "c74c61720e6922d6b50eb078359b9873ae907cb0ba21fd449b472efe8e1c5d4c",
+      "sha256": "5bc18539281941d73ed9266d0eda289450e6c0413ca34191f9623bf7cbf59ba9",
       "size": 324908
     },
     {
@@ -15494,8 +15494,8 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "130eb38cce57212adb1c2130cdeca01f576563a2d6b0f545692b6d435faa1246",
-      "size": 200068
+      "sha256": "e249e3c1a4cc31ce8834556fc6a103be60407b4312a040364a232090cc3236a1",
+      "size": 200365
     },
     {
       "file": "singbox/special/stun/stun.json",
@@ -15590,16 +15590,16 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "05bba223b18b2b8e89c986c76952e403d12eb032d67bcd9164d1036369723c91",
-      "size": 19598
+      "sha256": "4ccbb1509e79af978149fbf7bfb42a21cd93b1eb0ed99914f946baba51c4c942",
+      "size": 19667
     },
     {
       "file": "singbox/tencent/tencentcloud/tencentcloud.json",
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "74d9bc7205ba26d2a56febef5c6d2d1c8fe8e0288f7b6eb1822d5a298d3fdd4b",
-      "size": 139
+      "sha256": "e0d771205c3f059faa9bf79a64755e5f63c4c8bf09174a05fd71c1b0435df13e",
+      "size": 277
     },
     {
       "file": "singbox/tencent/tencentvideo/tencentvideo.json",
@@ -16318,7 +16318,7 @@
       "kind": "client_rules",
       "rule_count": 219,
       "scope": "surge",
-      "sha256": "fcf73d5289df6d0a85378889d748944d7621b3f676a9b88da6bca8e218cfe7f5",
+      "sha256": "077110aa024d3b88e92fa5d439c3d4965accefac07d8057c3f89ff020e4a3205",
       "size": 6692
     },
     {
@@ -16484,18 +16484,18 @@
     {
       "file": "surge/categories/developer/developer.list",
       "kind": "client_rules",
-      "rule_count": 720,
+      "rule_count": 724,
       "scope": "surge",
-      "sha256": "cc3be5852921f7ddfd45cd33e12a55eb7df2fc98c5dc1dd7d5a7e19fd79a7476",
-      "size": 22319
+      "sha256": "c7d19275802de9abea592320c6f54e665fa49cb3e28ba3fc69f81adc5022869f",
+      "size": 22423
     },
     {
       "file": "surge/categories/other/other.list",
       "kind": "client_rules",
-      "rule_count": 127213,
+      "rule_count": 127226,
       "scope": "surge",
-      "sha256": "05c7f41844117ae441f789bb4e1e60c59ebc4dc4af5f76eae1bd14db764427c9",
-      "size": 3440826
+      "sha256": "cc4e60bb853845dd0800d752e07924dc1b4701434fee96873e547600c2101f86",
+      "size": 3441323
     },
     {
       "file": "surge/ccb/ccb/ccb.list",
@@ -16956,10 +16956,10 @@
     {
       "file": "surge/google/google/google.list",
       "kind": "client_rules",
-      "rule_count": 1495,
+      "rule_count": 1501,
       "scope": "surge",
-      "sha256": "3b32cc4d8fb330653dd6cb53cff0098cb2885db84019e329d7b7a4c427560245",
-      "size": 43671
+      "sha256": "09ad99a0dfc93bf90029cc40368ca07a8fff7403e7ee4f3ba132a2de58848539",
+      "size": 43966
     },
     {
       "file": "surge/google/google-search/google-search.list",
@@ -17908,10 +17908,10 @@
     {
       "file": "surge/special/ai/ai.list",
       "kind": "client_rules",
-      "rule_count": 229,
+      "rule_count": 237,
       "scope": "surge",
-      "sha256": "36490fc0455aa39f2e0e0d4fa9aae0bda560e73dcaed05f7e9f08305de840852",
-      "size": 7253
+      "sha256": "87c1e023614d6aa1f85b6fcd9173cef34ab4df16613e50c74e89303fb117eabe",
+      "size": 7608
     },
     {
       "file": "surge/special/aisuite/aisuite.list",
@@ -17934,16 +17934,16 @@
       "kind": "client_rules",
       "rule_count": 12531,
       "scope": "surge",
-      "sha256": "8e636353c276d1903f9821d82ba8230513621a94f69f6aaea66b979289cd7565",
+      "sha256": "380fd668e46236575157c742c3493d09d32cb6b9bdcbe97ad334ed5c81ecb9bd",
       "size": 356717
     },
     {
       "file": "surge/special/special/special.list",
       "kind": "client_rules",
-      "rule_count": 7492,
+      "rule_count": 7499,
       "scope": "surge",
-      "sha256": "9e117e821250b87d455d2faad36006e2c42fb682c1fa100aa96a5e94617074b7",
-      "size": 212728
+      "sha256": "51e3ba7e69181c4471386990d9817152ec4c835991cbfdb20442352f8dd9c265",
+      "size": 213046
     },
     {
       "file": "surge/special/stun/stun.list",
@@ -18036,18 +18036,18 @@
     {
       "file": "surge/tencent/tencent/tencent.list",
       "kind": "client_rules",
-      "rule_count": 747,
+      "rule_count": 749,
       "scope": "surge",
-      "sha256": "4abd29c58d61f434483ed965343a7f836598614d7ee2ff89717c8f9bd76d396c",
-      "size": 21578
+      "sha256": "5f5c3328e9ab0d7adf3d78379beb8b616be04918c46673c3e7dabf915022e9d7",
+      "size": 21653
     },
     {
       "file": "surge/tencent/tencentcloud/tencentcloud.list",
       "kind": "client_rules",
-      "rule_count": 2,
+      "rule_count": 6,
       "scope": "surge",
-      "sha256": "652b856b41bba383ce72fc268bb8537ea8b8afb15e5f87ca1169bc240c3ee650",
-      "size": 64
+      "sha256": "1110012efec797d19339da28a2d6ccbd6638d49e5a04f1698918ac6e75b1735c",
+      "size": 214
     },
     {
       "file": "surge/tencent/tencentvideo/tencentvideo.list",
@@ -18346,7 +18346,7 @@
       "size": 71
     }
   ],
-  "generated_at": "2026-12-12T12:07:49.411380+00:00",
+  "generated_at": "2026-12-13T19:49:15.316407+00:00",
   "generated_root": "/home/runner/work/Popular-Rules-Collection/Popular-Rules-Collection/release-candidate/generated",
   "layout_schema": "directory_layout_v2",
   "network_dataset_directories": [
