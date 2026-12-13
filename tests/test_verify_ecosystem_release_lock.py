@@ -202,3 +202,95 @@ def test_read_live_icon_snapshot_does_not_retry_permanent_remote_404(monkeypatch
 
     assert exc.value.code == 404
     assert attempts["count"] == 1
+
+
+def test_read_live_icon_snapshot_waits_for_exact_collection_commit(monkeypatch):
+    expected = {
+        "source": {
+            "path": "config/service_identity/canonical_services.json",
+            "ref": COLLECTION_SHA,
+        },
+        "current_rule_projection": {
+            "path": "rule/_index.yaml",
+            "ref": COLLECTION_SHA,
+        },
+    }
+    stale = {
+        "source": {
+            "path": "config/service_identity/canonical_services.json",
+            "ref": "b" * 40,
+        },
+        "current_rule_projection": {
+            "path": "rule/_index.yaml",
+            "ref": "b" * 40,
+        },
+    }
+    responses = iter([stale, expected])
+    attempts = {"count": 0}
+
+    def fetch(*args, **kwargs):
+        attempts["count"] += 1
+        return FakeResponse(json.dumps(next(responses)).encode("utf-8"))
+
+    monkeypatch.setattr(verifier.urllib.request, "urlopen", fetch)
+    monkeypatch.setattr(verifier.time, "sleep", lambda *_: None)
+
+    result = verifier.read_live_icon_snapshot(
+        max_attempts=3,
+        expected_collection_ref=COLLECTION_SHA,
+        poll_interval_seconds=0,
+    )
+    assert result == expected
+    assert attempts["count"] == 2
+
+
+def test_read_live_icon_snapshot_fails_closed_when_exact_ref_never_propagates(monkeypatch):
+    stale = {
+        "source": {
+            "path": "config/service_identity/canonical_services.json",
+            "ref": "b" * 40,
+        },
+        "current_rule_projection": {
+            "path": "rule/_index.yaml",
+            "ref": "b" * 40,
+        },
+    }
+    attempts = {"count": 0}
+
+    def fetch(*args, **kwargs):
+        attempts["count"] += 1
+        return FakeResponse(json.dumps(stale).encode("utf-8"))
+
+    monkeypatch.setattr(verifier.urllib.request, "urlopen", fetch)
+    monkeypatch.setattr(verifier.time, "sleep", lambda *_: None)
+
+    with pytest.raises(RuntimeError, match="has not propagated"):
+        verifier.read_live_icon_snapshot(
+            max_attempts=2,
+            expected_collection_ref=COLLECTION_SHA,
+            poll_interval_seconds=0,
+        )
+    assert attempts["count"] == 2
+
+
+def test_main_wait_for_icon_ref_uses_the_lock_collection_commit(tmp_path, monkeypatch, capsys):
+    digest = _sha(INDEX_BYTES)
+    setup_lock(tmp_path, monkeypatch, make_lock(digest), INDEX_BYTES)
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        ["verify_ecosystem_release_lock.py", "--wait-for-icon-ref"],
+    )
+    calls = {}
+
+    def read_snapshot(**kwargs):
+        calls.update(kwargs)
+        return legacy_snapshot(digest)
+
+    monkeypatch.setattr(verifier, "read_live_icon_snapshot", read_snapshot)
+    assert verifier.main() == 0
+    assert calls == {
+        "max_attempts": 30,
+        "expected_collection_ref": COLLECTION_SHA,
+        "poll_interval_seconds": 5.0,
+    }
