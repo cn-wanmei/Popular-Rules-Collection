@@ -1,5 +1,10 @@
 from __future__ import annotations
 
+from types import SimpleNamespace
+
+import pytest
+
+from scripts import write_ecosystem_release_lock as lock_writer
 from scripts.verify_ecosystem_release_lock import validate_pinned_release_lock
 
 HISTORICAL_INDEX = b"schema: historical-published-index\nentries: [alpha]\n"
@@ -220,3 +225,38 @@ def test_strict_lock_rejects_wrong_historical_production_population_count():
     data["upgraded_lock"]["icon"]["published_identity_service_count"] = 999
     errors = _validate(data, data["upgraded_lock"])
     assert any("stale or missing current projection" in error for error in errors)
+
+
+
+def test_lock_writer_resolves_head_using_git_rev_parse(monkeypatch):
+    expected = "a" * 40
+    observed = {}
+
+    def fake_run(command, **kwargs):
+        observed["command"] = command
+        observed["kwargs"] = kwargs
+        return SimpleNamespace(stdout=expected + "\n")
+
+    monkeypatch.setattr(lock_writer.subprocess, "run", fake_run)
+
+    assert lock_writer.git_head() == expected
+    assert observed["command"] == [
+        "git",
+        "-C",
+        str(lock_writer.ROOT),
+        "rev-parse",
+        "--verify",
+        "HEAD^{commit}",
+    ]
+    assert observed["kwargs"]["check"] is True
+
+
+def test_lock_writer_rejects_invalid_git_head(monkeypatch):
+    monkeypatch.setattr(
+        lock_writer.subprocess,
+        "run",
+        lambda *args, **kwargs: SimpleNamespace(stdout="not-a-commit\n"),
+    )
+
+    with pytest.raises(RuntimeError, match="invalid HEAD commit"):
+        lock_writer.git_head()

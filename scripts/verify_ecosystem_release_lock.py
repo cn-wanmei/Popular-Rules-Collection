@@ -62,7 +62,27 @@ def fetch_exact_collection_file(ref: str, path: str, timeout: int = 60) -> bytes
     return raw
 
 
-def read_live_icon_snapshot(max_attempts: int = 5) -> dict[str, Any]:
+def read_live_icon_snapshot(
+    max_attempts: int = 5,
+    *,
+    expected_collection_ref: str | None = None,
+    poll_interval_seconds: float = 5.0,
+) -> dict[str, Any]:
+    """Read the public Icon snapshot, optionally waiting for exact-ref propagation.
+
+    The lock writer consumes the Icon Contents API after the Icon workflow has
+    synchronized its snapshot. The raw.githubusercontent.com verifier endpoint
+    can briefly lag that API. Lock-refresh mode supplies the exact Collection
+    commit and waits a bounded number of times for both immutable refs to match.
+    This never relaxes validation: timeout remains fail-closed.
+    """
+    if max_attempts < 1:
+        raise ValueError("max_attempts must be positive")
+    if poll_interval_seconds < 0:
+        raise ValueError("poll_interval_seconds must be non-negative")
+    if expected_collection_ref and not COMMIT_RE.fullmatch(expected_collection_ref):
+        raise ValueError("expected Collection ref must be an immutable SHA40")
+
     last_error: Exception | None = None
     retryable = {408, 425, 429, 500, 502, 503, 504}
     for attempt in range(max_attempts):
@@ -81,6 +101,48 @@ def read_live_icon_snapshot(max_attempts: int = 5) -> dict[str, Any]:
             snapshot = json.loads(raw.decode("utf-8"))
             if not isinstance(snapshot, dict):
                 raise ValueError("Icon snapshot root is not an object")
+
+            if expected_collection_ref:
+                source = snapshot.get("source") if isinstance(snapshot.get("source"), dict) else {}
+                projection = (
+                    snapshot.get("current_rule_projection")
+                    if isinstance(snapshot.get("current_rule_projection"), dict)
+                    else {}
+                )
+                source_ref = str(source.get("ref") or "").strip().lower()
+                source_path = str(source.get("path") or "").strip()
+                projection_ref = (
+                    str(projection.get("ref") or "").strip().lower()
+                    if projection
+                    else (source_ref if source_path == "rule/_index.yaml" else "")
+                )
+                refs_match = (
+                    source_ref == expected_collection_ref
+                    and (
+                        source_path != "config/service_identity/canonical_services.json"
+                        or projection_ref == expected_collection_ref
+                    )
+                    and (
+                        source_path != "rule/_index.yaml"
+                        or source_ref == expected_collection_ref
+                    )
+                )
+                if not refs_match:
+                    last_error = RuntimeError(
+                        "Icon identity snapshot has not propagated to the expected Collection ref: "
+                        f"contract_ref={source_ref or '<missing>'}, "
+                        f"projection_ref={projection_ref or '<missing>'}, "
+                        f"expected={expected_collection_ref}"
+                    )
+                    if attempt + 1 < max_attempts:
+                        print(
+                            f"Icon snapshot ref propagation pending "
+                            f"({attempt + 1}/{max_attempts}): {last_error}",
+                            flush=True,
+                        )
+                        time.sleep(poll_interval_seconds)
+                        continue
+                    raise last_error
             return snapshot
         except urllib.error.HTTPError as exc:
             last_error = exc
@@ -358,6 +420,11 @@ def main() -> int:
         action="store_true",
         help="PR-only bridge for the existing lock while the Icon canonical snapshot is rolled out",
     )
+    parser.add_argument(
+        "--wait-for-icon-ref",
+        action="store_true",
+        help="Lock-refresh only: wait for the live Icon snapshot to expose this lock's exact Collection commit",
+    )
     args = parser.parse_args()
 
     if not LOCK.is_file():
@@ -374,7 +441,15 @@ def main() -> int:
     collection = lock.get("collection") if isinstance(lock.get("collection"), dict) else {}
     icon = lock.get("icon") if isinstance(lock.get("icon"), dict) else {}
     try:
-        snapshot = read_live_icon_snapshot()
+        if args.wait_for_icon_ref:
+            expected_ref = str(collection.get("commit") or "").strip().lower()
+            snapshot = read_live_icon_snapshot(
+                max_attempts=30,
+                expected_collection_ref=expected_ref,
+                poll_interval_seconds=5.0,
+            )
+        else:
+            snapshot = read_live_icon_snapshot()
         collection_index = fetch_exact_collection_file(
             str(collection.get("commit") or ""),
             "rule/_index.yaml",

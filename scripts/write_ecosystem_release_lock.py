@@ -11,6 +11,7 @@ import base64
 import hashlib
 import json
 import re
+import subprocess
 import time
 import urllib.request
 from datetime import datetime, timezone
@@ -28,15 +29,18 @@ def sha256_file(path: Path) -> str:
 
 
 def git_head() -> str:
-    head = ROOT / ".git" / "HEAD"
-    if not head.exists():
-        return "unknown"
-    ref = head.read_text(encoding="utf-8").strip()
-    if ref.startswith("ref:"):
-        ref_path = ROOT / ".git" / ref.split(" ", 1)[1].strip()
-        if ref_path.exists():
-            return ref_path.read_text(encoding="utf-8").strip()
-    return ref
+    """Resolve the checked-out commit through Git, including symbolic and packed refs."""
+    result = subprocess.run(
+        ["git", "-C", str(ROOT), "rev-parse", "--verify", "HEAD^{commit}"],
+        check=True,
+        capture_output=True,
+        text=True,
+        timeout=10,
+    )
+    commit = result.stdout.strip().lower()
+    if not COMMIT_RE.fullmatch(commit):
+        raise RuntimeError(f"git rev-parse returned an invalid HEAD commit: {commit!r}")
+    return commit
 
 
 def fetch_repo_file_bytes(
@@ -273,7 +277,10 @@ def main() -> int:
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(lock, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(
-        f"wrote {output} identity_ok={lock['icon']['identity_matches_index']} "
+        f"wrote {output} collection_commit={commit} "
+        f"projection_ref={projection_ref or '<missing>'} "
+        f"canonical_identity_ref={contract_ref or '<missing>'} "
+        f"identity_ok={lock['icon']['identity_matches_index']} "
         f"canonical_identity_sha256={contract_sha or '<legacy>'} "
         f"source_persist={lock['source']['persistence_commit']}"
     )
