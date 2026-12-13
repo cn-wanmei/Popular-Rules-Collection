@@ -30,8 +30,8 @@ jobs:
         with:
           python-version: "3.12.14"
 
-      - name: Install PyYAML
-        run: python -m pip install pyyaml
+      - name: Install comment-preserving YAML dependencies
+        run: python -m pip install pyyaml 'ruamel.yaml==0.18.17'
 
       - name: Sync registry / primary / hierarchy to active bindings
         run: python scripts/sync_active_bindings_to_registry.py
