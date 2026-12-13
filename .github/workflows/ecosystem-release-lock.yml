@@ -59,7 +59,7 @@ jobs:
               --poll-interval-seconds 10
 
             PYTHONPATH=. python scripts/write_ecosystem_release_lock.py --require-icon-identity
-            PYTHONPATH=. python scripts/verify_ecosystem_release_lock.py
+            PYTHONPATH=. python scripts/verify_ecosystem_release_lock.py --wait-for-icon-ref
 
             git add -f reports/ecosystem-release-lock.json
             if git diff --cached --quiet; then
