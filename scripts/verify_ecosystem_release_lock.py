@@ -10,7 +10,6 @@ migration mode accepts the existing pre-contract lock only when its immutable
 from __future__ import annotations
 
 import argparse
-import base64
 import hashlib
 import json
 import re
@@ -23,9 +22,9 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 LOCK = ROOT / "reports" / "ecosystem-release-lock.json"
 INDEX = ROOT / "rule" / "_index.yaml"
-ICON_SNAPSHOT_API_URL = (
-    "https://api.github.com/repos/cn-wanmei/Popular-Rules-Icon/"
-    "contents/config/collection_identity_snapshot.json"
+ICON_SNAPSHOT_RAW_URL = (
+    "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Icon/main/"
+    "config/collection_identity_snapshot.json"
 )
 RAW_URL = "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/"
 COMMIT_RE = re.compile(r"^[0-9a-f]{40}$")
@@ -67,13 +66,11 @@ def read_live_icon_snapshot(max_attempts: int = 5) -> dict[str, Any]:
     last_error: Exception | None = None
     retryable = {408, 425, 429, 500, 502, 503, 504}
     for attempt in range(max_attempts):
-        url = f"{ICON_SNAPSHOT_API_URL}?ref=main&v={time.time_ns()}"
+        url = f"{ICON_SNAPSHOT_RAW_URL}?v={time.time_ns()}"
         req = urllib.request.Request(
             url,
             headers={
                 "User-Agent": "Popular-Rules-Collection-release-lock-verifier",
-                "Accept": "application/vnd.github.raw+json",
-                "X-GitHub-Api-Version": "2022-11-28",
                 "Cache-Control": "no-cache",
                 "Pragma": "no-cache",
             },
@@ -81,17 +78,6 @@ def read_live_icon_snapshot(max_attempts: int = 5) -> dict[str, Any]:
         try:
             with urllib.request.urlopen(req, timeout=60) as response:
                 raw = response.read()
-            if raw.lstrip().startswith(b"{"):
-                try:
-                    envelope = json.loads(raw.decode("utf-8"))
-                except (UnicodeDecodeError, json.JSONDecodeError):
-                    envelope = None
-                if (
-                    isinstance(envelope, dict)
-                    and envelope.get("encoding") == "base64"
-                    and isinstance(envelope.get("content"), str)
-                ):
-                    raw = base64.b64decode(envelope["content"])
             snapshot = json.loads(raw.decode("utf-8"))
             if not isinstance(snapshot, dict):
                 raise ValueError("Icon snapshot root is not an object")
