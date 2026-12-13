@@ -30,21 +30,23 @@ jobs:
           set -euo pipefail
 
           RUNS="$(gh api "repos/${REPOSITORY}/actions/workflows/source-auto-handoff.yml/runs?per_page=100")"
-          LAST_SUCCESS="$(jq -r '[.workflow_runs[] | select(.conclusion == "success")] | sort_by(.updated_at) | last | .updated_at // empty' <<< "$RUNS")"
+          # Only a true scheduled event proves Schedule freshness. Push, workflow_run
+          # and workflow_dispatch successes must never mask a missing cron delivery.
+          LAST_SUCCESS="$(jq -r '[.workflow_runs[] | select(.event == "schedule" and .conclusion == "success")] | sort_by(.updated_at) | last | .updated_at // empty' <<< "$RUNS")"
           NOW_EPOCH="$(date -u +%s)"
           STALE_SECONDS=1800
           IS_STALE=false
 
           if [[ -z "$LAST_SUCCESS" ]]; then
             IS_STALE=true
-            AGE_TEXT="no successful Source Auto Handoff run is recorded"
+            AGE_TEXT="no successful Source Auto Handoff schedule run is recorded"
           else
             LAST_EPOCH="$(date -u -d "$LAST_SUCCESS" +%s)"
             AGE_SECONDS="$((NOW_EPOCH - LAST_EPOCH))"
             if (( AGE_SECONDS > STALE_SECONDS )); then
               IS_STALE=true
             fi
-            AGE_TEXT="last successful run: $LAST_SUCCESS (age: $((AGE_SECONDS / 60)) minutes)"
+            AGE_TEXT="last successful scheduled run: $LAST_SUCCESS (age: $((AGE_SECONDS / 60)) minutes)"
           fi
 
           COMMENTS="$(gh api "repos/${REPOSITORY}/issues/${ISSUE_NUMBER}/comments?per_page=100")"
