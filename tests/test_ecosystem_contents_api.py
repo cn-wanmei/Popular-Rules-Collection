@@ -77,7 +77,7 @@ def test_lock_writer_preserves_raw_json_file_returned_by_contents_api(monkeypatc
     assert "raw.githubusercontent.com" not in observed["url"]
 
 
-def test_strict_verifier_reads_live_icon_snapshot_via_contents_api(monkeypatch):
+def test_strict_verifier_reads_live_icon_snapshot_via_raw_content(monkeypatch):
     expected = {
         "schema": "collection_icon_identity_snapshot_v1",
         "source": {"file_sha256": "d" * 64, "ref": "e" * 40},
@@ -88,11 +88,13 @@ def test_strict_verifier_reads_live_icon_snapshot_via_contents_api(monkeypatch):
 
     assert verifier.read_live_icon_snapshot() == expected
     assert observed["url"].startswith(
-        "https://api.github.com/repos/cn-wanmei/Popular-Rules-Icon/contents/"
+        "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Icon/main/"
+        "config/collection_identity_snapshot.json?"
     )
-    assert "ref=main" in observed["url"]
-    assert observed["accept"] == "application/vnd.github.raw+json"
-    assert "raw.githubusercontent.com" not in observed["url"]
+    assert "v=" in observed["url"]
+    assert observed["cache_control"] == "no-cache"
+    assert observed["authorization"] is None
+    assert observed["accept"] is None
 
 
 
