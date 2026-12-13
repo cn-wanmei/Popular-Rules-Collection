@@ -5,45 +5,45 @@ bindings:
   '1688':
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: production
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/1688/domains.txt
-    release_path: releases/1688/snap-1688-222302f3a20ecb7c08c72ed0/release.json
-    snapshot_id: snap-1688-222302f3a20ecb7c08c72ed0
-    content_digest: 9b59827fc82415eded98bc10ec20b30ab5ede34ba066666c3b038bb0b09aa6b3
-    evidence_digest: 76503f401d0f8765b7ed463291cfc55ae47242070b237c4fefedccbe02bb73e8
+    release_path: releases/1688/snap-1688-b9486331fcfc511e402c9d03/release.json
+    snapshot_id: snap-1688-b9486331fcfc511e402c9d03
+    content_digest: 25896ea0fcea38d7943748bc2fd27b9b1eb430a9aceb4cc55c6ed517827f0164
+    evidence_digest: c3ff416ac4fa7fd1e7a979db1a0640da1634c31e73869ea0d8e0f9d78dfa5236
     policy_digest: 877e7af68e1242e56c8ef24540b44ea4507caf68a99cfc5df90cacfe610d954d
-    generator_digest: 68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8
-    release_digest: 222302f3a20ecb7c08c72ed09a2942e0ae41aa83c1a0086b47ddd9c0679ac776
+    generator_digest: 4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a
+    release_digest: b9486331fcfc511e402c9d03044d4b86e629795f8af37c24d13faa9355f8b6ea
     release_identity_version: '2'
     expected_sha256: 967830ff02fd030cac91ea074a159d5380885dc5ab731dba5080bc99ef3da8cc
   cainiao:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: production
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/cainiao/domains.txt
-    release_path: releases/cainiao/snap-cainiao-a8a898392298ebaa644a783e/release.json
-    snapshot_id: snap-cainiao-a8a898392298ebaa644a783e
-    content_digest: a229ef177b43628969b2cfb273a9b3f5794c40e3cfc9f4c9d9135fc10de15734
-    evidence_digest: 8e706b02a01904667f546734fe65484ae36b7432984633f0e2af8c53b3e0408e
+    release_path: releases/cainiao/snap-cainiao-8b7226e2d751c8b907110bd4/release.json
+    snapshot_id: snap-cainiao-8b7226e2d751c8b907110bd4
+    content_digest: 0ad0be485aa92ffb4f49bac655925400329dfececb19bfcb07ed0d64e5aa5965
+    evidence_digest: b45977051c4b3ae083d707fe2c048fc5a73058d832a3d0ab56284b1aa4fa79dd
     policy_digest: 70093b9709724c22863c6f1840b5cb8e31afcd4b768d3c3a454a1a94ffb30d11
-    generator_digest: 68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8
-    release_digest: a8a898392298ebaa644a783ed30f4f5dc994c4245e175974ad71a3552b9293d8
+    generator_digest: 4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a
+    release_digest: 8b7226e2d751c8b907110bd4d79713d6b9cd26736b1fb151cbc8155766fe940d
     release_identity_version: '2'
     expected_sha256: 49d81715b12d8915f089f4d09710c6ca41cad95f84414daf068990ea7fb4897d
   dingding:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: production
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/dingding/domains.txt
@@ -59,9 +59,9 @@ bindings:
   qqmail:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: production
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/qqmail/domains.txt
@@ -77,9 +77,9 @@ bindings:
   qqmusic:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: production
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/qqmusic/domains.txt
@@ -113,37 +113,37 @@ bindings:
   tencentcloud:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: production
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/tencentcloud/domains.txt
-    release_path: releases/tencentcloud/snap-tencentcloud-e55bc8c508e839813ae20cd0/release.json
-    snapshot_id: snap-tencentcloud-e55bc8c508e839813ae20cd0
-    content_digest: 073c3031c90820457209336550d39bbd4976b9f91c1486be5b0795a2c302057f
-    evidence_digest: f052354a5e388080d4b2e6dc974e01dc412d5a7eaae4476a3351cc6df0d4cfd2
+    release_path: releases/tencentcloud/snap-tencentcloud-8a89c7b764807829ae410d34/release.json
+    snapshot_id: snap-tencentcloud-8a89c7b764807829ae410d34
+    content_digest: e750871b9a3ad90cd748f6943c01380bcf2e7c549fd62c790978f577bcf8dd7f
+    evidence_digest: e83d6dce04fb6fad67e364af07ff085a0134d2803213b1d0e7c3f5ec5637721f
     policy_digest: 58510f5c59ea5fddf470ff6d169b6fa0444c14a843e0409cd341c80c486546a4
-    generator_digest: 68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8
-    release_digest: e55bc8c508e839813ae20cd04f7af034fd4b76745c5ee1efc49b14b3ca57a7b8
+    generator_digest: 4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a
+    release_digest: 8a89c7b764807829ae410d34076886fcc5c2a102670e25afcc565cbecb6e7db4
     release_identity_version: '2'
-    expected_sha256: 3aee7d20287e15c9e109c97d04571758bc4b66fd74ace8d84967827e36260991
+    expected_sha256: c472078e4b55fa9399cae258447d7ef159a1e98dd2fc94fea86ec58df1bca355
   tmall:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: production
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/tmall/domains.txt
-    release_path: releases/tmall/snap-tmall-17de7049e2f7bf67cb88c785/release.json
-    snapshot_id: snap-tmall-17de7049e2f7bf67cb88c785
-    content_digest: 89e2ce020e9bb3a7538b80836127c59290470c896aa2a42438011eecce6dbc98
-    evidence_digest: b9efab4ad4fedf074970f44b53a9ad8901a65476c4519810a93ffa3988bb97e6
+    release_path: releases/tmall/snap-tmall-a4c95a28262b271da5756fb4/release.json
+    snapshot_id: snap-tmall-a4c95a28262b271da5756fb4
+    content_digest: d10a86dcd30e94c1ef6c5b3b85677d90617f3f7c42f71c3439c6a071169b19e2
+    evidence_digest: 70cf53e872eeaae8af559182cf372b2755c995be395fbc06281765eb4c01adb2
     policy_digest: b4b1b408ca2bfe03e2af68103ed2e3dc598350120217d287733a119f9c7f82aa
-    generator_digest: 68b7ed6b20e97d175fb8d2599cb462c161504a190944f030f7976c8a1c9b78d8
-    release_digest: 17de7049e2f7bf67cb88c7859d6d071375e89173e148cbceee484925843f8a90
+    generator_digest: 4c34fc84ab11ab72d358576fa3fbb9157871c8d963c1a1a1d8839641adce003a
+    release_digest: a4c95a28262b271da5756fb4046b6c336d4207e09f6d8b01d6f9d0136bb4a3eb
     release_identity_version: '2'
     expected_sha256: 4f2521212149543f1f267cb4b7d9bb89a544f168b33bd12ecd3207aaaedd412d
   baidunetdisk:
@@ -374,9 +374,9 @@ bindings:
   applenews:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/applenews/domains.txt
@@ -392,9 +392,9 @@ bindings:
   baidu:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/baidu/domains.txt
@@ -410,9 +410,9 @@ bindings:
   bing:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/bing/domains.txt
@@ -428,9 +428,9 @@ bindings:
   tiktok:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/tiktok/domains.txt
@@ -461,9 +461,9 @@ bindings:
   copilot:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/copilot/domains.txt
@@ -494,9 +494,9 @@ bindings:
   gemini:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/gemini/domains.txt
@@ -527,9 +527,9 @@ bindings:
   telegram:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/telegram/domains.txt
@@ -545,9 +545,9 @@ bindings:
   discord:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/discord/domains.txt
@@ -563,9 +563,9 @@ bindings:
   netflix:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/netflix/domains.txt
@@ -596,9 +596,9 @@ bindings:
   testflight:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/testflight/domains.txt
@@ -644,9 +644,9 @@ bindings:
   googledrive:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/googledrive/domains.txt
@@ -662,9 +662,9 @@ bindings:
   youtubemusic:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/youtubemusic/domains.txt
@@ -680,9 +680,9 @@ bindings:
   onedrive:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/onedrive/domains.txt
@@ -698,9 +698,9 @@ bindings:
   teams:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/teams/domains.txt
@@ -716,9 +716,9 @@ bindings:
   wechat:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/wechat/domains.txt
@@ -734,9 +734,9 @@ bindings:
   baidutieba:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/baidutieba/domains.txt
@@ -812,9 +812,9 @@ bindings:
   neteasemusic:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/neteasemusic/domains.txt
@@ -830,9 +830,9 @@ bindings:
   douyin:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/douyin/domains.txt
@@ -863,9 +863,9 @@ bindings:
   findmy:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/findmy/domains.txt
@@ -896,9 +896,9 @@ bindings:
   feishu:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/feishu/domains.txt
@@ -4319,9 +4319,9 @@ bindings:
   cloudflare:
     status: active
     source_id: popular-rules-source
-    source_ref: 8635e06c46e4358132ef6db53728299308278a96
-    verified_input_commit: 7288010bae870ad7c47ad68b0b720938fe67ee6f
-    lifecycle_ref: 8635e06c46e4358132ef6db53728299308278a96
+    source_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
+    verified_input_commit: 22871a6d29c2cc92cea969c96197f54219d1360b
+    lifecycle_ref: 7cd9b95b7214b4536f3734cc11eee918a1f02c38
     lifecycle_state: verified
     lifecycle_config_sha256: a9af51827ca28c25fd225466ace0ebcd508410fe334f8264ffa1e72cbaeaddfb
     artifact_path: generated/source/cloudflare/domains.txt
