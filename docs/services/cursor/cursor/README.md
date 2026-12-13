@@ -16,14 +16,14 @@
 | Provider | `cursor` |
 | 规则浏览路径 | `rule/cursor/cursor/cursor.yaml` |
 | 规则数量（_index） | **5** |
-| SHA-256 | `2582cee1474fb2a1820a6b25bed3c24936ab7ad3aee3f8b530c0d274726efc0e` |
+| SHA-256 | `aea1bba94c497bf4607be686338be1f4edffb2cf4786e208fc6805116c6f6cf0` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261212T120229016132Z-run` |
-| IR digest | `3033edf877e87b89bed1a5d44474bb8a5657841e5fabdc89100b58575735079e` |
+| Run ID | `20261213T194214421272Z-run` |
+| IR digest | `d063fbfffa07bf29c5ff9f764361850e2696c70f5798eb7567e3c114535e1fbf` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

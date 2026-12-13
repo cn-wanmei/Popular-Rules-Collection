@@ -16,14 +16,14 @@
 | Provider | `ccb` |
 | 规则浏览路径 | `rule/ccb/ccb_aggregate/ccb_aggregate.yaml` |
 | 规则数量（_index） | **18** |
-| SHA-256 | `9adabfe132d5b3111c8e7dfe7a0b37f44d889bfeecf21f5134a3062fbfe83ff0` |
+| SHA-256 | `4d2e96e3e43ee22e1af9a8c7ac22b43b390b9b0f28bc497994152ab25ba05093` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261212T120229016132Z-run` |
-| IR digest | `3033edf877e87b89bed1a5d44474bb8a5657841e5fabdc89100b58575735079e` |
+| Run ID | `20261213T194214421272Z-run` |
+| IR digest | `d063fbfffa07bf29c5ff9f764361850e2696c70f5798eb7567e3c114535e1fbf` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

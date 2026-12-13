@@ -16,14 +16,14 @@
 | Provider | `icbc` |
 | 规则浏览路径 | `rule/icbc/icbc/icbc.yaml` |
 | 规则数量（_index） | **58** |
-| SHA-256 | `d990b3d301fae303f719cd0d45b4913e76e83b61d4e0e10bb34735a7a108ab9f` |
+| SHA-256 | `cdefbe1b96dc08d0d82d19b7ab271d174d01432d65a7598c4cebf76034e66cab` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261212T120229016132Z-run` |
-| IR digest | `3033edf877e87b89bed1a5d44474bb8a5657841e5fabdc89100b58575735079e` |
+| Run ID | `20261213T194214421272Z-run` |
+| IR digest | `d063fbfffa07bf29c5ff9f764361850e2696c70f5798eb7567e3c114535e1fbf` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

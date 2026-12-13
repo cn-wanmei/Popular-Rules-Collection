@@ -1,7 +1,7 @@
 # Service Catalog (generated)
 
-Run: `20261212T120229016132Z-run`  
-IR: `3033edf877e87b89bed1a5d44474bb8a5657841e5fabdc89100b58575735079e`  
+Run: `20261213T194214421272Z-run`  
+IR: `d063fbfffa07bf29c5ff9f764361850e2696c70f5798eb7567e3c114535e1fbf`  
 Services: **306**  
 Icon release: `icon-2026.10.06.full1`
 
@@ -18,7 +18,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `acfun` | AcFun | `acfun` | service | 10 | 7 | [acfun](rules/acfun.md) |
 | `acfun_aggregate` | AcFun | `acfun` | provider_aggregate | 10 | 7 | [acfun_aggregate](rules/acfun_aggregate.md) |
 | `adobe` | Adobe | `adobe` | provider_aggregate | 140 | 7 | [adobe](rules/adobe.md) |
-| `ai` | AI | `special` | service | 229 | 7 | [ai](rules/ai.md) |
+| `ai` | AI | `special` | service | 237 | 7 | [ai](rules/ai.md) |
 | `airbnb` | Airbnb | `airbnb` | service | 83 | 7 | [airbnb](rules/airbnb.md) |
 | `airbnb_aggregate` | Airbnb | `airbnb` | provider_aggregate | 83 | 7 | [airbnb_aggregate](rules/airbnb_aggregate.md) |
 | `aisuite` | AI Suite | `special` | service | 193 | 7 | [aisuite](rules/aisuite.md) |
@@ -92,7 +92,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `cursor_aggregate` | Cursor | `cursor` | provider_aggregate | 5 | 7 | [cursor_aggregate](rules/cursor_aggregate.md) |
 | `deepseek` | DeepSeek | `deepseek` | service | 2 | 7 | [deepseek](rules/deepseek.md) |
 | `deepseek_aggregate` | DeepSeek | `deepseek` | provider_aggregate | 2 | 7 | [deepseek_aggregate](rules/deepseek_aggregate.md) |
-| `developer` | developer | `` | aggregate | 720 | 7 | [developer](rules/developer.md) |
+| `developer` | developer | `` | aggregate | 724 | 7 | [developer](rules/developer.md) |
 | `developer` | Developer Ecosystem | `` | category | 281 | 7 | [developer](rules/developer.md) |
 | `dewu` | Dewu | `dewu` | service | 45 | 7 | [dewu](rules/dewu.md) |
 | `dewu_aggregate` | Dewu | `dewu` | provider_aggregate | 45 | 7 | [dewu_aggregate](rules/dewu_aggregate.md) |
@@ -137,7 +137,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `github` | GitHub | `microsoft` | service | 29 | 7 | [github](rules/github.md) |
 | `gitlab` | GitLab | `gitlab` | service | 6 | 7 | [gitlab](rules/gitlab.md) |
 | `gitlab_aggregate` | GitLab | `gitlab` | provider_aggregate | 6 | 7 | [gitlab_aggregate](rules/gitlab_aggregate.md) |
-| `google` | Google | `google` | provider_aggregate | 1501 | 7 | [google](rules/google.md) |
+| `google` | Google | `google` | provider_aggregate | 1507 | 7 | [google](rules/google.md) |
 | `google-search` | Google Search | `google` | service | 1 | 7 | [google-search](rules/google-search.md) |
 | `googledrive` | Google Drive | `google` | service | 4 | 7 | [googledrive](rules/googledrive.md) |
 | `googleearth` | Google Earth | `google` | service | 16 | 7 | [googleearth](rules/googleearth.md) |
@@ -252,7 +252,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `sohu_aggregate` | Sohu | `sohu` | provider_aggregate | 53 | 7 | [sohu_aggregate](rules/sohu_aggregate.md) |
 | `soundcloud` | SoundCloud | `soundcloud` | service | 5 | 7 | [soundcloud](rules/soundcloud.md) |
 | `soundcloud_aggregate` | SoundCloud | `soundcloud` | provider_aggregate | 5 | 7 | [soundcloud_aggregate](rules/soundcloud_aggregate.md) |
-| `special` | Special / Generic | `special` | provider_aggregate | 7629 | 7 | [special](rules/special.md) |
+| `special` | Special / Generic | `special` | provider_aggregate | 7636 | 7 | [special](rules/special.md) |
 | `speedtest` | Speedtest | `ookla` | service | 8 | 7 | [speedtest](rules/speedtest.md) |
 | `spotify` | Spotify | `spotify` | service | 39 | 7 | [spotify](rules/spotify.md) |
 | `spotify_aggregate` | Spotify | `spotify` | provider_aggregate | 39 | 7 | [spotify_aggregate](rules/spotify_aggregate.md) |
@@ -264,8 +264,8 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `teams` | Microsoft Teams | `microsoft` | service | 4 | 7 | [teams](rules/teams.md) |
 | `telegram` | Telegram | `telegram` | service | 24 | 7 | [telegram](rules/telegram.md) |
 | `telegram_aggregate` | Telegram | `telegram` | provider_aggregate | 24 | 7 | [telegram_aggregate](rules/telegram_aggregate.md) |
-| `tencent` | Tencent | `tencent` | provider_aggregate | 747 | 7 | [tencent](rules/tencent.md) |
-| `tencentcloud` | Tencent Cloud | `tencent` | service | 1 | 7 | [tencentcloud](rules/tencentcloud.md) |
+| `tencent` | Tencent | `tencent` | provider_aggregate | 749 | 7 | [tencent](rules/tencent.md) |
+| `tencentcloud` | Tencent Cloud | `tencent` | service | 3 | 7 | [tencentcloud](rules/tencentcloud.md) |
 | `tencentvideo` | Tencent Video | `tencent` | service | 17 | 7 | [tencentvideo](rules/tencentvideo.md) |
 | `testflight` | TestFlight | `apple` | service | 2 | 7 | [testflight](rules/testflight.md) |
 | `threads` | Threads | `meta` | service | 1 | 7 | [threads](rules/threads.md) |
