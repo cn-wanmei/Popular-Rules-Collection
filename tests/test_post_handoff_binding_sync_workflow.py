@@ -23,5 +23,6 @@ def test_post_handoff_sync_checkout_is_shallow_and_sparse() -> None:
     steps = workflow["jobs"]["sync"]["steps"]
     checkout = next(item for item in steps if str(item.get("uses", "")).startswith("actions/checkout@"))
     with_config = checkout.get("with", {})
+    sparse_paths = set(str(with_config.get("sparse-checkout", "")).split())
     assert with_config.get("fetch-depth") == 1
-    assert {"config", "scripts", "sources"} <= set(str(with_config.get("sparse-checkout", "")).split())
+    assert {"config", "scripts", "sources", "src"} <= sparse_paths
