@@ -171,9 +171,30 @@ def test_handoff_workflow_propagates_python_pipeline_failures() -> None:
 
     jobs = workflow["jobs"]
     steps = jobs["handoff"]["steps"]
+    checkout = next(item for item in steps if str(item.get("uses", "")).startswith("actions/checkout@"))
+    checkout_with = checkout.get("with", {})
+    assert checkout_with.get("fetch-depth") == 1
+    assert {"config", "scripts", "sources", "src"} <= set(str(checkout_with.get("sparse-checkout", "")).split())
+
     step = next(item for item in steps if item.get("name") == "Materialize and verify current Source durable seal")
     assert step.get("shell") == "bash"
     assert "set -euo pipefail" in step.get("run", "")
+
+
+def test_post_handoff_binding_sync_uses_shallow_sparse_checkout() -> None:
+    from pathlib import Path
+
+    import yaml
+
+    root = Path(__file__).resolve().parents[1]
+    workflow = yaml.safe_load(
+        (root / ".github" / "workflows" / "post-handoff-binding-sync.yml").read_text(encoding="utf-8")
+    )
+    steps = workflow["jobs"]["sync"]["steps"]
+    checkout = next(item for item in steps if str(item.get("uses", "")).startswith("actions/checkout@"))
+    checkout_with = checkout.get("with", {})
+    assert checkout_with.get("fetch-depth") == 1
+    assert {"config", "scripts", "sources"} <= set(str(checkout_with.get("sparse-checkout", "")).split())
 
 
 
