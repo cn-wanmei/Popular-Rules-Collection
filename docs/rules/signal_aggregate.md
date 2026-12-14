@@ -16,14 +16,14 @@
 | Provider | `signal` |
 | 规则浏览路径 | `rule/signal/signal_aggregate/signal_aggregate.yaml` |
 | 规则数量（_index） | **8** |
-| SHA-256 | `8f053a686fd21f460e152d99d173ef6f058375b015a3316626cf78663d160c4e` |
+| SHA-256 | `3dd65aa3b543b071a1cf989b747dbc93a64915ba848e1e66999434c13fddc8ee` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261214T101235725586Z-run` |
-| IR digest | `5db15f9629f626fb7a753527760b121686ae59a9fb6306f8817184bfe9deef2d` |
+| Run ID | `20261214T121651058547Z-run` |
+| IR digest | `03b0a8844249fc198d81372bca8384ad39b505191f2d8596c6ce9dc0ee9dd384` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

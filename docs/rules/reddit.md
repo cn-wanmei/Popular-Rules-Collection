@@ -16,14 +16,14 @@
 | Provider | `reddit` |
 | 规则浏览路径 | `rule/reddit/reddit/reddit.yaml` |
 | 规则数量（_index） | **15** |
-| SHA-256 | `03bfeb4b36569ff9f468167eb287faaff3dae5d4ed2e9949ae2213059ff4c180` |
+| SHA-256 | `75eca8846e466fad2842b5416616795f4883e45b455c89ee605abf84d84013ab` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261214T101235725586Z-run` |
-| IR digest | `5db15f9629f626fb7a753527760b121686ae59a9fb6306f8817184bfe9deef2d` |
+| Run ID | `20261214T121651058547Z-run` |
+| IR digest | `03b0a8844249fc198d81372bca8384ad39b505191f2d8596c6ce9dc0ee9dd384` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

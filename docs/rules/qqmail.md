@@ -16,14 +16,14 @@
 | Provider | `tencent` |
 | 规则浏览路径 | `rule/tencent/qqmail/qqmail.yaml` |
 | 规则数量（_index） | **1** |
-| SHA-256 | `69517920648c4a53f1d185f552ec1611f73d92bb849be599d1cd6b71539b72c2` |
+| SHA-256 | `d252dbcb2abbc46783decf4648371cfba20a86c4e75e464c3f1425cc9d42d2e2` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261214T101235725586Z-run` |
-| IR digest | `5db15f9629f626fb7a753527760b121686ae59a9fb6306f8817184bfe9deef2d` |
+| Run ID | `20261214T121651058547Z-run` |
+| IR digest | `03b0a8844249fc198d81372bca8384ad39b505191f2d8596c6ce9dc0ee9dd384` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）
