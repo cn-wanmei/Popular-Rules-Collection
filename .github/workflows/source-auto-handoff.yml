@@ -11,10 +11,13 @@ on:
   schedule:
         # Avoid top-of-hour scheduler contention while preserving 15-minute cadence.
     - cron: "7,22,37,52 * * * *"
+  # Recovery path: after Source Durable Bridge and the exact lifecycle/Phase-2 seal complete,
+  # pin source_report_ref to the Source commit containing reports/durable-bridge/latest.json.
+  # Push/dispatch executions are not real schedule samples for cadence acceptance in Issue #317.
   workflow_dispatch:
     inputs:
       source_report_ref:
-        description: "Source repository commit containing reports/durable-bridge/latest.json (main or exact 40-character SHA)"
+        description: "Pin the exact Source commit containing the completed durable report and lifecycle/Phase-2 seal (40-character SHA); use main only when intentionally accepting the current latest seal."
         required: false
         default: "main"
         type: string
