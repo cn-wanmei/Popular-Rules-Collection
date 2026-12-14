@@ -2,11 +2,11 @@
   "id": "dat-geosite",
   "kind": "binary",
   "scope": "artifact",
-  "backup": "backup/2026-12-13/datasets/dat-geosite.bin",
+  "backup": "backup/2026-12-14/datasets/dat-geosite.bin",
   "artifact": "generated/mmdb/geosite.dat",
   "sha256": "9bb2fa2c1755f6c8d05577a2dd36890f0f6054f70ac0a092c4c880ac376f701e",
   "bytes": 4375652,
-  "fetched_at": "2026-12-13T19:30:10.800945+00:00",
+  "fetched_at": "2026-12-14T10:02:12.910220+00:00",
   "source": {
     "owner": null,
     "repo": null,
