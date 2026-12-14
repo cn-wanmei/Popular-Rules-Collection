@@ -4,9 +4,9 @@ entity: provider_aggregate
 id: gitlab_aggregate
 display_name: GitLab
 generated_from:
-  run_id: 20261213T194214421272Z-run
+  run_id: 20261214T101235725586Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: d063fbfffa07bf29c5ff9f764361850e2696c70f5798eb7567e3c114535e1fbf
+  ir_digest: 5db15f9629f626fb7a753527760b121686ae59a9fb6306f8817184bfe9deef2d
 stats:
   total: 6
   by_type:
