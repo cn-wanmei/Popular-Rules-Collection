@@ -16,14 +16,14 @@
 | Provider | `canva` |
 | 规则浏览路径 | `rule/canva/canva/canva.yaml` |
 | 规则数量（_index） | **6** |
-| SHA-256 | `7123b2c03d4a2c4924c2119943aa4d8fb309c1dffdfce4a73446f095df35dba8` |
+| SHA-256 | `44d6f0180fb743ea0ec47a753139dc3b3e54c6e8bd4ade13203d54fdd4395a2b` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261213T194214421272Z-run` |
-| IR digest | `d063fbfffa07bf29c5ff9f764361850e2696c70f5798eb7567e3c114535e1fbf` |
+| Run ID | `20261214T101235725586Z-run` |
+| IR digest | `5db15f9629f626fb7a753527760b121686ae59a9fb6306f8817184bfe9deef2d` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）
