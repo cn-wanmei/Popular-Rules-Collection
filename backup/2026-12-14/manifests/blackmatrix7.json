@@ -300,6 +300,15 @@
       "name": "Clash_AppStore.yaml",
       "path": "rule/Clash/AppStore/AppStore.yaml",
       "service": "appstore",
+      "status": "failed",
+      "decision": "FETCH_ERROR",
+      "reason": "FileNotFoundError",
+      "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/Popular-Rules-Collection/Popular-Rules-Collection/data/cas/acquisition/ef/.0612c0e37d4bd53817c92a075571d9ca1c47ec0379f72c51804b4912a4e32f.tmp-2663' -> '/home/runner/work/Popular-Rules-Collection/Popular-Rules-Collection/data/cas/acquisition/ef/0612c0e37d4bd53817c92a075571d9ca1c47ec0379f72c51804b4912a4e32f'"
+    },
+    {
+      "name": "QuantumultX_AppStore.list",
+      "path": "rule/QuantumultX/AppStore/AppStore.list",
+      "service": "appstore",
       "url": "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Source/a8789af22f72908da22f94930cc0c692b7f0bf47/generated/source/appstore/domains.txt",
       "status": "skipped",
       "decision": "SKIP_FRESH",
@@ -308,17 +317,8 @@
       "cas_sha256": "ef0612c0e37d4bd53817c92a075571d9ca1c47ec0379f72c51804b4912a4e32f",
       "size": 32,
       "cached_from_cas": true,
-      "local": "sources/blackmatrix7/Clash_AppStore.yaml",
+      "local": "sources/blackmatrix7/QuantumultX_AppStore.list",
       "cas_object": "data/cas/acquisition/ef/0612c0e37d4bd53817c92a075571d9ca1c47ec0379f72c51804b4912a4e32f"
-    },
-    {
-      "name": "QuantumultX_AppStore.list",
-      "path": "rule/QuantumultX/AppStore/AppStore.list",
-      "service": "appstore",
-      "status": "failed",
-      "decision": "FETCH_ERROR",
-      "reason": "FileNotFoundError",
-      "error": "FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/Popular-Rules-Collection/Popular-Rules-Collection/data/cas/acquisition/ef/.0612c0e37d4bd53817c92a075571d9ca1c47ec0379f72c51804b4912a4e32f.tmp-2665' -> '/home/runner/work/Popular-Rules-Collection/Popular-Rules-Collection/data/cas/acquisition/ef/0612c0e37d4bd53817c92a075571d9ca1c47ec0379f72c51804b4912a4e32f'"
     },
     {
       "name": "Clash_Atlassian.yaml",
