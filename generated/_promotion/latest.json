@@ -2,10 +2,10 @@
   "schema": "promotion_v4",
   "schema_version": 2,
   "layout_schema": "directory_layout_v2",
-  "promoted_at": "2026-12-14T10:19:51.463278+00:00",
-  "run_id": "20261214T101235725586Z-run",
+  "promoted_at": "2026-12-14T12:25:06.054067+00:00",
+  "run_id": "20261214T121651058547Z-run",
   "release_state": "RC_READY",
-  "snapshot_id": "snap-20261214T101235726680Z",
+  "snapshot_id": "snap-20261214T121651059683Z",
   "quality_score": 100,
   "v2_runtime_dependency": 0,
   "artifact_count": 2142,
@@ -2163,7 +2163,7 @@
     "surge": "5c444115642adc462228ced10535892e75ae41f20d425f157525eac84414a52f"
   },
   "cas_verified": true,
-  "ir_digest": "65889375449d0de1ad50eac813a24a2f04793a2a59b9ccd43dec764598c03df3",
+  "ir_digest": "47005d0a83310c56ea9820071c72a577085345a7848b13580fbbbf9397112f6c",
   "baseline_path": "release-candidate/data/baseline/canonical.json",
-  "baseline_digest": "629bc1853a03d92fd66f96cc773c3a69ef2e7eb036660cf99b8f8aae56b67cba"
+  "baseline_digest": "c962151917d4df9ef9b86f0a22e9098ad1c89f9fd63694580ef33c04199a250b"
 }

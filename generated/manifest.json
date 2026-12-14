@@ -12,17 +12,17 @@
   "file_count": 2292,
   "files": [
     {
-      "file": "_promotion/20261214T101235725586Z-run.json",
+      "file": "_promotion/20261214T121651058547Z-run.json",
       "kind": "promotion_metadata",
       "scope": "_promotion",
-      "sha256": "c33f590629b21224c5ae24bb8d4b5e225e774f96327f527250c15804a685e03d",
+      "sha256": "517a0e8d7a39dafeec48e127cb78163edaf3d1ca32b2c19b06e5367f1986de83",
       "size": 253284
     },
     {
       "file": "_promotion/latest.json",
       "kind": "promotion_metadata",
       "scope": "_promotion",
-      "sha256": "c33f590629b21224c5ae24bb8d4b5e225e774f96327f527250c15804a685e03d",
+      "sha256": "517a0e8d7a39dafeec48e127cb78163edaf3d1ca32b2c19b06e5367f1986de83",
       "size": 253284
     },
     {
@@ -8326,7 +8326,7 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "mmdb",
-      "sha256": "9bb2fa2c1755f6c8d05577a2dd36890f0f6054f70ac0a092c4c880ac376f701e",
+      "sha256": "346e6ea9fe56ad1d72d5b1b9a91cd849fdfae705c09c4c2619e283d53e7fbf4d",
       "size": 4375652
     },
     {
@@ -18346,7 +18346,7 @@
       "size": 71
     }
   ],
-  "generated_at": "2026-12-14T10:19:53.029680+00:00",
+  "generated_at": "2026-12-14T12:25:07.815640+00:00",
   "generated_root": "/home/runner/work/Popular-Rules-Collection/Popular-Rules-Collection/release-candidate/generated",
   "layout_schema": "directory_layout_v2",
   "network_dataset_directories": [
