@@ -75,7 +75,7 @@ services:
   wechat: {primary_category: tencent, display_name: WeChat, categories: [tencent, china], service_type: service, parent: tencent}
   wikipedia: {primary_category: other, display_name: Wikipedia, categories: [other], service_type: service}
   wise: {primary_category: finance, display_name: Wise, categories: [finance], service_type: service}
-  xai: {primary_category: xai, display_name: xAI, categories: [xai, ai], service_type: aggregate, parent: ai, children: [xaigrok]}
+  xai: {primary_category: xai, display_name: xAI, categories: [xai, ai], service_type: aggregate, parent: ai, children: [xaigrok, twitter]}
   xianyu: {primary_category: alibaba, display_name: Xianyu, categories: [alibaba, china], service_type: service, parent: alibaba}
   xbox: {primary_category: microsoft, display_name: Xbox, categories: [microsoft, gaming], service_type: service, parent: microsoft}
   youtubemusic: {primary_category: google, display_name: YouTubeMusic, categories: [google, streaming], service_type: service, parent: google}
