@@ -1,5 +1,5 @@
 {
-  "collection_date": "2026-12-14",
+  "collection_date": "2026-12-15",
   "file_count": 81,
   "files": [
     {
@@ -18,7 +18,7 @@
       "kind": "binary",
       "scope": "mmdb",
       "sha256": "c03dce77031b24ae3fe1aa1c2206cedf8cbbbd0b563002f6e83f71d72a8584aa",
-      "source": "backup/2026-12-14/datasets/mmdb-country.bin"
+      "source": "backup/2026-12-15/datasets/mmdb-country.bin"
     },
     {
       "bytes": 9076527,
@@ -27,7 +27,7 @@
       "kind": "binary",
       "scope": "mmdb",
       "sha256": "e8cede591d160c88646a255db7f25da9088bbc9fcf8a3301425e375da07f462b",
-      "source": "backup/2026-12-14/datasets/mmdb-asn.bin"
+      "source": "backup/2026-12-15/datasets/mmdb-asn.bin"
     },
     {
       "bytes": 212453,
@@ -36,7 +36,7 @@
       "kind": "binary",
       "scope": "mmdb",
       "sha256": "6cc5b584ae37866261592260a80effcb2b8da8f37d1d863152f02cf10bdd3ebd",
-      "source": "backup/2026-12-14/datasets/dat-geoip-lite.bin"
+      "source": "backup/2026-12-15/datasets/dat-geoip-lite.bin"
     },
     {
       "bytes": 16644992,
@@ -45,7 +45,7 @@
       "kind": "binary",
       "scope": "mmdb",
       "sha256": "51f2d65dc6427334235b09e1477963c087241d25f0c16bbf9da744d1f4b51013",
-      "source": "backup/2026-12-14/datasets/dat-geoip.bin"
+      "source": "backup/2026-12-15/datasets/dat-geoip.bin"
     },
     {
       "bytes": 4375652,
@@ -54,7 +54,7 @@
       "kind": "binary",
       "scope": "mmdb",
       "sha256": "346e6ea9fe56ad1d72d5b1b9a91cd849fdfae705c09c4c2619e283d53e7fbf4d",
-      "source": "backup/2026-12-14/datasets/dat-geosite.bin"
+      "source": "backup/2026-12-15/datasets/dat-geosite.bin"
     },
     {
       "bytes": 87256,
@@ -223,7 +223,7 @@
       "kind": "geoip",
       "scope": "mmdb",
       "sha256": "c03dce77031b24ae3fe1aa1c2206cedf8cbbbd0b563002f6e83f71d72a8584aa",
-      "source": "backup/2026-12-14/datasets/geoip-mmdb.bin"
+      "source": "backup/2026-12-15/datasets/geoip-mmdb.bin"
     },
     {
       "bytes": 1370433,
@@ -236,23 +236,23 @@
       "source": "database/geosite/direct.txt"
     },
     {
-      "bytes": 409688,
+      "bytes": 409723,
       "file": "geosite/proxy.txt",
       "id": "geosite-proxy",
       "kind": "geosite",
-      "lines": 27462,
+      "lines": 27465,
       "scope": "geosite",
-      "sha256": "eebe8bfc08a07aba23bc0508c49d8624a2328e30b04c5c9d64c4768b14d09125",
+      "sha256": "316a86380a3d77abf947e016144066c4a5abadc252915631d8abae15ac4d1b5c",
       "source": "database/geosite/proxy.txt"
     },
     {
-      "bytes": 4474238,
+      "bytes": 4517876,
       "file": "geosite/reject.txt",
       "id": "geosite-reject",
       "kind": "geosite",
-      "lines": 213157,
+      "lines": 214969,
       "scope": "geosite",
-      "sha256": "facc051b2693b2a5fe6830d7ebcda4299007b19414e937bd47db71a292f5bc25",
+      "sha256": "1faa56b55b3be5cc3f6ce4e8219cd2ce1a8eb795577af4f3f85cc3814b3b063d",
       "source": "database/geosite/reject.txt"
     },
     {
@@ -383,33 +383,33 @@
       "source": "database/provider/cloudflare6.txt"
     },
     {
-      "bytes": 398362,
+      "bytes": 398581,
       "file": "provider/aws.txt",
       "id": "provider-aws",
       "kind": "provider",
-      "lines": 11791,
+      "lines": 11798,
       "scope": "provider",
-      "sha256": "b059a638030caffba24f58d631e5bbde7272e38987b96ca251e69e4714a79797",
+      "sha256": "a91dd77efb035ad739bbf99389cf501cc1450402254c5979025ecc64c4de424e",
       "source": "database/provider/aws.txt"
     },
     {
-      "bytes": 38936,
+      "bytes": 39135,
       "file": "provider/googlecloud.txt",
       "id": "provider-googlecloud",
       "kind": "provider",
-      "lines": 1219,
+      "lines": 1225,
       "scope": "provider",
-      "sha256": "bda8d283a3ed421d25e99b71e77ce235a23a79c11c13742cc5837b57566bea3f",
+      "sha256": "824302bcfb2d8dfac6175119498efb95b3f73de14b1ad456b0d906c3f0f3a851",
       "source": "database/provider/googlecloud.txt"
     },
     {
-      "bytes": 4690,
+      "bytes": 4691,
       "file": "provider/goog.txt",
       "id": "provider-goog",
       "kind": "provider",
       "lines": 155,
       "scope": "provider",
-      "sha256": "a969b72430b38b639f1bdd6e14f46b21c18d13db05c368ea3c9e4f5fb1279b78",
+      "sha256": "d6d75f7b3999b5008b97137ec68c5d24433dc0a11c9468ec2b7e416fd19087c9",
       "source": "database/provider/goog.txt"
     },
     {
@@ -513,13 +513,13 @@
       "source": "database/ips/chinamobile.txt"
     },
     {
-      "bytes": 62300,
+      "bytes": 62331,
       "file": "ip/chinaunicom.txt",
       "id": "chinaunicom",
       "kind": "service_ip",
-      "lines": 3938,
+      "lines": 3940,
       "scope": "ip",
-      "sha256": "60fe95306a73c25df3fae951df77918d9596f11ddc82dce9ac963fc0c10b52ff",
+      "sha256": "5539e4b4a8afff43685bb393cfa6ec26ba6b71ac98fe004a7a74b3ffb1a4b914",
       "source": "database/ips/chinaunicom.txt"
     },
     {
@@ -803,7 +803,7 @@
       "source": "database/ips/zhihu.txt"
     }
   ],
-  "generated_at": "2026-12-14T12:25:07.772684+00:00",
+  "generated_at": "2026-12-15T16:19:05.833329+00:00",
   "missing_optional": [],
   "runtime_contract": "network_dataset_distribution_v2",
   "schema": "network_publication_v2",
@@ -815,5 +815,5 @@
     "provider_cidrs_are_not_service_ownership": true,
     "service_rules": "generated/<client>/..."
   },
-  "source_commit": "4e6787b81acf1a9980b44337fb2f403ee0b9425b"
+  "source_commit": "be2ce2d289918cb83035db4bdb03e2a05aac54db"
 }
