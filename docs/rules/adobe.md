@@ -14,14 +14,14 @@
 | Provider | `adobe` |
 | 规则浏览路径 | `rule/adobe/adobe/adobe.yaml` |
 | 规则数量（_index） | **140** |
-| SHA-256 | `41c1f8798a10090d7e0be77704be47827808a3aa8d91aa2dda5d7f06e6b65d13` |
+| SHA-256 | `c1c850ff0c3d210a8c38fe433b3511b6624fcbb50df0c6423ecc0d955091f302` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261214T121651058547Z-run` |
-| IR digest | `03b0a8844249fc198d81372bca8384ad39b505191f2d8596c6ce9dc0ee9dd384` |
+| Run ID | `20261215T161310420734Z-run` |
+| IR digest | `1a70e057a76df819f550bcb6f908661e3cc499a2c4b1b776e0db2ab8321eb651` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

@@ -5,7 +5,7 @@
 - **说明文档:** [docs/rules/xiaomi.md](https://github.com/cn-wanmei/Popular-Rules-Collection/blob/main/docs/rules/xiaomi.md)
 - **树状说明:** [docs/services/...](https://github.com/cn-wanmei/Popular-Rules-Collection/blob/main/docs/services/xiaomi/xiaomi/README.md)
 - **本目录规则文件:** `xiaomi/xiaomi/xiaomi.yaml`（浏览用，**非**客户端运行时输入）
-- **Run:** `20261214T121651058547Z-run`
+- **Run:** `20261215T161310420734Z-run`
 
 ## 七客户端 Raw
 

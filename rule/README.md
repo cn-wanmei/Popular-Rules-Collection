@@ -3,7 +3,7 @@
 
 Human-readable rule distribution (`directory_layout_v2`). **Not** client runtime input.
 
-- Run: `20261214T121651058547Z-run`
+- Run: `20261215T161310420734Z-run`
 - Service docs: [docs/SERVICE_CATALOG.generated.md](../docs/SERVICE_CATALOG.generated.md)
 - Flat docs: [docs/rules/](../docs/rules/)
 - Client artifacts: [generated/](../generated/)

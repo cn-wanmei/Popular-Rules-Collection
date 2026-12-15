@@ -3,7 +3,7 @@
 
 Machine-produced client rule files. Do not hand-edit rule payloads.
 
-- Run (from index): `20261214T121651058547Z-run`
+- Run (from index): `20261215T161310420734Z-run`
 - Catalog: [docs/SERVICE_CATALOG.generated.md](../docs/SERVICE_CATALOG.generated.md)
 - Docs index: [docs/rules/](../docs/rules/)
 

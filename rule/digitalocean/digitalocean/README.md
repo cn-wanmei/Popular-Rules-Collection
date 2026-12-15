@@ -5,7 +5,7 @@
 - **说明文档:** [docs/rules/digitalocean.md](https://github.com/cn-wanmei/Popular-Rules-Collection/blob/main/docs/rules/digitalocean.md)
 - **树状说明:** [docs/services/...](https://github.com/cn-wanmei/Popular-Rules-Collection/blob/main/docs/services/digitalocean/digitalocean/README.md)
 - **本目录规则文件:** `digitalocean/digitalocean/digitalocean.yaml`（浏览用，**非**客户端运行时输入）
-- **Run:** `20261214T121651058547Z-run`
+- **Run:** `20261215T161310420734Z-run`
 
 ## 七客户端 Raw
 

@@ -4,15 +4,15 @@ entity: provider_aggregate
 id: google
 display_name: Google
 generated_from:
-  run_id: 20261214T121651058547Z-run
+  run_id: 20261215T161310420734Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: 03b0a8844249fc198d81372bca8384ad39b505191f2d8596c6ce9dc0ee9dd384
+  ir_digest: 1a70e057a76df819f550bcb6f908661e3cc499a2c4b1b776e0db2ab8321eb651
 stats:
-  total: 1507
+  total: 1508
   by_type:
     DOMAIN: 108
     DOMAIN_KEYWORD: 6
-    DOMAIN_SUFFIX: 1382
+    DOMAIN_SUFFIX: 1383
     IP_CIDR: 4
     IP_CIDR6: 1
     PROCESS_NAME: 6
@@ -1355,6 +1355,9 @@ rules:
 - id: 6435fce620208ab8e3443a2cb61eb5ad550db96fe95b1c1a803f4106d8601b18
   type: DOMAIN_SUFFIX
   value: doubleclick.com
+- id: 56e2062d0f5607df00543a60c2f015b6b7e63e4393e99ba147cda16260e35e31
+  type: DOMAIN_SUFFIX
+  value: doubleclick.ne.jp
 - id: aa7c49153818bf14f99f793dc1611339d45b46688cfd97041bc56304c42dd67b
   type: DOMAIN_SUFFIX
   value: doubleclick.net
