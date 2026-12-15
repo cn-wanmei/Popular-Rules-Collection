@@ -16,14 +16,14 @@
 | Provider | `rockstar` |
 | 规则浏览路径 | `rule/rockstar/rockstar_aggregate/rockstar_aggregate.yaml` |
 | 规则数量（_index） | **5** |
-| SHA-256 | `775741102249aaa3c815f9f3c28f58ef25d6c00785cf188fc57d69b2e54f27e6` |
+| SHA-256 | `658e31dede64057f61cb72ae0cc6fb77ca2494d935bae81b153e7f7b723faeaa` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261214T121651058547Z-run` |
-| IR digest | `03b0a8844249fc198d81372bca8384ad39b505191f2d8596c6ce9dc0ee9dd384` |
+| Run ID | `20261215T161310420734Z-run` |
+| IR digest | `1a70e057a76df819f550bcb6f908661e3cc499a2c4b1b776e0db2ab8321eb651` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

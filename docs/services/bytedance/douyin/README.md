@@ -16,14 +16,14 @@
 | Provider | `bytedance` |
 | 规则浏览路径 | `rule/bytedance/douyin/douyin.yaml` |
 | 规则数量（_index） | **13** |
-| SHA-256 | `82abde14b065f8992556fa02f81b298b28e2a7839cb1fe425f6a11991546e4a3` |
+| SHA-256 | `7d0a5890a86c9290fbb643ecf35122bdf6d7d6f2b06c0a8cfb8f06620c004927` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261214T121651058547Z-run` |
-| IR digest | `03b0a8844249fc198d81372bca8384ad39b505191f2d8596c6ce9dc0ee9dd384` |
+| Run ID | `20261215T161310420734Z-run` |
+| IR digest | `1a70e057a76df819f550bcb6f908661e3cc499a2c4b1b776e0db2ab8321eb651` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

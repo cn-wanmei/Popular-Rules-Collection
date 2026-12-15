@@ -1,7 +1,7 @@
 # Service Catalog (generated)
 
-Run: `20261214T121651058547Z-run`  
-IR: `03b0a8844249fc198d81372bca8384ad39b505191f2d8596c6ce9dc0ee9dd384`  
+Run: `20261215T161310420734Z-run`  
+IR: `1a70e057a76df819f550bcb6f908661e3cc499a2c4b1b776e0db2ab8321eb651`  
 Services: **306**  
 Icon release: `icon-2026.10.06.full1`
 
@@ -137,7 +137,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `github` | GitHub | `microsoft` | service | 29 | 7 | [github](rules/github.md) |
 | `gitlab` | GitLab | `gitlab` | service | 6 | 7 | [gitlab](rules/gitlab.md) |
 | `gitlab_aggregate` | GitLab | `gitlab` | provider_aggregate | 6 | 7 | [gitlab_aggregate](rules/gitlab_aggregate.md) |
-| `google` | Google | `google` | provider_aggregate | 1507 | 7 | [google](rules/google.md) |
+| `google` | Google | `google` | provider_aggregate | 1508 | 7 | [google](rules/google.md) |
 | `google-search` | Google Search | `google` | service | 1 | 7 | [google-search](rules/google-search.md) |
 | `googledrive` | Google Drive | `google` | service | 4 | 7 | [googledrive](rules/googledrive.md) |
 | `googleearth` | Google Earth | `google` | service | 16 | 7 | [googleearth](rules/googleearth.md) |
