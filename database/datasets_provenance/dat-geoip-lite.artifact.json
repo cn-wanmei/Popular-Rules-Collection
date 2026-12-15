@@ -2,11 +2,11 @@
   "id": "dat-geoip-lite",
   "kind": "binary",
   "scope": "artifact",
-  "backup": "backup/2026-12-14/datasets/dat-geoip-lite.bin",
+  "backup": "backup/2026-12-15/datasets/dat-geoip-lite.bin",
   "artifact": "generated/mmdb/geoip-lite.dat",
   "sha256": "6cc5b584ae37866261592260a80effcb2b8da8f37d1d863152f02cf10bdd3ebd",
   "bytes": 212453,
-  "fetched_at": "2026-12-14T12:07:23.404506+00:00",
+  "fetched_at": "2026-12-15T16:03:55.424803+00:00",
   "source": {
     "owner": null,
     "repo": null,
