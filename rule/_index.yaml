@@ -1946,15 +1946,15 @@ entries:
 - path: twitter/twitter/twitter.yaml
   entity: service
   id: twitter
-  display_name: Twitter
-  provider: twitter
+  display_name: X
+  provider: xai
   rule_count: 34
   sha256: 0093857ff2ef7235fb5d8f4d85c097f4286c80e1cc779d9cc6648f8f0c794679
 - path: twitter/twitter_aggregate/twitter_aggregate.yaml
   entity: provider_aggregate
   id: twitter_aggregate
-  display_name: Twitter
-  provider: twitter
+  display_name: X
+  provider: xai
   rule_count: 34
   sha256: 1862ef505bce6337f5a183c361b66204c19d9643e3cb8ae1a1d22da8509a5246
 - path: uber/uber/uber.yaml
