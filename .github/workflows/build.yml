@@ -360,10 +360,8 @@ jobs:
         if: ${{ github.event_name == 'pull_request' && github.event.pull_request.number == 400 && github.event.pull_request.head.repo.full_name == github.repository }}
         shell: bash
         timeout-minutes: 5
-        timeout-minutes: 15
         env:
           PR_HEAD_REF: ${{ github.event.pull_request.head.ref }}
-          PUSH_TOKEN: ${{ secrets.ICON_DISPATCH_TOKEN }}
         run: |
           set -euo pipefail
           # Reuse the authenticated origin created by the primary checkout.
@@ -375,8 +373,10 @@ jobs:
       - name: Materialize complete human rule tree from exact candidate output
         if: ${{ github.event_name == 'pull_request' && github.event.pull_request.number == 400 && github.event.pull_request.head.repo.full_name == github.repository }}
         shell: bash
+        timeout-minutes: 15
         env:
           PR_HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          PUSH_TOKEN: ${{ secrets.ICON_DISPATCH_TOKEN }}
         run: |
           set -euo pipefail
           test -s release-candidate/rule/manifest.json
