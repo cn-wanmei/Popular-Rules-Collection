@@ -79,3 +79,34 @@ def test_invalid_duplicate_service_is_rejected(tmp_path: Path):
     config_doc = load_hierarchy_config(config)
     with pytest.raises(HierarchyConfigError):
         validate_hierarchy_config(config_doc)
+
+
+def test_twitter_is_materialized_under_xai_aggregate(tmp_path: Path):
+    canonical = tmp_path / "canonical"
+    canonical.mkdir()
+    rules = [
+        {"id": "r-twitter", "type": "DOMAIN", "value": "x.com"},
+        {"id": "r-xai", "type": "DOMAIN", "value": "x.ai"},
+    ]
+    memberships = [
+        {"rule_id": "r-twitter", "entity": "twitter", "relation": "member"},
+        {"rule_id": "r-xai", "entity": "xai", "relation": "member"},
+    ]
+    (canonical / "rules.jsonl").write_text(
+        "".join(json.dumps(item, ensure_ascii=False) + "\\n" for item in rules),
+        encoding="utf-8",
+    )
+    (canonical / "memberships.jsonl").write_text(
+        "".join(json.dumps(item, ensure_ascii=False) + "\\n" for item in memberships),
+        encoding="utf-8",
+    )
+
+    out = tmp_path / "hierarchy"
+    build_hierarchy(canonical, out)
+    graph = json.loads((out / "graph.json").read_text(encoding="utf-8"))
+
+    assert graph["services"]["twitter"]["provider"] == "xai"
+    assert graph["services"]["twitter"]["parent"] == "xai"
+    assert "twitter" in graph["aggregates"]["xai"]["services"]
+    assert graph["aggregates"]["xai"]["rule_ids"] == ["r-twitter", "r-xai"]
+    assert "twitter_aggregate" not in graph["aggregates"]
