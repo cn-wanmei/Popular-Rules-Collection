@@ -93,11 +93,11 @@ def test_twitter_is_materialized_under_xai_aggregate(tmp_path: Path):
         {"rule_id": "r-xai", "entity": "xai", "relation": "member"},
     ]
     (canonical / "rules.jsonl").write_text(
-        "".join(json.dumps(item, ensure_ascii=False) + "\\n" for item in rules),
+        "".join(json.dumps(item, ensure_ascii=False) + "\n" for item in rules),
         encoding="utf-8",
     )
     (canonical / "memberships.jsonl").write_text(
-        "".join(json.dumps(item, ensure_ascii=False) + "\\n" for item in memberships),
+        "".join(json.dumps(item, ensure_ascii=False) + "\n" for item in memberships),
         encoding="utf-8",
     )
 
