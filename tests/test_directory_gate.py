@@ -2,12 +2,12 @@ from pathlib import Path
 
 import yaml
 
-from scripts.directory_gate import validate
+from scripts.directory_gate import validate_policy
 
 
 def test_directory_policy_passes_bootstrap_tree() -> None:
     root = Path(__file__).resolve().parents[1]
-    report = validate(root)
+    report = validate_policy(root)
     assert report["pass"], report["errors"]
     assert "alibaba" in report["china_excluded_independent_providers"]
     assert "tencent" in report["china_excluded_independent_providers"]
