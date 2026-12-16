@@ -393,7 +393,7 @@ jobs:
             SAME_IR=true
           fi
 
-          if [ "$SAME_IR" = "true" ] && (cd pr-head && PYTHONPATH=. python -m pytest -q tests/test_directory_gate.py::test_directory_policy_passes_bootstrap_tree); then
+          if [ "$SAME_IR" = "true" ] && (cd pr-head && PYTHONPATH=. python -m pytest -q tests/test_directory_gate.py::test_directory_policy_passes_bootstrap_tree && PYTHONPATH=. python scripts/directory_gate.py); then
             echo "Human rule tree already matches the candidate IR and passes lineage validation."
           else
             echo "Materializing all generated human rule files from release-candidate/rule."
@@ -401,6 +401,7 @@ jobs:
             mkdir -p pr-head/rule
             cp -a release-candidate/rule/. pr-head/rule/
             (cd pr-head && PYTHONPATH=. python -m pytest -q tests/test_directory_gate.py::test_directory_policy_passes_bootstrap_tree)
+            (cd pr-head && PYTHONPATH=. python scripts/directory_gate.py)
             git -C pr-head add -A rule/
             if ! git -C pr-head diff --cached --quiet; then
               git -C pr-head config user.name "github-actions[bot]"
