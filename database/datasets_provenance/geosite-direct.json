@@ -3,9 +3,9 @@
   "kind": "geosite",
   "scope": "geosite",
   "path": "database/geosite/direct.txt",
-  "lines": 108570,
-  "sha256_source": "a8d8274c3b05e7213415740b11642e01965c3382d46c11894e117791dea5bb8d",
-  "fetched_at": "2026-12-15T16:03:55.424803+00:00",
+  "lines": 108525,
+  "sha256_source": "3bb45766d35e2629b20ed6d1c336596538cac722953f3d32ab8b0e9db641873f",
+  "fetched_at": "2026-12-16T09:50:36.400227+00:00",
   "source": {
     "owner": "Loyalsoldier",
     "repo": "v2ray-rules-dat",

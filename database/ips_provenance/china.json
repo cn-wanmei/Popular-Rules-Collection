@@ -1,9 +1,9 @@
 {
   "maps_to": "china",
-  "updated_at": "2026-12-15T16:03:55.428543+00:00",
-  "cidr_count": 10070,
+  "updated_at": "2026-12-16T09:50:36.402926+00:00",
+  "cidr_count": 10061,
   "existing_lines_before": 10070,
-  "incoming_lines": 9569,
+  "incoming_lines": 9575,
   "contributions": [
     {
       "source_id": "loyalsoldier-geoip-cn",
@@ -16,7 +16,7 @@
         "branch": "release"
       },
       "lines_in": 5431,
-      "fetched_at": "2026-12-15T16:03:55.428543+00:00",
+      "fetched_at": "2026-12-16T09:50:36.402926+00:00",
       "notes": "Country CN prefixes only. Never attribute to a product service."
     },
     {
@@ -29,8 +29,8 @@
         "repo": "china-operator-ip",
         "branch": "ip-lists"
       },
-      "lines_in": 4138,
-      "fetched_at": "2026-12-15T16:03:55.428543+00:00",
+      "lines_in": 4144,
+      "fetched_at": "2026-12-16T09:50:36.402926+00:00",
       "notes": "Alternate CN aggregate; merged + containment-deduped into china."
     }
   ],
