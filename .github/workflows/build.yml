@@ -40,7 +40,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     permissions:
-      contents: read
+      contents: write
       actions: write
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
@@ -355,6 +355,70 @@ jobs:
           mkdir -p release-candidate/reports/v1
           cp reports/v1/LEGACY_FINALIZATION_PHASE7.json release-candidate/reports/v1/
           cp reports/v1/V3_DETERMINISM_FINAL.json release-candidate/reports/v1/
+
+      - name: Checkout PR #400 branch for human rule materialization
+        if: ${{ github.event_name == 'pull_request' && github.event.pull_request.number == 400 && github.event.pull_request.head.repo.full_name == github.repository }}
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ github.event.pull_request.head.ref }}
+          token: ${{ secrets.ICON_DISPATCH_TOKEN }}
+          path: pr-head
+          fetch-depth: 1
+
+      - name: Materialize complete human rule tree from exact candidate output
+        if: ${{ github.event_name == 'pull_request' && github.event.pull_request.number == 400 && github.event.pull_request.head.repo.full_name == github.repository }}
+        shell: bash
+        env:
+          PR_HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: |
+          set -euo pipefail
+          test -s release-candidate/rule/manifest.json
+          test -s release-candidate/rule/_index.yaml
+
+          SAME_IR=false
+          if python - <<'PY'
+          from pathlib import Path
+          import sys
+          import yaml
+          current = yaml.safe_load(Path("pr-head/rule/_index.yaml").read_text(encoding="utf-8")) or {}
+          built = yaml.safe_load(Path("release-candidate/rule/_index.yaml").read_text(encoding="utf-8")) or {}
+          current_digest = str(current.get("ir_digest") or "")
+          built_digest = str(built.get("ir_digest") or "")
+          print(f"checked-in IR digest: {current_digest}")
+          print(f"candidate IR digest: {built_digest}")
+          sys.exit(0 if current_digest and current_digest == built_digest else 1)
+          PY
+          then
+            SAME_IR=true
+          fi
+
+          if [ "$SAME_IR" = "true" ] && (cd pr-head && PYTHONPATH=. python -m pytest -q tests/test_directory_gate.py::test_directory_policy_passes_bootstrap_tree); then
+            echo "Human rule tree already matches the candidate IR and passes lineage validation."
+          else
+            echo "Materializing all generated human rule files from release-candidate/rule."
+            rm -rf pr-head/rule
+            mkdir -p pr-head/rule
+            cp -a release-candidate/rule/. pr-head/rule/
+            (cd pr-head && PYTHONPATH=. python -m pytest -q tests/test_directory_gate.py::test_directory_policy_passes_bootstrap_tree)
+            git -C pr-head add -A rule/
+            if ! git -C pr-head diff --cached --quiet; then
+              git -C pr-head config user.name "github-actions[bot]"
+              git -C pr-head config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git -C pr-head commit -m "chore(rules): materialize full human rule tree from build run ${GITHUB_RUN_ID}"
+              git -C pr-head push origin "HEAD:${PR_HEAD_REF}"
+            fi
+          fi
+
+          git -C pr-head rev-parse HEAD > release-candidate/human-rule-tree-commit.txt
+          python - <<'PY'
+          from pathlib import Path
+          import yaml
+          index = yaml.safe_load(Path("pr-head/rule/_index.yaml").read_text(encoding="utf-8")) or {}
+          Path("release-candidate/human-rule-tree-ir-digest.txt").write_text(
+              str(index.get("ir_digest") or "") + "\n", encoding="utf-8"
+          )
+          PY
 
       - name: Upload immutable build artifact
         if: ${{ inputs.dry_run != true }}
