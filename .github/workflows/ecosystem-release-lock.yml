@@ -11,6 +11,7 @@ on:
       - "scripts/write_ecosystem_release_lock.py"
       - "scripts/verify_ecosystem_release_lock.py"
       - "rule/_index.yaml"
+      - "config/service_identity/canonical_services.json"
   workflow_dispatch:
 
 concurrency:

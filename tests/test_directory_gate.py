@@ -1,5 +1,7 @@
 from pathlib import Path
 
+import yaml
+
 from scripts.directory_gate import validate
 
 
@@ -10,3 +12,28 @@ def test_directory_policy_passes_bootstrap_tree() -> None:
     assert "alibaba" in report["china_excluded_independent_providers"]
     assert "tencent" in report["china_excluded_independent_providers"]
     assert "baidu" in report["china_excluded_independent_providers"]
+
+
+def test_x_twitter_is_materialized_under_xai_without_legacy_aggregate() -> None:
+    root = Path(__file__).resolve().parents[1]
+    twitter_path = root / "rule" / "xai" / "twitter" / "twitter.yaml"
+    xai_path = root / "rule" / "xai" / "xai" / "xai.yaml"
+    legacy_aggregate = root / "rule" / "twitter" / "twitter_aggregate" / "twitter_aggregate.yaml"
+
+    twitter = yaml.safe_load(twitter_path.read_text(encoding="utf-8"))
+    xai = yaml.safe_load(xai_path.read_text(encoding="utf-8"))
+
+    assert twitter["entity"] == "service"
+    assert twitter["id"] == "twitter"
+    assert twitter["display_name"] == "X"
+    assert twitter["provider"] == "xai"
+    assert twitter["stats"]["total"] == 34
+    assert len(twitter["rules"]) == 34
+
+    assert xai["entity"] == "provider_aggregate"
+    assert xai["id"] == "xai"
+    assert xai["provider"] == "xai"
+    assert xai["stats"]["total"] == 38
+    assert len(xai["rules"]) == 38
+
+    assert not legacy_aggregate.exists()

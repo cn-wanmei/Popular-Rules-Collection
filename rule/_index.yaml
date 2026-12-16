@@ -1,14 +1,14 @@
 schema: human_rule_distribution_index_v1
 schema_version: 2
 status: ready
-run_id: 20261215T161310420734Z-run
+run_id: 20261216T001505685840Z-run
 ir_schema: semantic_ir_v2
-ir_digest: 1a70e057a76df819f550bcb6f908661e3cc499a2c4b1b776e0db2ab8321eb651
+ir_digest: ede79267e64fe4745e360cc7f0703e256d47365c0b0a53ba1164da4cb27145df
 layout_schema: directory_layout_v2
 validation:
   duplicate_paths: 0
   legacy_layout: 0
-  checked_paths: 306
+  checked_paths: 305
   layout_schema: directory_layout_v2
 entries:
 - path: 12306/12306/12306.yaml
@@ -1943,20 +1943,6 @@ entries:
   provider: tongcheng
   rule_count: 2
   sha256: 6b2fe1664aa83c12f0e2e2d7ea9fbf9b0c2da69004270b9c9f22b31febfa1b12
-- path: twitter/twitter/twitter.yaml
-  entity: service
-  id: twitter
-  display_name: Twitter
-  provider: twitter
-  rule_count: 34
-  sha256: 0093857ff2ef7235fb5d8f4d85c097f4286c80e1cc779d9cc6648f8f0c794679
-- path: twitter/twitter_aggregate/twitter_aggregate.yaml
-  entity: provider_aggregate
-  id: twitter_aggregate
-  display_name: Twitter
-  provider: twitter
-  rule_count: 34
-  sha256: 1862ef505bce6337f5a183c361b66204c19d9643e3cb8ae1a1d22da8509a5246
 - path: uber/uber/uber.yaml
   entity: service
   id: uber
@@ -2083,13 +2069,20 @@ entries:
   provider: wise
   rule_count: 2
   sha256: 5d349e079c3007c16b81ec9deb1657fac0f9d663a2b4b83252ff07784f53e5ba
+- path: xai/twitter/twitter.yaml
+  entity: service
+  id: twitter
+  display_name: X
+  provider: xai
+  rule_count: 34
+  sha256: 783a04b23cb7e89b92a0b8e0ddc95b95430cbe01abdf58996afb80dc9bef6d95
 - path: xai/xai/xai.yaml
   entity: provider_aggregate
   id: xai
   display_name: xAI
   provider: xai
-  rule_count: 5
-  sha256: aa03409b2fe38ef00dfb36b225499af6690d830b4b83d0c7ac138bc3745ff10c
+  rule_count: 38
+  sha256: e31861e241a107dc8737190550a24e1dfb0c98af2708261a205be59675785378
 - path: xiaohongshu/xiaohongshu/xiaohongshu.yaml
   entity: service
   id: xiaohongshu
