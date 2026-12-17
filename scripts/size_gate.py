@@ -78,6 +78,8 @@ def measure_archive_manifest(
     downloading every historical backup blob into the runner workspace.
     """
     payload = json.loads(Path(manifest_path).read_text(encoding="utf-8"))
+    if not isinstance(payload, dict):
+        raise ValueError("backup archive manifest root must be an object")
     if payload.get("schema") != "github_backup_tree_index_v1":
         raise ValueError("backup archive manifest has an unknown schema")
     if payload.get("truncated") is not False:
