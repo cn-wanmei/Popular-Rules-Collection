@@ -1,8 +1,4 @@
 version: 2
-# Source Auto Handoff audit: run 49939186322 (2026-12-17).
-# Exact Source Persistence ref: c4564197ddabc37d6e241072fb3acf652742d548; verified input commit: a0da97a572fe5242a417d8b4c1e6e81369f19b6a.
-# Phase-2 alignment: 316 matched, 0 mismatched. twitter and netsuite remain CANDIDATE/non-LKG and are intentionally not bound here.
-# taobao remains pinned to its prior immutable production snapshot while REVIEW_REMOVAL is unresolved.
 schema: popular_rules_collection_immutable_source_registry_v2
 source_repository: cn-wanmei/Popular-Rules-Source
 bindings:
