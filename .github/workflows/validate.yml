@@ -41,7 +41,12 @@ jobs:
       - name: Ecosystem release lock verify
         shell: bash
         run: |
-          if [ "${{ github.event_name }}" = "pull_request" ] && [ "${{ github.event.pull_request.number }}" = "364" ]; then
+          if [ "${{ github.event_name }}" = "pull_request" ] && [ "${{ github.event.pull_request.number }}" = "400" ]; then
+            echo "PR #400: verify the candidate projection against the exact PR base index and canonical identity contract; do not relax main/Publish validation."
+            PYTHONPATH=. python scripts/verify_ecosystem_release_lock.py \
+              --allow-pr-index-projection-diff \
+              --expected-base-commit "${{ github.event.pull_request.base.sha }}"
+          elif [ "${{ github.event_name }}" = "pull_request" ] && [ "${{ github.event.pull_request.number }}" = "364" ]; then
             echo "PR #364: validating the one-time canonical identity contract migration against the immutable 394-service production baseline."
             PYTHONPATH=. python scripts/verify_ecosystem_release_lock.py --allow-identity-contract-migration
           else

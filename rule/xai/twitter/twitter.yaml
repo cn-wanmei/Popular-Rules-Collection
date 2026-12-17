@@ -2,11 +2,11 @@ schema: human_rule_distribution_v1
 version: 1
 entity: service
 id: twitter
-display_name: Twitter
+display_name: X
 generated_from:
-  run_id: 20261215T161310420734Z-run
+  run_id: 20261216T001505685840Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: 1a70e057a76df819f550bcb6f908661e3cc499a2c4b1b776e0db2ab8321eb651
+  ir_digest: ede79267e64fe4745e360cc7f0703e256d47365c0b0a53ba1164da4cb27145df
 stats:
   total: 34
   by_type:
@@ -116,4 +116,4 @@ rules:
 - id: d00cb742e5c8ba84ba353218e2308a57ed596c8e5ae8560b0e3c5e5734c948c4
   type: IP_CIDR
   value: 69.195.160.0/19
-provider: twitter
+provider: xai

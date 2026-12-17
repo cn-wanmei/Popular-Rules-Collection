@@ -9,6 +9,7 @@ with the current production build footprint.
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from pathlib import Path
 
@@ -64,11 +65,57 @@ def measure_roots(
     return total, oversized
 
 
+
+def measure_archive_manifest(
+    manifest_path: Path,
+    file_limit: int | None = None,
+    expected_commit: str | None = None,
+) -> tuple[int, list[tuple[Path, int]]]:
+    """Measure the complete backup archive from GitHub tree metadata.
+
+    Sparse CI checkouts intentionally materialize only one dated backup folder.
+    This manifest preserves the full archive and per-file budget checks without
+    downloading every historical backup blob into the runner workspace.
+    """
+    payload = json.loads(Path(manifest_path).read_text(encoding="utf-8"))
+    if not isinstance(payload, dict):
+        raise ValueError("backup archive manifest root must be an object")
+    if payload.get("schema") != "github_backup_tree_index_v1":
+        raise ValueError("backup archive manifest has an unknown schema")
+    if payload.get("truncated") is not False:
+        raise ValueError("backup archive tree metadata is truncated; refusing partial size accounting")
+    if expected_commit and payload.get("commit_sha") != expected_commit:
+        raise ValueError(
+            "backup archive manifest commit does not match the checked-out commit: "
+            f"{payload.get('commit_sha')} != {expected_commit}"
+        )
+    files = payload.get("files")
+    if not isinstance(files, list) or not files:
+        raise ValueError("backup archive manifest contains no file entries")
+
+    total = 0
+    oversized: list[tuple[Path, int]] = []
+    for entry in files:
+        if not isinstance(entry, dict):
+            raise ValueError("backup archive manifest contains a malformed file entry")
+        relative = Path(str(entry.get("path", "")))
+        if relative.is_absolute() or not relative.parts or ".." in relative.parts:
+            raise ValueError(f"unsafe backup archive manifest path: {relative}")
+        size = int(entry.get("size", -1))
+        if size < 0:
+            raise ValueError(f"invalid backup archive file size for {relative}")
+        total += size
+        if file_limit is not None and size > file_limit:
+            oversized.append((ROOT / "backup" / relative, size))
+    return total, oversized
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--max-file-mb", type=float, default=None)
     parser.add_argument("--max-tree-mb", type=float, default=None)
     parser.add_argument("--max-backup-archive-mb", type=float, default=None)
+    parser.add_argument("--backup-archive-manifest", type=Path, default=None)
+    parser.add_argument("--backup-archive-expected-commit", type=str, default=None)
     parser.add_argument("--max-mb", type=float, default=None, help="legacy alias for --max-file-mb")
     args = parser.parse_args()
     if args.max_mb is not None and args.max_file_mb is None:
@@ -82,7 +129,20 @@ def main() -> int:
     archive_limit = int(max_archive_mb * 1024 * 1024)
 
     active_total, active_bad = measure_roots(ACTIVE_SCAN, file_limit)
-    archive_total, archive_bad = measure_roots(ARCHIVE_SCAN, file_limit)
+    if args.backup_archive_manifest is None:
+        archive_total, archive_bad = measure_roots(ARCHIVE_SCAN, file_limit)
+        archive_source = "filesystem"
+    else:
+        try:
+            archive_total, archive_bad = measure_archive_manifest(
+                args.backup_archive_manifest,
+                file_limit,
+                expected_commit=args.backup_archive_expected_commit,
+            )
+        except (OSError, ValueError, TypeError, json.JSONDecodeError) as exc:
+            print(f"[size_gate] FAIL: invalid backup archive manifest: {exc}")
+            return 1
+        archive_source = "GitHub tree metadata"
     all_bad_files = active_bad + archive_bad
 
     rc = 0
@@ -94,6 +154,7 @@ def main() -> int:
 
     active_mb = active_total / (1024 * 1024)
     archive_mb = archive_total / (1024 * 1024)
+    print(f"[size_gate] backup_archive_source={archive_source}")
     if active_total > tree_limit:
         print(
             f"[size_gate] FAIL: active build tree sum {active_mb:.1f} MB "
