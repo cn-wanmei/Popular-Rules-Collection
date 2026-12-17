@@ -3,9 +3,9 @@
   "kind": "geoip",
   "scope": "geoip",
   "path": "database/geoip/hk.txt",
-  "lines": 16145,
-  "sha256_source": "c994350c6cb1e86494b4836683c8f971ea049da78c8f76a4a15c162c0f17b095",
-  "fetched_at": "2026-12-16T09:50:36.400227+00:00",
+  "lines": 16191,
+  "sha256_source": "bcfec2656cc1ab1b7c5ef10d499b5755d79ca293d151e5d007fd21b743b5c219",
+  "fetched_at": "2026-12-17T01:28:55.733509+00:00",
   "source": {
     "owner": "Loyalsoldier",
     "repo": "geoip",

@@ -3,9 +3,9 @@
   "kind": "geoip",
   "scope": "geoip",
   "path": "database/geoip/jp.txt",
-  "lines": 18227,
-  "sha256_source": "df7f738e3aa6464678b7fe2d50f3b263d73c0edd5241a9230fcc74660526fa84",
-  "fetched_at": "2026-12-16T09:50:36.400227+00:00",
+  "lines": 18246,
+  "sha256_source": "7c00bb05323a8b6016ae8684794afbf169a7014a42ebaa617812c3ea394b36e4",
+  "fetched_at": "2026-12-17T01:28:55.733509+00:00",
   "source": {
     "owner": "Loyalsoldier",
     "repo": "geoip",
