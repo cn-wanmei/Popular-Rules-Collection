@@ -16,14 +16,14 @@
 | Provider | `pingan` |
 | 规则浏览路径 | `rule/pingan/pingan_aggregate/pingan_aggregate.yaml` |
 | 规则数量（_index） | **2** |
-| SHA-256 | `bc9835aa8f97688949e130c6261ed202bed8728415ec5a8c3fa159ac64febd9d` |
+| SHA-256 | `645258a5ab186adfa827a11d68f3565b6de469370374822d583bb9e26c78cd69` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261217T014039560679Z-run` |
-| IR digest | `2a77ca20af621cc2a2752c3bb0c392014c651bd89df94f189aa04672d6aa98a2` |
+| Run ID | `20261217T022540465364Z-run` |
+| IR digest | `53af2faae05f8cdede5d2de3776569af971426341a8725e0949f37498d33d825` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）
