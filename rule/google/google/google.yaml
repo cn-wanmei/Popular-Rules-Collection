@@ -4,15 +4,15 @@ entity: provider_aggregate
 id: google
 display_name: Google
 generated_from:
-  run_id: 20261215T161310420734Z-run
+  run_id: 20261217T014039560679Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: 1a70e057a76df819f550bcb6f908661e3cc499a2c4b1b776e0db2ab8321eb651
+  ir_digest: 2a77ca20af621cc2a2752c3bb0c392014c651bd89df94f189aa04672d6aa98a2
 stats:
-  total: 1508
+  total: 1510
   by_type:
     DOMAIN: 108
     DOMAIN_KEYWORD: 6
-    DOMAIN_SUFFIX: 1383
+    DOMAIN_SUFFIX: 1385
     IP_CIDR: 4
     IP_CIDR6: 1
     PROCESS_NAME: 6
@@ -1526,6 +1526,9 @@ rules:
 - id: 26ce88ad70b912152ad39331b66693e3915463bb0f2e74ab184c79831c7ad2ac
   type: DOMAIN_SUFFIX
   value: g-tun.com
+- id: 9efe9c4c1961763346f9cbaafcb4b058e77208d2d29cfd365ecd7ad340771524
+  type: DOMAIN_SUFFIX
+  value: g.ai
 - id: e988dd7f17f2cde4e17736362b98acaa7f5fe1567495a4b974fbd527d748e237
   type: DOMAIN_SUFFIX
   value: g.cn
@@ -3986,6 +3989,9 @@ rules:
 - id: c9abbb3dd5766cde4330ab6708c0cd334b57fd2e453ae425589d6f257d8634e7
   type: DOMAIN_SUFFIX
   value: youtube
+- id: 56a9b3cc662eb679b7f654e80291fcfecf2f102a86430f19cd019aff685b78a8
+  type: DOMAIN_SUFFIX
+  value: youtube-3rd-party.com
 - id: f33e39cf1aa38f1d5329c32a7c6838d661e616bf56f919275448db3bcac77ff7
   type: DOMAIN_SUFFIX
   value: youtube-nocookie.com

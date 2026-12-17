@@ -4,16 +4,16 @@ entity: provider_aggregate
 id: special
 display_name: Special / Generic
 generated_from:
-  run_id: 20261215T161310420734Z-run
+  run_id: 20261217T014039560679Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: 1a70e057a76df819f550bcb6f908661e3cc499a2c4b1b776e0db2ab8321eb651
+  ir_digest: 2a77ca20af621cc2a2752c3bb0c392014c651bd89df94f189aa04672d6aa98a2
 stats:
-  total: 7636
+  total: 7640
   by_type:
     DOMAIN: 540
     DOMAIN_KEYWORD: 4
     DOMAIN_REGEX: 137
-    DOMAIN_SUFFIX: 6913
+    DOMAIN_SUFFIX: 6917
     IP_CIDR: 26
     IP_CIDR6: 16
 rules:
@@ -8786,6 +8786,9 @@ rules:
 - id: 66a2f422f984e522078c02ff46831f7a47c2d8ea8440bde6d255ec7a43731417
   type: DOMAIN_SUFFIX
   value: g-xxxhub.com
+- id: 9efe9c4c1961763346f9cbaafcb4b058e77208d2d29cfd365ecd7ad340771524
+  type: DOMAIN_SUFFIX
+  value: g.ai
 - id: 78fa636b5c7be04c176ac86cbd13de460dfc27c85f1bb2c95c052e48006f616b
   type: DOMAIN_SUFFIX
   value: gainbound.net
@@ -15179,6 +15182,9 @@ rules:
 - id: c74db6480c4c2cd45516df5853a166b50cf3313fcc13920a27437477785e6a23
   type: DOMAIN_SUFFIX
   value: openaicomproductionae4b.blob.core.windows.net
+- id: baaedd877a34dcf7d183eb56998b6fa98fb1f1450c9f1c224af275fe02ec67bb
+  type: DOMAIN_SUFFIX
+  value: openaifoundation.org
 - id: 166d9e1927c64403ea372ef1efeae4452be1bbbb1336d36ed37bbd1df4e4f2b7
   type: DOMAIN_SUFFIX
   value: openaimerge.com
@@ -19100,6 +19106,9 @@ rules:
 - id: 3b7530d3b03c85c4eef97755ba12dc5fcb101c6f21ec3064dcc79b5217a93422
   type: DOMAIN_SUFFIX
   value: t66y.com
+- id: 9e60d1b59bba2578613ac2f11757f6f789cc797007436ed7ac304f3d52ac9974
+  type: DOMAIN_SUFFIX
+  value: tabbit.ai
 - id: 3cf190fc9cd6a8d4f917b48d93ca2b8dc94ac25521cea1c612f2bce854b9ee2a
   type: DOMAIN_SUFFIX
   value: tabooporn.tv
@@ -20231,6 +20240,9 @@ rules:
 - id: 5c7c06c2cbfc47ab16caafab8c82976a336e008759ded1671e59aeb9baf18015
   type: DOMAIN_SUFFIX
   value: underhentai.net
+- id: 8fcee9a724a0368a0b6ea32f53ca77e51748cab74ebcf0c893616e5717afb0f1
+  type: DOMAIN_SUFFIX
+  value: undetectable.ai
 - id: 11545cbb4130d095a873e0c7d8fe5482e65570859903d80cfdeff32adae0c25b
   type: DOMAIN_SUFFIX
   value: uninhibitedcomix.com

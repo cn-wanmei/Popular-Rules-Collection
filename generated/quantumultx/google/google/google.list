@@ -520,6 +520,7 @@ host, service.urchin.com, proxy
 host, gstatic-cn.com, proxy
 host-suffix, b-ok.asia, proxy
 host-suffix, beacons2.gvt2.com, proxy
+host-suffix, youtube-3rd-party.com, proxy
 host, download.mlcc.google.com, proxy
 host-suffix, doubleclick.ne.jp, proxy
 host-suffix, youtube.ly, proxy
@@ -943,6 +944,7 @@ host-suffix, scholar.google.no, proxy
 host-suffix, osapublishing.org, proxy
 host-suffix, youtubeeducation.com, proxy
 host-suffix, oxfordbibliographies.com, proxy
+host-suffix, g.ai, proxy
 host-suffix, book4you.org, proxy
 host-suffix, acs.org, proxy
 host-suffix, debug.com, proxy
