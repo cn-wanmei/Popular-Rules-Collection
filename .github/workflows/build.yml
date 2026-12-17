@@ -43,11 +43,82 @@ jobs:
       contents: read
       actions: write
     steps:
+      - name: Resolve sparse checkout scope and full backup archive index
+        id: sparse
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COLLECTION_REF: ${{ github.sha }}
+          REQUESTED_COLLECTION_DATE: ${{ inputs.collection_date || '' }}
+        run: |
+          set -euo pipefail
+          root_tree_sha="$(gh api "repos/${GITHUB_REPOSITORY}/commits/${COLLECTION_REF}" --jq '.commit.tree.sha')"
+          backup_tree_sha="$(gh api "repos/${GITHUB_REPOSITORY}/git/trees/${root_tree_sha}" --jq '.tree[] | select(.path == "backup" and .type == "tree") | .sha')"
+          [ -n "$backup_tree_sha" ] || { echo "::error::backup tree not found at ${COLLECTION_REF}"; exit 1; }
+          gh api "repos/${GITHUB_REPOSITORY}/git/trees/${backup_tree_sha}?recursive=1" > "$RUNNER_TEMP/backup-tree.json"
+          jq -e '.truncated == false' "$RUNNER_TEMP/backup-tree.json" >/dev/null || {
+            echo "::error::backup tree metadata is truncated; refusing incomplete archive accounting"
+            exit 1
+          }
+
+          day="$REQUESTED_COLLECTION_DATE"
+          if [ -z "$day" ]; then
+            day="$(jq -r '[.tree[] | select(.type == "tree") | .path | select(test("^[0-9]{4}-[0-9]{2}-[0-9]{2}$"))] | sort | last // empty' "$RUNNER_TEMP/backup-tree.json")"
+          fi
+          [[ "$day" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "::error::No valid backup date resolved"; exit 1; }
+          jq -e --arg day "$day" '[.tree[] | select(.type == "tree" and .path == $day)] | length == 1' "$RUNNER_TEMP/backup-tree.json" >/dev/null || {
+            echo "::error::Requested backup date $day is absent from the checked-out commit"; exit 1;
+          }
+          jq -e --arg day "$day" '[.tree[] | select(.type == "blob" and (.path | startswith($day + "/")))] | length > 0' "$RUNNER_TEMP/backup-tree.json" >/dev/null || {
+            echo "::error::Requested backup date $day contains no files"; exit 1;
+          }
+
+          jq --arg commit "$COLLECTION_REF" --arg tree "$backup_tree_sha" '{
+            schema: "github_backup_tree_index_v1",
+            commit_sha: $commit,
+            tree_sha: $tree,
+            truncated: .truncated,
+            files: [.tree[] | select(.type == "blob") | {path: .path, size: (.size // 0)}]
+          }' "$RUNNER_TEMP/backup-tree.json" > "$RUNNER_TEMP/backup-archive-index.json"
+          archive_bytes="$(jq '[.files[].size] | add // 0' "$RUNNER_TEMP/backup-archive-index.json")"
+          archive_mb="$(awk -v bytes="$archive_bytes" 'BEGIN { printf "%.6f", bytes / 1048576 }')"
+
+          {
+            echo "paths<<SPARSE_PATHS"
+            printf '%s\\n' \\
+              .github \\
+              assets \\
+              "backup/$day" \\
+              baseline \\
+              config \\
+              data/baseline \\
+              data/collection \\
+              data/generated \\
+              database \\
+              docs \\
+              generated \\
+              reports \\
+              rule \\
+              schemas \\
+              scripts \\
+              sources \\
+              src \\
+              tests \\
+              THIRD_PARTY_LICENSES
+            echo "SPARSE_PATHS"
+          } >> "$GITHUB_OUTPUT"
+          echo "backup_date=$day" >> "$GITHUB_OUTPUT"
+          echo "backup_archive_mb=$archive_mb" >> "$GITHUB_OUTPUT"
+          echo "backup_archive_files=$(jq '.files | length' "$RUNNER_TEMP/backup-archive-index.json")"
+          echo "Resolved backup date: $day; full archive metadata: $archive_mb MiB"
+
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         timeout-minutes: 5
         with:
           ref: ${{ github.sha }}
           fetch-depth: 1
+          sparse-checkout: ${{ steps.sparse.outputs.paths }}
+          sparse-checkout-cone-mode: true
 
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
         with:
@@ -62,7 +133,10 @@ jobs:
         run: python scripts/architecture_gate.py
 
       - name: Size Gate
-        run: python scripts/size_gate.py
+        run: >-
+          python scripts/size_gate.py
+          --backup-archive-manifest "$RUNNER_TEMP/backup-archive-index.json"
+          --backup-archive-expected-commit "$GITHUB_SHA"
 
       - name: Naming Gate
         run: PYTHONPATH=. python -m src.engine.cli naming_gate
@@ -234,6 +308,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          mkdir -p data/runs
           ARGS=(--sources "${{ steps.source.outputs.source_root }}" --data data)
           if [ "${{ inputs.skip_large }}" = "true" ]; then ARGS+=(--skip-large); fi
 
