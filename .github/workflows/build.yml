@@ -86,26 +86,26 @@ jobs:
           {
             echo "paths<<SPARSE_PATHS"
             cat <<EOF
-.github
-assets
-backup/$day
-baseline
-config
-data/baseline
-data/collection
-data/generated
-database
-docs
-generated
-reports
-rule
-schemas
-scripts
-sources
-src
-tests
-THIRD_PARTY_LICENSES
-EOF
+          .github
+          assets
+          backup/$day
+          baseline
+          config
+          data/baseline
+          data/collection
+          data/generated
+          database
+          docs
+          generated
+          reports
+          rule
+          schemas
+          scripts
+          sources
+          src
+          tests
+          THIRD_PARTY_LICENSES
+          EOF
             echo "SPARSE_PATHS"
           } >> "$GITHUB_OUTPUT"
           echo "backup_date=$day" >> "$GITHUB_OUTPUT"
