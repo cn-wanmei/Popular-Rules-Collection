@@ -16,14 +16,14 @@
 | Provider | `tongcheng` |
 | 规则浏览路径 | `rule/tongcheng/tongcheng_aggregate/tongcheng_aggregate.yaml` |
 | 规则数量（_index） | **2** |
-| SHA-256 | `6b2fe1664aa83c12f0e2e2d7ea9fbf9b0c2da69004270b9c9f22b31febfa1b12` |
+| SHA-256 | `656bdbe6430da87205aec1a21ea1b941c80a49a826b524b083861e86eb026602` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261215T161310420734Z-run` |
-| IR digest | `1a70e057a76df819f550bcb6f908661e3cc499a2c4b1b776e0db2ab8321eb651` |
+| Run ID | `20261217T014039560679Z-run` |
+| IR digest | `2a77ca20af621cc2a2752c3bb0c392014c651bd89df94f189aa04672d6aa98a2` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

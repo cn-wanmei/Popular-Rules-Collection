@@ -16,14 +16,14 @@
 | Provider | `netflix` |
 | 规则浏览路径 | `rule/netflix/netflix_aggregate/netflix_aggregate.yaml` |
 | 规则数量（_index） | **31** |
-| SHA-256 | `8d5f031df996e0a6d007a09947f725b4b3b126ce2fa575e710a7ecf3fa68bf13` |
+| SHA-256 | `e7cb4d35647302ed53e0390e30565d6ee6cbbf3ad82bbdbf76506577a8c21ec3` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261215T161310420734Z-run` |
-| IR digest | `1a70e057a76df819f550bcb6f908661e3cc499a2c4b1b776e0db2ab8321eb651` |
+| Run ID | `20261217T014039560679Z-run` |
+| IR digest | `2a77ca20af621cc2a2752c3bb0c392014c651bd89df94f189aa04672d6aa98a2` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

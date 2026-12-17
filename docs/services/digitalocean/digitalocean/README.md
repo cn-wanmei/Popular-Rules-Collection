@@ -16,14 +16,14 @@
 | Provider | `digitalocean` |
 | 规则浏览路径 | `rule/digitalocean/digitalocean/digitalocean.yaml` |
 | 规则数量（_index） | **6** |
-| SHA-256 | `2148350649ff0bcb2dd47db270e958081c2453f7f10bf7c1df151832f6a3adea` |
+| SHA-256 | `1015fa1e7cfe72b92ddb6a6a5b0f1c949ca8838d851573ced30545d3c5ee1d01` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261215T161310420734Z-run` |
-| IR digest | `1a70e057a76df819f550bcb6f908661e3cc499a2c4b1b776e0db2ab8321eb651` |
+| Run ID | `20261217T014039560679Z-run` |
+| IR digest | `2a77ca20af621cc2a2752c3bb0c392014c651bd89df94f189aa04672d6aa98a2` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

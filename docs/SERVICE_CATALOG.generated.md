@@ -1,7 +1,7 @@
 # Service Catalog (generated)
 
-Run: `20261215T161310420734Z-run`  
-IR: `1a70e057a76df819f550bcb6f908661e3cc499a2c4b1b776e0db2ab8321eb651`  
+Run: `20261217T014039560679Z-run`  
+IR: `2a77ca20af621cc2a2752c3bb0c392014c651bd89df94f189aa04672d6aa98a2`  
 Services: **306**  
 Icon release: `icon-2026.10.06.full1`
 
@@ -18,7 +18,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `acfun` | AcFun | `acfun` | service | 10 | 7 | [acfun](rules/acfun.md) |
 | `acfun_aggregate` | AcFun | `acfun` | provider_aggregate | 10 | 7 | [acfun_aggregate](rules/acfun_aggregate.md) |
 | `adobe` | Adobe | `adobe` | provider_aggregate | 140 | 7 | [adobe](rules/adobe.md) |
-| `ai` | AI | `special` | service | 237 | 7 | [ai](rules/ai.md) |
+| `ai` | AI | `special` | service | 241 | 7 | [ai](rules/ai.md) |
 | `airbnb` | Airbnb | `airbnb` | service | 83 | 7 | [airbnb](rules/airbnb.md) |
 | `airbnb_aggregate` | Airbnb | `airbnb` | provider_aggregate | 83 | 7 | [airbnb_aggregate](rules/airbnb_aggregate.md) |
 | `aisuite` | AI Suite | `special` | service | 193 | 7 | [aisuite](rules/aisuite.md) |
@@ -137,7 +137,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `github` | GitHub | `microsoft` | service | 29 | 7 | [github](rules/github.md) |
 | `gitlab` | GitLab | `gitlab` | service | 6 | 7 | [gitlab](rules/gitlab.md) |
 | `gitlab_aggregate` | GitLab | `gitlab` | provider_aggregate | 6 | 7 | [gitlab_aggregate](rules/gitlab_aggregate.md) |
-| `google` | Google | `google` | provider_aggregate | 1508 | 7 | [google](rules/google.md) |
+| `google` | Google | `google` | provider_aggregate | 1510 | 7 | [google](rules/google.md) |
 | `google-search` | Google Search | `google` | service | 1 | 7 | [google-search](rules/google-search.md) |
 | `googledrive` | Google Drive | `google` | service | 4 | 7 | [googledrive](rules/googledrive.md) |
 | `googleearth` | Google Earth | `google` | service | 16 | 7 | [googleearth](rules/googleearth.md) |
@@ -252,7 +252,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `sohu_aggregate` | Sohu | `sohu` | provider_aggregate | 53 | 7 | [sohu_aggregate](rules/sohu_aggregate.md) |
 | `soundcloud` | SoundCloud | `soundcloud` | service | 5 | 7 | [soundcloud](rules/soundcloud.md) |
 | `soundcloud_aggregate` | SoundCloud | `soundcloud` | provider_aggregate | 5 | 7 | [soundcloud_aggregate](rules/soundcloud_aggregate.md) |
-| `special` | Special / Generic | `special` | provider_aggregate | 7636 | 7 | [special](rules/special.md) |
+| `special` | Special / Generic | `special` | provider_aggregate | 7640 | 7 | [special](rules/special.md) |
 | `speedtest` | Speedtest | `ookla` | service | 8 | 7 | [speedtest](rules/speedtest.md) |
 | `spotify` | Spotify | `spotify` | service | 39 | 7 | [spotify](rules/spotify.md) |
 | `spotify_aggregate` | Spotify | `spotify` | provider_aggregate | 39 | 7 | [spotify_aggregate](rules/spotify_aggregate.md) |
