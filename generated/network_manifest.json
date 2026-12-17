@@ -803,7 +803,7 @@
       "source": "database/ips/zhihu.txt"
     }
   ],
-  "generated_at": "2026-12-17T01:47:22.385779+00:00",
+  "generated_at": "2026-12-17T02:30:27.261161+00:00",
   "missing_optional": [],
   "runtime_contract": "network_dataset_distribution_v2",
   "schema": "network_publication_v2",
@@ -815,5 +815,5 @@
     "provider_cidrs_are_not_service_ownership": true,
     "service_rules": "generated/<client>/..."
   },
-  "source_commit": "94f947a24debcee8232ef6ba56ee0478e67656e5"
+  "source_commit": "a1b1faefaed5eca865f0894b52b21b3537386f43"
 }
