@@ -76,6 +76,16 @@ jobs:
           SOURCE_REF=$(python -c 'import json; print(json.load(open("/tmp/source-handoff.json"))["source_ref"])')
           test "${#SOURCE_REF}" -eq 40
 
+          # The materializer can normalize audit comments even when no binding changes exist.
+          # Gate on its semantic result before inspecting the Git diff, otherwise comment-only
+          # churn can create an empty recovery branch and a misleading PR_CREATED artifact.
+          HAS_BINDING_CHANGES=$(python -c 'import json; print("true" if json.load(open("/tmp/source-handoff.json")).get("changed") is True else "false")')
+          if [ "$HAS_BINDING_CHANGES" != "true" ]; then
+            echo "No Source binding changes; skip PR creation."
+            printf 'handoff_status=NO_BINDING_CHANGES\nsource_ref=%s\n' "$SOURCE_REF" > source-handoff-status.txt
+            exit 0
+          fi
+
           BRANCH="automation/source-handoff-$SOURCE_REF"
 
           if git diff --quiet -- sources/immutable_registry.yaml; then
