@@ -439,13 +439,20 @@ EOF
         timeout-minutes: 5
         env:
           PR_HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          SPARSE_PATHS: ${{ steps.sparse.outputs.paths }}
         run: |
           set -euo pipefail
-          # Reuse the authenticated origin created by the primary checkout.
-          # This keeps the PAT out of the checkout/fetch path and bounds network stalls.
+          # Reuse the authenticated partial-clone origin from the primary checkout.
+          # Fetch the exact PR head, then materialize only the same required paths.
           timeout 120s git fetch --no-tags --depth=1 origin \
             "+refs/heads/${PR_HEAD_REF}:refs/remotes/origin/pr-400-head"
-          git worktree add --detach pr-head refs/remotes/origin/pr-400-head
+          mapfile -t sparse_paths <<< "$SPARSE_PATHS"
+          test "${#sparse_paths[@]}" -gt 0
+          git worktree add --detach --no-checkout pr-head refs/remotes/origin/pr-400-head
+          git -C pr-head sparse-checkout init --cone
+          git -C pr-head sparse-checkout set --cone "${sparse_paths[@]}"
+          test -f pr-head/scripts/directory_gate.py
+          test -d pr-head/rule
 
       - name: Materialize complete human rule tree from exact candidate output
         if: ${{ github.event_name == 'pull_request' && github.event.pull_request.number == 400 && github.event.pull_request.head.repo.full_name == github.repository }}
