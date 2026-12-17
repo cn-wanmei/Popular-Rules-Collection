@@ -449,8 +449,14 @@ jobs:
           mapfile -t sparse_paths <<< "$SPARSE_PATHS"
           test "${#sparse_paths[@]}" -gt 0
           git worktree add --detach --no-checkout pr-head refs/remotes/origin/pr-400-head
+          echo "PR worktree registered without checkout."
           git -C pr-head sparse-checkout init --cone
+          echo "PR worktree sparse-checkout initialized."
           git -C pr-head sparse-checkout set --cone "${sparse_paths[@]}"
+          echo "PR worktree sparse paths configured."
+          git -C pr-head checkout --detach --force refs/remotes/origin/pr-400-head
+          git -C pr-head sparse-checkout reapply
+          echo "PR worktree sparse files materialized."
           test -f pr-head/scripts/directory_gate.py
           test -d pr-head/rule
 
