@@ -48,6 +48,8 @@ def test_measure_archive_manifest_preserves_full_archive_and_file_limits(tmp_pat
     assert len(oversized) == 1
     assert oversized[0][0].name == "oversized.bin"
     assert oversized[0][1] == 8192
+    with pytest.raises(ValueError, match="does not match"):
+        measure_archive_manifest(manifest, expected_commit="different-commit")
 
 
 def test_measure_archive_manifest_fails_closed_on_truncated_tree(tmp_path: Path) -> None:
