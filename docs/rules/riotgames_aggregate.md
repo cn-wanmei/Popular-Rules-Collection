@@ -16,14 +16,14 @@
 | Provider | `riotgames` |
 | 规则浏览路径 | `rule/riotgames/riotgames_aggregate/riotgames_aggregate.yaml` |
 | 规则数量（_index） | **55** |
-| SHA-256 | `95622f7eeca951461924600b270190a0c8f23830e21a1c09cae80919b2727848` |
+| SHA-256 | `29ba634b108f3c53145ab8d99ba6f2e5dcd8dd9f80948426763f0ed30dfd6b64` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261217T022540465364Z-run` |
-| IR digest | `53af2faae05f8cdede5d2de3776569af971426341a8725e0949f37498d33d825` |
+| Run ID | `20261218T013510902748Z-run` |
+| IR digest | `2a77ca20af621cc2a2752c3bb0c392014c651bd89df94f189aa04672d6aa98a2` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

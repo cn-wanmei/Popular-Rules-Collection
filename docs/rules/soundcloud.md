@@ -16,14 +16,14 @@
 | Provider | `soundcloud` |
 | 规则浏览路径 | `rule/soundcloud/soundcloud/soundcloud.yaml` |
 | 规则数量（_index） | **5** |
-| SHA-256 | `46cad350515fdf3e7d1e4efcde995f7c390de35f51fed5063cb2e95789764939` |
+| SHA-256 | `ef50e5fffd866baba6b05135de6fb021ef4ca854bffedf816c7d35ae976edf0d` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261217T022540465364Z-run` |
-| IR digest | `53af2faae05f8cdede5d2de3776569af971426341a8725e0949f37498d33d825` |
+| Run ID | `20261218T013510902748Z-run` |
+| IR digest | `2a77ca20af621cc2a2752c3bb0c392014c651bd89df94f189aa04672d6aa98a2` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

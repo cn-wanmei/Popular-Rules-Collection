@@ -14,14 +14,14 @@
 | Provider | `special` |
 | 规则浏览路径 | `rule/special/special/special.yaml` |
 | 规则数量（_index） | **7640** |
-| SHA-256 | `61fe9f4afa4494143447a091e8c4cb881f1e37b9a3dfc253585dc9fc8257630e` |
+| SHA-256 | `3b3e8142eac8b7c95fffae461389ba15b9862f08e530f14f783ec34324fabaad` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261217T022540465364Z-run` |
-| IR digest | `53af2faae05f8cdede5d2de3776569af971426341a8725e0949f37498d33d825` |
+| Run ID | `20261218T013510902748Z-run` |
+| IR digest | `2a77ca20af621cc2a2752c3bb0c392014c651bd89df94f189aa04672d6aa98a2` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）
