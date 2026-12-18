@@ -3,9 +3,9 @@
   "kind": "geosite",
   "scope": "geosite",
   "path": "database/geosite/china.txt",
-  "lines": 107877,
-  "sha256_source": "3a1e6c736f99ffdfcd918e51e43d0b8f4b6a0f93f2349dcb2794ab13f1c6f096",
-  "fetched_at": "2026-12-17T02:14:42.919181+00:00",
+  "lines": 107839,
+  "sha256_source": "567f079a66562a3302787dcb366fd615e9c607fc02fb3dc1900007e49b7cd5ec",
+  "fetched_at": "2026-12-18T01:25:32.555630+00:00",
   "source": {
     "owner": "Loyalsoldier",
     "repo": "v2ray-rules-dat",

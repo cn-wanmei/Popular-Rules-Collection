@@ -3,9 +3,9 @@
   "kind": "geosite",
   "scope": "geosite",
   "path": "database/geosite/proxy.txt",
-  "lines": 27472,
-  "sha256_source": "d3c41bbfedb07867c96dae8a6839ef19035eed66c2b3c701e742b898ed1b5017",
-  "fetched_at": "2026-12-17T02:14:42.919181+00:00",
+  "lines": 27008,
+  "sha256_source": "d1c034e7d4f57fdcc5810d93bf263f27eff316aeb248fdd1d392088b5a910e6a",
+  "fetched_at": "2026-12-18T01:25:32.555630+00:00",
   "source": {
     "owner": "Loyalsoldier",
     "repo": "v2ray-rules-dat",
