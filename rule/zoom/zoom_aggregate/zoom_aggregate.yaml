@@ -4,9 +4,9 @@ entity: provider_aggregate
 id: zoom_aggregate
 display_name: Zoom
 generated_from:
-  run_id: 20261218T013510902748Z-run
+  run_id: 20261219T012946594652Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: 2a77ca20af621cc2a2752c3bb0c392014c651bd89df94f189aa04672d6aa98a2
+  ir_digest: 87cdf04ea41fe74a604945d4075a0330b5cbd271c1131054a9a8476f78a224e0
 stats:
   total: 3
   by_type:

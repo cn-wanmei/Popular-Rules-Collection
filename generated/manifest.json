@@ -8,21 +8,21 @@
     "singbox",
     "surge"
   ],
-  "collection_date": "2026-12-18",
+  "collection_date": "2026-12-19",
   "file_count": 2292,
   "files": [
     {
-      "file": "_promotion/20261218T013510902748Z-run.json",
+      "file": "_promotion/20261219T012946594652Z-run.json",
       "kind": "promotion_metadata",
       "scope": "_promotion",
-      "sha256": "3c2537d04dd5a549a9ee10f4b67387af03c8e4274124d66ac3ae888d3b6c79e8",
+      "sha256": "2bea76e8b35e408496cbc299182924e614b5e01a01db576fce5d78426229dcb2",
       "size": 253284
     },
     {
       "file": "_promotion/latest.json",
       "kind": "promotion_metadata",
       "scope": "_promotion",
-      "sha256": "3c2537d04dd5a549a9ee10f4b67387af03c8e4274124d66ac3ae888d3b6c79e8",
+      "sha256": "2bea76e8b35e408496cbc299182924e614b5e01a01db576fce5d78426229dcb2",
       "size": 253284
     },
     {
@@ -268,10 +268,10 @@
     {
       "file": "egern/apple/apple/apple.yaml",
       "kind": "client_rules",
-      "rule_count": 1908,
+      "rule_count": 1910,
       "scope": "egern",
-      "sha256": "ced3e620e1fe8efb745f1f63da3b2a8f4a83e25eaa664d2da3309f4aaa87883f",
-      "size": 48762
+      "sha256": "1bc27a557b2b738b08cd58d9cd7ec612faa6b5df598919bd358e9c13dba909dd",
+      "size": 48828
     },
     {
       "file": "egern/apple/appledev/appledev.yaml",
@@ -340,10 +340,10 @@
     {
       "file": "egern/apple/appstore/appstore.yaml",
       "kind": "client_rules",
-      "rule_count": 2,
+      "rule_count": 4,
       "scope": "egern",
-      "sha256": "6e675aeb04794b9570643f03c9c28458896e93f2823db4292e9c0b728b3dc763",
-      "size": 63
+      "sha256": "818fbf95a32034b1068453bcecbd7848dfa518ae5600fde19d72dd53b1f59d7a",
+      "size": 107
     },
     {
       "file": "egern/apple/findmy/findmy.yaml",
@@ -628,10 +628,10 @@
     {
       "file": "egern/categories/other/other.yaml",
       "kind": "client_rules",
-      "rule_count": 127370,
+      "rule_count": 127372,
       "scope": "egern",
-      "sha256": "3296866482bc584600a683293e804f1dfad60f9ff86f57a109440a331003b810",
-      "size": 2437571
+      "sha256": "cd0bfdaa73543677ab4f8c7160acb3c61235c6707b7c74cea8358659d23e68cb",
+      "size": 2437637
     },
     {
       "file": "egern/ccb/ccb/ccb.yaml",
@@ -2046,7 +2046,7 @@
       "kind": "client_rules",
       "rule_count": 241,
       "scope": "egern",
-      "sha256": "bc8a18f28c597348d26a0f63c52668a3447e27c7d10f526edad5f0f3be611291",
+      "sha256": "e24a66c03b6bb56fc7558b8d5393ba603a916276467192b4ebc5822a4d18b44a",
       "size": 5807
     },
     {
@@ -2070,7 +2070,7 @@
       "kind": "client_rules",
       "rule_count": 12668,
       "scope": "egern",
-      "sha256": "81c700d51b99c253f00e96e389dcc95831f392a5ac6a8f23606d86ffafdd6612",
+      "sha256": "8983df21db7e3dcf60e59aff07653a00d1d497eccad110ef1007f7214da3dfc6",
       "size": 261464
     },
     {
@@ -3014,32 +3014,32 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geosite",
-      "sha256": "430bdc524ba8db76448e775b47ee42a39cf3b4db84fe273586d6615915110ae9",
-      "size": 1358624
+      "sha256": "256c0cdbe0b7f2368e4c67e3cb054e1b5bc65c3242b74562ad32049b9761b258",
+      "size": 1358307
     },
     {
       "file": "geosite/china_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 107839,
+      "rule_count": 107811,
       "scope": "geosite",
-      "sha256": "ea57f4556e02afd81bb73964d42352a9bbaeaa3a0dab4c289af8adf5ff21c8a0",
-      "size": 2868370
+      "sha256": "65a01dd17475cc4314d8f6666db06332b08d9f433cf9135e78ff29c12703f2a9",
+      "size": 2867661
     },
     {
       "file": "geosite/direct.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geosite",
-      "sha256": "36acdcbcc92b6a880caa75477596392c6d807cf02962f98dafaa7ac12c822540",
-      "size": 1362367
+      "sha256": "20ef934d02b009ae745758b9e64551a93fc2f43c477357f99a006aafe01d3056",
+      "size": 1362050
     },
     {
       "file": "geosite/direct_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 108324,
+      "rule_count": 108296,
       "scope": "geosite",
-      "sha256": "1ac4a92a3ee8f63c2ac15feaa66d707c7d633e9a2c86e529113503e8e24a5d2a",
-      "size": 2878901
+      "sha256": "1bf68e883f0b295f0d1abc9589b30febe83beac2911ba4f4202f9641da0428fc",
+      "size": 2878192
     },
     {
       "file": "geosite/google-cn.txt",
@@ -3062,32 +3062,32 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geosite",
-      "sha256": "2e8e8581dc2db6bbe35464411419717f5eb317b8ae56e714347df79f4889836f",
-      "size": 395144
+      "sha256": "65c3e969dac55aa2aca73276c7ecae3d52e02892e1783bab99732f5e3d832cdf",
+      "size": 395155
     },
     {
       "file": "geosite/proxy_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 27008,
+      "rule_count": 27009,
       "scope": "geosite",
-      "sha256": "90643bd9d0c6570480597412f0b669714b3d7bcf176aa36193403aa5f0d309d7",
-      "size": 773254
+      "sha256": "c9dc83226d2d6f07deb2f97c35e2a29f6908654dbab95beb2f2b0ca82d3d5217",
+      "size": 773279
     },
     {
       "file": "geosite/reject.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geosite",
-      "sha256": "d5e32328a1ffc1a413af3a90d55fcdaa8f47ea2c49da694659ddd7f969b1122d",
-      "size": 4540170
+      "sha256": "e768c8de6aa9bf65ba7f84350ba57310e832d247e701096d266fb87e00fd0704",
+      "size": 4547615
     },
     {
       "file": "geosite/reject_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 216115,
+      "rule_count": 216499,
       "scope": "geosite",
-      "sha256": "8da37f920a6f612a446eb98c8e4d6adb1afc38433a973bf9a365b11d62190211",
-      "size": 7565780
+      "sha256": "996d064b14bc94be824a3315e50bc7c6544535a059be88507234ef9f33929477",
+      "size": 7578601
     },
     {
       "file": "ip/adblock.txt",
@@ -3628,10 +3628,10 @@
     {
       "file": "loon/apple/apple/apple.list",
       "kind": "client_rules",
-      "rule_count": 1908,
+      "rule_count": 1910,
       "scope": "loon",
-      "sha256": "9c772decd349b68c1bf46d0e4456e646421e56a3080821d1e7409d6bfb01e8f0",
-      "size": 62663
+      "sha256": "bd5a81dd1696e1159f9d105a46cb663f520f32010d357948971ce2a87241a3d5",
+      "size": 62745
     },
     {
       "file": "loon/apple/appledev/appledev.list",
@@ -3700,10 +3700,10 @@
     {
       "file": "loon/apple/appstore/appstore.list",
       "kind": "client_rules",
-      "rule_count": 2,
+      "rule_count": 4,
       "scope": "loon",
-      "sha256": "3231742b074ab119a0bbe6dfdb4968e9cac336ddda212be7167394353e205733",
-      "size": 60
+      "sha256": "fef385f285c6717618a1b117b7ba62a24991a961c2991710dde9217957354de1",
+      "size": 120
     },
     {
       "file": "loon/apple/findmy/findmy.list",
@@ -3988,10 +3988,10 @@
     {
       "file": "loon/categories/other/other.list",
       "kind": "client_rules",
-      "rule_count": 127232,
+      "rule_count": 127234,
       "scope": "loon",
-      "sha256": "727ea69fc5000935db2a283eba87db0695dd1aa5d72ecd0cfe3ac51351a755fd",
-      "size": 3441499
+      "sha256": "c4ecec9f56100fee4eea3d62bbba6e1d10ea757e86de3c1f5ed5c4dff3fcb185",
+      "size": 3441581
     },
     {
       "file": "loon/ccb/ccb/ccb.list",
@@ -5406,7 +5406,7 @@
       "kind": "client_rules",
       "rule_count": 241,
       "scope": "loon",
-      "sha256": "e512b82137d10c9c37bd1d36e15962614340c779c84bef8b86bcabd31a4f490f",
+      "sha256": "81623e83c5ad115201ceca060bab39372514c04e039a3cd7d1abf493218b0720",
       "size": 7716
     },
     {
@@ -5430,7 +5430,7 @@
       "kind": "client_rules",
       "rule_count": 12531,
       "scope": "loon",
-      "sha256": "944a42b8c0716f1f38ddf89980f6e58820086cd9be789c9518d698d2774b05eb",
+      "sha256": "2880c8794a82cbb37d51aab1eca3ba366eab4666d382786995f91064886c71fd",
       "size": 356717
     },
     {
@@ -6076,10 +6076,10 @@
     {
       "file": "mihomo/apple/apple/apple.yaml",
       "kind": "client_rules",
-      "rule_count": 1908,
+      "rule_count": 1910,
       "scope": "mihomo",
-      "sha256": "11850ea325e4e02ec9cff091947221eb81d5efee3e4fc6acefbc56645bb5676a",
-      "size": 70304
+      "sha256": "b28a3b1e6c9bcc8bae3b56b670ec5e0747a450c9e210c6516e268d7040141800",
+      "size": 70394
     },
     {
       "file": "mihomo/apple/appledev/appledev.yaml",
@@ -6148,10 +6148,10 @@
     {
       "file": "mihomo/apple/appstore/appstore.yaml",
       "kind": "client_rules",
-      "rule_count": 2,
+      "rule_count": 4,
       "scope": "mihomo",
-      "sha256": "304ed3e821ccd1791ae20a40528bd224140de029b287540ff7647f756e80e30a",
-      "size": 77
+      "sha256": "68ca9fce0ea2e058d0838168b0e5d69f1709bcdc17539c4b8e6d48a173d317ef",
+      "size": 145
     },
     {
       "file": "mihomo/apple/findmy/findmy.yaml",
@@ -6436,10 +6436,10 @@
     {
       "file": "mihomo/categories/other/other.yaml",
       "kind": "client_rules",
-      "rule_count": 127370,
+      "rule_count": 127372,
       "scope": "mihomo",
-      "sha256": "6df382027ce01d1704d2b6e7add4730f176bda2210eac2855b6f98031619b814",
-      "size": 3956652
+      "sha256": "784103cc5a903dd3fe2a8a6bdc2b01bff70f05178a5c0fc17ec2e3c9d2455fdb",
+      "size": 3956742
     },
     {
       "file": "mihomo/ccb/ccb/ccb.yaml",
@@ -7854,7 +7854,7 @@
       "kind": "client_rules",
       "rule_count": 241,
       "scope": "mihomo",
-      "sha256": "e9d09b85e458f47bfdceff805e0ef912d537adbed0bbe7ff5d40c60567317e7c",
+      "sha256": "d07e6c415d570723780cbf68d6fd511ef7c8d314e25463b37f540fb2c9c6d04d",
       "size": 8689
     },
     {
@@ -7878,7 +7878,7 @@
       "kind": "client_rules",
       "rule_count": 12668,
       "scope": "mihomo",
-      "sha256": "48bb35e925e17f53dbe89402121bd3f64e7602895c4982319f39040350924e3d",
+      "sha256": "4850baed754947041a1a9eca7513e3a1b2f87c36a52fcef345559fe35e5ab97a",
       "size": 413004
     },
     {
@@ -8310,8 +8310,8 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "mmdb",
-      "sha256": "6cc5b584ae37866261592260a80effcb2b8da8f37d1d863152f02cf10bdd3ebd",
-      "size": 212453
+      "sha256": "0b2d80b71c59dd821f2ade2353cc1d88757692dcdd64c418619037cc526a0604",
+      "size": 213207
     },
     {
       "file": "mmdb/geoip.dat",
@@ -8326,8 +8326,8 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "mmdb",
-      "sha256": "efc67820c087c8ab64add55bb659ae8dc539692f799304d817d5a2fc3298937b",
-      "size": 4376888
+      "sha256": "4bcc438ebd2a3508b99279bb384add33247c9138b20d88dc79aac8bdd0fb5ab9",
+      "size": 4360102
     },
     {
       "file": "network/dns.txt",
@@ -8462,16 +8462,16 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "provider",
-      "sha256": "6716120d2f8b54db896158b186460db8bd32e821aae9b4409ee5195d77c5b3a0",
-      "size": 399292
+      "sha256": "672eb457477d0f37844feb58efadc90b897d0b97f75ea0f1d5e70ee1690ccb36",
+      "size": 399482
     },
     {
       "file": "provider/aws_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 11615,
+      "rule_count": 11621,
       "scope": "provider",
-      "sha256": "c1a34484fec7b77e9dbe106ab258dc8b44925a4b5da010fc38814963193c5f9c",
-      "size": 496432
+      "sha256": "508bf3c630038e84b0a19f367f2de903e3bd9331c13792b54855c7f7f565ba12",
+      "size": 496676
     },
     {
       "file": "provider/cloudflare.txt",
@@ -8510,8 +8510,8 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "provider",
-      "sha256": "dff0063e75687bbbfcad8eceb875fdfaba54a69c0fc03c3e7fea97d61c16d0ee",
-      "size": 4691
+      "sha256": "c4c7c725eac6db63a6bff351b7092df3c7d5a333267ae4706643505235c596d7",
+      "size": 4690
     },
     {
       "file": "provider/goog_mihomo.list",
@@ -8526,8 +8526,8 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "provider",
-      "sha256": "ef48d3dabb80bfb95a06a9ed20422c6cac4cba1954e00928609704ab220161bf",
-      "size": 39135
+      "sha256": "1da5dd9b990ba1b0b3b046d8ae3a5e8e5750304f55312f0e203c4e2aa8dfba89",
+      "size": 39134
     },
     {
       "file": "provider/googlecloud_mihomo.list",
@@ -8788,10 +8788,10 @@
     {
       "file": "quantumultx/apple/apple/apple.list",
       "kind": "client_rules",
-      "rule_count": 1908,
+      "rule_count": 1910,
       "scope": "quantumultx",
-      "sha256": "481adc54bc8becd98515fce61f2841f1fd2519146cc9c08156b58a52aceed9a5",
-      "size": 74137
+      "sha256": "aa751a783a417509da106ce21df9c0b1b30b81795816fe5d9edf84df0bbeb1ab",
+      "size": 74231
     },
     {
       "file": "quantumultx/apple/appledev/appledev.list",
@@ -8860,10 +8860,10 @@
     {
       "file": "quantumultx/apple/appstore/appstore.list",
       "kind": "client_rules",
-      "rule_count": 2,
+      "rule_count": 4,
       "scope": "quantumultx",
-      "sha256": "e1853f54f3d12af8fede63cb60ec9ac02f87aa3f17d0cb49315bce3e5a0439c8",
-      "size": 72
+      "sha256": "3e94b72156146cb98724f697be6f88540cd659a8a981a1c808a0c05fb2b25ec2",
+      "size": 144
     },
     {
       "file": "quantumultx/apple/findmy/findmy.list",
@@ -9148,10 +9148,10 @@
     {
       "file": "quantumultx/categories/other/other.list",
       "kind": "client_rules",
-      "rule_count": 127232,
+      "rule_count": 127234,
       "scope": "quantumultx",
-      "sha256": "6d4e5790515f63b5e9f12d2e8f1f2cf9a03b784953ce4ca127d228bfe0b368ce",
-      "size": 4205535
+      "sha256": "5d5d54a02bd0afbc376c8ea37fab729c029c519a5a89c63238dccbb4a7506143",
+      "size": 4205629
     },
     {
       "file": "quantumultx/ccb/ccb/ccb.list",
@@ -10566,7 +10566,7 @@
       "kind": "client_rules",
       "rule_count": 241,
       "scope": "quantumultx",
-      "sha256": "877f04f058e69cdec7c8282bf59f29ac5e2f94d013a526e0b9112df65e0a2943",
+      "sha256": "cdb7bca68573994091c1406965e97d838f4d2a5dd4136be6193c90e88c9aec14",
       "size": 9162
     },
     {
@@ -10590,7 +10590,7 @@
       "kind": "client_rules",
       "rule_count": 12531,
       "scope": "quantumultx",
-      "sha256": "cc7fd6b0ecfc48ec3fd384296e27db10865553cc30e29a9da5f9c102c242e9cf",
+      "sha256": "93a25ef1c3d5e4915ff1df2f67d2c91f1e19429e22dccd38b81f8a1566d0ec46",
       "size": 431903
     },
     {
@@ -11236,10 +11236,10 @@
     {
       "file": "shadowrocket/apple/apple/apple.list",
       "kind": "client_rules",
-      "rule_count": 1908,
+      "rule_count": 1910,
       "scope": "shadowrocket",
-      "sha256": "9c772decd349b68c1bf46d0e4456e646421e56a3080821d1e7409d6bfb01e8f0",
-      "size": 62663
+      "sha256": "bd5a81dd1696e1159f9d105a46cb663f520f32010d357948971ce2a87241a3d5",
+      "size": 62745
     },
     {
       "file": "shadowrocket/apple/appledev/appledev.list",
@@ -11308,10 +11308,10 @@
     {
       "file": "shadowrocket/apple/appstore/appstore.list",
       "kind": "client_rules",
-      "rule_count": 2,
+      "rule_count": 4,
       "scope": "shadowrocket",
-      "sha256": "3231742b074ab119a0bbe6dfdb4968e9cac336ddda212be7167394353e205733",
-      "size": 60
+      "sha256": "fef385f285c6717618a1b117b7ba62a24991a961c2991710dde9217957354de1",
+      "size": 120
     },
     {
       "file": "shadowrocket/apple/findmy/findmy.list",
@@ -11596,10 +11596,10 @@
     {
       "file": "shadowrocket/categories/other/other.list",
       "kind": "client_rules",
-      "rule_count": 127232,
+      "rule_count": 127234,
       "scope": "shadowrocket",
-      "sha256": "727ea69fc5000935db2a283eba87db0695dd1aa5d72ecd0cfe3ac51351a755fd",
-      "size": 3441499
+      "sha256": "c4ecec9f56100fee4eea3d62bbba6e1d10ea757e86de3c1f5ed5c4dff3fcb185",
+      "size": 3441581
     },
     {
       "file": "shadowrocket/ccb/ccb/ccb.list",
@@ -13014,7 +13014,7 @@
       "kind": "client_rules",
       "rule_count": 241,
       "scope": "shadowrocket",
-      "sha256": "e512b82137d10c9c37bd1d36e15962614340c779c84bef8b86bcabd31a4f490f",
+      "sha256": "81623e83c5ad115201ceca060bab39372514c04e039a3cd7d1abf493218b0720",
       "size": 7716
     },
     {
@@ -13038,7 +13038,7 @@
       "kind": "client_rules",
       "rule_count": 12531,
       "scope": "shadowrocket",
-      "sha256": "944a42b8c0716f1f38ddf89980f6e58820086cd9be789c9518d698d2774b05eb",
+      "sha256": "2880c8794a82cbb37d51aab1eca3ba366eab4666d382786995f91064886c71fd",
       "size": 356717
     },
     {
@@ -13686,8 +13686,8 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "2907479806c3fb5ca17db00611059d15b2577527fe773e3bce1f7efe1e6c36f2",
-      "size": 58392
+      "sha256": "aa9bfdc3ea8ea85e598e53fe38268de4acfe8a661049d4e2ee0e919e7b12c8b1",
+      "size": 58468
     },
     {
       "file": "singbox/apple/appledev/appledev.json",
@@ -13758,8 +13758,8 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "b2136c56bff2be6de9bf545acc93df4b99f566ee20b9a8f22122b2ffdda43fea",
-      "size": 135
+      "sha256": "ba7bef8031ff918356b4051c53eb753b8c59d661e16c5cf900e54f5ef7854f7a",
+      "size": 189
     },
     {
       "file": "singbox/apple/findmy/findmy.json",
@@ -14046,8 +14046,8 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "726792dc264dd51e1954e4db2d4be8c3afbb4fb37b1425a68662f36f3d0e4740",
-      "size": 3074525
+      "sha256": "ad0fdc3773aef770f6e5bd45c7ed3703290d41617e45458feef333a385550d47",
+      "size": 3074601
     },
     {
       "file": "singbox/ccb/ccb/ccb.json",
@@ -15462,7 +15462,7 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "15048ce7d8955463d47c8c5e967ea9652dc2151aeeace87d451b3cb58f4e3cf9",
+      "sha256": "65d86ff45a8443df4d341c18b65d9ba5db4e1ebfe599d2f6340942fea3a70684",
       "size": 7074
     },
     {
@@ -15486,7 +15486,7 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "d5257acaeff35552cea2fcac8e0c52659830c443e04ac677f0bb1942fe9362cf",
+      "sha256": "ec9fd03129cc12ce585616e6cc754b31e6c0fdac8ac280ecfb009f65b432d2a7",
       "size": 324908
     },
     {
@@ -16132,10 +16132,10 @@
     {
       "file": "surge/apple/apple/apple.list",
       "kind": "client_rules",
-      "rule_count": 1908,
+      "rule_count": 1910,
       "scope": "surge",
-      "sha256": "9c772decd349b68c1bf46d0e4456e646421e56a3080821d1e7409d6bfb01e8f0",
-      "size": 62663
+      "sha256": "bd5a81dd1696e1159f9d105a46cb663f520f32010d357948971ce2a87241a3d5",
+      "size": 62745
     },
     {
       "file": "surge/apple/appledev/appledev.list",
@@ -16204,10 +16204,10 @@
     {
       "file": "surge/apple/appstore/appstore.list",
       "kind": "client_rules",
-      "rule_count": 2,
+      "rule_count": 4,
       "scope": "surge",
-      "sha256": "3231742b074ab119a0bbe6dfdb4968e9cac336ddda212be7167394353e205733",
-      "size": 60
+      "sha256": "fef385f285c6717618a1b117b7ba62a24991a961c2991710dde9217957354de1",
+      "size": 120
     },
     {
       "file": "surge/apple/findmy/findmy.list",
@@ -16492,10 +16492,10 @@
     {
       "file": "surge/categories/other/other.list",
       "kind": "client_rules",
-      "rule_count": 127232,
+      "rule_count": 127234,
       "scope": "surge",
-      "sha256": "727ea69fc5000935db2a283eba87db0695dd1aa5d72ecd0cfe3ac51351a755fd",
-      "size": 3441499
+      "sha256": "c4ecec9f56100fee4eea3d62bbba6e1d10ea757e86de3c1f5ed5c4dff3fcb185",
+      "size": 3441581
     },
     {
       "file": "surge/ccb/ccb/ccb.list",
@@ -17910,7 +17910,7 @@
       "kind": "client_rules",
       "rule_count": 241,
       "scope": "surge",
-      "sha256": "e512b82137d10c9c37bd1d36e15962614340c779c84bef8b86bcabd31a4f490f",
+      "sha256": "81623e83c5ad115201ceca060bab39372514c04e039a3cd7d1abf493218b0720",
       "size": 7716
     },
     {
@@ -17934,7 +17934,7 @@
       "kind": "client_rules",
       "rule_count": 12531,
       "scope": "surge",
-      "sha256": "944a42b8c0716f1f38ddf89980f6e58820086cd9be789c9518d698d2774b05eb",
+      "sha256": "2880c8794a82cbb37d51aab1eca3ba366eab4666d382786995f91064886c71fd",
       "size": 356717
     },
     {
@@ -18346,7 +18346,7 @@
       "size": 71
     }
   ],
-  "generated_at": "2026-12-18T01:43:45.848815+00:00",
+  "generated_at": "2026-12-19T01:35:07.703259+00:00",
   "generated_root": "/home/runner/work/Popular-Rules-Collection/Popular-Rules-Collection/release-candidate/generated",
   "layout_schema": "directory_layout_v2",
   "network_dataset_directories": [

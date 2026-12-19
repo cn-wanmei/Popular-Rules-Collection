@@ -329,6 +329,7 @@ payload:
   - DOMAIN-SUFFIX,desktopmovies.org
   - DOMAIN-SUFFIX,apole.com
   - DOMAIN-SUFFIX,beatspascher.net
+  - DOMAIN-SUFFIX,sandbox.itunes.apple.com
   - DOMAIN-SUFFIX,ipod.com.hk
   - DOMAIN-SUFFIX,monsterbeatsforsale.com
   - DOMAIN-SUFFIX,darwinsourcecode.com
@@ -786,6 +787,7 @@ payload:
   - DOMAIN-SUFFIX,fcs-keys-pub-prod.cdn-apple.com
   - DOMAIN-SUFFIX,webobjects.com
   - DOMAIN-SUFFIX,apple.pl
+  - DOMAIN-SUFFIX,amp-api-edge.media.apple.com
   - DOMAIN,maps.apple.com
   - DOMAIN-SUFFIX,applezh.com
   - DOMAIN,is4-ssl.mzstatic.com

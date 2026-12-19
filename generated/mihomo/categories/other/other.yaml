@@ -21599,6 +21599,7 @@ payload:
   - DOMAIN-SUFFIX,dsfuse.com
   - DOMAIN-SUFFIX,shopifysvc.com
   - DOMAIN-SUFFIX,vstart.net
+  - DOMAIN-SUFFIX,sandbox.itunes.apple.com
   - DOMAIN-SUFFIX,hitalk.com
   - DOMAIN-SUFFIX,hbogoasia.ph
   - DOMAIN-SUFFIX,sypole.com
@@ -52723,6 +52724,7 @@ payload:
   - DOMAIN-SUFFIX,jiulong120.com
   - DOMAIN-SUFFIX,tencentcloudga029.com
   - DOMAIN-SUFFIX,tcdnlivebak1.com
+  - DOMAIN-SUFFIX,amp-api-edge.media.apple.com
   - DOMAIN-SUFFIX,guoxuemeng.com
   - DOMAIN-SUFFIX,hjdns.com
   - DOMAIN-SUFFIX,createw.com

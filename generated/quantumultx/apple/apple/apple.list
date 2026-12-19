@@ -328,6 +328,7 @@ host, gspe85-cn-ssl.ls.apple.com, proxy
 host-suffix, desktopmovies.org, proxy
 host-suffix, apole.com, proxy
 host-suffix, beatspascher.net, proxy
+host-suffix, sandbox.itunes.apple.com, proxy
 host-suffix, ipod.com.hk, proxy
 host-suffix, monsterbeatsforsale.com, proxy
 host-suffix, darwinsourcecode.com, proxy
@@ -785,6 +786,7 @@ host-suffix, gspe85-cn-ssl.ls.apple.com, proxy
 host-suffix, fcs-keys-pub-prod.cdn-apple.com, proxy
 host-suffix, webobjects.com, proxy
 host-suffix, apple.pl, proxy
+host-suffix, amp-api-edge.media.apple.com, proxy
 host, maps.apple.com, proxy
 host-suffix, applezh.com, proxy
 host, is4-ssl.mzstatic.com, proxy
