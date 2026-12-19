@@ -16,14 +16,14 @@
 | Provider | `discord` |
 | 规则浏览路径 | `rule/discord/discord_aggregate/discord_aggregate.yaml` |
 | 规则数量（_index） | **28** |
-| SHA-256 | `e587351ef3adb098c7d46d868e87e22d3a9e179ee9af536dd481e3320ca609df` |
+| SHA-256 | `a69b91068a3e4d42bd568cdf2dd0f61090ea3060dce3f62e32bcfdae28e586ac` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261218T013510902748Z-run` |
-| IR digest | `2a77ca20af621cc2a2752c3bb0c392014c651bd89df94f189aa04672d6aa98a2` |
+| Run ID | `20261219T012946594652Z-run` |
+| IR digest | `87cdf04ea41fe74a604945d4075a0330b5cbd271c1131054a9a8476f78a224e0` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

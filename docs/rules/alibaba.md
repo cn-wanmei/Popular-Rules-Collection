@@ -16,14 +16,14 @@
 | Provider | `alibaba` |
 | 规则浏览路径 | `rule/alibaba/alibaba/alibaba.yaml` |
 | 规则数量（_index） | **540** |
-| SHA-256 | `65499ba616b95d5adc9c27b197387a4bbf6e58b172599f5d36d46d04bb5195f3` |
+| SHA-256 | `8ad426941aa36e88630123a3abe3d5d3303613943d04ec4d6bf749f236dcf4d8` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261218T013510902748Z-run` |
-| IR digest | `2a77ca20af621cc2a2752c3bb0c392014c651bd89df94f189aa04672d6aa98a2` |
+| Run ID | `20261219T012946594652Z-run` |
+| IR digest | `87cdf04ea41fe74a604945d4075a0330b5cbd271c1131054a9a8476f78a224e0` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

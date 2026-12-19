@@ -1,7 +1,7 @@
 # Service Catalog (generated)
 
-Run: `20261218T013510902748Z-run`  
-IR: `2a77ca20af621cc2a2752c3bb0c392014c651bd89df94f189aa04672d6aa98a2`  
+Run: `20261219T012946594652Z-run`  
+IR: `87cdf04ea41fe74a604945d4075a0330b5cbd271c1131054a9a8476f78a224e0`  
 Services: **306**  
 Icon release: `icon-2026.10.06.full1`
 
@@ -29,7 +29,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `amazon` | Amazon | `amazon` | provider_aggregate | 305 | 7 | [amazon](rules/amazon.md) |
 | `anthropic` | Anthropic | `anthropic` | service | 24 | 7 | [anthropic](rules/anthropic.md) |
 | `anthropic_aggregate` | Anthropic | `anthropic` | provider_aggregate | 25 | 7 | [anthropic_aggregate](rules/anthropic_aggregate.md) |
-| `apple` | Apple | `apple` | provider_aggregate | 1921 | 7 | [apple](rules/apple.md) |
+| `apple` | Apple | `apple` | provider_aggregate | 1923 | 7 | [apple](rules/apple.md) |
 | `appledev` | Apple Developer | `apple` | service | 38 | 7 | [appledev](rules/appledev.md) |
 | `applefirmware` | Apple Firmware | `apple` | service | 175 | 7 | [applefirmware](rules/applefirmware.md) |
 | `appleid` | Apple ID | `apple` | service | 4 | 7 | [appleid](rules/appleid.md) |
