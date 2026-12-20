@@ -123,3 +123,46 @@ def test_status_read_model_uses_authenticated_uncached_contents_api(monkeypatch)
     assert observed["accept"] == "application/vnd.github.raw+json"
     assert observed["authorization"] == "Bearer read-model-test-token"
     assert observed["cache_control"] == "no-cache"
+
+
+def test_lock_writer_falls_back_to_commit_pinned_raw_file_on_contents_rate_limit(monkeypatch):
+    import urllib.error
+
+    expected = b'{"schema":"collection_icon_identity_snapshot_v1","source":{"ref":"' + b"a" * 40 + b'"}}'
+    observed = {"calls": []}
+    commit = "a" * 40
+
+    def fake_run(args, **kwargs):
+        observed["git_args"] = args
+        return type("Completed", (), {"stdout": f"{commit}\\trefs/heads/main\\n"})()
+
+    class FakeResponse:
+        def __init__(self, payload):
+            self.payload = payload
+        def __enter__(self):
+            return self
+        def __exit__(self, *args):
+            return False
+        def read(self):
+            return self.payload
+
+    def fake_urlopen(request, timeout=60):
+        observed["calls"].append(request.full_url)
+        if len(observed["calls"]) == 1:
+            raise urllib.error.HTTPError(request.full_url, 403, "rate limit exceeded", {}, None)
+        return FakeResponse(expected)
+
+    monkeypatch.setattr(lock_writer.subprocess, "run", fake_run)
+    monkeypatch.setattr(lock_writer.urllib.request, "urlopen", fake_urlopen)
+
+    result = lock_writer.fetch_repo_file_bytes(
+        "cn-wanmei/Popular-Rules-Icon", "config/collection_identity_snapshot.json"
+    )
+
+    assert result == expected
+    assert observed["calls"][0].startswith("https://api.github.com/repos/")
+    assert observed["calls"][1] == (
+        "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Icon/"
+        f"{commit}/config/collection_identity_snapshot.json"
+    )
+    assert observed["git_args"][-1] == "refs/heads/main"
