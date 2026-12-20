@@ -433,8 +433,8 @@ jobs:
           cp reports/v1/LEGACY_FINALIZATION_PHASE7.json release-candidate/reports/v1/
           cp reports/v1/V3_DETERMINISM_FINAL.json release-candidate/reports/v1/
 
-      - name: Fetch PR #400 branch for human rule materialization
-        if: ${{ github.event_name == 'pull_request' && github.event.pull_request.number == 400 && github.event.pull_request.head.repo.full_name == github.repository }}
+      - name: Fetch PR #408 branch for human rule materialization
+        if: ${{ github.event_name == 'pull_request' && github.event.pull_request.number == 408 && github.event.pull_request.head.repo.full_name == github.repository }}
         shell: bash
         timeout-minutes: 5
         env:
@@ -461,7 +461,7 @@ jobs:
           test -d pr-head/rule
 
       - name: Materialize complete human rule tree from exact candidate output
-        if: ${{ github.event_name == 'pull_request' && github.event.pull_request.number == 400 && github.event.pull_request.head.repo.full_name == github.repository }}
+        if: ${{ github.event_name == 'pull_request' && github.event.pull_request.number == 408 && github.event.pull_request.head.repo.full_name == github.repository }}
         shell: bash
         timeout-minutes: 15
         env:
