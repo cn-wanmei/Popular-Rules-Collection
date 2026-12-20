@@ -137,6 +137,7 @@ def _fixture():
         "current_index_bytes": CURRENT_INDEX,
         "pinned_projection_bytes": CURRENT_INDEX,
         "pinned_contract_bytes": CONTRACT,
+        "pinned_lock_contract_bytes": CONTRACT,
         "pinned_baseline_bytes": HISTORICAL_INDEX,
         "icon_snapshot": snapshot,
     }
@@ -318,3 +319,30 @@ def test_live_icon_snapshot_fetch_uses_commit_pinned_raw_url(monkeypatch):
     assert icon_sha in observed["url"]
     assert "raw.githubusercontent.com/cn-wanmei/Popular-Rules-Icon/main/" not in observed["url"]
     assert observed["command"][-1] == "refs/heads/main"
+
+
+def test_pr_rule_projection_migration_accepts_content_equivalent_older_refs():
+    data = _fixture()
+    lock = data["upgraded_lock"]
+    old_ref = "c" * 40
+    lock["collection"]["commit"] = old_ref
+    lock["icon"]["collection_identity_ref"] = old_ref
+    lock["icon"]["canonical_identity_ref"] = old_ref
+    errors = _validate(data, lock, projection_migration=True)
+    assert errors == []
+
+
+def test_pr_rule_projection_migration_rejects_non_equivalent_base_bytes():
+    data = _fixture()
+    lock = data["upgraded_lock"]
+    old_ref = "c" * 40
+    lock["collection"]["commit"] = old_ref
+    lock["icon"]["collection_identity_ref"] = old_ref
+    lock["icon"]["canonical_identity_ref"] = old_ref
+    errors = _validate(
+        data,
+        lock,
+        projection_migration=True,
+        changes={"pinned_lock_contract_bytes": b'{"different":true}'},
+    )
+    assert errors
