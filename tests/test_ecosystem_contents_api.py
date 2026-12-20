@@ -134,7 +134,7 @@ def test_writer_falls_back_to_commit_pinned_raw_file_on_contents_rate_limit(monk
 
     def fake_run(args, **kwargs):
         observed["git_args"] = args
-        return type("Completed", (), {"stdout": f"{commit}\\trefs/heads/main\\n"})()
+        return type("Completed", (), {"stdout": f"{commit}\trefs/heads/main\n"})()
 
     class FakeResponse:
         def __init__(self, payload):
