@@ -266,7 +266,7 @@ def test_lock_writer_rejects_invalid_git_head(monkeypatch):
 
 def test_pr_rule_projection_migration_accepts_candidate_index_only_when_base_pins_match():
     data = _fixture()
-    candidate_index = b"schema: candidate-rule-projection\\nentries: [alpha, beta, gamma]\\n"
+    candidate_index = b"schema: candidate-rule-projection\nentries: [alpha, beta, gamma]\n"
     errors = _validate(
         data,
         data["upgraded_lock"],
@@ -293,7 +293,7 @@ def test_live_icon_snapshot_fetch_uses_commit_pinned_raw_url(monkeypatch):
 
     def fake_run(command, **kwargs):
         observed["command"] = command
-        return SimpleNamespace(stdout=f"{icon_sha}\\trefs/heads/main\\n")
+        return SimpleNamespace(stdout=f"{icon_sha}\trefs/heads/main\n")
 
     class FakeResponse:
         def __enter__(self):
