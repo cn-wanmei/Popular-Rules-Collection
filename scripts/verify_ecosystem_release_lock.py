@@ -312,8 +312,7 @@ def validate_pinned_release_lock(
         )
         projection_matches_live = projection_sha == live_index_sha
         if not projection_matches_live and not (
-            allow_rule_projection_migration
-            and base_projection_matches_lock
+            allow_rule_projection_migration and base_projection_matches_lock
         ):
             errors.append("Icon current_rule_projection does not match the live Collection rule index")
         if pinned_projection_bytes is None:
