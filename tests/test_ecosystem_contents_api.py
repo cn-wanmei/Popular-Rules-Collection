@@ -57,7 +57,7 @@ def test_identity_poll_reads_live_icon_snapshot_via_authenticated_contents_api(m
     assert observed["cache_control"] == "no-cache"
 
 
-def test_lock_writer_preserves_raw_json_file_returned_by_contents_api(monkeypatch):
+def test_writer_preserves_raw_json_file_returned_by_contents_api(monkeypatch):
     expected = {
         "schema": "collection_icon_identity_snapshot_v1",
         "source": {"file_sha256": "b" * 64},
@@ -125,7 +125,7 @@ def test_status_read_model_uses_authenticated_uncached_contents_api(monkeypatch)
     assert observed["cache_control"] == "no-cache"
 
 
-def test_lock_writer_falls_back_to_commit_pinned_raw_file_on_contents_rate_limit(monkeypatch):
+def test_writer_falls_back_to_commit_pinned_raw_file_on_contents_rate_limit(monkeypatch):
     import urllib.error
 
     expected = b'{"schema":"collection_icon_identity_snapshot_v1","source":{"ref":"' + b"a" * 40 + b'"}}'
@@ -152,10 +152,10 @@ def test_lock_writer_falls_back_to_commit_pinned_raw_file_on_contents_rate_limit
             raise urllib.error.HTTPError(request.full_url, 403, "rate limit exceeded", {}, None)
         return FakeResponse(expected)
 
-    monkeypatch.setattr(lock_writer.subprocess, "run", fake_run)
-    monkeypatch.setattr(lock_writer.urllib.request, "urlopen", fake_urlopen)
+    monkeypatch.setattr(writer.subprocess, "run", fake_run)
+    monkeypatch.setattr(writer.urllib.request, "urlopen", fake_urlopen)
 
-    result = lock_writer.fetch_repo_file_bytes(
+    result = writer.fetch_repo_file_bytes(
         "cn-wanmei/Popular-Rules-Icon", "config/collection_identity_snapshot.json"
     )
 
