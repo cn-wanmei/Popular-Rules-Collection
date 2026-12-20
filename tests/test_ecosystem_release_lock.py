@@ -5,6 +5,7 @@ from types import SimpleNamespace
 import pytest
 
 from scripts import write_ecosystem_release_lock as lock_writer
+from scripts import verify_ecosystem_release_lock as lock_verifier
 from scripts.verify_ecosystem_release_lock import validate_pinned_release_lock
 
 HISTORICAL_INDEX = b"schema: historical-published-index\nentries: [alpha]\n"
@@ -147,7 +148,7 @@ def _fixture():
     }
 
 
-def _validate(data, lock, *, migration=False, changes=None):
+def _validate(data, lock, *, migration=False, projection_migration=False, changes=None):
     args = dict(data["common"])
     if changes:
         args.update(changes)
@@ -158,6 +159,7 @@ def _validate(data, lock, *, migration=False, changes=None):
         pinned_collection_index_bytes=old_index,
         pinned_lock_icon_index_bytes=(HISTORICAL_INDEX if historical else CURRENT_INDEX),
         allow_identity_contract_migration=migration,
+        allow_rule_projection_migration=projection_migration,
         **args,
     )
 
@@ -260,3 +262,59 @@ def test_lock_writer_rejects_invalid_git_head(monkeypatch):
 
     with pytest.raises(RuntimeError, match="invalid HEAD commit"):
         lock_writer.git_head()
+
+
+def test_pr_rule_projection_migration_accepts_candidate_index_only_when_base_pins_match():
+    data = _fixture()
+    candidate_index = b"schema: candidate-rule-projection\\nentries: [alpha, beta, gamma]\\n"
+    errors = _validate(
+        data,
+        data["upgraded_lock"],
+        projection_migration=True,
+        changes={"current_index_bytes": candidate_index},
+    )
+    assert errors == []
+
+
+def test_pr_rule_projection_migration_rejects_changed_base_projection_pin():
+    data = _fixture()
+    data["upgraded_lock"]["icon"]["collection_identity_sha256"] = "f" * 64
+    errors = _validate(
+        data,
+        data["upgraded_lock"],
+        projection_migration=True,
+    )
+    assert any("pinned Icon identity ref index" in error for error in errors)
+
+
+def test_live_icon_snapshot_fetch_uses_commit_pinned_raw_url(monkeypatch):
+    icon_sha = "a" * 40
+    observed = {}
+
+    def fake_run(command, **kwargs):
+        observed["command"] = command
+        return SimpleNamespace(stdout=f"{icon_sha}\\trefs/heads/main\\n")
+
+    class FakeResponse:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *args):
+            return False
+
+        def read(self):
+            return b'{"source":{"ref":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"}}'
+
+    def fake_urlopen(request, timeout=60):
+        observed["url"] = request.full_url
+        return FakeResponse()
+
+    monkeypatch.setattr(lock_verifier.subprocess, "run", fake_run)
+    monkeypatch.setattr(lock_verifier.urllib.request, "urlopen", fake_urlopen)
+
+    result = lock_verifier.read_live_icon_snapshot()
+
+    assert result["source"]["ref"] == "b" * 40
+    assert icon_sha in observed["url"]
+    assert "raw.githubusercontent.com/cn-wanmei/Popular-Rules-Icon/main/" not in observed["url"]
+    assert observed["command"][-1] == "refs/heads/main"
