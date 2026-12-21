@@ -87,7 +87,7 @@ def test_strict_verifier_reads_live_icon_snapshot_from_commit_pinned_raw_content
         verifier.subprocess,
         "run",
         lambda args, **kwargs: type(
-            "Completed", (), {"stdout": f"{icon_sha}\\trefs/heads/main\\n"}
+            "Completed", (), {"stdout": f"{icon_sha}\trefs/heads/main\n"}
         )(),
     )
     observed = install_api_response(
