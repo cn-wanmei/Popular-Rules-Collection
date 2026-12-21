@@ -1,12 +1,10 @@
-<!-- PATH_LINKS_GENERATED_START -->
-# Rule browse tree
+# Rule Browse Distribution
 
-Human-readable rule distribution (`directory_layout_v2`). **Not** client runtime input.
+> Generated from the same Semantic IR Run as generated/. This tree is for human browsing, searching and selecting rules; it is never a V3 runtime input.
 
-- Run: `20261219T012946594652Z-run`
-- Service docs: [docs/SERVICE_CATALOG.generated.md](../docs/SERVICE_CATALOG.generated.md)
-- Flat docs: [docs/rules/](../docs/rules/)
-- Client artifacts: [generated/](../generated/)
+- Run ID: `20261221T011847674509Z-run`
+- IR digest: `216ff69d43766ec3e748b5a4174ed30ed4086f15375a5b3f9092177723ead00b`
+- Rule files: **306**
+- Layout: `directory_layout_v2`
 
-Each service directory contains a short `README.md` (Path Links G3) with documentation and Raw links.
-<!-- PATH_LINKS_GENERATED_END -->
+Do not hand-edit files under this tree. Rebuild the same immutable Run after changing upstream or Canonical inputs.

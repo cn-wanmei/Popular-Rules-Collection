@@ -8,21 +8,21 @@
     "singbox",
     "surge"
   ],
-  "collection_date": "2026-12-19",
+  "collection_date": "2026-12-21",
   "file_count": 2292,
   "files": [
     {
-      "file": "_promotion/20261219T012946594652Z-run.json",
+      "file": "_promotion/20261221T011847674509Z-run.json",
       "kind": "promotion_metadata",
       "scope": "_promotion",
-      "sha256": "2bea76e8b35e408496cbc299182924e614b5e01a01db576fce5d78426229dcb2",
+      "sha256": "fbaaf62356d9f7cfd34cec5cabcfa23a8b58b5215e1412bd167a1ec1d09d92fa",
       "size": 253284
     },
     {
       "file": "_promotion/latest.json",
       "kind": "promotion_metadata",
       "scope": "_promotion",
-      "sha256": "2bea76e8b35e408496cbc299182924e614b5e01a01db576fce5d78426229dcb2",
+      "sha256": "fbaaf62356d9f7cfd34cec5cabcfa23a8b58b5215e1412bd167a1ec1d09d92fa",
       "size": 253284
     },
     {
@@ -620,18 +620,18 @@
     {
       "file": "egern/categories/developer/developer.yaml",
       "kind": "client_rules",
-      "rule_count": 724,
+      "rule_count": 757,
       "scope": "egern",
-      "sha256": "5576398b0ef1f43e35d8878f530014e21a4638037ad859aef8a1b50973821221",
-      "size": 16668
+      "sha256": "8306270576c12adbf4c669e99266dd5f89a2e5fddcc198c377da093141eca274",
+      "size": 17263
     },
     {
       "file": "egern/categories/other/other.yaml",
       "kind": "client_rules",
-      "rule_count": 127372,
+      "rule_count": 127387,
       "scope": "egern",
-      "sha256": "cd0bfdaa73543677ab4f8c7160acb3c61235c6707b7c74cea8358659d23e68cb",
-      "size": 2437637
+      "sha256": "f23aa81cf5aa18af51681c1d6f342e95ad91993d9fbeea84577832d78afeb07f",
+      "size": 2437893
     },
     {
       "file": "egern/ccb/ccb/ccb.yaml",
@@ -2044,10 +2044,10 @@
     {
       "file": "egern/special/ai/ai.yaml",
       "kind": "client_rules",
-      "rule_count": 241,
+      "rule_count": 249,
       "scope": "egern",
-      "sha256": "e24a66c03b6bb56fc7558b8d5393ba603a916276467192b4ebc5822a4d18b44a",
-      "size": 5807
+      "sha256": "dc452fd2872b7b9e826826f267c6597442dec64e8fdc4b40c49714be3cefde20",
+      "size": 5938
     },
     {
       "file": "egern/special/aisuite/aisuite.yaml",
@@ -2070,16 +2070,16 @@
       "kind": "client_rules",
       "rule_count": 12668,
       "scope": "egern",
-      "sha256": "8983df21db7e3dcf60e59aff07653a00d1d497eccad110ef1007f7214da3dfc6",
+      "sha256": "6a73dbb716b530119fa3d92e755fd08de08ac24f42a53365ce8a975f87fbb888",
       "size": 261464
     },
     {
       "file": "egern/special/special/special.yaml",
       "kind": "client_rules",
-      "rule_count": 7640,
+      "rule_count": 7648,
       "scope": "egern",
-      "sha256": "8a61335bbce9e3146d7d841f1e5396b8ea02298ade3585203b282dee22587af0",
-      "size": 162157
+      "sha256": "7f3d49932a31d9ebf6ad9ac761c5e9d30a91a3157b00239bfc202cdd16018b01",
+      "size": 162288
     },
     {
       "file": "egern/special/stun/stun.yaml",
@@ -3014,32 +3014,32 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geosite",
-      "sha256": "256c0cdbe0b7f2368e4c67e3cb054e1b5bc65c3242b74562ad32049b9761b258",
-      "size": 1358307
+      "sha256": "f0d2b1e3c0ed0bded655ba6a11e14ae53ed8d404abe895e69cde032ca6c7b4ef",
+      "size": 1357171
     },
     {
       "file": "geosite/china_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 107811,
+      "rule_count": 107721,
       "scope": "geosite",
-      "sha256": "65a01dd17475cc4314d8f6666db06332b08d9f433cf9135e78ff29c12703f2a9",
-      "size": 2867661
+      "sha256": "44f873d40147917f10ecec78057483dc6509737e1b8df12f1247c7a4d1398d8e",
+      "size": 2865265
     },
     {
       "file": "geosite/direct.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geosite",
-      "sha256": "20ef934d02b009ae745758b9e64551a93fc2f43c477357f99a006aafe01d3056",
-      "size": 1362050
+      "sha256": "00a154a20467595db740ad72c39b99d69c1f4bbc7287b25fa1595da85a2eae09",
+      "size": 1360889
     },
     {
       "file": "geosite/direct_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 108296,
+      "rule_count": 108204,
       "scope": "geosite",
-      "sha256": "1bf68e883f0b295f0d1abc9589b30febe83beac2911ba4f4202f9641da0428fc",
-      "size": 2878192
+      "sha256": "e3902328be5bac2112dae2015a0571b3d6e822ad7f5ec69b4782566a845ec933",
+      "size": 2875743
     },
     {
       "file": "geosite/google-cn.txt",
@@ -3062,32 +3062,32 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geosite",
-      "sha256": "65c3e969dac55aa2aca73276c7ecae3d52e02892e1783bab99732f5e3d832cdf",
-      "size": 395155
+      "sha256": "640b88e73926b06b8d79c586b837e8e93ddd53eaa2b65217e9a9f7055b9547b8",
+      "size": 395808
     },
     {
       "file": "geosite/proxy_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 27009,
+      "rule_count": 27052,
       "scope": "geosite",
-      "sha256": "c9dc83226d2d6f07deb2f97c35e2a29f6908654dbab95beb2f2b0ca82d3d5217",
-      "size": 773279
+      "sha256": "ae7eb3459aa199f5480bf9e630becaa8af3ca37388d3af1a5e9c36eb5302bf9b",
+      "size": 774534
     },
     {
       "file": "geosite/reject.txt",
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "geosite",
-      "sha256": "e768c8de6aa9bf65ba7f84350ba57310e832d247e701096d266fb87e00fd0704",
-      "size": 4547615
+      "sha256": "8c9715ef8621a0f62e9227808b91b2f1c36500dd546d201febb2c870b4d0dc05",
+      "size": 4560571
     },
     {
       "file": "geosite/reject_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 216499,
+      "rule_count": 217168,
       "scope": "geosite",
-      "sha256": "996d064b14bc94be824a3315e50bc7c6544535a059be88507234ef9f33929477",
-      "size": 7578601
+      "sha256": "1ffc90c290dcc40b2b98f766972b6ed7dd7dbbb0a023a44d565b415f9c2af737",
+      "size": 7600923
     },
     {
       "file": "ip/adblock.txt",
@@ -3150,8 +3150,8 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "ip",
-      "sha256": "c66a8abdf548946ca6d42c78710f25752da4abedeeef5d43acdc8bc49ba1f2ee",
-      "size": 159901
+      "sha256": "41481e0d95604043cdc7b089a05777c52443d1e1aeee8d2a3ecfc43a379978b7",
+      "size": 159917
     },
     {
       "file": "ip/chinamobile.txt",
@@ -3980,18 +3980,18 @@
     {
       "file": "loon/categories/developer/developer.list",
       "kind": "client_rules",
-      "rule_count": 724,
+      "rule_count": 757,
       "scope": "loon",
-      "sha256": "c7d19275802de9abea592320c6f54e665fa49cb3e28ba3fc69f81adc5022869f",
-      "size": 22423
+      "sha256": "3600d982a4608e801d0e031ef7c66e80fdd991dbc1540b900a8b62973efe4855",
+      "size": 23282
     },
     {
       "file": "loon/categories/other/other.list",
       "kind": "client_rules",
-      "rule_count": 127234,
+      "rule_count": 127249,
       "scope": "loon",
-      "sha256": "c4ecec9f56100fee4eea3d62bbba6e1d10ea757e86de3c1f5ed5c4dff3fcb185",
-      "size": 3441581
+      "sha256": "e745bc3e7a32b9e4d354f12fc0eaa11c7301210d120299a730e585d13e40abbb",
+      "size": 3441957
     },
     {
       "file": "loon/ccb/ccb/ccb.list",
@@ -5404,10 +5404,10 @@
     {
       "file": "loon/special/ai/ai.list",
       "kind": "client_rules",
-      "rule_count": 241,
+      "rule_count": 249,
       "scope": "loon",
-      "sha256": "81623e83c5ad115201ceca060bab39372514c04e039a3cd7d1abf493218b0720",
-      "size": 7716
+      "sha256": "bdf76a13ca2deaab6e68486d3924373e6bde7853d12e91ee7811bb697799386c",
+      "size": 7911
     },
     {
       "file": "loon/special/aisuite/aisuite.list",
@@ -5430,16 +5430,16 @@
       "kind": "client_rules",
       "rule_count": 12531,
       "scope": "loon",
-      "sha256": "2880c8794a82cbb37d51aab1eca3ba366eab4666d382786995f91064886c71fd",
+      "sha256": "a764e01a3fc66f17ea24cc18263feb31254f4956f0371e9d43bdadad5f15b2ad",
       "size": 356717
     },
     {
       "file": "loon/special/special/special.list",
       "kind": "client_rules",
-      "rule_count": 7503,
+      "rule_count": 7511,
       "scope": "loon",
-      "sha256": "249096979aa861402b316878bc17b02965f963a0f2e50a856b27bc0dce1e5397",
-      "size": 213154
+      "sha256": "4db8d76cf66038aade9f7a207027b53a8eb5209dd78bd1fecccce1eda0e621ce",
+      "size": 213349
     },
     {
       "file": "loon/special/stun/stun.list",
@@ -6428,18 +6428,18 @@
     {
       "file": "mihomo/categories/developer/developer.yaml",
       "kind": "client_rules",
-      "rule_count": 724,
+      "rule_count": 757,
       "scope": "mihomo",
-      "sha256": "f255790062c369195b4118b4ac158e6eda23b8bdcf7735738e1179c3ec642c04",
-      "size": 25328
+      "sha256": "8f6fde7372c6e7c913917e70a603bc79b5e67bad50297b5eed956cd7e6a1f576",
+      "size": 26319
     },
     {
       "file": "mihomo/categories/other/other.yaml",
       "kind": "client_rules",
-      "rule_count": 127372,
+      "rule_count": 127387,
       "scope": "mihomo",
-      "sha256": "784103cc5a903dd3fe2a8a6bdc2b01bff70f05178a5c0fc17ec2e3c9d2455fdb",
-      "size": 3956742
+      "sha256": "3a19e867b6a5cd3188290f9b1497a9215c72b71d80ba9bdabfeace46158c387b",
+      "size": 3957178
     },
     {
       "file": "mihomo/ccb/ccb/ccb.yaml",
@@ -7852,10 +7852,10 @@
     {
       "file": "mihomo/special/ai/ai.yaml",
       "kind": "client_rules",
-      "rule_count": 241,
+      "rule_count": 249,
       "scope": "mihomo",
-      "sha256": "d07e6c415d570723780cbf68d6fd511ef7c8d314e25463b37f540fb2c9c6d04d",
-      "size": 8689
+      "sha256": "60e0c6477b6b8c37c15190b4550e68bf708e639843be5910101e8aaae672c4c4",
+      "size": 8916
     },
     {
       "file": "mihomo/special/aisuite/aisuite.yaml",
@@ -7878,16 +7878,16 @@
       "kind": "client_rules",
       "rule_count": 12668,
       "scope": "mihomo",
-      "sha256": "4850baed754947041a1a9eca7513e3a1b2f87c36a52fcef345559fe35e5ab97a",
+      "sha256": "149b1b6974208511d01881c431d8ec7690dbd5aa8aeed8fc3f7eb5bfda13b1bb",
       "size": 413004
     },
     {
       "file": "mihomo/special/special/special.yaml",
       "kind": "client_rules",
-      "rule_count": 7640,
+      "rule_count": 7648,
       "scope": "mihomo",
-      "sha256": "a21b70d7fb87cca63c5f37a706f85c8ab7e68a303d6ab5ce77a31201a2ca882d",
-      "size": 249329
+      "sha256": "fb450a55a49fa61aae6bbd2b929e3a74ea476c711f9eea6701aca26e907df440",
+      "size": 249556
     },
     {
       "file": "mihomo/special/stun/stun.yaml",
@@ -8326,8 +8326,8 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "mmdb",
-      "sha256": "4bcc438ebd2a3508b99279bb384add33247c9138b20d88dc79aac8bdd0fb5ab9",
-      "size": 4360102
+      "sha256": "9a8ec164b9b9f15636d2f8c10ebb3340d39e9d54dd2a541e368aa55fd76b12ca",
+      "size": 4374709
     },
     {
       "file": "network/dns.txt",
@@ -8462,16 +8462,16 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "provider",
-      "sha256": "672eb457477d0f37844feb58efadc90b897d0b97f75ea0f1d5e70ee1690ccb36",
-      "size": 399482
+      "sha256": "4358391b7100df2997d4e426d16e2fb323a53eff53961d111ee11b226a8dd999",
+      "size": 399545
     },
     {
       "file": "provider/aws_mihomo.list",
       "kind": "network_dataset",
-      "rule_count": 11621,
+      "rule_count": 11623,
       "scope": "provider",
-      "sha256": "508bf3c630038e84b0a19f367f2de903e3bd9331c13792b54855c7f7f565ba12",
-      "size": 496676
+      "sha256": "09919f3bba9219d8c6e4dfd380ed7999a68e53f5bc89253f52a17669547e3859",
+      "size": 496757
     },
     {
       "file": "provider/cloudflare.txt",
@@ -8510,8 +8510,8 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "provider",
-      "sha256": "c4c7c725eac6db63a6bff351b7092df3c7d5a333267ae4706643505235c596d7",
-      "size": 4690
+      "sha256": "4da9c3317c161b51a061f8b1f883f9f15f1d040c6bdfc33dc24ff67d386bc7f0",
+      "size": 4691
     },
     {
       "file": "provider/goog_mihomo.list",
@@ -8526,8 +8526,8 @@
       "kind": "network_dataset",
       "rule_count": 0,
       "scope": "provider",
-      "sha256": "1da5dd9b990ba1b0b3b046d8ae3a5e8e5750304f55312f0e203c4e2aa8dfba89",
-      "size": 39134
+      "sha256": "16b8079a7beb224d15636174a7e68a0a550959e2fd4c589ea0062931573015cc",
+      "size": 39135
     },
     {
       "file": "provider/googlecloud_mihomo.list",
@@ -9140,18 +9140,18 @@
     {
       "file": "quantumultx/categories/developer/developer.list",
       "kind": "client_rules",
-      "rule_count": 724,
+      "rule_count": 757,
       "scope": "quantumultx",
-      "sha256": "42f269fb39e30a03e862d890260a17cf978789e2562691f82ebb5fc584cbf1e8",
-      "size": 26767
+      "sha256": "df9ede5edd0d58bda913bd23211818ba7339f93d1da973dcfed422c5d96375c9",
+      "size": 27824
     },
     {
       "file": "quantumultx/categories/other/other.list",
       "kind": "client_rules",
-      "rule_count": 127234,
+      "rule_count": 127249,
       "scope": "quantumultx",
-      "sha256": "5d5d54a02bd0afbc376c8ea37fab729c029c519a5a89c63238dccbb4a7506143",
-      "size": 4205629
+      "sha256": "5a25af0a57da6ca9ed432a1cb167e5ca5e0b94f0bf7ea34db10cc6a97bbcd83d",
+      "size": 4206095
     },
     {
       "file": "quantumultx/ccb/ccb/ccb.list",
@@ -10564,10 +10564,10 @@
     {
       "file": "quantumultx/special/ai/ai.list",
       "kind": "client_rules",
-      "rule_count": 241,
+      "rule_count": 249,
       "scope": "quantumultx",
-      "sha256": "cdb7bca68573994091c1406965e97d838f4d2a5dd4136be6193c90e88c9aec14",
-      "size": 9162
+      "sha256": "7e10cec2ffbc8cc42db50d1489a554545992706d84fe15f9b2c318515c0c7de0",
+      "size": 9405
     },
     {
       "file": "quantumultx/special/aisuite/aisuite.list",
@@ -10590,16 +10590,16 @@
       "kind": "client_rules",
       "rule_count": 12531,
       "scope": "quantumultx",
-      "sha256": "93a25ef1c3d5e4915ff1df2f67d2c91f1e19429e22dccd38b81f8a1566d0ec46",
+      "sha256": "e7888a7d522afc4cf0b81b92290276f540568411c3c92cc5f6915853b9308650",
       "size": 431903
     },
     {
       "file": "quantumultx/special/special/special.list",
       "kind": "client_rules",
-      "rule_count": 7503,
+      "rule_count": 7511,
       "scope": "quantumultx",
-      "sha256": "9fe12cabdef66c7adb6d1cd55031100627e5775dbe926e1bf3a2b50be5aa5112",
-      "size": 258256
+      "sha256": "d53d76c2589d64c29994184cbba3384f2de38dfdee96534853805d44a6aac02a",
+      "size": 258499
     },
     {
       "file": "quantumultx/special/stun/stun.list",
@@ -11588,18 +11588,18 @@
     {
       "file": "shadowrocket/categories/developer/developer.list",
       "kind": "client_rules",
-      "rule_count": 724,
+      "rule_count": 757,
       "scope": "shadowrocket",
-      "sha256": "c7d19275802de9abea592320c6f54e665fa49cb3e28ba3fc69f81adc5022869f",
-      "size": 22423
+      "sha256": "3600d982a4608e801d0e031ef7c66e80fdd991dbc1540b900a8b62973efe4855",
+      "size": 23282
     },
     {
       "file": "shadowrocket/categories/other/other.list",
       "kind": "client_rules",
-      "rule_count": 127234,
+      "rule_count": 127249,
       "scope": "shadowrocket",
-      "sha256": "c4ecec9f56100fee4eea3d62bbba6e1d10ea757e86de3c1f5ed5c4dff3fcb185",
-      "size": 3441581
+      "sha256": "e745bc3e7a32b9e4d354f12fc0eaa11c7301210d120299a730e585d13e40abbb",
+      "size": 3441957
     },
     {
       "file": "shadowrocket/ccb/ccb/ccb.list",
@@ -13012,10 +13012,10 @@
     {
       "file": "shadowrocket/special/ai/ai.list",
       "kind": "client_rules",
-      "rule_count": 241,
+      "rule_count": 249,
       "scope": "shadowrocket",
-      "sha256": "81623e83c5ad115201ceca060bab39372514c04e039a3cd7d1abf493218b0720",
-      "size": 7716
+      "sha256": "bdf76a13ca2deaab6e68486d3924373e6bde7853d12e91ee7811bb697799386c",
+      "size": 7911
     },
     {
       "file": "shadowrocket/special/aisuite/aisuite.list",
@@ -13038,16 +13038,16 @@
       "kind": "client_rules",
       "rule_count": 12531,
       "scope": "shadowrocket",
-      "sha256": "2880c8794a82cbb37d51aab1eca3ba366eab4666d382786995f91064886c71fd",
+      "sha256": "a764e01a3fc66f17ea24cc18263feb31254f4956f0371e9d43bdadad5f15b2ad",
       "size": 356717
     },
     {
       "file": "shadowrocket/special/special/special.list",
       "kind": "client_rules",
-      "rule_count": 7503,
+      "rule_count": 7511,
       "scope": "shadowrocket",
-      "sha256": "249096979aa861402b316878bc17b02965f963a0f2e50a856b27bc0dce1e5397",
-      "size": 213154
+      "sha256": "4db8d76cf66038aade9f7a207027b53a8eb5209dd78bd1fecccce1eda0e621ce",
+      "size": 213349
     },
     {
       "file": "shadowrocket/special/stun/stun.list",
@@ -14038,16 +14038,16 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "cef3d7accc1473dc82b3a628f345ca45edf54bd46001d0b1844ea466270621a4",
-      "size": 20364
+      "sha256": "e3f8424203170e89c98d7a5a146a10d3041a5ec1e3e152c6298f3a61300d4f55",
+      "size": 21124
     },
     {
       "file": "singbox/categories/other/other.json",
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "ad0fdc3773aef770f6e5bd45c7ed3703290d41617e45458feef333a385550d47",
-      "size": 3074601
+      "sha256": "3ce010983d5d094e3f935302a3887d333a680982cdaeb7406ace82e87ad11b91",
+      "size": 3074932
     },
     {
       "file": "singbox/ccb/ccb/ccb.json",
@@ -15462,8 +15462,8 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "65d86ff45a8443df4d341c18b65d9ba5db4e1ebfe599d2f6340942fea3a70684",
-      "size": 7074
+      "sha256": "5538180e64418450d4879040fd06e0f088fc16fd902f7a70e23057bd685423ae",
+      "size": 7245
     },
     {
       "file": "singbox/special/aisuite/aisuite.json",
@@ -15486,7 +15486,7 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "ec9fd03129cc12ce585616e6cc754b31e6c0fdac8ac280ecfb009f65b432d2a7",
+      "sha256": "f03153763467449cff33a92175e69026f6e9134130b312a1511da1941681286a",
       "size": 324908
     },
     {
@@ -15494,8 +15494,8 @@
       "kind": "client_rules",
       "rule_count": 0,
       "scope": "singbox",
-      "sha256": "ed3d2098c0b57c0b7a12a6de5591b823102d148cd84cb3e3cdb7f8f3a357797d",
-      "size": 200461
+      "sha256": "79907b4cb1d5f5d5a8162cae1ebd281d98b2d43ebf8758927b595d94aa176d23",
+      "size": 200632
     },
     {
       "file": "singbox/special/stun/stun.json",
@@ -16484,18 +16484,18 @@
     {
       "file": "surge/categories/developer/developer.list",
       "kind": "client_rules",
-      "rule_count": 724,
+      "rule_count": 757,
       "scope": "surge",
-      "sha256": "c7d19275802de9abea592320c6f54e665fa49cb3e28ba3fc69f81adc5022869f",
-      "size": 22423
+      "sha256": "3600d982a4608e801d0e031ef7c66e80fdd991dbc1540b900a8b62973efe4855",
+      "size": 23282
     },
     {
       "file": "surge/categories/other/other.list",
       "kind": "client_rules",
-      "rule_count": 127234,
+      "rule_count": 127249,
       "scope": "surge",
-      "sha256": "c4ecec9f56100fee4eea3d62bbba6e1d10ea757e86de3c1f5ed5c4dff3fcb185",
-      "size": 3441581
+      "sha256": "e745bc3e7a32b9e4d354f12fc0eaa11c7301210d120299a730e585d13e40abbb",
+      "size": 3441957
     },
     {
       "file": "surge/ccb/ccb/ccb.list",
@@ -17908,10 +17908,10 @@
     {
       "file": "surge/special/ai/ai.list",
       "kind": "client_rules",
-      "rule_count": 241,
+      "rule_count": 249,
       "scope": "surge",
-      "sha256": "81623e83c5ad115201ceca060bab39372514c04e039a3cd7d1abf493218b0720",
-      "size": 7716
+      "sha256": "bdf76a13ca2deaab6e68486d3924373e6bde7853d12e91ee7811bb697799386c",
+      "size": 7911
     },
     {
       "file": "surge/special/aisuite/aisuite.list",
@@ -17934,16 +17934,16 @@
       "kind": "client_rules",
       "rule_count": 12531,
       "scope": "surge",
-      "sha256": "2880c8794a82cbb37d51aab1eca3ba366eab4666d382786995f91064886c71fd",
+      "sha256": "a764e01a3fc66f17ea24cc18263feb31254f4956f0371e9d43bdadad5f15b2ad",
       "size": 356717
     },
     {
       "file": "surge/special/special/special.list",
       "kind": "client_rules",
-      "rule_count": 7503,
+      "rule_count": 7511,
       "scope": "surge",
-      "sha256": "249096979aa861402b316878bc17b02965f963a0f2e50a856b27bc0dce1e5397",
-      "size": 213154
+      "sha256": "4db8d76cf66038aade9f7a207027b53a8eb5209dd78bd1fecccce1eda0e621ce",
+      "size": 213349
     },
     {
       "file": "surge/special/stun/stun.list",
@@ -18346,7 +18346,7 @@
       "size": 71
     }
   ],
-  "generated_at": "2026-12-19T01:35:07.703259+00:00",
+  "generated_at": "2026-12-21T01:25:24.463310+00:00",
   "generated_root": "/home/runner/work/Popular-Rules-Collection/Popular-Rules-Collection/release-candidate/generated",
   "layout_schema": "directory_layout_v2",
   "network_dataset_directories": [

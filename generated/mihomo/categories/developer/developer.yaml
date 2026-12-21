@@ -20,6 +20,7 @@ payload:
   - DOMAIN-SUFFIX,mobatek.net
   - DOMAIN-SUFFIX,jetbrains.space
   - DOMAIN-SUFFIX,hacklang.org
+  - DOMAIN-SUFFIX,static.fun
   - DOMAIN-SUFFIX,default.exp-tas.com
   - DOMAIN-SUFFIX,productionresultssa17.blob.core.windows.net
   - DOMAIN-SUFFIX,discourse.group
@@ -43,6 +44,7 @@ payload:
   - DOMAIN-SUFFIX,githubuniverse.com
   - DOMAIN-SUFFIX,recoiljs.org
   - DOMAIN-SUFFIX,netfilter.org
+  - DOMAIN-SUFFIX,vercel-storage.com
   - DOMAIN-SUFFIX,ecr.aws
   - DOMAIN-SUFFIX,getcomposer.org
   - DOMAIN-SUFFIX,productionresultssa4.blob.core.windows.net
@@ -71,6 +73,7 @@ payload:
   - DOMAIN-SUFFIX,sr.ht
   - DOMAIN-SUFFIX,gentoo.org
   - DOMAIN-SUFFIX,yogalayout.com
+  - DOMAIN-SUFFIX,vercel.blog
   - DOMAIN-SUFFIX,codethemicrobit.com
   - DOMAIN-SUFFIX,jfrog.com
   - DOMAIN-SUFFIX,codeberg.org
@@ -100,6 +103,7 @@ payload:
   - DOMAIN-SUFFIX,embed.ly
   - DOMAIN-SUFFIX,npmjs.org
   - DOMAIN-KEYWORD,java
+  - DOMAIN-SUFFIX,vercel.events
   - DOMAIN-SUFFIX,octocaptcha.com
   - DOMAIN-SUFFIX,nix-community.org
   - DOMAIN-SUFFIX,jetbrains.ru
@@ -131,16 +135,20 @@ payload:
   - DOMAIN-SUFFIX,productionresultssa3.blob.core.windows.net
   - DOMAIN-SUFFIX,ius.io
   - DOMAIN-SUFFIX,rubygems.org
+  - DOMAIN-SUFFIX,zeit.sh
   - DOMAIN-SUFFIX,freebuff.com
   - DOMAIN-SUFFIX,nodejs.org
   - DOMAIN-SUFFIX,gemfury.com
+  - DOMAIN-SUFFIX,vercel.store
   - DOMAIN-SUFFIX,mpv.io
   - DOMAIN-SUFFIX,firebase.googleapis.com
   - DOMAIN-SUFFIX,kubernetes.io
   - DOMAIN-SUFFIX,youtrack.cloud
   - DOMAIN-SUFFIX,firebaseinappmessaging.googleapis.com
+  - DOMAIN-SUFFIX,vercel.pub
   - DOMAIN-SUFFIX,framercanvas.com
   - DOMAIN-SUFFIX,microsoftreactor.com.cn
+  - DOMAIN-SUFFIX,zeit-world.org
   - DOMAIN-SUFFIX,firebaseapp.com
   - DOMAIN-SUFFIX,poshtestgallery.cloudapp.net
   - DOMAIN-SUFFIX,php.net
@@ -160,6 +168,7 @@ payload:
   - DOMAIN-SUFFIX,ghcr.io
   - DOMAIN-SUFFIX,docs.rs
   - DOMAIN-SUFFIX,d29vzk4ow07wi7.cloudfront.net
+  - DOMAIN-SUFFIX,ai-sdk.dev
   - DOMAIN-SUFFIX,compose-spec.io
   - DOMAIN-SUFFIX,cygwin.com
   - DOMAIN-SUFFIX,motocms.com
@@ -174,17 +183,20 @@ payload:
   - DOMAIN-SUFFIX,nomadproject.io
   - DOMAIN-SUFFIX,carekit.org
   - DOMAIN-SUFFIX,jetbrains.org
+  - DOMAIN-SUFFIX,title.sh
   - DOMAIN-SUFFIX,shellcheck.net
   - DOMAIN-SUFFIX,flutter.dev
   - DOMAIN-SUFFIX,notepad-plus-plus.org
   - DOMAIN-SUFFIX,godoc.org
   - DOMAIN-SUFFIX,developers.facebook.com
   - DOMAIN-SUFFIX,openai.com
+  - DOMAIN-SUFFIX,zeit-world.com
   - DOMAIN-SUFFIX,productionresultssa18.blob.core.windows.net
   - DOMAIN-SUFFIX,wp-themes.com
   - DOMAIN-SUFFIX,postman-echo.com
   - DOMAIN-SUFFIX,cafe.github.com
   - DOMAIN-SUFFIX,hyperscan.io
+  - DOMAIN-SUFFIX,vercel-dns.com
   - DOMAIN-SUFFIX,openvinotoolkit.org
   - DOMAIN-SUFFIX,wordpress.com
   - DOMAIN-SUFFIX,notary-submissions-prod.s3.us-west-2.amazonaws.com
@@ -200,6 +212,7 @@ payload:
   - DOMAIN-SUFFIX,shields.io
   - DOMAIN-SUFFIX,vscode.blob.core.windows.net
   - DOMAIN-SUFFIX,cython.org
+  - DOMAIN-SUFFIX,v0.com
   - DOMAIN-SUFFIX,ubuntu-touch.io
   - DOMAIN-SUFFIX,ampproject.org
   - DOMAIN-SUFFIX,wpvip.com
@@ -280,6 +293,7 @@ payload:
   - DOMAIN-SUFFIX,facebookappcenter.net
   - DOMAIN-SUFFIX,framer.com
   - DOMAIN-SUFFIX,github.io
+  - DOMAIN-SUFFIX,vercel-insights.com
   - DOMAIN-SUFFIX,kotlinlang.org
   - DOMAIN-SUFFIX,copilot-telemetry-service.githubusercontent.com
   - DOMAIN-SUFFIX,microsoftgamestack.com
@@ -294,6 +308,7 @@ payload:
   - DOMAIN-SUFFIX,discourse.org
   - DOMAIN-SUFFIX,fury.io
   - DOMAIN-SUFFIX,osdn.net
+  - DOMAIN-SUFFIX,now.sh
   - DOMAIN-SUFFIX,badgen.net
   - DOMAIN-SUFFIX,github.dev
   - DOMAIN-SUFFIX,modperl.pl
@@ -312,9 +327,11 @@ payload:
   - DOMAIN-SUFFIX,wordpress.org
   - DOMAIN-SUFFIX,atscaleconference.com
   - DOMAIN-SUFFIX,facebookdevelopergarage.com
+  - DOMAIN-SUFFIX,vercel.com
   - DOMAIN-SUFFIX,tildaapi.com
   - DOMAIN-SUFFIX,sourcehut.org
   - DOMAIN-SUFFIX,wixmp.com
+  - DOMAIN-SUFFIX,v0.app
   - DOMAIN-SUFFIX,archlinuxarm.org
   - DOMAIN-SUFFIX,packagist.org
   - DOMAIN-SUFFIX,cdn3.apple-mapkit.com
@@ -333,6 +350,7 @@ payload:
   - DOMAIN-SUFFIX,nix.store
   - DOMAIN-SUFFIX,go-lang.org
   - DOMAIN-SUFFIX,firebaseremoteconfig.googleapis.com
+  - DOMAIN-SUFFIX,vercel.sh
   - DOMAIN-SUFFIX,pypi.io
   - DOMAIN-SUFFIX,cdn2.apple-mapkit.com
   - DOMAIN-SUFFIX,pypi.org
@@ -355,6 +373,7 @@ payload:
   - DOMAIN-SUFFIX,cnpmjs.org
   - DOMAIN-SUFFIX,docker.com
   - DOMAIN-SUFFIX,macruby.org
+  - DOMAIN-SUFFIX,zeit-world.net
   - DOMAIN-SUFFIX,dartpad.dev
   - DOMAIN-SUFFIX,yarnpkg.com
   - DOMAIN-SUFFIX,ospray.org
@@ -376,6 +395,7 @@ payload:
   - DOMAIN-SUFFIX,vagrantcloud.com
   - DOMAIN-SUFFIX,greenend.org.uk
   - DOMAIN-SUFFIX,messengerdevelopers.com
+  - DOMAIN-SUFFIX,vercel.app
   - DOMAIN-SUFFIX,webkit.org
   - DOMAIN-SUFFIX,launchpadlibrarian.org
   - DOMAIN-SUFFIX,bmonkeys.net
@@ -386,6 +406,7 @@ payload:
   - DOMAIN-SUFFIX,mysql.com
   - DOMAIN-SUFFIX,wp.com
   - DOMAIN-SUFFIX,debian.org
+  - DOMAIN-SUFFIX,vercel-status.com
   - DOMAIN-SUFFIX,npm.community
   - DOMAIN-SUFFIX,mcrouter.org
   - DOMAIN-SUFFIX,tmimgcdn.com
@@ -396,6 +417,7 @@ payload:
   - DOMAIN-SUFFIX,quay.io
   - DOMAIN-SUFFIX,cdn-cn4.apple-mapkit.com
   - DOMAIN-SUFFIX,sourcegraph.com
+  - DOMAIN-SUFFIX,hyper.is
   - DOMAIN-SUFFIX,download.visualstudio.microsoft.com
   - DOMAIN-SUFFIX,atlassian.com
   - DOMAIN-SUFFIX,github-api.arkoselabs.com
@@ -419,6 +441,7 @@ payload:
   - DOMAIN-SUFFIX,tilda.ws
   - DOMAIN-SUFFIX,github-production-release-asset-2e65be.s3.amazonaws.com
   - DOMAIN-KEYWORD,android
+  - DOMAIN-SUFFIX,nextjs.org
   - DOMAIN-SUFFIX,firebase.google.com
   - DOMAIN-SUFFIX,forthebadge.com
   - DOMAIN-SUFFIX,linuxmint.com
@@ -433,6 +456,7 @@ payload:
   - DOMAIN-SUFFIX,poshtestgallery.com
   - DOMAIN-SUFFIX,getzola.org
   - DOMAIN-SUFFIX,researchkit.org
+  - DOMAIN-SUFFIX,zeitworld.com
   - DOMAIN-SUFFIX,archlinux.org
   - DOMAIN-SUFFIX,productionresultssa13.blob.core.windows.net
   - DOMAIN-SUFFIX,tampermonkey.net
@@ -448,6 +472,7 @@ payload:
   - DOMAIN-SUFFIX,stackexchange.com
   - DOMAIN-SUFFIX,lua.org
   - DOMAIN-SUFFIX,productionresultssa6.blob.core.windows.net
+  - DOMAIN-SUFFIX,shadcn.com
   - DOMAIN-SUFFIX,fury.help
   - DOMAIN-SUFFIX,videopress.com
   - DOMAIN-SUFFIX,productionresultssa16.blob.core.windows.net
@@ -461,11 +486,14 @@ payload:
   - DOMAIN-SUFFIX,wix-code.com
   - DOMAIN-SUFFIX,fedoraforum.org
   - DOMAIN-SUFFIX,jetbrains.team
+  - DOMAIN-SUFFIX,turborepo.dev
   - DOMAIN-SUFFIX,sentry-cdn.com
   - DOMAIN-SUFFIX,ffmpeg.org
   - DOMAIN-SUFFIX,calendarserver.org
   - DOMAIN-SUFFIX,archlinux.page
+  - DOMAIN-SUFFIX,err.sh
   - DOMAIN-SUFFIX,productionresultssa11.blob.core.windows.net
+  - DOMAIN-SUFFIX,vercel.dev
   - DOMAIN-SUFFIX,stackauth.com
   - DOMAIN-SUFFIX,adventofcode.com
   - DOMAIN-SUFFIX,wordpress.net
@@ -482,6 +510,7 @@ payload:
   - DOMAIN-SUFFIX,rockylinux.org
   - DOMAIN-SUFFIX,scala-sbt.org
   - DOMAIN-SUFFIX,servicetalk.io
+  - DOMAIN-SUFFIX,zeit-world.co.uk
   - DOMAIN-SUFFIX,brew.sh
   - DOMAIN-SUFFIX,insiderdevtour.com
   - DOMAIN-SUFFIX,getbootstrap.com
@@ -579,6 +608,7 @@ payload:
   - DOMAIN-SUFFIX,gitlab-static.net
   - DOMAIN-SUFFIX,apple.com.akadns.net
   - DOMAIN-SUFFIX,fury.dev
+  - DOMAIN-SUFFIX,vercel.live
   - DOMAIN-SUFFIX,askubuntu.com
   - DOMAIN-SUFFIX,opengraphprotocol.org
   - DOMAIN-SUFFIX,lede-project.org
@@ -600,6 +630,7 @@ payload:
   - DOMAIN-SUFFIX,postgresql.org
   - DOMAIN-SUFFIX,api-extractor.com
   - DOMAIN-SUFFIX,snapcraft.io
+  - DOMAIN-SUFFIX,turborepo.org
   - DOMAIN-SUFFIX,scientificlinux.org
   - DOMAIN-SUFFIX,vaultproject.io
   - DOMAIN-SUFFIX,productionresultssa14.blob.core.windows.net
@@ -610,6 +641,7 @@ payload:
   - DOMAIN-SUFFIX,spring.io
   - DOMAIN-SUFFIX,lfai.foundation
   - DOMAIN-SUFFIX,nix-community.github.io
+  - DOMAIN-SUFFIX,zeit.co
   - DOMAIN-SUFFIX,v8project.org
   - DOMAIN-SUFFIX,firebase-settings.crashlytics.com
   - DOMAIN-SUFFIX,researchkit.cn
@@ -639,6 +671,7 @@ payload:
   - DOMAIN-SUFFIX,microsoftsqlserver.com
   - DOMAIN-SUFFIX,jwt.ms
   - DOMAIN-SUFFIX,cdn-cn1.apple-mapkit.com
+  - DOMAIN-SUFFIX,skills.sh
   - DOMAIN-SUFFIX,compass.is
   - DOMAIN-SUFFIX,codebuff.com
   - DOMAIN-SUFFIX,tildacdn.net

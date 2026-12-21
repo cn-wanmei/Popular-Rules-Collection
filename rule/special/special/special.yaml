@@ -4,16 +4,16 @@ entity: provider_aggregate
 id: special
 display_name: Special / Generic
 generated_from:
-  run_id: 20261219T012946594652Z-run
+  run_id: 20261221T011847674509Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: 87cdf04ea41fe74a604945d4075a0330b5cbd271c1131054a9a8476f78a224e0
+  ir_digest: 216ff69d43766ec3e748b5a4174ed30ed4086f15375a5b3f9092177723ead00b
 stats:
-  total: 7640
+  total: 7648
   by_type:
     DOMAIN: 540
     DOMAIN_KEYWORD: 4
     DOMAIN_REGEX: 137
-    DOMAIN_SUFFIX: 6917
+    DOMAIN_SUFFIX: 6925
     IP_CIDR: 26
     IP_CIDR6: 16
 rules:
@@ -5285,6 +5285,9 @@ rules:
 - id: 70c39cc5c9861bbe95fd3d19e561176273b9a7ebe9e999c365387c705d260c79
   type: DOMAIN_SUFFIX
   value: bokepvidz.com
+- id: 087efaaa652e3930b831b69d485dd394cc08c210e1c5e0aa4e3d2b41dcbea2d9
+  type: DOMAIN_SUFFIX
+  value: bolt.new
 - id: 5a079c13e3b47e5f2866fcb8254840cb6fd3c8d938528ecad7ddc65b714155db
   type: DOMAIN_SUFFIX
   value: bondagecomixxx.net
@@ -13019,6 +13022,15 @@ rules:
 - id: 65d11448beb343f157b6c0c9ebf772ca4fc0590ea8a12b5b026d9009bb2f1185
   type: DOMAIN_SUFFIX
   value: lotcrap.com
+- id: 63f029b40275ddba3b36f88fb906e3fcd69811bf715e15b47a52e44e37523d21
+  type: DOMAIN_SUFFIX
+  value: lovable.app
+- id: 11b49493a66632e46267b8b1e94a3f92b1e39e37dcb240056624e16fec49c5e6
+  type: DOMAIN_SUFFIX
+  value: lovable.dev
+- id: 6a58c7aa9869550e9b4ad9ba4f1fa5ee1d508e7f260511452d4fad0efc417f13
+  type: DOMAIN_SUFFIX
+  value: lovableproject.com
 - id: be7e04d00a61430535fce0c89c05af9e14cdf974a11db85cd7c26caa850ab045
   type: DOMAIN_SUFFIX
   value: lovart.ai
@@ -18980,6 +18992,12 @@ rules:
 - id: 064d20201c30799078af12636a47e438ac1a9a0a4655f505b96e75d933a79924
   type: DOMAIN_SUFFIX
   value: sumomo-ch.com
+- id: f90e2b24a54e39b6475d34db8c6453e655790b2b76498f95b606a83770302730
+  type: DOMAIN_SUFFIX
+  value: suno.ai
+- id: b8e507523f8dfeac59414cbc55f8920aea40875fe40efd323b6e74f4d1bcf7e5
+  type: DOMAIN_SUFFIX
+  value: suno.com
 - id: e85c00cb6a22cdca27e2a142ea93ef9ff6ed801d4406d9cff3b6403791506c43
   type: DOMAIN_SUFFIX
   value: sunporno.com
@@ -20375,6 +20393,12 @@ rules:
 - id: c592b0139b2aa0301fae36699e90e6ae19fce094a0f93bcb87cb34098942006a
   type: DOMAIN_SUFFIX
   value: v-av.com
+- id: 7388b35bb5106a79ee1576875b6c12a3c35aa32cee9e9dc45e95542df1846155
+  type: DOMAIN_SUFFIX
+  value: v0.app
+- id: 987267591a5765a3c00b25fe3fb61742711b8e0488ee4e3694aa3daaa178ffdf
+  type: DOMAIN_SUFFIX
+  value: v0.dev
 - id: 84f14da8da92482ea36e850916f4c43839dd4fd87e3fcc3dafcd9d5ae4e9696b
   type: DOMAIN_SUFFIX
   value: v2ph.com
