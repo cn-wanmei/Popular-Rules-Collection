@@ -143,13 +143,22 @@ def test_verify_fails_closed_when_live_icon_snapshot_is_unavailable(
     assert "could not read pinned ecosystem release-lock inputs" in capsys.readouterr().out
 
 
-def test_read_live_icon_snapshot_uses_public_raw_file_not_github_api(monkeypatch):
+def test_read_live_icon_snapshot_uses_commit_pinned_public_raw_file(monkeypatch):
     expected = {"source": {"file_sha256": "a" * 64, "ref": COLLECTION_SHA}}
+    icon_sha = "b" * 40
+
+    monkeypatch.setattr(
+        verifier.subprocess,
+        "run",
+        lambda args, **kwargs: type(
+            "Completed", (), {"stdout": f"{icon_sha}\\trefs/heads/main\\n"}
+        )(),
+    )
 
     def capture(request, timeout=60):
-        assert request.full_url.startswith(
-            "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Icon/main/"
-            "config/collection_identity_snapshot.json?v="
+        assert request.full_url == (
+            "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Icon/"
+            f"{icon_sha}/config/collection_identity_snapshot.json"
         )
         assert request.get_header("Cache-control") == "no-cache"
         return FakeResponse(json.dumps(expected).encode("utf-8"))
