@@ -77,21 +77,28 @@ def test_writer_preserves_raw_json_file_returned_by_contents_api(monkeypatch):
     assert "raw.githubusercontent.com" not in observed["url"]
 
 
-def test_strict_verifier_reads_live_icon_snapshot_via_raw_content(monkeypatch):
+def test_strict_verifier_reads_live_icon_snapshot_from_commit_pinned_raw_content(monkeypatch):
     expected = {
         "schema": "collection_icon_identity_snapshot_v1",
         "source": {"file_sha256": "d" * 64, "ref": "e" * 40},
     }
+    icon_sha = "a" * 40
+    monkeypatch.setattr(
+        verifier.subprocess,
+        "run",
+        lambda args, **kwargs: type(
+            "Completed", (), {"stdout": f"{icon_sha}\\trefs/heads/main\\n"}
+        )(),
+    )
     observed = install_api_response(
         monkeypatch, verifier, json.dumps(expected).encode("utf-8")
     )
 
     assert verifier.read_live_icon_snapshot() == expected
-    assert observed["url"].startswith(
-        "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Icon/main/"
-        "config/collection_identity_snapshot.json?"
+    assert observed["url"] == (
+        "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Icon/"
+        f"{icon_sha}/config/collection_identity_snapshot.json"
     )
-    assert "v=" in observed["url"]
     assert observed["cache_control"] == "no-cache"
     assert observed["authorization"] is None
     assert observed["accept"] is None
