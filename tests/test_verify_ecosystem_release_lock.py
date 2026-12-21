@@ -151,7 +151,7 @@ def test_read_live_icon_snapshot_uses_commit_pinned_public_raw_file(monkeypatch)
         verifier.subprocess,
         "run",
         lambda args, **kwargs: type(
-            "Completed", (), {"stdout": f"{icon_sha}\\trefs/heads/main\\n"}
+            "Completed", (), {"stdout": f"{icon_sha}\trefs/heads/main\n"}
         )(),
     )
 
