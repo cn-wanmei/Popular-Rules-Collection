@@ -16,14 +16,14 @@
 | Provider | `jingdong` |
 | 规则浏览路径 | `rule/jingdong/jingdong/jingdong.yaml` |
 | 规则数量（_index） | **277** |
-| SHA-256 | `fb5fd8b3e3b1f8d05b62d1d2cb717283c135aa050ab1a022bceecea793eb4e3c` |
+| SHA-256 | `b3314e72ba2fe1f88dffc27f03e13737a0de3907f00417ccbf2230805b0a7db3` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261219T012946594652Z-run` |
-| IR digest | `87cdf04ea41fe74a604945d4075a0330b5cbd271c1131054a9a8476f78a224e0` |
+| Run ID | `20261221T011847674509Z-run` |
+| IR digest | `216ff69d43766ec3e748b5a4174ed30ed4086f15375a5b3f9092177723ead00b` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

@@ -16,14 +16,14 @@
 | Provider | `spotify` |
 | 规则浏览路径 | `rule/spotify/spotify/spotify.yaml` |
 | 规则数量（_index） | **39** |
-| SHA-256 | `7d10c8f212d408de024be883970f572d81bcc20ee80841644109aade169830c1` |
+| SHA-256 | `c0d231db7d149e7e8c2ffcccb739c45eefa2cb63ce5a21baefa19a7b262327f4` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261219T012946594652Z-run` |
-| IR digest | `87cdf04ea41fe74a604945d4075a0330b5cbd271c1131054a9a8476f78a224e0` |
+| Run ID | `20261221T011847674509Z-run` |
+| IR digest | `216ff69d43766ec3e748b5a4174ed30ed4086f15375a5b3f9092177723ead00b` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

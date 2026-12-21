@@ -16,14 +16,14 @@
 | Provider | `steam` |
 | 规则浏览路径 | `rule/steam/steam_aggregate/steam_aggregate.yaml` |
 | 规则数量（_index） | **97** |
-| SHA-256 | `df7b7ed90292efe3de3047e9e579a9aabf71cec3b1895d22cf7cbb48149835e0` |
+| SHA-256 | `713f921bed87fc5a6d09bbe2f9363ace681eaebfb27f1a97c22eb30437cf5be5` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261219T012946594652Z-run` |
-| IR digest | `87cdf04ea41fe74a604945d4075a0330b5cbd271c1131054a9a8476f78a224e0` |
+| Run ID | `20261221T011847674509Z-run` |
+| IR digest | `216ff69d43766ec3e748b5a4174ed30ed4086f15375a5b3f9092177723ead00b` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

@@ -16,14 +16,14 @@
 | Provider | `pinterest` |
 | 规则浏览路径 | `rule/pinterest/pinterest_aggregate/pinterest_aggregate.yaml` |
 | 规则数量（_index） | **23** |
-| SHA-256 | `52a93f0c15b612ffd2452c9dce731662b0c5608eb2837e6e05b5274e73a7c2d2` |
+| SHA-256 | `4783771601025d46b010ebd1e3216a072c21068aef736fc4c19d7dd65bc9ee18` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261219T012946594652Z-run` |
-| IR digest | `87cdf04ea41fe74a604945d4075a0330b5cbd271c1131054a9a8476f78a224e0` |
+| Run ID | `20261221T011847674509Z-run` |
+| IR digest | `216ff69d43766ec3e748b5a4174ed30ed4086f15375a5b3f9092177723ead00b` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

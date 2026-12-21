@@ -1,7 +1,7 @@
 # Service Catalog (generated)
 
-Run: `20261219T012946594652Z-run`  
-IR: `87cdf04ea41fe74a604945d4075a0330b5cbd271c1131054a9a8476f78a224e0`  
+Run: `20261221T011847674509Z-run`  
+IR: `216ff69d43766ec3e748b5a4174ed30ed4086f15375a5b3f9092177723ead00b`  
 Services: **306**  
 Icon release: `icon-2026.10.06.full1`
 
@@ -18,7 +18,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `acfun` | AcFun | `acfun` | service | 10 | 7 | [acfun](rules/acfun.md) |
 | `acfun_aggregate` | AcFun | `acfun` | provider_aggregate | 10 | 7 | [acfun_aggregate](rules/acfun_aggregate.md) |
 | `adobe` | Adobe | `adobe` | provider_aggregate | 140 | 7 | [adobe](rules/adobe.md) |
-| `ai` | AI | `special` | service | 241 | 7 | [ai](rules/ai.md) |
+| `ai` | AI | `special` | service | 249 | 7 | [ai](rules/ai.md) |
 | `airbnb` | Airbnb | `airbnb` | service | 83 | 7 | [airbnb](rules/airbnb.md) |
 | `airbnb_aggregate` | Airbnb | `airbnb` | provider_aggregate | 83 | 7 | [airbnb_aggregate](rules/airbnb_aggregate.md) |
 | `aisuite` | AI Suite | `special` | service | 193 | 7 | [aisuite](rules/aisuite.md) |
@@ -92,7 +92,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `cursor_aggregate` | Cursor | `cursor` | provider_aggregate | 5 | 7 | [cursor_aggregate](rules/cursor_aggregate.md) |
 | `deepseek` | DeepSeek | `deepseek` | service | 2 | 7 | [deepseek](rules/deepseek.md) |
 | `deepseek_aggregate` | DeepSeek | `deepseek` | provider_aggregate | 2 | 7 | [deepseek_aggregate](rules/deepseek_aggregate.md) |
-| `developer` | developer | `` | aggregate | 724 | 7 | [developer](rules/developer.md) |
+| `developer` | developer | `` | aggregate | 757 | 7 | [developer](rules/developer.md) |
 | `developer` | Developer Ecosystem | `` | category | 281 | 7 | [developer](rules/developer.md) |
 | `dewu` | Dewu | `dewu` | service | 45 | 7 | [dewu](rules/dewu.md) |
 | `dewu_aggregate` | Dewu | `dewu` | provider_aggregate | 45 | 7 | [dewu_aggregate](rules/dewu_aggregate.md) |
@@ -252,7 +252,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `sohu_aggregate` | Sohu | `sohu` | provider_aggregate | 53 | 7 | [sohu_aggregate](rules/sohu_aggregate.md) |
 | `soundcloud` | SoundCloud | `soundcloud` | service | 5 | 7 | [soundcloud](rules/soundcloud.md) |
 | `soundcloud_aggregate` | SoundCloud | `soundcloud` | provider_aggregate | 5 | 7 | [soundcloud_aggregate](rules/soundcloud_aggregate.md) |
-| `special` | Special / Generic | `special` | provider_aggregate | 7640 | 7 | [special](rules/special.md) |
+| `special` | Special / Generic | `special` | provider_aggregate | 7648 | 7 | [special](rules/special.md) |
 | `speedtest` | Speedtest | `ookla` | service | 8 | 7 | [speedtest](rules/speedtest.md) |
 | `spotify` | Spotify | `spotify` | service | 39 | 7 | [spotify](rules/spotify.md) |
 | `spotify_aggregate` | Spotify | `spotify` | provider_aggregate | 39 | 7 | [spotify_aggregate](rules/spotify_aggregate.md) |
