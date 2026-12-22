@@ -13,6 +13,7 @@ import argparse
 import hashlib
 import json
 import re
+import subprocess
 import time
 import urllib.error
 import urllib.request
@@ -22,9 +23,11 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 LOCK = ROOT / "reports" / "ecosystem-release-lock.json"
 INDEX = ROOT / "rule" / "_index.yaml"
-ICON_SNAPSHOT_RAW_URL = (
-    "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Icon/main/"
-    "config/collection_identity_snapshot.json"
+ICON_REPOSITORY_URL = "https://github.com/cn-wanmei/Popular-Rules-Icon.git"
+ICON_SNAPSHOT_PATH = "config/collection_identity_snapshot.json"
+ICON_RAW_TMPL = (
+    "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Icon/"
+    "{ref}/{path}"
 )
 RAW_URL = "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/"
 COMMIT_RE = re.compile(r"^[0-9a-f]{40}$")
@@ -43,6 +46,32 @@ def git_blob_sha1(raw: bytes) -> str:
 def fail(message: str) -> int:
     print(f"FAIL: {message}")
     return 1
+
+
+def resolve_icon_main_sha(timeout: int = 30) -> str:
+    """Resolve Icon main to one immutable commit SHA without the Contents API."""
+    result = subprocess.run(
+        [
+            "git",
+            "ls-remote",
+            "--exit-code",
+            "--refs",
+            ICON_REPOSITORY_URL,
+            "refs/heads/main",
+        ],
+        check=True,
+        capture_output=True,
+        text=True,
+        timeout=timeout,
+    )
+    matches = [
+        fields[0].lower()
+        for line in result.stdout.splitlines()
+        if len(fields := line.split()) == 2 and fields[1] == "refs/heads/main"
+    ]
+    if len(matches) != 1 or not COMMIT_RE.fullmatch(matches[0]):
+        raise RuntimeError("git ls-remote did not return exactly one valid Icon main SHA40")
+    return matches[0]
 
 
 def fetch_exact_collection_file(ref: str, path: str, timeout: int = 60) -> bytes:
@@ -86,7 +115,8 @@ def read_live_icon_snapshot(
     last_error: Exception | None = None
     retryable = {408, 425, 429, 500, 502, 503, 504}
     for attempt in range(max_attempts):
-        url = f"{ICON_SNAPSHOT_RAW_URL}?v={time.time_ns()}"
+        icon_sha = resolve_icon_main_sha()
+        url = ICON_RAW_TMPL.format(ref=icon_sha, path=ICON_SNAPSHOT_PATH)
         req = urllib.request.Request(
             url,
             headers={
@@ -150,6 +180,7 @@ def read_live_icon_snapshot(
                 raise
         except (
             urllib.error.URLError,
+            subprocess.SubprocessError,
             TimeoutError,
             OSError,
             UnicodeDecodeError,
@@ -173,8 +204,10 @@ def validate_pinned_release_lock(
     icon_snapshot: dict[str, Any],
     pinned_projection_bytes: bytes | None = None,
     pinned_contract_bytes: bytes | None = None,
+    pinned_lock_contract_bytes: bytes | None = None,
     pinned_baseline_bytes: bytes | None = None,
     allow_identity_contract_migration: bool = False,
+    allow_rule_projection_migration: bool = False,
 ) -> list[str]:
     errors: list[str] = []
     if lock.get("schema") != "popular_rules_ecosystem_release_lock_v1":
@@ -186,6 +219,8 @@ def validate_pinned_release_lock(
     locked_index_sha = str(collection.get("index_sha256") or "").strip().lower()
     lock_projection_ref = str(icon.get("collection_identity_ref") or "").strip().lower()
     lock_projection_sha = str(icon.get("collection_identity_sha256") or "").strip().lower()
+    lock_contract_ref = str(icon.get("canonical_identity_ref") or "").strip().lower()
+    lock_contract_sha = str(icon.get("canonical_identity_sha256") or "").strip().lower()
 
     if not COMMIT_RE.fullmatch(collection_commit):
         errors.append("lock collection.commit must be an immutable SHA40")
@@ -205,6 +240,7 @@ def validate_pinned_release_lock(
 
     live_index_sha = sha256(current_index_bytes)
     lock_is_current = locked_index_sha == live_index_sha and lock_projection_sha == live_index_sha
+    base_projection_matches_lock = False
 
     source = icon_snapshot.get("source") if isinstance(icon_snapshot.get("source"), dict) else {}
     is_contract_snapshot = source.get("path") == "config/service_identity/canonical_services.json"
@@ -260,7 +296,24 @@ def validate_pinned_release_lock(
             errors.append("current_rule_projection.ref must be an immutable SHA40")
         if not SHA256_RE.fullmatch(projection_sha):
             errors.append("current_rule_projection.file_sha256 must be a SHA-256 digest")
-        if projection_sha != live_index_sha:
+        base_projection_matches_lock = (
+            pinned_projection_bytes is not None
+            and pinned_contract_bytes is not None
+            and pinned_lock_contract_bytes is not None
+            and pinned_collection_index_bytes == pinned_lock_icon_index_bytes == pinned_projection_bytes
+            and pinned_contract_bytes == pinned_lock_contract_bytes
+            and sha256(pinned_collection_index_bytes) == locked_index_sha
+            and sha256(pinned_lock_icon_index_bytes) == lock_projection_sha
+            and sha256(pinned_projection_bytes) == projection_sha
+            and projection_sha == lock_projection_sha
+            and sha256(pinned_contract_bytes) == contract_sha
+            and sha256(pinned_lock_contract_bytes) == lock_contract_sha
+            and contract_sha == lock_contract_sha
+        )
+        projection_matches_live = projection_sha == live_index_sha
+        if not projection_matches_live and not (
+            allow_rule_projection_migration and base_projection_matches_lock
+        ):
             errors.append("Icon current_rule_projection does not match the live Collection rule index")
         if pinned_projection_bytes is None:
             errors.append("current rule projection bytes were not verified")
@@ -348,8 +401,6 @@ def validate_pinned_release_lock(
         if counts.get("icon_registry_required_services") != len(expected_authorized):
             errors.append("identity contract Icon authorization count differs from services projection")
 
-        lock_contract_ref = str(icon.get("canonical_identity_ref") or "").strip().lower()
-        lock_contract_sha = str(icon.get("canonical_identity_sha256") or "").strip().lower()
         lock_baseline_ref = str(icon.get("published_identity_baseline_ref") or "").strip().lower()
         lock_baseline_sha = str(icon.get("published_identity_baseline_sha256") or "").strip().lower()
         lock_counts_match = (
@@ -357,8 +408,11 @@ def validate_pinned_release_lock(
             and icon.get("icon_registry_service_count") == len(authorized)
         )
         lock_contract_match = (
-            lock_contract_ref == contract_ref
-            and lock_contract_sha == contract_sha
+            lock_contract_sha == contract_sha
+            and (
+                lock_contract_ref == contract_ref
+                or (allow_rule_projection_migration and base_projection_matches_lock)
+            )
         )
         lock_baseline_match = (
             lock_baseline_ref == baseline_ref
@@ -366,11 +420,15 @@ def validate_pinned_release_lock(
             and icon.get("published_identity_service_count") == baseline.get("service_count")
         )
         lock_projection_match = (
-            lock_projection_ref == projection_ref
-            and lock_projection_sha == projection_sha
+            lock_projection_sha == projection_sha
+            and (
+                lock_projection_ref == projection_ref
+                or (allow_rule_projection_migration and base_projection_matches_lock)
+            )
         )
         lock_source_refs_match = (
             collection_commit == contract_ref == projection_ref
+            or (allow_rule_projection_migration and base_projection_matches_lock)
         )
 
         old_lock_matches_baseline = (
@@ -379,8 +437,11 @@ def validate_pinned_release_lock(
             and locked_index_sha == baseline_sha
             and icon.get("identity_matches_index") is True
         )
+        effective_lock_current = lock_is_current or (
+            allow_rule_projection_migration and base_projection_matches_lock
+        )
         fully_upgraded_lock = (
-            lock_is_current
+            effective_lock_current
             and lock_projection_match
             and lock_contract_match
             and lock_baseline_match
@@ -401,7 +462,12 @@ def validate_pinned_release_lock(
     else:
         errors.append("Icon snapshot source path is neither canonical contract nor legacy rule index")
 
-    if is_contract_snapshot and not lock_is_current and not allow_identity_contract_migration:
+    if (
+        is_contract_snapshot
+        and not lock_is_current
+        and not allow_identity_contract_migration
+        and not (allow_rule_projection_migration and base_projection_matches_lock)
+    ):
         errors.append(
             f"lock current rule projection is stale: lock={locked_index_sha}, current={live_index_sha}"
         )
@@ -419,6 +485,11 @@ def main() -> int:
         "--allow-identity-contract-migration",
         action="store_true",
         help="PR-only bridge for the existing lock while the Icon canonical snapshot is rolled out",
+    )
+    parser.add_argument(
+        "--allow-rule-projection-migration",
+        action="store_true",
+        help="PR-only bridge: validate the immutable base projection while a candidate rule index is reviewed",
     )
     parser.add_argument(
         "--wait-for-icon-ref",
@@ -458,11 +529,15 @@ def main() -> int:
             str(icon.get("collection_identity_ref") or ""),
             "rule/_index.yaml",
         )
-        projection_bytes = contract_bytes = baseline_bytes = None
+        projection_bytes = contract_bytes = lock_contract_bytes = baseline_bytes = None
         source = snapshot.get("source") if isinstance(snapshot.get("source"), dict) else {}
         if source.get("path") == "config/service_identity/canonical_services.json":
             contract_bytes = fetch_exact_collection_file(
                 str(source.get("ref") or ""),
+                "config/service_identity/canonical_services.json",
+            )
+            lock_contract_bytes = fetch_exact_collection_file(
+                str(icon.get("canonical_identity_ref") or ""),
                 "config/service_identity/canonical_services.json",
             )
             projection = snapshot.get("current_rule_projection") or {}
@@ -484,8 +559,10 @@ def main() -> int:
             icon_snapshot=snapshot,
             pinned_projection_bytes=projection_bytes,
             pinned_contract_bytes=contract_bytes,
+            pinned_lock_contract_bytes=lock_contract_bytes,
             pinned_baseline_bytes=baseline_bytes,
             allow_identity_contract_migration=args.allow_identity_contract_migration,
+            allow_rule_projection_migration=args.allow_rule_projection_migration,
         )
     except Exception as exc:
         return fail(f"could not read pinned ecosystem release-lock inputs: {exc}")
@@ -495,11 +572,12 @@ def main() -> int:
             print(f"FAIL: {error}")
         return 1
 
-    mode = (
-        "PR-only identity-contract migration compatibility"
-        if args.allow_identity_contract_migration
-        else "strict current projection + canonical identity + historical baseline"
-    )
+    modes = []
+    if args.allow_identity_contract_migration:
+        modes.append("PR-only identity-contract migration")
+    if args.allow_rule_projection_migration:
+        modes.append("PR-only rule-projection migration")
+    mode = " + ".join(modes) if modes else "strict current projection + canonical identity + historical baseline"
     print(
         f"OK: ecosystem-release-lock verified ({mode}); "
         f"live_index_sha256={sha256(INDEX.read_bytes())}; "
