@@ -16,14 +16,14 @@
 | Provider | `playstation` |
 | 规则浏览路径 | `rule/playstation/playstation_aggregate/playstation_aggregate.yaml` |
 | 规则数量（_index） | **4** |
-| SHA-256 | `64d288e4340862f3e9c7e0209d11a670260579deb28f8a4db45042f57b0089cc` |
+| SHA-256 | `edb7b664ac45e6deb47a434b75e3acc5662d25d90711322351aaaebd5dff7eb7` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261221T011847674509Z-run` |
-| IR digest | `216ff69d43766ec3e748b5a4174ed30ed4086f15375a5b3f9092177723ead00b` |
+| Run ID | `20261222T032733377014Z-run` |
+| IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

@@ -16,14 +16,14 @@
 | Provider | `oracle` |
 | 规则浏览路径 | `rule/oracle/oracle_aggregate/oracle_aggregate.yaml` |
 | 规则数量（_index） | **27** |
-| SHA-256 | `dee3d4dda3f0179c154265de2590adda2ec1f1d91dc558dbd7568198a46898ba` |
+| SHA-256 | `37b94feec280b59513314307718c6d6a4d8e71cc510812507cd9be18e5a20cd8` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261221T011847674509Z-run` |
-| IR digest | `216ff69d43766ec3e748b5a4174ed30ed4086f15375a5b3f9092177723ead00b` |
+| Run ID | `20261222T032733377014Z-run` |
+| IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

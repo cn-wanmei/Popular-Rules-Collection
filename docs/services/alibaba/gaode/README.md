@@ -16,14 +16,14 @@
 | Provider | `alibaba` |
 | 规则浏览路径 | `rule/alibaba/gaode/gaode.yaml` |
 | 规则数量（_index） | **9** |
-| SHA-256 | `841d4385f5a22459f6c8f56ee60b042a835b408ee5b0898bde7865383c8be71e` |
+| SHA-256 | `ddd57fdca9cf3be9994917eb0dfdfe2fda233b2da87d2e266823e8d4cf1a7549` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261221T011847674509Z-run` |
-| IR digest | `216ff69d43766ec3e748b5a4174ed30ed4086f15375a5b3f9092177723ead00b` |
+| Run ID | `20261222T032733377014Z-run` |
+| IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

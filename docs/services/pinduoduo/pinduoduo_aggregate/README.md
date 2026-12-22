@@ -16,14 +16,14 @@
 | Provider | `pinduoduo` |
 | 规则浏览路径 | `rule/pinduoduo/pinduoduo_aggregate/pinduoduo_aggregate.yaml` |
 | 规则数量（_index） | **3** |
-| SHA-256 | `b4b93c42d8289d4949c1813c895bd48971f54433dbdc8f1c7f9e2bf43fb98dba` |
+| SHA-256 | `44354a6f681108af87c4d12e75bcb40771c90bc24bf21ff35edab28856c1f76e` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261221T011847674509Z-run` |
-| IR digest | `216ff69d43766ec3e748b5a4174ed30ed4086f15375a5b3f9092177723ead00b` |
+| Run ID | `20261222T032733377014Z-run` |
+| IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 
 ## 3. 图标（Icon System 6.0）

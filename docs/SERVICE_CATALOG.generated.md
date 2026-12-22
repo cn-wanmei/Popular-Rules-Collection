@@ -1,7 +1,7 @@
 # Service Catalog (generated)
 
-Run: `20261221T011847674509Z-run`  
-IR: `216ff69d43766ec3e748b5a4174ed30ed4086f15375a5b3f9092177723ead00b`  
+Run: `20261222T032733377014Z-run`  
+IR: `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3`  
 Services: **306**  
 Icon release: `icon-2026.10.06.full1`
 
@@ -18,7 +18,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `acfun` | AcFun | `acfun` | service | 10 | 7 | [acfun](rules/acfun.md) |
 | `acfun_aggregate` | AcFun | `acfun` | provider_aggregate | 10 | 7 | [acfun_aggregate](rules/acfun_aggregate.md) |
 | `adobe` | Adobe | `adobe` | provider_aggregate | 140 | 7 | [adobe](rules/adobe.md) |
-| `ai` | AI | `special` | service | 249 | 7 | [ai](rules/ai.md) |
+| `ai` | AI | `special` | service | 250 | 7 | [ai](rules/ai.md) |
 | `airbnb` | Airbnb | `airbnb` | service | 83 | 7 | [airbnb](rules/airbnb.md) |
 | `airbnb_aggregate` | Airbnb | `airbnb` | provider_aggregate | 83 | 7 | [airbnb_aggregate](rules/airbnb_aggregate.md) |
 | `aisuite` | AI Suite | `special` | service | 193 | 7 | [aisuite](rules/aisuite.md) |
@@ -252,7 +252,7 @@ Do not hand-edit. Source: `rule/_index.yaml` + `generated/manifest.json`.
 | `sohu_aggregate` | Sohu | `sohu` | provider_aggregate | 53 | 7 | [sohu_aggregate](rules/sohu_aggregate.md) |
 | `soundcloud` | SoundCloud | `soundcloud` | service | 5 | 7 | [soundcloud](rules/soundcloud.md) |
 | `soundcloud_aggregate` | SoundCloud | `soundcloud` | provider_aggregate | 5 | 7 | [soundcloud_aggregate](rules/soundcloud_aggregate.md) |
-| `special` | Special / Generic | `special` | provider_aggregate | 7648 | 7 | [special](rules/special.md) |
+| `special` | Special / Generic | `special` | provider_aggregate | 7649 | 7 | [special](rules/special.md) |
 | `speedtest` | Speedtest | `ookla` | service | 8 | 7 | [speedtest](rules/speedtest.md) |
 | `spotify` | Spotify | `spotify` | service | 39 | 7 | [spotify](rules/spotify.md) |
 | `spotify_aggregate` | Spotify | `spotify` | provider_aggregate | 39 | 7 | [spotify_aggregate](rules/spotify_aggregate.md) |
