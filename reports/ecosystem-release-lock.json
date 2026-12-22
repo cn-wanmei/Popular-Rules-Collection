@@ -1,10 +1,10 @@
 {
   "schema": "popular_rules_ecosystem_release_lock_v1",
-  "generated_at": "2026-12-22T03:47:27.606018+00:00",
+  "generated_at": "2026-12-22T15:23:42.802316+00:00",
   "collection": {
-    "commit": "ab9ef9d3efd96f9dd2702ab12f28cc91f33d6cc3",
+    "commit": "cdfd6d762408a399e27dd9745ec71cdc0ee1a214",
     "index_sha256": "41f43f74656e47ac8d4a4c681286d908f48fb150576a26295dbae1e854112e06",
-    "run_id": "20261222T032733377014Z-run"
+    "run_id": null
   },
   "source": {
     "repository": "cn-wanmei/Popular-Rules-Source",
@@ -19,10 +19,10 @@
     "release_id": "icon-2026.10.06.full1",
     "rollback_id": "icon-2026.09.30.clean1",
     "frozen": false,
-    "collection_identity_ref": "ab9ef9d3efd96f9dd2702ab12f28cc91f33d6cc3",
+    "collection_identity_ref": "cdfd6d762408a399e27dd9745ec71cdc0ee1a214",
     "collection_identity_sha256": "41f43f74656e47ac8d4a4c681286d908f48fb150576a26295dbae1e854112e06",
     "identity_matches_index": true,
-    "canonical_identity_ref": "ab9ef9d3efd96f9dd2702ab12f28cc91f33d6cc3",
+    "canonical_identity_ref": "cdfd6d762408a399e27dd9745ec71cdc0ee1a214",
     "canonical_identity_sha256": "525deb54839cace2ab010356c713ab82803865bb2a6e73e027f08f38dc0fe1c3",
     "canonical_service_count": 410,
     "icon_registry_service_count": 394,
