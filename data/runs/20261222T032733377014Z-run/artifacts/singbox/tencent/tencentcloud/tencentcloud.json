@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "buy.cloud.tencent.com",
+        "cloud.tencent.com",
+        "market.cloud.tencent.com",
+        "buy.cloud.tencent.com",
+        "cloud.tencent.com",
+        "market.cloud.tencent.com"
+      ]
+    }
+  ]
+}

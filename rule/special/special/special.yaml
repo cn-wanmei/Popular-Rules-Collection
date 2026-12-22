@@ -4,16 +4,16 @@ entity: provider_aggregate
 id: special
 display_name: Special / Generic
 generated_from:
-  run_id: 20261221T011847674509Z-run
+  run_id: 20261222T032733377014Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: 216ff69d43766ec3e748b5a4174ed30ed4086f15375a5b3f9092177723ead00b
+  ir_digest: 67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3
 stats:
-  total: 7648
+  total: 7649
   by_type:
     DOMAIN: 540
     DOMAIN_KEYWORD: 4
     DOMAIN_REGEX: 137
-    DOMAIN_SUFFIX: 6925
+    DOMAIN_SUFFIX: 6926
     IP_CIDR: 26
     IP_CIDR6: 16
 rules:
@@ -12512,6 +12512,9 @@ rules:
 - id: 1f71310c004420c6278eec74f801adff7986821ef55059af134d902226de74b3
   type: DOMAIN_SUFFIX
   value: kkiah.com
+- id: 5cf62c4eaf4274b9c9dcd958e86c34f238c0981cf39fe7408414a92c379a9a4e
+  type: DOMAIN_SUFFIX
+  value: kling.ai
 - id: 26ee29b0f93b2d0ab18678d11260566e6a44c571ca17bef58e8eec9c9926f2d6
   type: DOMAIN_SUFFIX
   value: kmdhyy.com
