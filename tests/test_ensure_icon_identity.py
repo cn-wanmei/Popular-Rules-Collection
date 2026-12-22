@@ -366,3 +366,61 @@ def test_publish_preflight_rejects_old_immutable_refs_even_when_file_hashes_matc
             snapshot,
             extra_args=["--require-current-main-index"],
         )
+
+
+@pytest.mark.parametrize("status", [403, 429])
+def test_icon_snapshot_contents_rate_limit_falls_back_to_exact_commit_pinned_raw(monkeypatch, status):
+    import io
+    import urllib.error
+
+    icon_sha = "d" * 40
+    expected = b'{"schema":"collection_icon_identity_snapshot_v1"}'
+    calls = []
+
+    def fake_run(args, **kwargs):
+        assert args[-1] == "refs/heads/main"
+        return type("Completed", (), {"stdout": f"{icon_sha}\\trefs/heads/main\\n"})()
+
+    class FakeResponse:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *args):
+            return False
+
+        def read(self):
+            return expected
+
+    def fake_urlopen(request, timeout=30):
+        calls.append(request.full_url)
+        if request.full_url.startswith("https://api.github.com/"):
+            raise urllib.error.HTTPError(
+                request.full_url, status, "rate limit exceeded", None, io.BytesIO(b"rate limit")
+            )
+        return FakeResponse()
+
+    monkeypatch.setattr(identity.subprocess, "run", fake_run)
+    monkeypatch.setattr(identity.urllib.request, "urlopen", fake_urlopen)
+
+    assert identity.fetch_contents_api_bytes(identity.ICON_SNAPSHOT_API_URL) == expected
+    assert len(calls) == 2
+    assert calls[1] == (
+        "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Icon/"
+        f"{icon_sha}/config/collection_identity_snapshot.json"
+    )
+
+
+def test_icon_snapshot_contents_non_rate_limit_error_does_not_fallback(monkeypatch):
+    import urllib.error
+
+    def fake_urlopen(request, timeout=30):
+        raise urllib.error.HTTPError(request.full_url, 404, "not found", None, None)
+
+    def unexpected_run(*args, **kwargs):
+        raise AssertionError("git ls-remote must not run for non-rate-limit errors")
+
+    monkeypatch.setattr(identity.subprocess, "run", unexpected_run)
+    monkeypatch.setattr(identity.urllib.request, "urlopen", fake_urlopen)
+
+    with pytest.raises(urllib.error.HTTPError):
+        identity.fetch_contents_api_bytes(identity.ICON_SNAPSHOT_API_URL)
