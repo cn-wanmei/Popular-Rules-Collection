@@ -379,7 +379,7 @@ def test_icon_snapshot_contents_rate_limit_falls_back_to_exact_commit_pinned_raw
 
     def fake_run(args, **kwargs):
         assert args[-1] == "refs/heads/main"
-        return type("Completed", (), {"stdout": f"{icon_sha}\\trefs/heads/main\\n"})()
+        return type("Completed", (), {"stdout": f"{icon_sha}\trefs/heads/main\n"})()
 
     class FakeResponse:
         def __enter__(self):
