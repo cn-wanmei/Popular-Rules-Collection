@@ -1,6 +1,6 @@
 # Ecosystem Release Status (Read Model)
 
-> **AGING OBSERVATION** — observed_at `2026-12-23T12:40:36Z`  
+> **AGING OBSERVATION** — observed_at `2026-12-23T14:34:06Z`  
 
 > Not SSOT. See `docs/STATE_MODEL.md`.
 
@@ -11,7 +11,7 @@
 |-------|-------|
 | observation_status | **AGING OBSERVATION** |
 | handoff_state | `COMPLETE` |
-| collection_head | `37f86565ef768d444369d5417160497c6bbea0be` |
+| collection_head | `587a18fddfed39749995436293d1ab2b7c89df25` |
 | source run / seal | `COMPLETE` / `COMPLETE` |
 | icon semantic | `ok` |
 | icon freeze | frozen=False freshness=`aging` |
@@ -22,5 +22,5 @@
 
 | Signal | freshness | age_seconds |
 |--------|-----------|-------------|
-| source_durable_bridge | aging | 563540 |
-| icon_identity_snapshot | fresh | 36087 |
+| source_durable_bridge | aging | 570351 |
+| icon_identity_snapshot | fresh | 42897 |
