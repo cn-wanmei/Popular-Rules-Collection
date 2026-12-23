@@ -16,13 +16,13 @@
 | Provider | `iqiyi` |
 | 规则浏览路径 | `rule/iqiyi/iqiyi_aggregate/iqiyi_aggregate.yaml` |
 | 规则数量（_index） | **67** |
-| SHA-256 | `34f8549a02c4ce501910bcb946281af2e53877795672d53f184ca6cd940f3872` |
+| SHA-256 | `6e0c4c15017b6c5d59daf3bb639ef2c22468e616b169af7cbee6f7b702de254a` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

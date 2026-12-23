@@ -16,13 +16,13 @@
 | Provider | `walmart` |
 | 规则浏览路径 | `rule/walmart/walmart_aggregate/walmart_aggregate.yaml` |
 | 规则数量（_index） | **10** |
-| SHA-256 | `17bec9ad2ca13a2b519c8b2ba2a7aac005f68c6b16e31a88080427a1d417cbda` |
+| SHA-256 | `8a43a2142a379d86e1b5cd04cab3a38c88e7ec6f47a055d5b0d7f34d0d84421e` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

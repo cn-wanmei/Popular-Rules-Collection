@@ -16,13 +16,13 @@
 | Provider | `acfun` |
 | 规则浏览路径 | `rule/acfun/acfun/acfun.yaml` |
 | 规则数量（_index） | **10** |
-| SHA-256 | `dfb364a7446d97f00c1f8e05cb438c3b4333e2d884bffea708927c9dbfcbf275` |
+| SHA-256 | `de102712d87cb102d59836e0b484b3a9b886f31c8505ee2aab0d3ec707419a10` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

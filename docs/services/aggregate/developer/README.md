@@ -14,13 +14,13 @@
 | Provider | `` |
 | 规则浏览路径 | `rule/aggregate/developer/developer.yaml` |
 | 规则数量（_index） | **757** |
-| SHA-256 | `414db64a7072731ada62a5dfb3d5ab47f492ef0e8531b9275ca2e559ee4d1c94` |
+| SHA-256 | `e67c3da12f8ecd140d387e06e3928e60fc7d43372ae54ff61b88a3aa31a0a818` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

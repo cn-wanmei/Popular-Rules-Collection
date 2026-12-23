@@ -16,13 +16,13 @@
 | Provider | `roblox` |
 | 规则浏览路径 | `rule/roblox/roblox_aggregate/roblox_aggregate.yaml` |
 | 规则数量（_index） | **47** |
-| SHA-256 | `f1842d662ed9622d95a3c425dc1ab5fe06870c66ccfdaa26bfe3a77a20f16068` |
+| SHA-256 | `117bc1c7aee3220377b90efbe9f60f30dc611bf00e019a8ad6253f78ac3e6fc5` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

@@ -16,13 +16,13 @@
 | Provider | `salesforce` |
 | 规则浏览路径 | `rule/salesforce/salesforce_aggregate/salesforce_aggregate.yaml` |
 | 规则数量（_index） | **23** |
-| SHA-256 | `3bddcec3a0534f7a62086cbb05523d9e7715546b49dc9cc3be14fd4aa407374b` |
+| SHA-256 | `95d08a36ea812cf0ef64f1efa2f5e685876e164ab45011f05a6108f54492fe33` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

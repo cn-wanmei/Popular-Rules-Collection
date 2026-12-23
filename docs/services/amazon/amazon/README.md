@@ -14,13 +14,13 @@
 | Provider | `amazon` |
 | 规则浏览路径 | `rule/amazon/amazon/amazon.yaml` |
 | 规则数量（_index） | **305** |
-| SHA-256 | `4473cecf7192167a625f4d5af61cff790561dbf34616f46db6e5a1872ed7f1fe` |
+| SHA-256 | `937c699456e3056473c4c3a8bdb998f0305ffb9338dad6972c8b6d011afa3d13` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

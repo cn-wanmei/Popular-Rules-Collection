@@ -16,13 +16,13 @@
 | Provider | `anthropic` |
 | 规则浏览路径 | `rule/anthropic/anthropic_aggregate/anthropic_aggregate.yaml` |
 | 规则数量（_index） | **25** |
-| SHA-256 | `b15d7509210f3296dda523eb1aaec3c2e1c0ad2435111de8c30773a561b5ff17` |
+| SHA-256 | `bc89d95e4705392e020e437982f36c14ad2d5a5d5bcebe714377842bbe3e1a01` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

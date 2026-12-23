@@ -14,13 +14,13 @@
 | Provider | `xiaomi` |
 | 规则浏览路径 | `rule/xiaomi/xiaomi/xiaomi.yaml` |
 | 规则数量（_index） | **159** |
-| SHA-256 | `570db0b94155a9181535f48985ef9708d4f41dc44bc7d3dd5df2c62777da0634` |
+| SHA-256 | `981a491c08d9a72d54ac4f191a661b4f6e3c27a08e275af0d4ff0eda7d1cd8d4` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

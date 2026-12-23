@@ -16,13 +16,13 @@
 | Provider | `kuaishou` |
 | 规则浏览路径 | `rule/kuaishou/kuaishou_aggregate/kuaishou_aggregate.yaml` |
 | 规则数量（_index） | **1** |
-| SHA-256 | `1d79f0157ab0dbcefb59a731779d630b22ac02b2d43febb0dbe1f0e89cbe1434` |
+| SHA-256 | `ea31f29d30bb4083ba4a6fa732edee85cf966ed8f0ef9d7549bd57fdd35224a7` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

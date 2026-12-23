@@ -14,13 +14,13 @@
 | Provider | `cloudflare` |
 | 规则浏览路径 | `rule/cloudflare/cloudflare/cloudflare.yaml` |
 | 规则数量（_index） | **18** |
-| SHA-256 | `d221b937f6be8de7d7d71a327454e2c43f8ecfbddd65ee5feee93b7f2109a079` |
+| SHA-256 | `df96aa6e64297af01a06cff19ad2cbd4dc1799206c0136d6e51370b6fcf2771c` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

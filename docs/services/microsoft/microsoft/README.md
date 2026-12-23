@@ -16,13 +16,13 @@
 | Provider | `microsoft` |
 | 规则浏览路径 | `rule/microsoft/microsoft/microsoft.yaml` |
 | 规则数量（_index） | **1022** |
-| SHA-256 | `a06c478ca3bd0f3f7ecece3ac1d9b6ed7064d802111894eaf85d9fac6f23f04d` |
+| SHA-256 | `13f109786aaac2f3bfd239b54ef5587c4e8c8f8a82d398ea937e55c9da584fb0` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

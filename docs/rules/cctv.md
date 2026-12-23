@@ -16,13 +16,13 @@
 | Provider | `cctv` |
 | 规则浏览路径 | `rule/cctv/cctv/cctv.yaml` |
 | 规则数量（_index） | **47** |
-| SHA-256 | `2ab966cb1ef34741feb82628975ba8439dffdf079a8c95d19c8e44326d83dc7e` |
+| SHA-256 | `0c9cbeca72493ddff6b3f77dd9f5cf82f29324b0b4191aafdef2d245cb05db7c` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

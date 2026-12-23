@@ -14,13 +14,13 @@
 | Provider | `netease` |
 | 规则浏览路径 | `rule/netease/netease/netease.yaml` |
 | 规则数量（_index） | **83** |
-| SHA-256 | `cc2633667377fa57dd709aee46988cce5cc52878934ce120ab58e487e9b6a6a5` |
+| SHA-256 | `da2043ac50d3fc6f54d9147f751e6019dd3ad6d2308cb90d09fbc645e64f441c` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

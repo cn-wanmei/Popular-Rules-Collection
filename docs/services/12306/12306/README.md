@@ -16,13 +16,13 @@
 | Provider | `12306` |
 | 规则浏览路径 | `rule/12306/12306/12306.yaml` |
 | 规则数量（_index） | **15** |
-| SHA-256 | `f3955eae20e4131444ff8609db43ffef282457988a457676f6bb65a2b34024c7` |
+| SHA-256 | `540e330d54ab8095333af9fbf8889e192664e19a0515b63c2b5c7ca674d45170` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

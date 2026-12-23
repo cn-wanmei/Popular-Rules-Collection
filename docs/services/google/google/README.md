@@ -16,13 +16,13 @@
 | Provider | `google` |
 | 规则浏览路径 | `rule/google/google/google.yaml` |
 | 规则数量（_index） | **1510** |
-| SHA-256 | `92251d690d5565290b02f332ca25c6955624eef6a67d15a4e592b00266523da4` |
+| SHA-256 | `8586d69624890cceaa4e7331bc2f780fcd17138d5465d89c074252dfa068b924` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

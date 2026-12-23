@@ -16,13 +16,13 @@
 | Provider | `blizzard` |
 | 规则浏览路径 | `rule/blizzard/battlenet/battlenet.yaml` |
 | 规则数量（_index） | **62** |
-| SHA-256 | `ce5c5fddc8cc661fd932b25c2f448be83f67618686d62eb721cda736f2b6c9b3` |
+| SHA-256 | `fec4d7625693ef901b53e84e6e2db4a4fff620a527b5674d5f27859e1dd015a4` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

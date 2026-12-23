@@ -16,13 +16,13 @@
 | Provider | `stripe` |
 | 规则浏览路径 | `rule/stripe/stripe_aggregate/stripe_aggregate.yaml` |
 | 规则数量（_index） | **1** |
-| SHA-256 | `15966b377d6f4ae5d8bab3c0168e33efd57a08c0da05ee40e41ee86eb406e59c` |
+| SHA-256 | `fd48bd2473b8bc80784c9b09c07bd99d7af188f1db33cffe387a01e2126c7aab` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 

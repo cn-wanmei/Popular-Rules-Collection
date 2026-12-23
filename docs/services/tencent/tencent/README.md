@@ -16,13 +16,13 @@
 | Provider | `tencent` |
 | 规则浏览路径 | `rule/tencent/tencent/tencent.yaml` |
 | 规则数量（_index） | **749** |
-| SHA-256 | `acf13094b26bdff9b0771a20c7a642567a55ed2ff572cc8f6dbc5239a00e823f` |
+| SHA-256 | `627af0a0f73640f3dec8a1f7c456913e89c5d29c0e2165ae0aaecb22cd01e186` |
 
 ## 2. 构建指纹
 
 | 项目 | 当前值 |
 |---|---|
-| Run ID | `20261222T032733377014Z-run` |
+| Run ID | `20261223T021842398330Z-run` |
 | IR digest | `67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3` |
 | IR schema | `semantic_ir_v2` |
 
