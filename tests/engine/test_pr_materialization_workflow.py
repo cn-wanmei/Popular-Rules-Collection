@@ -6,7 +6,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def test_pr408_materialization_fetches_exact_head_with_single_scoped_auth():
+def test_pr413_materialization_fetches_exact_head_with_single_scoped_auth():
     build_path = ROOT / ".github" / "workflows" / "build.yml"
     build_text = build_path.read_text(encoding="utf-8")
     workflow = yaml.safe_load(build_text)
@@ -15,10 +15,10 @@ def test_pr408_materialization_fetches_exact_head_with_single_scoped_auth():
     checkout = next(step for step in steps if str(step.get("uses", "")).startswith("actions/checkout@"))
     assert checkout["with"]["persist-credentials"] is False
 
-    fetch = next(step for step in steps if step.get("name") == "Fetch PR #408 branch for human rule materialization")
+    fetch = next(step for step in steps if step.get("name") == "Fetch PR #413 branch for human rule materialization")
     assert fetch["env"]["PR_HEAD_SHA"] == "${{ github.event.pull_request.head.sha }}"
     assert fetch["env"]["PUSH_TOKEN"] == "${{ secrets.ICON_DISPATCH_TOKEN }}"
-    assert 'fetch --no-tags --depth=1 origin "$PR_HEAD_SHA:refs/remotes/origin/pr-408-head"' in fetch["run"]
+    assert 'fetch --no-tags --depth=1 origin "$PR_HEAD_SHA:refs/remotes/origin/pr-413-head"' in fetch["run"]
     assert 'git -c http.https://github.com/.extraheader=' in fetch["run"]
     assert 'test "$(git -C pr-head rev-parse HEAD)" = "$PR_HEAD_SHA"' in fetch["run"]
     assert "pr-400-head" not in build_text
@@ -28,9 +28,9 @@ def test_pr408_materialization_fetches_exact_head_with_single_scoped_auth():
     assert "git config --unset-all http.https://github.com/.extraheader" not in materialize["run"]
 
 
-def test_pr408_release_lock_projection_exception_is_scoped_to_pr408():
+def test_pr413_release_lock_projection_exception_is_scoped_to_pr413():
     validate_text = (ROOT / ".github" / "workflows" / "validate.yml").read_text(encoding="utf-8")
-    assert 'github.event.pull_request.number }}" = "408"' in validate_text
-    assert "PR #408:" in validate_text
+    assert 'github.event.pull_request.number }}" = "413"' in validate_text
+    assert "PR #413:" in validate_text
     assert "--allow-pr-index-projection-diff" in validate_text
     assert 'github.event.pull_request.number }}" = "364"' in validate_text
