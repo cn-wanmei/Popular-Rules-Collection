@@ -510,9 +510,9 @@ jobs:
               git -C pr-head config user.email "41898282+github-actions[bot]@users.noreply.github.com"
               git -C pr-head commit -m "chore(rules): materialize full human rule tree from build run ${GITHUB_RUN_ID}"
               test -n "$PUSH_TOKEN" || { echo "::error::ICON_DISPATCH_TOKEN is empty; cannot update the PR branch."; exit 1; }
-              # actions/checkout persists its read credential in the shared Git config.
-              # Remove every existing value before supplying the PAT for this one push,
-              # otherwise GitHub rejects duplicate Authorization headers.
+              # The primary checkout uses persist-credentials:false, so this scoped PAT
+              # header is the only Authorization header for this one push.
+              git -C pr-head config --unset-all http.https://github.com/.extraheader || true
               PUSH_AUTH=$(printf 'x-access-token:%s' "$PUSH_TOKEN" | base64 -w0)
               timeout 120s git -C pr-head \
                 -c http.https://github.com/.extraheader="AUTHORIZATION: basic ${PUSH_AUTH}" \
