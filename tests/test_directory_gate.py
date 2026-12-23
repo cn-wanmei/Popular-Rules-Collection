@@ -1,4 +1,5 @@
 from pathlib import Path
+import json
 
 import yaml
 
@@ -14,27 +15,24 @@ def test_directory_policy_passes_bootstrap_tree() -> None:
     assert "baidu" in report["china_excluded_independent_providers"]
 
 
-def test_x_twitter_is_materialized_under_xai_without_legacy_aggregate() -> None:
+def test_x_twitter_identity_is_declared_under_xai() -> None:
     root = Path(__file__).resolve().parents[1]
-    twitter_path = root / "rule" / "xai" / "twitter" / "twitter.yaml"
-    xai_path = root / "rule" / "xai" / "xai" / "xai.yaml"
-    legacy_aggregate = root / "rule" / "twitter" / "twitter_aggregate" / "twitter_aggregate.yaml"
+    hierarchy = yaml.safe_load((root / "config/ruleset_hierarchy.yaml").read_text(encoding="utf-8"))
+    memberships = yaml.safe_load((root / "config/service_model/memberships.yaml").read_text(encoding="utf-8"))
+    services = yaml.safe_load((root / "config/service_model/services.yaml").read_text(encoding="utf-8"))
+    primary_extra = yaml.safe_load((root / "config/service_primary_extra.yaml").read_text(encoding="utf-8"))
+    identity = json.loads((root / "config/service_identity/canonical_services.json").read_text(encoding="utf-8"))
 
-    twitter = yaml.safe_load(twitter_path.read_text(encoding="utf-8"))
-    xai = yaml.safe_load(xai_path.read_text(encoding="utf-8"))
+    assert "twitter" in hierarchy["providers"]["xai"]["services"]
+    assert "twitter" not in hierarchy["providers"]
+    assert "twitter" in memberships["aggregates"]["xai"]["members"]
+    assert services["services"]["twitter"]["provider"] == "xai"
+    assert primary_extra["services"]["twitter"]["display_name"] == "X"
+    assert primary_extra["services"]["twitter"]["parent"] == "xai"
+    assert primary_extra["services"]["xai"]["children"][-1] == "twitter"
 
-    assert twitter["entity"] == "service"
-    assert twitter["id"] == "twitter"
+    twitter = identity["services"]["twitter"]
     assert twitter["display_name"] == "X"
     assert twitter["provider"] == "xai"
-    assert twitter["stats"]["total"] == len(twitter["rules"])
-
-    assert xai["entity"] == "provider_aggregate"
-    assert xai["id"] == "xai"
-    assert xai["provider"] == "xai"
-    assert xai["stats"]["total"] == len(xai["rules"])
-    twitter_rule_ids = {rule["id"] for rule in twitter["rules"]}
-    xai_rule_ids = {rule["id"] for rule in xai["rules"]}
-    assert twitter_rule_ids <= xai_rule_ids
-
-    assert not legacy_aggregate.exists()
+    assert twitter["rule_projection"]["aggregate_parent_id"] == "xai"
+    assert twitter["rule_projection"]["aggregation_membership_status"] == "declared_parent"
