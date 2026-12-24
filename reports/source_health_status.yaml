@@ -1,5 +1,5 @@
 schema: source_health_status_v1
-generated_at: '2026-12-24T01:34:59.632971Z'
+generated_at: '2026-12-24T01:43:08.180383Z'
 policy: config/health_policy.yaml
 lifecycle_registry: sources/lifecycle.yaml
 sources:
