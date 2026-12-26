@@ -4,9 +4,9 @@ entity: provider_aggregate
 id: wikimedia_aggregate
 display_name: Wikimedia
 generated_from:
-  run_id: 20261223T021842398330Z-run
+  run_id: 20261224T002025073148Z-run
   ir_schema: semantic_ir_v2
-  ir_digest: 67a310e81c4eeddc1914e5eb24d76022fafadaed6374cf018ecc309a46ce49b3
+  ir_digest: f6178892f569fc8e107d721f68a371d957392319cb114e6ca7a927c28a2179a7
 stats:
   total: 12
   by_type:
