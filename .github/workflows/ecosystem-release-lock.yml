@@ -46,37 +46,42 @@ jobs:
 
           # The collection tree is large. Never rebase this maintenance commit:
           # re-fetch main, reconcile the exact current index, re-materialize lock,
-          # verify it, then make a normal fast-forward push.
-          for attempt in 1 2 3 4 5; do
-            echo "Ecosystem lock refresh attempt ${attempt}/5"
-            git fetch --prune origin main --depth=1
-            git reset --hard origin/main
+          # verify it, then make a normal fast-forward push. Every fallible command
+          # returns control to the bounded retry loop; no stale lock is promoted.
+          refresh_attempt() {
+            git fetch --prune origin main --depth=1 || return 1
+            git reset --hard origin/main || return 1
 
             PYTHONPATH=. python scripts/ensure_icon_identity.py \
               --index-path rule/_index.yaml \
               --source ecosystem-release-lock \
               --require-current-main-index \
               --timeout-seconds 900 \
-              --poll-interval-seconds 10
+              --poll-interval-seconds 10 || return 1
 
-            PYTHONPATH=. python scripts/write_ecosystem_release_lock.py --require-icon-identity
-            PYTHONPATH=. python scripts/verify_ecosystem_release_lock.py --wait-for-icon-ref
+            PYTHONPATH=. python scripts/write_ecosystem_release_lock.py --require-icon-identity || return 1
+            PYTHONPATH=. python scripts/verify_ecosystem_release_lock.py --wait-for-icon-ref || return 1
 
-            git add -f reports/ecosystem-release-lock.json
+            git add -f reports/ecosystem-release-lock.json || return 1
             if git diff --cached --quiet; then
               echo "ecosystem-release-lock is already current."
-              exit 0
+              return 0
             fi
 
-            git commit -m "chore(lock): refresh ecosystem-release-lock [skip ci]"
-            if git push origin HEAD:main; then
-              echo "Ecosystem release lock promoted successfully on attempt ${attempt}."
+            git commit -m "chore(lock): refresh ecosystem-release-lock [skip ci]" || return 1
+            git push origin HEAD:main || return 1
+            echo "Ecosystem release lock promoted successfully."
+            return 0
+          }
+
+          for attempt in 1 2 3 4 5; do
+            echo "Ecosystem lock refresh attempt ${attempt}/5"
+            if refresh_attempt; then
               exit 0
             fi
-
-            echo "::warning::main advanced or push was rejected on attempt ${attempt}; retrying from latest main."
+            echo "::warning::Refresh attempt ${attempt}/5 failed; retrying from the latest main without weakening verification."
             sleep $((attempt * 3))
           done
 
-          echo "::error::Could not promote ecosystem release lock after 5 attempts."
+          echo "::error::Could not refresh and verify ecosystem release lock after 5 attempts."
           exit 1
