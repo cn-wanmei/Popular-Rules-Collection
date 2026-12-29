@@ -1,6 +1,6 @@
 {
   "maps_to": "china",
-  "updated_at": "2026-12-28T02:05:29.667270+00:00",
+  "updated_at": "2026-12-29T04:17:13.701678+00:00",
   "cidr_count": 10062,
   "existing_lines_before": 10062,
   "incoming_lines": 9513,
@@ -16,7 +16,7 @@
         "branch": "release"
       },
       "lines_in": 5404,
-      "fetched_at": "2026-12-28T02:05:29.667270+00:00",
+      "fetched_at": "2026-12-29T04:17:13.701678+00:00",
       "notes": "Country CN prefixes only. Never attribute to a product service."
     },
     {
@@ -30,7 +30,7 @@
         "branch": "ip-lists"
       },
       "lines_in": 4109,
-      "fetched_at": "2026-12-28T02:05:29.667270+00:00",
+      "fetched_at": "2026-12-29T04:17:13.701678+00:00",
       "notes": "Alternate CN aggregate; merged + containment-deduped into china."
     }
   ],

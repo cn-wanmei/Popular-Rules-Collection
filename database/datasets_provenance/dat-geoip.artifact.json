@@ -2,11 +2,11 @@
   "id": "dat-geoip",
   "kind": "binary",
   "scope": "artifact",
-  "backup": "backup/2026-12-28/datasets/dat-geoip.bin",
+  "backup": "backup/2026-12-29/datasets/dat-geoip.bin",
   "artifact": "generated/mmdb/geoip.dat",
   "sha256": "ee2eef2e340ee28729eb2a81929e20fc4662a98151f893f1a04bf4b275606ffc",
   "bytes": 16857557,
-  "fetched_at": "2026-12-28T02:05:29.663411+00:00",
+  "fetched_at": "2026-12-29T04:17:13.672741+00:00",
   "source": {
     "owner": null,
     "repo": null,
