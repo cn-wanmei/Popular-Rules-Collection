@@ -3,9 +3,9 @@
   "kind": "geoip",
   "scope": "geoip",
   "path": "database/geoip/id.txt",
-  "lines": 11387,
-  "sha256_source": "cae2621893bd6141e6ae2a76932d7dd89a14de1e9b525533e826ce543495768f",
-  "fetched_at": "2026-12-30T02:40:24.415139+00:00",
+  "lines": 11414,
+  "sha256_source": "8efd6d3a942a995e97da2b52a8c3db1851c80f147f6d5fd9861d274e3d5daf55",
+  "fetched_at": "2026-12-31T02:55:55.917568+00:00",
   "source": {
     "owner": "Loyalsoldier",
     "repo": "geoip",
