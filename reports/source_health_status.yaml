@@ -1,5 +1,5 @@
 schema: source_health_status_v1
-generated_at: '2027-01-01T01:57:31.746552Z'
+generated_at: '2027-01-01T02:49:52.402809Z'
 policy: config/health_policy.yaml
 lifecycle_registry: sources/lifecycle.yaml
 sources:
@@ -15,20 +15,20 @@ sources:
   blackmatrix7:
     lifecycle: active
     status: healthy
-    reason: last success 22h ago
-    last_success: '2026-12-31T03:06:11.146261+00:00'
-    last_attempt: '2026-12-31T03:06:11.146235+00:00'
+    reason: last success 0h ago
+    last_success: '2027-01-01T02:42:02.918846+00:00'
+    last_attempt: '2027-01-01T02:42:02.918835+00:00'
     failure_count: 0
-    age_hours: 22
+    age_hours: 0
     rules_declared: 154
   dler:
     lifecycle: active
     status: healthy
-    reason: last success 22h ago
-    last_success: '2026-12-31T03:09:24.000782+00:00'
-    last_attempt: '2026-12-31T03:09:24.000714+00:00'
+    reason: last success 0h ago
+    last_success: '2027-01-01T02:42:02.990447+00:00'
+    last_attempt: '2027-01-01T02:42:02.990438+00:00'
     failure_count: 0
-    age_hours: 22
+    age_hours: 0
     rules_declared: 20
   hagezi:
     lifecycle: retired
@@ -42,11 +42,11 @@ sources:
   lm-firefly:
     lifecycle: active
     status: healthy
-    reason: last success 22h ago
-    last_success: '2026-12-31T03:09:25.158195+00:00'
-    last_attempt: '2026-12-31T03:09:25.158171+00:00'
+    reason: last success 0h ago
+    last_success: '2027-01-01T02:42:02.991237+00:00'
+    last_attempt: '2027-01-01T02:42:02.991230+00:00'
     failure_count: 0
-    age_hours: 22
+    age_hours: 0
     rules_declared: 1
   loyalsoldier:
     lifecycle: retired
@@ -60,20 +60,20 @@ sources:
   metacubex:
     lifecycle: active
     status: healthy
-    reason: last success 22h ago
-    last_success: '2026-12-31T03:07:47.917196+00:00'
-    last_attempt: '2026-12-31T03:07:47.917175+00:00'
+    reason: last success 0h ago
+    last_success: '2027-01-01T02:42:02.956395+00:00'
+    last_attempt: '2027-01-01T02:42:02.956383+00:00'
     failure_count: 0
-    age_hours: 22
+    age_hours: 0
     rules_declared: 76
   popular-rules-source:
     lifecycle: active
     status: healthy
-    reason: last success 22h ago
-    last_success: '2026-12-31T03:02:52.309641+00:00'
-    last_attempt: '2026-12-31T03:02:52.309618+00:00'
+    reason: last success 0h ago
+    last_success: '2027-01-01T02:42:02.838468+00:00'
+    last_attempt: '2027-01-01T02:42:02.838463+00:00'
     failure_count: 0
-    age_hours: 22
+    age_hours: 0
     rules_declared: 28
   sukkaw:
     lifecycle: retired
@@ -87,9 +87,9 @@ sources:
   v2fly:
     lifecycle: active
     status: healthy
-    reason: last success 22h ago
-    last_success: '2026-12-31T03:08:58.574396+00:00'
-    last_attempt: '2026-12-31T03:08:58.574375+00:00'
+    reason: last success 0h ago
+    last_success: '2027-01-01T02:42:02.980627+00:00'
+    last_attempt: '2027-01-01T02:42:02.980617+00:00'
     failure_count: 0
-    age_hours: 22
+    age_hours: 0
     rules_declared: 56
