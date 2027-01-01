@@ -25,6 +25,9 @@ ICON_SNAPSHOT_API_URL = (
     "https://api.github.com/repos/cn-wanmei/Popular-Rules-Icon/"
     "contents/config/collection_identity_snapshot.json"
 )
+ICON_REPO_GIT_URL = "https://github.com/cn-wanmei/Popular-Rules-Icon.git"
+ICON_SNAPSHOT_PATH = "config/collection_identity_snapshot.json"
+ICON_RAW_URL = "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Icon/"
 COLLECTION_REPO_GIT_URL = "https://github.com/cn-wanmei/Popular-Rules-Collection.git"
 COLLECTION_RAW_URL = "https://raw.githubusercontent.com/cn-wanmei/Popular-Rules-Collection/"
 COLLECTION_CONTRACT_PATH = "config/service_identity/canonical_services.json"
@@ -46,6 +49,32 @@ def fetch_snapshot(timeout: int = 20) -> dict[str, Any]:
     return data
 
 
+def resolve_icon_main_sha(timeout: int = 30) -> str:
+    """Resolve Icon main once so a rate-limit fallback reads immutable content."""
+    result = subprocess.run(
+        [
+            "git",
+            "ls-remote",
+            "--exit-code",
+            "--refs",
+            ICON_REPO_GIT_URL,
+            "refs/heads/main",
+        ],
+        check=True,
+        capture_output=True,
+        text=True,
+        timeout=timeout,
+    )
+    matches = [
+        fields[0].lower()
+        for line in result.stdout.splitlines()
+        if len(fields := line.split()) == 2 and fields[1] == "refs/heads/main"
+    ]
+    if len(matches) != 1 or not COMMIT_RE.fullmatch(matches[0]):
+        raise RuntimeError("git ls-remote did not return exactly one valid Icon main SHA40")
+    return matches[0]
+
+
 def fetch_contents_api_bytes(
     api_file_url: str, timeout: int = 30, *, token: str | None = None
 ) -> bytes:
@@ -60,8 +89,32 @@ def fetch_contents_api_bytes(
     if token:
         headers["Authorization"] = f"Bearer {token}"
     req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=timeout) as response:
-        raw = response.read()
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as response:
+            raw = response.read()
+    except urllib.error.HTTPError as exc:
+        if api_file_url != ICON_SNAPSHOT_API_URL or exc.code not in (403, 429):
+            raise
+        # GitHub's Contents API may rate-limit the authenticated preflight.
+        # Resolve Icon main once and fetch by immutable SHA; never fall back to
+        # an unpinned raw/main URL or hide non-rate-limit HTTP errors.
+        icon_sha = resolve_icon_main_sha(timeout=min(timeout, 30))
+        raw_url = f"{ICON_RAW_URL}{icon_sha}/{ICON_SNAPSHOT_PATH}"
+        raw_request = urllib.request.Request(
+            raw_url,
+            headers={
+                "User-Agent": "Popular-Rules-Collection-identity-coordinator",
+                "Cache-Control": "no-cache",
+                "Pragma": "no-cache",
+            },
+        )
+        with urllib.request.urlopen(raw_request, timeout=timeout) as response:
+            raw = response.read()
+        if not raw:
+            raise ValueError(
+                f"empty Icon identity snapshot after Contents API HTTP {exc.code} fallback: "
+                f"Icon@{icon_sha}:{ICON_SNAPSHOT_PATH}"
+            ) from None
     if raw.lstrip().startswith(b"{"):
         try:
             envelope = json.loads(raw.decode("utf-8"))
