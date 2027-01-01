@@ -1,8 +1,8 @@
 {
   "schema": "popular_rules_ecosystem_release_lock_v1",
-  "generated_at": "2026-12-31T15:46:42.895038+00:00",
+  "generated_at": "2027-01-01T16:06:04.459991+00:00",
   "collection": {
-    "commit": "0f34c9ac8e987bdf6c61d5577194fd139ba666d6",
+    "commit": "75a2af9218378571dacde8a8505aca2d5035aa5b",
     "index_sha256": "fcf4af07cb1e39da244985ea36228581b7e02f8d0a08f6196bb962781d60dc74",
     "run_id": null
   },
@@ -19,10 +19,10 @@
     "release_id": "icon-2026.10.06.full1",
     "rollback_id": "icon-2026.09.30.clean1",
     "frozen": false,
-    "collection_identity_ref": "0f34c9ac8e987bdf6c61d5577194fd139ba666d6",
+    "collection_identity_ref": "75a2af9218378571dacde8a8505aca2d5035aa5b",
     "collection_identity_sha256": "fcf4af07cb1e39da244985ea36228581b7e02f8d0a08f6196bb962781d60dc74",
     "identity_matches_index": true,
-    "canonical_identity_ref": "0f34c9ac8e987bdf6c61d5577194fd139ba666d6",
+    "canonical_identity_ref": "75a2af9218378571dacde8a8505aca2d5035aa5b",
     "canonical_identity_sha256": "525deb54839cace2ab010356c713ab82803865bb2a6e73e027f08f38dc0fe1c3",
     "canonical_service_count": 410,
     "icon_registry_service_count": 394,
