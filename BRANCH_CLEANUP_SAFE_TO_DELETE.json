@@ -9,20 +9,6 @@
   ],
   "candidates": [
     {
-      "branch": "feat/p1-service-identity-preparation-20261210",
-      "head": "a6203b1fd5bbd9be15ab133b0f43185b414a76f2",
-      "relation": "behind",
-      "ahead": 0,
-      "behind": 292,
-      "merge_base": "a6203b1fd5bbd9be15ab133b0f43185b414a76f2",
-      "last_commit_at": "2026-12-09T22:56:58Z",
-      "author": "github-actions[bot]",
-      "subject": "chore(status): refresh ecosystem_release_status read model [skip ci]",
-      "associated_prs": [],
-      "active_runs": [],
-      "reason": "head is an ancestor of current main; no PR association found; no workflow runs found for branch"
-    },
-    {
       "branch": "fix/p0-aws-shared-resource-membership-20261211",
       "head": "2aab8b1b9f711ed3333decdf7363c83a0dd75bf5",
       "relation": "behind",
@@ -53,5 +39,8 @@
   ],
   "actual_deletions": 0,
   "deletion_blocker": "Connected GitHub write tools expose no delete_branch/delete_ref operation. Do not simulate deletion with update_ref or force-push.",
-  "notes": "Candidates are advisory only. Recheck branch head, PR association, workflow references and current main SHA immediately before any future deletion."
+  "notes": "Candidates are advisory only. Recheck branch head, PR association, workflow references and current main SHA immediately before any future deletion. The P1-named service-identity preparation branch is deliberately retained even though its head is an ancestor of main, because long-lived P1/P2 work branches are not auto-collected.",
+  "retained_p1_p2_branches": [
+    "feat/p1-service-identity-preparation-20261210"
+  ]
 }
