@@ -44,6 +44,9 @@ jobs:
           if [ "${{ github.event_name }}" = "pull_request" ] && [ "${{ github.event.pull_request.number }}" = "364" ]; then
             echo "PR #364: validating the one-time canonical identity contract migration against the immutable 394-service production baseline."
             PYTHONPATH=. python scripts/verify_ecosystem_release_lock.py --allow-identity-contract-migration
+          elif [ "${{ github.event_name }}" = "pull_request" ]; then
+            echo "PR-only mode: validate exact immutable base pins while a candidate rule-index projection is reviewed; main and Publish remain strict."
+            PYTHONPATH=. python scripts/verify_ecosystem_release_lock.py --allow-rule-projection-migration
           else
             PYTHONPATH=. python scripts/verify_ecosystem_release_lock.py
           fi

@@ -43,6 +43,39 @@ def git_head() -> str:
     return commit
 
 
+def resolve_repo_ref_sha(
+    repository_full_name: str, ref: str = "main", timeout: int = 30
+) -> str:
+    """Resolve a public branch to one immutable SHA without the REST Contents API."""
+    if not ref or "/" in ref or not re.fullmatch(r"[A-Za-z0-9._-]+", ref):
+        raise ValueError(f"unsupported remote branch ref: {ref!r}")
+    repository_url = f"https://github.com/{repository_full_name}.git"
+    result = subprocess.run(
+        [
+            "git",
+            "ls-remote",
+            "--exit-code",
+            "--refs",
+            repository_url,
+            f"refs/heads/{ref}",
+        ],
+        check=True,
+        capture_output=True,
+        text=True,
+        timeout=timeout,
+    )
+    matches = [
+        fields[0].lower()
+        for line in result.stdout.splitlines()
+        if len(fields := line.split()) == 2 and fields[1] == f"refs/heads/{ref}"
+    ]
+    if len(matches) != 1 or not COMMIT_RE.fullmatch(matches[0]):
+        raise RuntimeError(
+            f"git ls-remote did not return exactly one valid SHA40 for {repository_full_name}:{ref}"
+        )
+    return matches[0]
+
+
 def fetch_repo_file_bytes(
     repository_full_name: str, path: str, ref: str = "main", timeout: int = 60
 ) -> bytes:
@@ -60,8 +93,31 @@ def fetch_repo_file_bytes(
             "Pragma": "no-cache",
         },
     )
-    with urllib.request.urlopen(req, timeout=timeout) as response:
-        raw = response.read()
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as response:
+            raw = response.read()
+    except urllib.error.HTTPError as exc:
+        if exc.code not in (403, 429):
+            raise
+        # Public immutable content remains readable when the REST Contents API
+        # is rate-limited. Resolve the branch once, then fetch by exact commit
+        # SHA so the fallback cannot observe a moving branch or stale main CDN.
+        commit = resolve_repo_ref_sha(repository_full_name, ref, timeout=min(timeout, 30))
+        raw_url = f"https://raw.githubusercontent.com/{repository_full_name}/{commit}/{path}"
+        raw_request = urllib.request.Request(
+            raw_url,
+            headers={
+                "User-Agent": "Popular-Rules-Collection-release-lock-writer",
+                "Cache-Control": "no-cache",
+            },
+        )
+        with urllib.request.urlopen(raw_request, timeout=timeout) as response:
+            raw = response.read()
+        if not raw:
+            raise ValueError(
+                f"empty raw file after Contents API HTTP {exc.code} fallback: "
+                f"{repository_full_name}@{commit}:{path}"
+            ) from None
     if raw.lstrip().startswith(b"{"):
         try:
             envelope = json.loads(raw.decode("utf-8"))
