@@ -1,0 +1,54 @@
+{
+  "schema": "branch_cleanup_safe_to_delete_v1",
+  "generated_at": "2027-01-02T09:50:00+08:00",
+  "repository": "cn-wanmei/Popular-Rules-Collection",
+  "default_branch": "main",
+  "branch_refs_observed": 47,
+  "protected_branches": [
+    "main"
+  ],
+  "candidates": [
+    {
+      "branch": "fix/p0-aws-shared-resource-membership-20261211",
+      "head": "2aab8b1b9f711ed3333decdf7363c83a0dd75bf5",
+      "relation": "behind",
+      "ahead": 0,
+      "behind": 254,
+      "merge_base": "2aab8b1b9f711ed3333decdf7363c83a0dd75bf5",
+      "last_commit_at": "2026-12-11T13:55:50Z",
+      "author": "github-actions[bot]",
+      "subject": "docs(layer): regenerate service documentation [skip ci]",
+      "associated_prs": [],
+      "active_runs": [],
+      "reason": "head is an ancestor of current main; no PR association found; no workflow runs found for branch"
+    },
+    {
+      "branch": "review-base-main-20261209",
+      "head": "0a308904af5d9f1a83d76d4ac4e413952fa755e8",
+      "relation": "behind",
+      "ahead": 0,
+      "behind": 311,
+      "merge_base": "0a308904af5d9f1a83d76d4ac4e413952fa755e8",
+      "last_commit_at": "2026-12-09T09:42:22Z",
+      "author": "github-actions[bot]",
+      "subject": "chore(status): refresh generated release state",
+      "associated_prs": [],
+      "active_runs": [],
+      "reason": "head is an ancestor of current main; no PR association found; no workflow runs found for branch"
+    }
+  ],
+  "actual_deletions": 0,
+  "deletion_blocker": "Connected GitHub write tools expose no delete_branch/delete_ref operation. Do not simulate deletion with update_ref or force-push.",
+  "notes": "Candidates are advisory only. Recheck branch head, PR association, workflow references and current main SHA immediately before any future deletion. The P1-named service-identity preparation branch is deliberately retained even though its head is an ancestor of main, because long-lived P1/P2 work branches are not auto-collected.",
+  "retained_p1_p2_branches": [
+    "feat/p1-service-identity-preparation-20261210"
+  ],
+  "comparison_summary": {
+    "non_default_refs": 46,
+    "unique_heads": 46,
+    "ahead_only": 4,
+    "behind_only": 3,
+    "diverged": 39,
+    "no_common_ancestor": 0
+  }
+}
