@@ -3,7 +3,7 @@
   "generated_at": "2027-01-02T09:50:00+08:00",
   "repository": "cn-wanmei/Popular-Rules-Collection",
   "default_branch": "main",
-  "branch_refs_observed": 46,
+  "branch_refs_observed": 47,
   "protected_branches": [
     "main"
   ],
@@ -42,5 +42,13 @@
   "notes": "Candidates are advisory only. Recheck branch head, PR association, workflow references and current main SHA immediately before any future deletion. The P1-named service-identity preparation branch is deliberately retained even though its head is an ancestor of main, because long-lived P1/P2 work branches are not auto-collected.",
   "retained_p1_p2_branches": [
     "feat/p1-service-identity-preparation-20261210"
-  ]
+  ],
+  "comparison_summary": {
+    "non_default_refs": 46,
+    "unique_heads": 46,
+    "ahead_only": 4,
+    "behind_only": 3,
+    "diverged": 39,
+    "no_common_ancestor": 0
+  }
 }
