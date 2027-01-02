@@ -32,3 +32,15 @@
 3. 收集 10 次连续真实 schedule events，按实际 run timestamps 计算 cadence。
 4. 逐项完成历史 active LKG exact-ref 审计，保留所有 review/canary/missing/stale LKG。
 5. 重新执行正式 Publish，确认 post-merge main workflow、atomic publish、release lock 与生产输出。
+
+
+## 2027-01-02 后续推进补充（Asia/Shanghai 09:50）
+
+### PR 基线重放与清理
+- PR #426（旧 base `1d9350f57e89a80b935d78b600d2bf139456aaa9`）已关闭为 superseded；PR #428 从当前 main `35d20ffe5733d15e0ace9db9466d98fc018d4b4b` 重放同一两文件修复。验证 main 的 7 个 intervening commits 仅改 `PUBLISH_STATUS.md` 和 `backup/2027-01-01/**`，与 `scripts/ensure_icon_identity.py`、`tests/test_ensure_icon_identity.py` 无重叠。PR #428 head `aa51305d5834481abdb7974f9af5b3f7b04edc84`，五个 required workflow 已启动，均尚未完成。
+- PR #424（旧 base `b114d2b0b004e1c55adfac7d5257d792626f5648`）已关闭为 superseded；PR #429 从当前 main 重放 `.github/workflows/ecosystem-release-lock.yml` 与 `tests/test_ecosystem_release_lock_workflow_retry.py`。对比旧 base 至当前 main 的 14 个 intervening commits，目标文件无重叠。PR #429 head `388a8fcdb35635a13d8fa550141add5433168c46`，创建后尚未观察到新的 PR workflow run，不能声称 CI 已通过。
+- PR #427 为本次根目录开发日志文档 PR，Unit Tests run #53231753628 正在执行；PR #427 未合并。
+- PR #417 的 head 与 main 比较为 diverged（head ahead 19 / behind 59，merge-base `90eecbf6eb6483b420e3459fa3f11d353ba856c9`），变更规模约 300 files；保留，不关闭，不在本次批量重放。
+
+### 分支清单更新
+本轮 GitHub REST branches API 返回 Collection 44 refs（含 main）；main 标记 protected。classic branch protection API 对 main 返回 403 Resource not accessible by integration，故详细 required checks/review 规则不可读。当前可见 open PR branches 必须保留；本轮没有执行 branch deletion。连接器没有真实 delete-branch/delete-ref 写操作，不能模拟删除。
