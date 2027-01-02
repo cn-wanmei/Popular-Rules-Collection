@@ -1,7 +1,7 @@
 {
   "schema": "ecosystem_release_status_v5",
-  "generated_at": "2027-01-02T14:13:52Z",
-  "observed_at": "2027-01-02T14:13:52Z",
+  "generated_at": "2027-01-02T15:00:17Z",
+  "observed_at": "2027-01-02T15:00:17Z",
   "authority_note": "READ MODEL ONLY. Does not replace Collection/Source/Icon SSOT. See docs/STATE_MODEL.md.",
   "repos": {
     "collection": "cn-wanmei/Popular-Rules-Collection",
@@ -21,7 +21,7 @@
       "readability": "ok",
       "ok": true,
       "error": null,
-      "sha": "a5d89d1be261be56725b37ba75cfa6fe95235470"
+      "sha": "a0365f4ef5bd547a0e474d563e2048b1264da3e2"
     },
     "collection_index": {
       "url": "https://api.github.com/repos/cn-wanmei/Popular-Rules-Collection/contents/rule/_index.yaml?ref=main",
@@ -51,7 +51,7 @@
       "batch_completeness": "COMPLETE",
       "semantic_consistency": "ok",
       "created_at": "2026-12-17T00:08:15.609076+00:00",
-      "age_seconds": 1433136,
+      "age_seconds": 1435921,
       "freshness": "stale",
       "persistence_commit": "c4564197ddabc37d6e241072fb3acf652742d548"
     },
@@ -61,23 +61,23 @@
       "ok": true,
       "error": null,
       "service_count": 394,
-      "generated_at": "2027-01-02T03:08:37Z",
-      "source_ref": "09b9ee35854bba70127c504409ea6c397d01117d",
+      "generated_at": "2027-01-02T14:52:45Z",
+      "source_ref": "6088092ac7c7482f5d06636c11d2a00bfd606ee7",
       "file_sha256": "525deb54839cace2ab010356c713ab82803865bb2a6e73e027f08f38dc0fe1c3",
-      "collection_main_sha": "a5d89d1be261be56725b37ba75cfa6fe95235470",
+      "collection_main_sha": "a0365f4ef5bd547a0e474d563e2048b1264da3e2",
       "collection_identity_contract_file_sha256": "525deb54839cace2ab010356c713ab82803865bb2a6e73e027f08f38dc0fe1c3",
-      "current_rule_projection_ref": "09b9ee35854bba70127c504409ea6c397d01117d",
+      "current_rule_projection_ref": "6088092ac7c7482f5d06636c11d2a00bfd606ee7",
       "current_rule_projection_file_sha256": "fcf4af07cb1e39da244985ea36228581b7e02f8d0a08f6196bb962781d60dc74",
       "collection_index_file_sha256": "fcf4af07cb1e39da244985ea36228581b7e02f8d0a08f6196bb962781d60dc74",
       "semantic_consistency": "ok",
       "semantic_reasons": [
         "collection_head_ahead_content_ok"
       ],
-      "age_seconds": 39915,
+      "age_seconds": 452,
       "age_freshness": "fresh",
-      "verification_run_id": 53247496720,
-      "verification_created_at": "2027-01-02T04:21:09Z",
-      "verification_age_seconds": 35563,
+      "verification_run_id": 53314060235,
+      "verification_created_at": "2027-01-02T14:58:31Z",
+      "verification_age_seconds": 106,
       "verification_error": null,
       "freshness": "fresh",
       "freshness_basis": "latest_successful_identity_freshness_run",
@@ -90,12 +90,12 @@
       "error": null,
       "bytes": 1379,
       "frozen": false,
-      "freeze_age_seconds": 2632612,
+      "freeze_age_seconds": 2635397,
       "freeze_freshness": "aging"
     }
   },
   "summary": {
-    "collection_head": "a5d89d1be261be56725b37ba75cfa6fe95235470",
+    "collection_head": "a0365f4ef5bd547a0e474d563e2048b1264da3e2",
     "collection_index_file_sha256": "fcf4af07cb1e39da244985ea36228581b7e02f8d0a08f6196bb962781d60dc74",
     "collection_identity_contract_file_sha256": "525deb54839cace2ab010356c713ab82803865bb2a6e73e027f08f38dc0fe1c3",
     "icon_current_rule_projection_file_sha256": "fcf4af07cb1e39da244985ea36228581b7e02f8d0a08f6196bb962781d60dc74",
@@ -104,7 +104,7 @@
     "source_run_completeness": "COMPLETE",
     "handoff_state": "COMPLETE",
     "icon_snapshot_services": 394,
-    "icon_snapshot_ref": "09b9ee35854bba70127c504409ea6c397d01117d",
+    "icon_snapshot_ref": "6088092ac7c7482f5d06636c11d2a00bfd606ee7",
     "icon_snapshot_file_sha256": "525deb54839cace2ab010356c713ab82803865bb2a6e73e027f08f38dc0fe1c3",
     "icon_vs_collection": "ok",
     "icon_production_frozen": false,
@@ -113,7 +113,7 @@
     "readability": "ok",
     "semantic_consistency": "ok",
     "observation_status": "STALE OBSERVATION",
-    "observation_watermark": "2027-01-02T14:13:52Z",
+    "observation_watermark": "2027-01-02T15:00:17Z",
     "freshness_sla_note": "source soft=24h hard=7d; icon identity uses latest successful Identity Freshness verification (snapshot age informational); freeze soft=14d hard=45d (read-model labels only)"
   }
 }
