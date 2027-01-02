@@ -55,3 +55,8 @@
 
 ## Branch comparison summary update — 2027-01-02 09:55 Asia/Shanghai
 Collection latest refs=47; non-default=46; unique heads: ahead=4, behind=3, diverged=39, no-common-ancestor=0. The new #430 branch is ahead 6/behind 0.
+
+
+## Historical active LKG exact-ref recheck — 2027-01-02 09:58 Asia/Shanghai
+
+Collection registry blob `20af9dccc6498b3050225e9264812276350f86b0` still has 282 active bindings. Current active exact Source refs are c456 (28), 4452 (1 Taobao), and a878 (253); ref 564899 now belongs only to retired neteaseemail. c456 has 28/28 Phase-2/lifecycle/canary matches (7 production + 21 verified). 4452 Taobao has tuple mismatch, verified=false, blockers `release_state:REVIEW` and `declared_production_without_verified_evidence`. a878 has 247/253 tuple matches; six mismatches (baidunetdisk, doubao, firebase, googlecloud, tencentmeeting, wecom) plus qq Phase-2 unverified; 245 review + 8 canary, no eligible production entries. Full immutable release manifest/provenance/checksum bytes were not re-opened for all 28 c456 entries, so this is partial exact-ref closure, not full issue acceptance. No registry/LKG mutation; preserve all 254 historical LKG entries and keep Issue #321 open.
