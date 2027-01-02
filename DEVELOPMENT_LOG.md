@@ -44,3 +44,10 @@
 
 ### 分支清单更新
 本轮 GitHub REST branches API 返回 Collection 44 refs（含 main）；main 标记 protected。classic branch protection API 对 main 返回 403 Resource not accessible by integration，故详细 required checks/review 规则不可读。当前可见 open PR branches 必须保留；本轮没有执行 branch deletion。连接器没有真实 delete-branch/delete-ref 写操作，不能模拟删除。
+
+
+## Branch lifecycle audit — 2027-01-02
+- REST branch enumeration: 46 refs; protected refs reported by branch API: main.
+- Non-default branch comparison: all unique non-default heads compared to main. Safe-to-delete candidates are listed in `BRANCH_CLEANUP_SAFE_TO_DELETE.json`; all other ahead/diverged/P1/P2/open-PR branches are retained.
+- Actual deletions: 0. The connected write API has no delete-branch/delete-ref operation; no update_ref/force-push workaround was used.
+- Classic branch protection API returned 403 Resource not accessible by integration; detailed required-review/check rules are unknown. Branch API protected flags are reported separately.
