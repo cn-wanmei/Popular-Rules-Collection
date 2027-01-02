@@ -703,6 +703,9 @@ providers:
       xai-grok:
         display_name: Grok
         status: existing
+      twitter:
+        display_name: X
+        status: existing
   groq:
     display_name: Groq
     aggregate: groq_aggregate
@@ -1411,13 +1414,6 @@ providers:
     services:
       tongcheng:
         display_name: Tongcheng
-        status: existing
-  twitter:
-    display_name: Twitter
-    aggregate: twitter_aggregate
-    services:
-      twitter:
-        display_name: Twitter
         status: existing
   ubisoft:
     display_name: Ubisoft

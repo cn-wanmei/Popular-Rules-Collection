@@ -170,6 +170,7 @@ services:
   chatgpt: {id: chatgpt, provider: openai, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P2}
   anthropic-claude: {id: anthropic-claude, provider: anthropic, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P2}
   anthropic-platform: {id: anthropic-platform, provider: anthropic, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P2}
+  twitter: {id: twitter, provider: xai, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P2}
   xai-grok: {id: xai-grok, provider: xai, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P2}
   stripe-dashboard: {id: stripe-dashboard, provider: stripe, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P2}
   venmo: {id: venmo, provider: paypal, scope: product, visibility: public, status: active, materialization: {state: candidate}, coverage: {state: unknown}, completion_phase: P2}

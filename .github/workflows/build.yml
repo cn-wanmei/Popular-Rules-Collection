@@ -43,10 +43,84 @@ jobs:
       contents: read
       actions: write
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - name: Resolve sparse checkout scope and full backup archive index
+        id: sparse
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COLLECTION_REF: ${{ github.sha }}
+          REQUESTED_COLLECTION_DATE: ${{ inputs.collection_date || '' }}
+        run: |
+          set -euo pipefail
+          root_tree_sha="$(gh api "repos/${GITHUB_REPOSITORY}/commits/${COLLECTION_REF}" --jq '.commit.tree.sha')"
+          backup_tree_sha="$(gh api "repos/${GITHUB_REPOSITORY}/git/trees/${root_tree_sha}" --jq '.tree[] | select(.path == "backup" and .type == "tree") | .sha')"
+          [ -n "$backup_tree_sha" ] || { echo "::error::backup tree not found at ${COLLECTION_REF}"; exit 1; }
+          gh api "repos/${GITHUB_REPOSITORY}/git/trees/${backup_tree_sha}?recursive=1" > "$RUNNER_TEMP/backup-tree.json"
+          jq -e '.truncated == false' "$RUNNER_TEMP/backup-tree.json" >/dev/null || {
+            echo "::error::backup tree metadata is truncated; refusing incomplete archive accounting"
+            exit 1
+          }
+
+          day="$REQUESTED_COLLECTION_DATE"
+          if [ -z "$day" ]; then
+            day="$(jq -r '[.tree[] | select(.type == "tree") | .path | select(test("^[0-9]{4}-[0-9]{2}-[0-9]{2}$"))] | sort | last // empty' "$RUNNER_TEMP/backup-tree.json")"
+          fi
+          [[ "$day" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "::error::No valid backup date resolved"; exit 1; }
+          jq -e --arg day "$day" '[.tree[] | select(.type == "tree" and .path == $day)] | length == 1' "$RUNNER_TEMP/backup-tree.json" >/dev/null || {
+            echo "::error::Requested backup date $day is absent from the checked-out commit"; exit 1;
+          }
+          jq -e --arg day "$day" '[.tree[] | select(.type == "blob" and (.path | startswith($day + "/")))] | length > 0' "$RUNNER_TEMP/backup-tree.json" >/dev/null || {
+            echo "::error::Requested backup date $day contains no files"; exit 1;
+          }
+
+          jq --arg commit "$COLLECTION_REF" --arg tree "$backup_tree_sha" '{
+            schema: "github_backup_tree_index_v1",
+            commit_sha: $commit,
+            tree_sha: $tree,
+            truncated: .truncated,
+            files: [.tree[] | select(.type == "blob") | {path: .path, size: (.size // 0)}]
+          }' "$RUNNER_TEMP/backup-tree.json" > "$RUNNER_TEMP/backup-archive-index.json"
+          archive_bytes="$(jq '[.files[].size] | add // 0' "$RUNNER_TEMP/backup-archive-index.json")"
+          archive_mb="$(awk -v bytes="$archive_bytes" 'BEGIN { printf "%.6f", bytes / 1048576 }')"
+
+          {
+            echo "paths<<SPARSE_PATHS"
+            cat <<EOF
+          .github
+          assets
+          backup/$day
+          baseline
+          config
+          data/baseline
+          data/collection
+          data/generated
+          database
+          docs
+          generated
+          reports
+          rule
+          schemas
+          scripts
+          sources
+          src
+          tests
+          THIRD_PARTY_LICENSES
+          EOF
+            echo "SPARSE_PATHS"
+          } >> "$GITHUB_OUTPUT"
+          echo "backup_date=$day" >> "$GITHUB_OUTPUT"
+          echo "backup_archive_mb=$archive_mb" >> "$GITHUB_OUTPUT"
+          echo "backup_archive_files=$(jq '.files | length' "$RUNNER_TEMP/backup-archive-index.json")"
+          echo "Resolved backup date: $day; full archive metadata: $archive_mb MiB"
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        timeout-minutes: 5
         with:
           ref: ${{ github.sha }}
+          persist-credentials: false
           fetch-depth: 1
+          sparse-checkout: ${{ steps.sparse.outputs.paths }}
+          sparse-checkout-cone-mode: true
 
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
         with:
@@ -61,7 +135,10 @@ jobs:
         run: python scripts/architecture_gate.py
 
       - name: Size Gate
-        run: python scripts/size_gate.py
+        run: >-
+          python scripts/size_gate.py
+          --backup-archive-manifest "$RUNNER_TEMP/backup-archive-index.json"
+          --backup-archive-expected-commit "$GITHUB_SHA"
 
       - name: Naming Gate
         run: PYTHONPATH=. python -m src.engine.cli naming_gate
@@ -233,6 +310,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          mkdir -p data/runs
           ARGS=(--sources "${{ steps.source.outputs.source_root }}" --data data)
           if [ "${{ inputs.skip_large }}" = "true" ]; then ARGS+=(--skip-large); fi
 
@@ -355,6 +433,103 @@ jobs:
           mkdir -p release-candidate/reports/v1
           cp reports/v1/LEGACY_FINALIZATION_PHASE7.json release-candidate/reports/v1/
           cp reports/v1/V3_DETERMINISM_FINAL.json release-candidate/reports/v1/
+
+      - name: Fetch X/Twitter hierarchy PR branch for human rule materialization
+        if: ${{ github.event_name == 'pull_request' && startsWith(github.event.pull_request.head.ref, 'reapply/xai-twitter-hierarchy-') && github.event.pull_request.head.repo.full_name == github.repository }}
+        shell: bash
+        timeout-minutes: 5
+        env:
+          PR_HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PUSH_TOKEN: ${{ secrets.ICON_DISPATCH_TOKEN }}
+          SPARSE_PATHS: ${{ steps.sparse.outputs.paths }}
+        run: |
+          set -euo pipefail
+          # Checkout does not persist credentials; use one scoped PAT header for this exact-head fetch.
+          test -n "$PUSH_TOKEN" || { echo "::error::ICON_DISPATCH_TOKEN is empty; cannot fetch the PR head."; exit 1; }
+          PUSH_AUTH=$(printf 'x-access-token:%s' "$PUSH_TOKEN" | base64 -w0)
+          timeout 120s git -c http.https://github.com/.extraheader="AUTHORIZATION: basic ${PUSH_AUTH}" \
+            fetch --no-tags --depth=1 origin "$PR_HEAD_SHA:refs/remotes/origin/pr-head"
+          unset PUSH_AUTH PUSH_TOKEN
+          mapfile -t sparse_paths <<< "$SPARSE_PATHS"
+          test "${#sparse_paths[@]}" -gt 0
+          git worktree add --detach --no-checkout pr-head refs/remotes/origin/pr-head
+          echo "PR worktree registered without checkout."
+          git -C pr-head sparse-checkout init --cone
+          echo "PR worktree sparse-checkout initialized."
+          git -C pr-head sparse-checkout set --cone "${sparse_paths[@]}"
+          echo "PR worktree sparse paths configured."
+          git -C pr-head checkout --detach --force refs/remotes/origin/pr-head
+          test "$(git -C pr-head rev-parse HEAD)" = "$PR_HEAD_SHA"
+          git -C pr-head sparse-checkout reapply
+          echo "PR worktree sparse files materialized."
+          test -f pr-head/scripts/directory_gate.py
+          test -d pr-head/rule
+
+      - name: Materialize complete human rule tree from exact candidate output
+        if: ${{ github.event_name == 'pull_request' && startsWith(github.event.pull_request.head.ref, 'reapply/xai-twitter-hierarchy-') && github.event.pull_request.head.repo.full_name == github.repository }}
+        shell: bash
+        timeout-minutes: 15
+        env:
+          PR_HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          PUSH_TOKEN: ${{ secrets.ICON_DISPATCH_TOKEN }}
+        run: |
+          set -euo pipefail
+          test -s release-candidate/rule/manifest.json
+          test -s release-candidate/rule/_index.yaml
+
+          SAME_IR=false
+          if python - <<'PY'
+          from pathlib import Path
+          import sys
+          import yaml
+          current = yaml.safe_load(Path("pr-head/rule/_index.yaml").read_text(encoding="utf-8")) or {}
+          built = yaml.safe_load(Path("release-candidate/rule/_index.yaml").read_text(encoding="utf-8")) or {}
+          current_digest = str(current.get("ir_digest") or "")
+          built_digest = str(built.get("ir_digest") or "")
+          print(f"checked-in IR digest: {current_digest}")
+          print(f"candidate IR digest: {built_digest}")
+          sys.exit(0 if current_digest and current_digest == built_digest else 1)
+          PY
+          then
+            SAME_IR=true
+          fi
+
+          if [ "$SAME_IR" = "true" ] && (cd pr-head && PYTHONPATH=. python -m pytest -q tests/test_directory_gate.py::test_directory_policy_passes_bootstrap_tree && PYTHONPATH=. python scripts/directory_gate.py); then
+            echo "Human rule tree already matches the candidate IR and passes lineage validation."
+          else
+            echo "Materializing all generated human rule files from release-candidate/rule."
+            rm -rf pr-head/rule
+            mkdir -p pr-head/rule
+            cp -a release-candidate/rule/. pr-head/rule/
+            (cd pr-head && PYTHONPATH=. python -m pytest -q tests/test_directory_gate.py::test_directory_policy_passes_bootstrap_tree)
+            (cd pr-head && PYTHONPATH=. python scripts/directory_gate.py)
+            git -C pr-head add -A rule/
+            if ! git -C pr-head diff --cached --quiet; then
+              git -C pr-head config user.name "github-actions[bot]"
+              git -C pr-head config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git -C pr-head commit -m "chore(rules): materialize full human rule tree from build run ${GITHUB_RUN_ID}"
+              test -n "$PUSH_TOKEN" || { echo "::error::ICON_DISPATCH_TOKEN is empty; cannot update the PR branch."; exit 1; }
+              # The primary checkout uses persist-credentials:false, so this scoped PAT
+              # header is the only Authorization header for this one push.
+              git -C pr-head config --unset-all http.https://github.com/.extraheader || true
+              PUSH_AUTH=$(printf 'x-access-token:%s' "$PUSH_TOKEN" | base64 -w0)
+              timeout 120s git -C pr-head \
+                -c http.https://github.com/.extraheader="AUTHORIZATION: basic ${PUSH_AUTH}" \
+                push origin "HEAD:${PR_HEAD_REF}"
+              unset PUSH_AUTH PUSH_TOKEN
+            fi
+          fi
+
+          git -C pr-head rev-parse HEAD > release-candidate/human-rule-tree-commit.txt
+          python - <<'PY'
+          from pathlib import Path
+          import yaml
+          index = yaml.safe_load(Path("pr-head/rule/_index.yaml").read_text(encoding="utf-8")) or {}
+          Path("release-candidate/human-rule-tree-ir-digest.txt").write_text(
+              str(index.get("ir_digest") or "") + "\n", encoding="utf-8"
+          )
+          PY
 
       - name: Upload immutable build artifact
         if: ${{ inputs.dry_run != true }}

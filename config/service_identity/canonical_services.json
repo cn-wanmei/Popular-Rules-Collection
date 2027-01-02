@@ -90,21 +90,21 @@
     },
     "primary_extra_mapping": {
       "repository": "cn-wanmei/Popular-Rules-Collection",
-      "ref": "7358128faceebd9ae12000f58a46879adf590cc0",
+      "ref": "23273b4f66c5f35f35dfa80c13487db175dd104c",
       "path": "config/service_primary_extra.yaml",
-      "blob_sha1": "39a586b17f3cc98db4de62faf44f6cbfe34067e0"
+      "blob_sha1": "6f8288f3ac6517e7c348c92253b235f23f23b7ff"
     },
     "service_model": {
       "repository": "cn-wanmei/Popular-Rules-Collection",
-      "ref": "7358128faceebd9ae12000f58a46879adf590cc0",
+      "ref": "23273b4f66c5f35f35dfa80c13487db175dd104c",
       "path": "config/service_model/services.yaml",
-      "blob_sha1": "2780f74f5b37a651ec31d62e07f46362ab759ece"
+      "blob_sha1": "a310e5b5b36804aff3fb729ba22284e579ed0c5a"
     },
     "aggregate_memberships": {
       "repository": "cn-wanmei/Popular-Rules-Collection",
-      "ref": "7358128faceebd9ae12000f58a46879adf590cc0",
+      "ref": "23273b4f66c5f35f35dfa80c13487db175dd104c",
       "path": "config/service_model/memberships.yaml",
-      "blob_sha1": "298bd56d621eebad7353049a3377d5294de657f2"
+      "blob_sha1": "0ab5c242b1f3faf64c1c7c52d418b0e82a031150"
     },
     "aliases": {
       "repository": "cn-wanmei/Popular-Rules-Collection",
@@ -8408,8 +8408,8 @@
     },
     "twitter": {
       "id": "twitter",
-      "display_name": "Twitter",
-      "provider": "twitter",
+      "display_name": "X",
+      "provider": "xai",
       "identity_class": "service",
       "identity_status": "established_legacy",
       "canonical": true,
@@ -8418,11 +8418,11 @@
       "rule_projection": {
         "current_index_state": "indexed_service",
         "independent_rule_entry": true,
-        "current_index_path": "twitter/twitter/twitter.yaml",
+        "current_index_path": "xai/twitter/twitter.yaml",
         "legacy_index_path": "twitter/twitter/twitter.yaml",
         "legacy_rule_count": 34,
-        "aggregate_parent_id": null,
-        "aggregation_membership_status": "not_declared"
+        "aggregate_parent_id": "xai",
+        "aggregation_membership_status": "declared_parent"
       },
       "evidence": [
         "legacy_published_service_index",

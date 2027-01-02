@@ -40,6 +40,31 @@ def git_blob_sha1(raw: bytes) -> str:
     return hashlib.sha1(header + raw).hexdigest()
 
 
+def pr_base_projection_is_locked(
+    expected_base_commit: str | None,
+    *,
+    collection_commit: str,
+    projection_ref: str,
+    contract_ref: str,
+    locked_index_sha: str,
+    lock_projection_sha: str,
+    contract_sha: str,
+    lock_contract_sha: str,
+    pinned_base_index_bytes: bytes | None,
+    pinned_base_contract_bytes: bytes | None,
+) -> bool:
+    """Allow a PR-only index delta only when the exact trusted base remains lock-pinned."""
+    return bool(
+        expected_base_commit
+        and COMMIT_RE.fullmatch(expected_base_commit.strip().lower())
+        and pinned_base_index_bytes is not None
+        and pinned_base_contract_bytes is not None
+        and sha256(pinned_base_index_bytes) == locked_index_sha == lock_projection_sha
+        and sha256(pinned_base_contract_bytes) == contract_sha == lock_contract_sha
+        and collection_commit == projection_ref == contract_ref
+    )
+
+
 def fail(message: str) -> int:
     print(f"FAIL: {message}")
     return 1
@@ -175,8 +200,13 @@ def validate_pinned_release_lock(
     pinned_contract_bytes: bytes | None = None,
     pinned_baseline_bytes: bytes | None = None,
     allow_identity_contract_migration: bool = False,
+    allow_pr_index_projection_diff: bool = False,
+    expected_base_commit: str | None = None,
+    pinned_base_index_bytes: bytes | None = None,
+    pinned_base_contract_bytes: bytes | None = None,
 ) -> list[str]:
     errors: list[str] = []
+    pr_base_projection_matches = False
     if lock.get("schema") != "popular_rules_ecosystem_release_lock_v1":
         return ["bad ecosystem release lock schema"]
 
@@ -260,7 +290,25 @@ def validate_pinned_release_lock(
             errors.append("current_rule_projection.ref must be an immutable SHA40")
         if not SHA256_RE.fullmatch(projection_sha):
             errors.append("current_rule_projection.file_sha256 must be a SHA-256 digest")
-        if projection_sha != live_index_sha:
+        if allow_pr_index_projection_diff:
+            lock_contract_sha_for_pr = str(icon.get("canonical_identity_sha256") or "").strip().lower()
+            pr_base_projection_matches = pr_base_projection_is_locked(
+                expected_base_commit,
+                collection_commit=collection_commit,
+                projection_ref=projection_ref,
+                contract_ref=contract_ref,
+                locked_index_sha=locked_index_sha,
+                lock_projection_sha=lock_projection_sha,
+                contract_sha=contract_sha,
+                lock_contract_sha=lock_contract_sha_for_pr,
+                pinned_base_index_bytes=pinned_base_index_bytes,
+                pinned_base_contract_bytes=pinned_base_contract_bytes,
+            )
+            if not pr_base_projection_matches:
+                errors.append(
+                    "PR base index/canonical contract does not match the exact Icon and Release Lock pins"
+                )
+        if projection_sha != live_index_sha and not pr_base_projection_matches:
             errors.append("Icon current_rule_projection does not match the live Collection rule index")
         if pinned_projection_bytes is None:
             errors.append("current rule projection bytes were not verified")
@@ -388,7 +436,20 @@ def validate_pinned_release_lock(
             and lock_counts_match
         )
         if not fully_upgraded_lock:
-            if allow_identity_contract_migration and old_lock_matches_baseline:
+            if (
+                allow_pr_index_projection_diff
+                and pr_base_projection_matches
+                and lock_projection_match
+                and lock_contract_match
+                and lock_baseline_match
+                and lock_source_refs_match
+                and lock_counts_match
+            ):
+                # A scoped hierarchy PR may change the candidate rule projection, but only while
+                # the exact PR base index and canonical contract remain byte-pinned
+                # by the current Icon snapshot and Release Lock. Main/Publish stay strict.
+                pass
+            elif allow_identity_contract_migration and old_lock_matches_baseline:
                 # Only the one-time PR validation may bridge from the old lock.
                 # Contract, projection, and historical baseline bytes are still
                 # verified above; main Publish and lock-refresh use strict mode.
@@ -401,7 +462,12 @@ def validate_pinned_release_lock(
     else:
         errors.append("Icon snapshot source path is neither canonical contract nor legacy rule index")
 
-    if is_contract_snapshot and not lock_is_current and not allow_identity_contract_migration:
+    if (
+        is_contract_snapshot
+        and not lock_is_current
+        and not allow_identity_contract_migration
+        and not pr_base_projection_matches
+    ):
         errors.append(
             f"lock current rule projection is stale: lock={locked_index_sha}, current={live_index_sha}"
         )
@@ -419,6 +485,15 @@ def main() -> int:
         "--allow-identity-contract-migration",
         action="store_true",
         help="PR-only bridge for the existing lock while the Icon canonical snapshot is rolled out",
+    )
+    parser.add_argument(
+        "--allow-pr-index-projection-diff",
+        action="store_true",
+        help="Scoped hierarchy PR only: permit a candidate index delta when the exact PR base remains byte-pinned by Icon and the Release Lock",
+    )
+    parser.add_argument(
+        "--expected-base-commit",
+        help="Exact GitHub pull_request.base.sha used with --allow-pr-index-projection-diff",
     )
     parser.add_argument(
         "--wait-for-icon-ref",
@@ -459,6 +534,20 @@ def main() -> int:
             "rule/_index.yaml",
         )
         projection_bytes = contract_bytes = baseline_bytes = None
+        base_index_bytes = base_contract_bytes = None
+        if args.allow_pr_index_projection_diff:
+            if not args.expected_base_commit or not COMMIT_RE.fullmatch(args.expected_base_commit.strip().lower()):
+                return fail("--allow-pr-index-projection-diff requires an exact --expected-base-commit SHA40")
+            base_index_bytes = fetch_exact_collection_file(
+                args.expected_base_commit.strip().lower(),
+                "rule/_index.yaml",
+            )
+            base_contract_bytes = fetch_exact_collection_file(
+                args.expected_base_commit.strip().lower(),
+                "config/service_identity/canonical_services.json",
+            )
+        elif args.expected_base_commit:
+            return fail("--expected-base-commit requires --allow-pr-index-projection-diff")
         source = snapshot.get("source") if isinstance(snapshot.get("source"), dict) else {}
         if source.get("path") == "config/service_identity/canonical_services.json":
             contract_bytes = fetch_exact_collection_file(
@@ -486,6 +575,10 @@ def main() -> int:
             pinned_contract_bytes=contract_bytes,
             pinned_baseline_bytes=baseline_bytes,
             allow_identity_contract_migration=args.allow_identity_contract_migration,
+            allow_pr_index_projection_diff=args.allow_pr_index_projection_diff,
+            expected_base_commit=args.expected_base_commit,
+            pinned_base_index_bytes=base_index_bytes,
+            pinned_base_contract_bytes=base_contract_bytes,
         )
     except Exception as exc:
         return fail(f"could not read pinned ecosystem release-lock inputs: {exc}")
@@ -495,11 +588,12 @@ def main() -> int:
             print(f"FAIL: {error}")
         return 1
 
-    mode = (
-        "PR-only identity-contract migration compatibility"
-        if args.allow_identity_contract_migration
-        else "strict current projection + canonical identity + historical baseline"
-    )
+    if args.allow_pr_index_projection_diff:
+        mode = "PR-only candidate projection delta anchored to exact base index and canonical contract"
+    elif args.allow_identity_contract_migration:
+        mode = "PR-only identity-contract migration compatibility"
+    else:
+        mode = "strict current projection + canonical identity + historical baseline"
     print(
         f"OK: ecosystem-release-lock verified ({mode}); "
         f"live_index_sha256={sha256(INDEX.read_bytes())}; "

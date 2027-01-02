@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_LAYOUT = EntityPathResolver.HUMAN_LAYOUT
 
 
-def _policy_report(root: Path) -> dict:
+def validate_policy(root: Path) -> dict:
     import yaml
 
     root = root.resolve()
@@ -26,11 +26,17 @@ def _policy_report(root: Path) -> dict:
     for key, expected in EXPECTED_LAYOUT.items():
         if str(layout.get(key) or "").strip() != expected:
             errors.append(f"directory policy layout mismatch: {key} must be {expected}")
+    excluded = sorted({
+        str(item).strip().casefold()
+        for item in (policy.get("china") or {}).get("exclude_independent_providers") or []
+        if str(item).strip()
+    })
     return {
         "schema": "rule_distribution_policy_gate_v3",
         "pass": not errors,
         "errors": errors,
         "policy": str(policy_path.relative_to(root)),
+        "china_excluded_independent_providers": excluded,
         "tree_validation": "skipped_during_pr_migration",
     }
 
@@ -45,7 +51,7 @@ def main() -> int:
         help="Validate the V3 directory policy without requiring the already-published rule tree.",
     )
     args = parser.parse_args()
-    report = _policy_report(args.root) if args.policy_only else validate(args.root)
+    report = validate_policy(args.root) if args.policy_only else validate(args.root)
     print(json.dumps(report, indent=2, ensure_ascii=False))
     if args.json_out:
         args.json_out.parent.mkdir(parents=True, exist_ok=True)
